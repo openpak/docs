@@ -1,9 +1,11 @@
 # Setup guides
 
-Pick the console or emulator you want to connect. Each guide says what you need, how to
-install it, how to undo it, and what is not ready yet.
+Looking for the supported **public-alpha** setup? Follow [Start here](../start-here.md) for the
+**Nintendo Switch** and **Harbor** paths, downloads, checksums and recovery instructions.
 
-Read [before you start](../before-you-start.md) first, and [create your account](../account.md).
+This page lists every console and emulator guide, including **visible development tracks** that are
+not yet part of the public alpha. Read [before you start](../before-you-start.md) first, and
+[create your account](../account.md).
 
 ## Consoles
 

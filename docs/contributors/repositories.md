@@ -33,35 +33,69 @@ Every repository is tagged with GitHub topics, by platform and by kind.
 [`library`](https://github.com/orgs/openpak/repositories?q=topic%3Alibrary) ·
 [`docs`](https://github.com/orgs/openpak/repositories?q=topic%3Adocs)
 
-## Naming
+## Naming and maturity
 
-Repository names say which family they belong to:
+Repository names say which family they belong to. OpenPak keeps repository, Go module and
+container image names stable to avoid breaking imports and release URLs, while using readable
+product names in documentation and UI.
 
 | Prefix | Family |
 | --- | --- |
 | `nx-` | Switch infrastructure |
-| `nn-` | Wii U and 3DS infrastructure and the Wii/DS WFC server |
-| `np-` | PlayStation 3 |
-| `x360-` | Xbox 360 |
-| `xb-` | Original Xbox |
-| no prefix | core services (`account`, `website`, `saves`, ...), shared game-server hosts (`nex`, `npln`, ...), clients (`app`, the `*-patcher` repositories such as `switch-patcher`) and emulators |
+| `nn-` | Wii U and 3DS infrastructure, plus shared `nn-nncs` (NAT check for Wii U, 3DS and Switch) |
+| `wfc-` | Wii and DS Nintendo Wi-Fi Connection services |
+| `np-` | PlayStation 3 infrastructure |
+| `ps4-`, `ps5-` | PlayStation 4 and PlayStation 5 infrastructure (development track) |
+| `x360-` | Xbox 360 infrastructure |
+| `xb-` | Original Xbox infrastructure |
+| no prefix | core services (`account`, `website`, `saves`, `chat`, `connectivity`, `status`, ...), shared game-server hosts (`switch-nex`, `npln`, `nex`, ...), clients (`app`, the `*-patcher` repositories such as `switch-patcher`) and emulators |
 
 New Xbox and Xbox 360 service names follow the names the console's own firmware uses.
 
+Every active repository falls into one of three tracks:
+
+- **Public alpha (active):** Core services, Switch infrastructure/game servers, `switch-patcher`,
+  `harbor`, `app`, and `docs`.
+- **Visible development track (experimental):** Wii U/3DS, Wii/DS, Xbox, Xbox 360, PS3/PS4/PS5,
+  and per-publisher/research game servers. Source is developed in the open, but these are not
+  supported public-alpha paths yet.
+- **Retired / archived:** Superseded repositories kept read-only (or retired) with a successor
+  notice pointing at the active replacement below.
+
 ## Good places to start
+
+See [Repository quickstarts](quickstarts.md) for exact build and test commands, and the
+[Contributor backlog](backlog.md) for bounded starter issues.
 
 | Repository | What it is |
 | --- | --- |
-| [`account`](https://github.com/openpak/account) | The account core. Knows nothing about consoles. |
-| [`website`](https://github.com/openpak/website) | openpak.org, the account portal, the title catalogue and the mobile API. |
-| [`nx-baas`](https://github.com/openpak/nx-baas) | The Switch adapter. |
-| [`nex`](https://github.com/openpak/nex) | The shared NEX/PRUDP game-server host for Wii U, 3DS and Switch titles. |
-| [`app`](https://github.com/openpak/app) | The companion app for Android and iOS. |
-| [`switch-patcher`](https://github.com/openpak/switch-patcher) | OpenPak Switch Patcher. | 
-| [`wiiu-patcher`](https://github.com/openpak/wiiu-patcher), [`3ds-patcher`](https://github.com/openpak/3ds-patcher), [`wii-patcher`](https://github.com/openpak/wii-patcher), [`ds-patcher`](https://github.com/openpak/ds-patcher) | The OpenPak Wii U, 3DS, Wii and DS Patchers. |
-| [`xbox-patcher`](https://github.com/openpak/xbox-patcher), [`x360-patcher`](https://github.com/openpak/x360-patcher), [`ps3-patcher`](https://github.com/openpak/ps3-patcher) | The Xbox, Xbox 360 and PS3 patchers. Placeholders, not available yet. |
-| [`harbor`](https://github.com/openpak/harbor) | The Switch emulator. |
-| [`docs`](https://github.com/openpak/docs) | This site. |
+| [`account`](https://github.com/openpak/account) | The console-agnostic account, friends, presence and moderation core. |
+| [`website`](https://github.com/openpak/website) | `openpak.org`, the account portal, title catalogue, help tickets and mobile API. |
+| [`nx-baas`](https://github.com/openpak/nx-baas) | The Switch account, device-auth and linking adapter. |
+| [`switch-nex`](https://github.com/openpak/switch-nex) | The Switch NEX/PRUDP game-server host. |
+| [`npln`](https://github.com/openpak/npln) | The Switch NPLN game-server host. |
+| [`nex`](https://github.com/openpak/nex) | The Wii U and 3DS NEX/PRUDP game-server host (development track). |
+| [`app`](https://github.com/openpak/app) | The companion app (Android published; iOS not yet). |
+| [`switch-patcher`](https://github.com/openpak/switch-patcher) | OpenPak Switch Patcher (NSP). |
+| [`harbor`](https://github.com/openpak/harbor) | OpenPak's Switch emulator (built on Eden). |
+| [`wiiu-patcher`](https://github.com/openpak/wiiu-patcher), [`3ds-patcher`](https://github.com/openpak/3ds-patcher), [`wii-patcher`](https://github.com/openpak/wii-patcher), [`ds-patcher`](https://github.com/openpak/ds-patcher) | Console patchers for Wii U, 3DS, Wii and DS (development track). |
+| [`xbox-patcher`](https://github.com/openpak/xbox-patcher), [`x360-patcher`](https://github.com/openpak/x360-patcher), [`ps3-patcher`](https://github.com/openpak/ps3-patcher) | Placeholders for Xbox, Xbox 360 and PS3 patchers (not available yet). |
+| [`docs`](https://github.com/openpak/docs) | This documentation site (`docs.openpak.org`). |
+
+## Retired and superseded projects
+
+Do not install, build or file new issues against retired repositories. Use their active
+successors instead:
+
+| Retired / archived name | Disposition | Active successor |
+| --- | --- | --- |
+| Retired Switch emulator forks (`ryujinx`, `citron`, old `eden` builds) | Retired / archived | [`harbor`](https://github.com/openpak/harbor) — OpenPak's independent Switch emulator fork based on Eden |
+| Retired Wii U emulator fork (`cemu`) | Retired / archived | [`quay`](https://github.com/openpak/quay) — OpenPak's renamed Wii U emulator fork based on Cemu |
+| Retired Wii emulator fork (`dolphin`) | Retired / archived | [`marina`](https://github.com/openpak/marina) — OpenPak's Wii emulator fork based on Dolphin |
+| `nat-check` | Folded in / retired | [`nn-nncs`](https://github.com/openpak/nn-nncs) — serves NAT check for Wii U, 3DS and Switch |
+| `openpak-nro` | Superseded / retired | [`switch-patcher`](https://github.com/openpak/switch-patcher) — OpenPak Switch Patcher NSP (the old repo survives only as a retired self-update channel) |
+| `nn-wfc` | Split / retired | Independent `wfc-*` services (`wfc-nas`, `wfc-gpcm`, `wfc-gpsp`, `wfc-qr2`, `wfc-natneg`, `wfc-serverbrowser`, `wfc-gamestats`, `wfc-sake`, `wfc-dls`, `wfc-race`, `wfc-api`, `wfc-common`) |
+| `xbox-live` | Archived (public evaluation base) | Independent `xb-*` services (`xb-account`, `xb-auth`, `xb-gateway`, `xb-social`, etc.) |
 
 ## Teams
 
@@ -69,16 +103,19 @@ Maintainers are organised in GitHub teams that match the families: **core**, **s
 **wiiu-3ds**, **wii-ds**, **ps3**, **xbox**, **xbox360**, **clients** and **emulators**, plus
 reviewer and maintainer teams. Pull requests are reviewed by the team that owns the repository.
 
-## Forks
+## Forks and upstream attribution
 
 Several repositories are forks of other projects: the Wii U, 3DS and Wii/DS services and
 clients build on [Pretendo Network](https://github.com/PretendoNetwork) and
-[WiiLink](https://github.com/WiiLink24), and every emulator is a fork of an upstream emulator.
-Forks keep their upstream licence and credits. Report fork-specific problems to the OpenPak
-fork, and general problems upstream.
+[WiiLink](https://github.com/WiiLink24), and every emulator is a fork of an upstream emulator
+(Harbor ← Eden, Quay ← Cemu, Marina ← Dolphin, Azahar ← Azahar, melonDS ← melonDS, Wharf ← Xenia
+Edge, Berth ← xemu, Pier ← RPCS3). Forks keep their upstream licence and credits. Report
+OpenPak-fork problems to the OpenPak repository, and general upstream problems upstream. Inherited
+upstream badges, downloads or funding links are not OpenPak releases or donations.
 
 ## Releases and CI
 
-Each repository's CI runs when a version tag (`vX.Y.Z`) is pushed, or when it is started by
-hand, and builds and publishes that release. Ordinary pushes do not start a build, so run the
-tests yourself before you open a pull request.
+Pull-request checks run with minimal read-only permissions and require no organisation secrets, so
+contributors can open PRs from forks cleanly. Release builds and container publications are
+restricted to protected release workflows triggered by maintainer version tags (`vX.Y.Z`). Run the
+repository's clean-checkout tests (`GOWORK=off go test -race ./...` for Go) before opening a PR.

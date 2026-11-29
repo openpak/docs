@@ -48,6 +48,7 @@ nav:
   - Home: index.md
   - Players:
       - players/index.md
+      - Start here: players/start-here.md
       - Before you start: players/before-you-start.md
       - Your account: players/account.md
       - Setup:
@@ -76,7 +77,7 @@ nav:
       - Companion app: players/app.md
       - Troubleshooting: players/troubleshooting.md
       - FAQ: players/faq.md
-      - Privacy and deletion: players/privacy.md
+      - Privacy, usage and support: players/privacy.md
   - Contributors:
       - contributors/index.md
       - Architecture: contributors/architecture.md
@@ -84,6 +85,7 @@ nav:
       - Linking a Switch: contributors/console-link-flow.md
       - Repositories: contributors/repositories.md
       - Building and running: contributors/building.md
+      - Repository quickstarts: contributors/quickstarts.md
       - Conventions: contributors/conventions.md
       - Clean-room rule: contributors/clean-room.md
       - Online compatibility: contributors/online-compatibility.md
@@ -91,6 +93,7 @@ nav:
       - Signed redirect ceiling: contributors/signed-ceiling.md
       - Ports: contributors/ports.md
       - Reporting bugs: contributors/reporting.md
+      - Contributor backlog: contributors/backlog.md
   - Self-hosting:
       - self-hosting/index.md
       - Deploying: self-hosting/deploy.md

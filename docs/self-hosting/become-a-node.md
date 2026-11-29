@@ -1,5 +1,9 @@
 # Becoming a federation node
 
+!!! note "Closed during public alpha"
+    Anyone can follow development, but public volunteer node hosting stays closed during public
+    alpha until node-scoped credentials, revocation and a real onboarding drill pass.
+
 A federation node runs relays for the main OpenPak network in one region, so players near you
 get shorter paths for their game traffic. Accounts, friends and matchmaking stay on
 openpak.org; a node only relays game traffic. Read [how federation works](federation.md) first.

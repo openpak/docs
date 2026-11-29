@@ -17,16 +17,33 @@ The organisation's [CONTRIBUTING](https://github.com/openpak/.github/blob/main/C
 and [SUPPORT](https://github.com/openpak/.github/blob/main/SUPPORT.md) pages say the same, in
 more detail.
 
-## What to include
+## Issue forms and what to include
 
-- The console or emulator, and its version (for an emulator, also the platform and GPU driver).
-- The system firmware version.
-- The game, its version and region.
-- The error code shown, exactly as shown.
-- What you did just before it happened, and whether it happens every time.
-- Logs and screenshots, if you have them.
+Every `github.com/openpak` repository inherits three structured issue forms:
 
-**Never attach** game files, firmware, keys, `prod.keys`, PRODINFO or console dumps.
+- **Bug report:** for broken features, crashes or connection errors.
+- **Game compatibility / test report:** for structured online test results from real consoles or
+  OpenPak emulators.
+- **Protocol / compatibility research:** for bounded investigations with a written evidence
+  objective.
+
+Include:
+
+- The console or emulator, and its exact version (for an emulator, also OS, GPU driver, and
+  whether it is a release or nightly build).
+- The system firmware version (for Switch hardware: Atmosphère and Switch Patcher versions).
+- The game title, title ID, exact update version and region.
+- The error code or exact message shown on screen.
+- What you did just before it happened, network topology (LAN vs. separate WAN), and whether it
+  repeats.
+- Redacted logs and screenshots, if you have them.
+
+**Privacy and redaction rule — never attach:** passwords, session cookies, auth tokens, email
+addresses, `prod.keys`, `PRODINFO`, firmware, game files, console dumps, or raw unredacted packet
+captures.
+
+Maintainers triage issues on a best-effort weekly cadence during public alpha (see
+[Contributor backlog and triage](backlog.md#weekly-triage-and-reporting-process)).
 
 ## Security issues
 
@@ -34,9 +51,10 @@ Report vulnerabilities privately, following the
 [security policy](https://github.com/openpak/.github/blob/main/SECURITY.md):
 
 - Preferred: GitHub's **Report a vulnerability** button on the affected repository's Security
-  tab.
-- Or email [contact@openpak.org](mailto:contact@openpak.org) with "Security" in the subject.
+  tab (private vulnerability reporting).
+- Or email [contact@openpak.org](mailto:contact@openpak.org) with `[Security]` in the subject.
 
 Include the affected service, what an attacker can do and how to reproduce it. A proof of
 concept against your own account is fine. Do not access other people's accounts or data, do not
-degrade the service for others, and do not keep data you come across.
+degrade the service for others, and do not keep data you come across. Security reports take
+priority, with a best-effort acknowledgement target within 7 days.

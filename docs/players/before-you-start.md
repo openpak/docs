@@ -52,8 +52,16 @@ Before you install anything on a console, back up what matters:
 - **Wii and DS:** the patchers redirect a game when it is launched through them. Launch the
   game normally and it goes to the original servers (which no longer exist for most games).
 
-## The rules of the network
+## The rules and limits of the network
 
 By creating an account you agree to the [Terms](https://openpak.org/terms) and the
 [Privacy policy](https://openpak.org/privacy). In short: no piracy, no cheating that affects
 other players, no attacks on the network, and no harassment.
+
+- **Minimum age is 16**, and **Switch parental controls are not enforced during public alpha**
+  (free-communication checks answer fixed-allow). Do not rely on OpenPak for child-safety or
+  play-time enforcement.
+- **Best-effort volunteer support:** there are no staffed support hours or uptime guarantees.
+  See [privacy, usage and support](privacy.md) for the full disclosures.
+
+Ready to set up Switch hardware or Harbor? Continue to [Start here](start-here.md).

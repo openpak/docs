@@ -3,6 +3,11 @@
 Generated from git history on 2026-11-04. `git log` stays the source
 of truth; this file is the readable summary.
 
+## v0.2.0 — 2026-11-29
+
+- Public Alpha docs (`ALPHA-08`, `09`, `29`–`32`): added `Start here`, `Contributor quickstarts`, and `Contributor backlog`; expanded `Privacy, usage and support` disclosures (parental controls, moderation, erasure schedule, processors, support); documented retired/superseded project routing (`Harbor`/`Quay`/`Marina`, `nn-nncs`, `switch-patcher`, `wfc-*`) and aligned reporting/conventions with `openpak/.github`.
+- Players: updated Xbox 360 setup guide for unified closed console DNS (`145.241.199.19`, `openpak/prds#169`).
+
 ## v0.1.1 — 2026-11-04
 
 - Players: Wharf and Berth pages say the dashboard signs in to OpenPak; Pier marked experimental

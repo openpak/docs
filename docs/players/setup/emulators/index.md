@@ -20,8 +20,16 @@ emulator ever downloads any.
 | [Berth](berth.md) | Xbox | xemu | Experimental. Dashboard sign-in works; no download. |
 | [Pier](pier.md) | PlayStation 3 | RPCS3 | Experimental. Sign-in works; test nightly. |
 
-Each fork keeps its upstream licence, and none of them is an official release of the project
-it is based on. Report problems to the OpenPak fork, not upstream.
+Each fork keeps its upstream licence and credits, and none of them is an official release of the
+project it is based on. Report OpenPak-fork problems to the OpenPak repository, not upstream.
+Inherited upstream badges, download links or funding links in upstream source trees do not
+represent OpenPak releases or donations.
+
+!!! note "Retired emulator forks"
+    **Harbor** is OpenPak's only Switch emulator (replacing earlier retired Switch emulator forks),
+    **Quay** replaces the retired OpenPak Cemu fork for Wii U, and **Marina** replaces the retired
+    OpenPak Dolphin fork for Wii. Do not install retired builds — see
+    [retired and superseded projects](../../../contributors/repositories.md#retired-and-superseded-projects).
 
 ## Downloads: releases and nightly
 

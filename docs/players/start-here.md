@@ -1,0 +1,165 @@
+# Start here
+
+This is the single setup, download and recovery guide for OpenPak's **public alpha**. Follow the
+steps in order for your path.
+
+!!! warning "Public alpha — read before connecting"
+    - **Things will break.** Accounts, friend lists, console links and cloud saves may be reset
+      without notice, and there is no uptime promise or staffed support window.
+    - **Ban risk on real consoles.** Running custom firmware or patches carries a vendor ban risk
+      if a modified system ever talks to the vendor again. Always use an **emuMMC** on Switch and
+      read [before you start](before-you-start.md) first.
+    - **Age and ownership.** You must be at least **16** to create an account, and you must supply
+      your own console, firmware, keys and games. OpenPak never distributes copyrighted files.
+
+## 1. Choose your public-alpha path
+
+Public alpha supports **Nintendo Switch hardware** and **Harbor** (OpenPak's Switch emulator).
+
+| Path | Supported platform & versions | What you need | Full guide |
+| --- | --- | --- | --- |
+| **Nintendo Switch (hardware)** | CFW-capable Switch · **hekate** · **Atmosphère 1.12.1** · firmware **22.5.0, 23.0.0 or 23.0.1** only | emuMMC (strongly recommended), NSP installer, OpenPak Switch Patcher release, latest game updates | [Switch setup](setup/switch.md) |
+| **Harbor (Switch emulator)** | **Linux x86_64** (primary desktop build) or **Android ARM64** (Android 10+, legacy APK). **Windows and macOS are not supported.** | Your own Switch `prod.keys`, firmware (23.0.1 tested on desktop; 22.5.0 on Android), latest game dumps | [Harbor setup](setup/emulators/harbor.md) |
+| **Companion app (optional)** | **Android** (`openpak/app` releases). **iOS is not published yet.** | OpenPak account | [Companion app](app.md) |
+
+!!! info "Other consoles and emulators are development tracks, not public alpha"
+    Wii U / 3DS (**Quay**, **Azahar for OpenPak**), Wii / DS (**Marina**, **melonDS for OpenPak**),
+    Xbox (**Berth**), Xbox 360 (**Wharf**), PlayStation 3 (**Pier**) and PlayStation 4 are
+    **visible development tracks**. They are not part of the public alpha and will be promoted
+    independently after their own acceptance. See [setup guides](setup/index.md) and
+    [what works today](index.md#what-works-today).
+
+## 2. Download and verify official alpha builds
+
+Download only from OpenPak's official release pages — never from unrelated upstream emulator
+builds, third-party mirrors or retired forks.
+
+- **All official public downloads:** [openpak.org/downloads](https://openpak.org/downloads)
+- **Switch hardware:** [OpenPak Switch Patcher latest release](https://github.com/openpak/switch-patcher/releases/latest)
+  (`OpenPak-Switch-Patcher-Boot-<version>.zip` and `OpenPak-Switch-Patcher-<version>.nsp`)
+- **Harbor (Switch emulator):** [Harbor latest release](https://github.com/openpak/harbor/releases/latest)
+  (Linux archive, or Android **legacy** APK). Avoid the rolling `nightly` pre-release unless a
+  maintainer specifically asks you to test it.
+- **Companion app (Android):** [OpenPak app latest release](https://github.com/openpak/app/releases/latest)
+
+!!! note "Retired Switch tools and forks"
+    **Harbor** replaces all retired OpenPak Switch emulator forks, and **OpenPak Switch Patcher**
+    replaces the retired `openpak.nro` Homebrew Menu tool. Do not install retired builds. See
+    [retired and superseded projects](../contributors/repositories.md#retired-and-superseded-projects).
+
+### Verify checksums
+
+Where a release publishes a checksum file (such as `SHA256SUMS.txt` or release notes hashes),
+verify the archive before installing it on your console or PC:
+
+```sh
+sha256sum -c SHA256SUMS.txt
+```
+
+Compare the downloaded filename and version against the release tag on `github.com/openpak`.
+
+## 3. Create your account and link your device
+
+1. Register at [openpak.org/register](https://openpak.org/register) and confirm your email address
+   within 24 hours. Your handle is permanent; your display name can be changed later.
+2. Turn on **two-step sign-in (2FA)** on your [account page](https://openpak.org/account) and save
+   your recovery codes.
+3. Follow your path's install steps and link your device:
+   - **Switch hardware:** install the boot package and NSP, select **OpenPak** in OpenPak Switch
+     Patcher, **reboot**, then link via **System Settings → Users → Link Nintendo Account** using
+     the QR code and six-digit code ([walkthrough](setup/switch.md#what-youll-see)).
+   - **Harbor:** complete the first-run wizard and sign in on the OpenPak account page. If your
+     account has 2FA enabled, choose **Later** in the wizard and link from the emulated console's
+     **System Settings** instead ([details](account.md#turn-on-two-step-sign-in-recommended)).
+
+You can inspect linked devices and revoke any link or session at any time on
+[openpak.org/account](https://openpak.org/account).
+
+## 4. Supported games and known limits
+
+**Research and deployed backends are not the same as verified online play.**
+
+- Check [openpak.org/titles](https://openpak.org/titles) for per-game state, and
+  [Verified titles](../contributors/verified-titles.md) for the exact game versions, client
+  pairings and observed multiplayer sessions verified so far (including what remains unverified).
+- **Latest game version required:** OpenPak refuses outdated game builds with error **2124-3001**
+  and never forces or supplies game downloads.
+- **Networking and NAT limits:** Most supported games use OpenPak for sign-in and matchmaking and
+  then connect **directly peer-to-peer** between players (just as on the original network).
+  Strict NAT, carrier-grade NAT (CGNAT) or restrictive firewalls can block peer connections in
+  games that do not have a server relay fallback. Do not assume every title supports relay
+  fallback — check the title's notes.
+- **Partial alpha features:** Presence, game invitations, matchmaking and cloud saves are still
+  partial. Joining a game directly from an invitation does not work in every title yet, and
+  restoring a Harbor cloud save onto a physical Switch has not been verified yet.
+- **Parental controls are not enforced:** On Switch, free-communication checks answer fixed-allow
+  during alpha. Do not rely on OpenPak for parental enforcement (see
+  [privacy, usage and support](privacy.md#parental-controls-and-moderation-limits)).
+
+## 5. Keeping updated
+
+- **Switch hardware:** OpenPak Switch Patcher updates through the **OpenPak eShop** like regular
+  software. If Switch Patcher tells you that OpenPak updated the Switch's network redirects,
+  select **OpenPak** again and reboot.
+- **Before any Switch firmware update:** always open OpenPak Switch Patcher, select **Nintendo**,
+  and reboot **before** updating firmware. Re-enable OpenPak only once your new firmware version
+  is listed as supported.
+- **Harbor:** install newer tagged releases from
+  [github.com/openpak/harbor/releases/latest](https://github.com/openpak/harbor/releases/latest).
+- **Companion app:** newer APKs install over the previous release.
+
+## 6. Uninstall and recovery
+
+You can undo OpenPak at any time, even without signing in to `openpak.org`.
+
+### Switch hardware — normal uninstall
+
+1. Open **OpenPak Switch Patcher** from the HOME menu.
+2. Select **Nintendo** and accept the reboot.
+3. This restores every file backed up in `/switch/openpak/system` and removes OpenPak's host
+   rules, certificate, boot package pointer and patches.
+
+### Switch hardware — recovery if the console will not boot normally
+
+- **After an accidental firmware update (`Failed to apply 'openpak_ksp'`):** press **POWER** to
+  continue booting into hekate/Atmosphère, open **OpenPak Switch Patcher**, select **Nintendo**,
+  and reboot.
+- **PC SD-card-reader recovery (if you cannot launch Switch Patcher):**
+  1. Power off the Switch and insert the microSD card into a PC.
+  2. **Do not delete `/switch/openpak/system`** until your original files are restored.
+  3. Restore your original `bootloader/hekate_ipl.ini` from `/switch/openpak/system` (or remove
+     any entry pointing to `atmosphere/package3-openpak`) and delete
+     `atmosphere/package3-openpak` and `bootloader/ini/openpak.ini`.
+  4. Open `/atmosphere/hosts/default.txt` and `/atmosphere/hosts/emummc.txt` and remove the
+     OpenPak-marked host block (or restore the backed-up copies from `/switch/openpak/system`).
+  5. Reinsert the SD card and boot your normal hekate entry.
+
+See [Switch setup — Switch back to Nintendo](setup/switch.md#switch-back-to-nintendo) for the
+complete list of files Switch Patcher touches.
+
+### Harbor — uninstall
+
+1. Optionally unlink the emulated console from [openpak.org/account](https://openpak.org/account).
+2. Remove the Harbor application / extracted directory and (if you want a clean slate) remove its
+   local user data folder after backing up any saves you want to keep.
+
+## 7. Diagnostics and getting help (no login required)
+
+If something fails during setup, before you can even sign in, use these public routes:
+
+1. Check [status.openpak.org](https://status.openpak.org) to rule out a service outage.
+2. Walk through [Troubleshooting](troubleshooting.md) and its error-code table.
+3. Open a public bug report in the matching repository — no OpenPak sign-in is required:
+   - Switch setup issues: [github.com/openpak/switch-patcher/issues](https://github.com/openpak/switch-patcher/issues)
+   - Harbor issues: [github.com/openpak/harbor/issues](https://github.com/openpak/harbor/issues)
+   - Companion app issues: [github.com/openpak/app/issues](https://github.com/openpak/app/issues)
+   - Website / account issues: [github.com/openpak/website/issues](https://github.com/openpak/website/issues)
+   - Full bug-reporting checklist: [Reporting bugs](../contributors/reporting.md)
+4. Ask the community on [OpenPak Discord](https://discord.gg/nMhjnsB6F6), or email
+   [contact@openpak.org](mailto:contact@openpak.org) for pre-login account lockouts or privacy
+   requests.
+5. Once signed in, you can also open a private support ticket at
+   [openpak.org/help](https://openpak.org/help).
+
+**Redaction rule:** never attach `prod.keys`, `PRODINFO`, firmware, game files, passwords,
+session cookies, auth tokens or raw unredacted captures to any report.

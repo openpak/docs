@@ -183,6 +183,20 @@ Open OpenPak Switch Patcher, select **Nintendo**, and accept the reboot. This is
 rules, certificate, boot package and patches are removed, and every file OpenPak changed is
 put back the way it was.
 
+### Recovery using a PC SD-card reader
+
+If the Switch will not boot into the HOME menu so you can open Switch Patcher (for example after an
+interrupted write or unsupported firmware update):
+
+1. Power off the console and put the microSD card in a PC.
+2. Keep `/switch/openpak/system` intact — it holds your backed-up original files.
+3. Restore `bootloader/hekate_ipl.ini` from `/switch/openpak/system` (or remove references to
+   `atmosphere/package3-openpak`), and delete `atmosphere/package3-openpak` and
+   `bootloader/ini/openpak.ini`.
+4. Remove the OpenPak-marked host block from `/atmosphere/hosts/default.txt` and
+   `/atmosphere/hosts/emummc.txt` (or restore the backups from `/switch/openpak/system`).
+5. Reinsert the SD card and boot your normal hekate entry.
+
 !!! warning "Before a firmware update"
     Select **Nintendo** before you update the console's firmware, then update, then select
     OpenPak again once the new firmware is supported. If you forget, hekate may stop at
@@ -211,6 +225,9 @@ on. See [cloud saves](../cloud-saves.md).
 
 - Presence, invitations, matchmaking and NAT traversal are partial; joining a game from an
   invitation does not always work yet.
+- Switch parental controls answer **fixed-allow** for free-communication checks during public
+  alpha and are not a parental enforcement system (see
+  [privacy, usage and support](../privacy.md#parental-controls-and-moderation-limits)).
 - Only firmware 22.5.0, 23.0.0 and 23.0.1 are supported. Some pieces (News patches) wait for
   matching builds on 23.x.
 - A Loader module of your own in `/atmosphere/kips` (an overclock module, for example) is

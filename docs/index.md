@@ -14,11 +14,12 @@ replaced.
 
 ## Pick your path
 
-- **I want to play.** Start with [what OpenPak is and what works today](players/index.md),
-  read [before you start](players/before-you-start.md), then follow the
-  [setup guide](players/setup/index.md) for your console or emulator.
-- **I want to help build it.** Read the [architecture](contributors/architecture.md), how the
-  [repositories are organised](contributors/repositories.md) and the
+- **I want to play.** Go straight to [Start here](players/start-here.md) for the public-alpha
+  Switch and Harbor paths, downloads, checksums and recovery steps, or read
+  [what works today](players/index.md) and [before you start](players/before-you-start.md).
+- **I want to help build or test it.** Browse [repository quickstarts](contributors/quickstarts.md)
+  and the [contributor backlog](contributors/backlog.md), then read the
+  [architecture](contributors/architecture.md), [repositories](contributors/repositories.md) and
   [clean-room rule](contributors/clean-room.md).
 - **I want to run a server.** See [running your own network](self-hosting/index.md) and
   [becoming a federation node](self-hosting/become-a-node.md).

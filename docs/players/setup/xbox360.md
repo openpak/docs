@@ -12,8 +12,10 @@ OpenPak runs replacement services for Xbox Live on Xbox 360: sign-in, presence, 
 
 ## Set the console's DNS
 
-OpenPak's DNS server is **145.241.199.19**. Set it as the console's DNS and leave every other
-network setting automatic.
+OpenPak's unified console DNS server is **145.241.199.19**. Set it as the console's DNS and leave
+every other network setting automatic. It routes Xbox 360 Live authentication, connection tests,
+Windows Live sign-in and notice pages to the right OpenPak servers alongside every other OpenPak
+console.
 
 1. Press the Guide button, then open **Settings** > **System Settings** > **Network Settings**.
 2. Choose your network (wired or wireless), then **Configure Network**.
@@ -21,10 +23,10 @@ network setting automatic.
 4. Enter **145.241.199.19** as the **Primary DNS Server**. Enter the same address as the **Secondary DNS Server**.
 5. Press B to save, then choose **Test Xbox Live Connection**.
 
-OpenPak's own names are answered for everyone. For any other name, the server answers only
-consoles that have already asked for an OpenPak name, so a console using it keeps working on
-the rest of the internet. Do not put this address on a PC or phone: it will refuse ordinary
-lookups from a device that never asked for an OpenPak name.
+OpenPak's own names are answered for everyone. For any other name, the server is a closed console
+resolver: it answers only consoles that have already asked for an OpenPak name, so a console using
+it keeps working on the rest of the internet. Do not put this address on a PC or phone: it will
+refuse ordinary lookups from a device that never asked for an OpenPak name.
 
 ## Undo
 

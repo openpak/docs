@@ -2,19 +2,24 @@
 
 Start with the basics, then look up your error code below.
 
-## First checks
+## First checks (diagnose the failing stage)
 
-1. **Is OpenPak up?** Check [status.openpak.org](https://status.openpak.org).
-2. **Did you reboot?** Consoles read their network setup only at boot. After installing,
-   re-applying or switching networks, reboot.
-3. **Is the game on its latest version?** OpenPak refuses outdated games (see 2124-3001).
-4. **Does the game have a server?** Check its state on
-   [openpak.org/titles](https://openpak.org/titles). *Requestable* means there is no server
-   yet.
-5. **Is your setup tool current?** On the Switch, start OpenPak Switch Patcher with a connection and
-   accept the update it offers, then select **OpenPak** again and reboot.
-6. **One tool per console.** Do not run two network-switching tools on the same system. They
-   overwrite each other's settings.
+Walk through these stages in order before filing a report — they tell you which layer failed
+without needing server logs:
+
+1. **Service status:** Check [status.openpak.org](https://status.openpak.org) to rule out an outage.
+2. **Reboot:** Consoles read their network setup only at boot. After installing, re-applying or
+   switching networks, reboot.
+3. **Supported client & firmware:** Verify Switch firmware (`22.5.0`, `23.0.0` or `23.0.1`),
+   Atmosphère `1.12.1` and the latest OpenPak Switch Patcher (or latest Harbor release).
+4. **Account link:** Confirm your console/emulator appears under **Linked platforms** at
+   [openpak.org/account](https://openpak.org/account).
+5. **Latest game version & server state:** OpenPak refuses outdated games (`2124-3001`), and
+   *Requestable* / *Research* titles on [openpak.org/titles](https://openpak.org/titles) are not
+   supported alpha games yet.
+6. **NAT & network rules:** Remove competing wildcard rules in `/atmosphere/hosts/` and never run
+   two network-switching tools on one console. Strict NAT / CGNAT can block direct peer-to-peer
+   connections in games without relay fallback.
 
 ## Switch error codes
 
@@ -56,12 +61,21 @@ Try another GPU driver first. Several crashes have been traced to particular dri
 A game that launches is not proof that it works online. Check its notes on the titles page,
 then report what you saw.
 
-## Getting help
+## Getting help (before or after login)
 
-- Signed in: open a request at [openpak.org/help](https://openpak.org/help). Say what
+- **Without signing in:**
+  - Recovery & uninstall steps: [Start here — Uninstall and recovery](start-here.md#6-uninstall-and-recovery)
+  - Public bug report in the matching repository (for example
+    [`switch-patcher`](https://github.com/openpak/switch-patcher/issues),
+    [`harbor`](https://github.com/openpak/harbor/issues) or
+    [`website`](https://github.com/openpak/website/issues)) — see
+    [reporting bugs](../contributors/reporting.md) for what to include.
+  - Community help: [OpenPak Discord](https://discord.gg/nMhjnsB6F6)
+  - Account lockouts or privacy requests: [contact@openpak.org](mailto:contact@openpak.org)
+- **Signed in:** open a private request at [openpak.org/help](https://openpak.org/help). Say what
   happened, on which console or emulator, and what you already tried. You can attach one file
-  (up to 10 MB): a screenshot, a log or a crash report. Answers appear there and in the app.
-- A game that does not work: open an issue in the repository that serves it. See
-  [reporting bugs](../contributors/reporting.md) for what to include.
+  (up to 10 MB): a screenshot, a redacted log or a crash report. Answers appear there and in the
+  app.
 
-Never attach game files, firmware, keys, `prod.keys`, PRODINFO or console dumps.
+Never attach passwords, session tokens, game files, firmware, keys, `prod.keys`, PRODINFO,
+console dumps or raw unredacted captures.

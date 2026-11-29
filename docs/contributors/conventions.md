@@ -31,8 +31,7 @@ released under it.
 Repositories do not carry `notes.md`, `evidence.md` or `next-session.md` files: working notes
 are not documentation, and they go stale.
 
-- **Design documents (PRDs)** for planned work live in the private `openpak/prds` repository, not
-  in the service repository.
+- **Internal planning documents** for planned work live outside the public service repositories.
 - **The public site is the only place for shared docs.** A document that more than one repository
   follows (a policy, a shared contract, the port plan) lives on this site, once. Repositories link
   to it instead of carrying trimmed copies, which go stale.

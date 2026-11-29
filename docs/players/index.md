@@ -19,51 +19,62 @@ OpenPak's servers are free software (AGPL-3.0). Nothing depends on a vendor stay
 
 ## What works today
 
-OpenPak is in **public alpha**. This table is a summary; the live, per-feature list is at
-[openpak.org/features](https://openpak.org/features) and always wins over this page.
+OpenPak is in **public alpha**. The public alpha covers **Nintendo Switch hardware** and the
+**Harbor** Switch emulator (Linux x86_64 and Android ARM64). Start with
+[Start here](start-here.md) for the supported setup, download and recovery journey.
 
-| Platform | State | Notes |
+All other platforms below are **visible development tracks**: they are **not in the public alpha**
+and will be promoted independently after their own acceptance. The live per-feature list at
+[openpak.org/features](https://openpak.org/features) always wins over this summary.
+
+| Platform | Track | Notes |
 | --- | --- | --- |
-| Nintendo Switch | **Working** | Accounts, console link, friends, Nintendo Switch Online membership, avatars and device authentication work. Presence, invitations, matchmaking, NAT traversal and cloud saves are partial. News is alpha. |
-| Wii U | Beta | Accounts, friends and NAT check. Miiverse, SpotPass and eShop are alpha. The console patch (OpenPak Wii U Patcher) is published but has not been run on a real console. |
-| 3DS | Beta | As for the Wii U. The console patch (OpenPak 3DS Patcher) is alpha. |
-| Wii | Beta | Nintendo Wi-Fi Connection. The Wii patcher is published but has not been run on a real console. |
-| DS | Beta | Nintendo Wi-Fi Connection. The DS patcher has no public release yet. |
-| Xbox (original) | Alpha | Services run and the Berth emulator signs in; no real console tested. Set up by DNS only. |
-| Xbox 360 | Alpha | Services run and the Wharf emulator signs in to the dashboard; no real console or online game tested. Set up by DNS only. |
-| PlayStation 3 | Alpha | Services run and the Pier emulator signs in; no real console or online game tested. Set up by DNS only. |
-| PlayStation 4 | Just started | Only a system-update server exists. Nothing to set up yet. |
+| **Nintendo Switch** | **Public alpha** | Accounts, console link, friends, Nintendo Switch Online check, avatars and device authentication work. Presence, invitations, matchmaking, NAT traversal and cloud saves are partial. News is alpha. |
+| Wii U | Development track (not in alpha) | Accounts, friends and NAT check. Miiverse, SpotPass and eShop are alpha. OpenPak Wii U Patcher has not been verified on a real console yet. |
+| 3DS | Development track (not in alpha) | As for Wii U. OpenPak 3DS Patcher is alpha. |
+| Wii | Development track (not in alpha) | Nintendo Wi-Fi Connection. OpenPak Wii Patcher has not been verified on a real console yet. |
+| DS | Development track (not in alpha) | Nintendo Wi-Fi Connection. OpenPak DS Patcher has no public release yet. |
+| Xbox (original) | Development track (not in alpha) | Services run and Berth signs in to the dashboard; no real console or online game verified. |
+| Xbox 360 | Development track (not in alpha) | Services run and Wharf signs in to the dashboard; no real console or online game verified. |
+| PlayStation 3 | Development track (not in alpha) | Services run and Pier signs in; no real console or online game verified. |
+| PlayStation 4 | Development track (not in alpha) | Early work only. Nothing to set up yet. |
 | PSP, PS2, PS Vita, PS5, Xbox One | Planned | Nothing to set up yet. |
 
 ## Which games work
 
-Every game OpenPak knows about is on [openpak.org/titles](https://openpak.org/titles), with
-its state and what was tested. The words mean:
+**Research and deployed backends are separate from verified online play.**
+
+Every game OpenPak tracks is listed at [openpak.org/titles](https://openpak.org/titles), and
+observed multiplayer test results (exact game versions, clients, dates and remaining limits) are
+recorded in [Verified titles](../contributors/verified-titles.md).
 
 | State | Meaning |
 | --- | --- |
-| **Live** | Served and played online on real hardware. |
-| **Beta** | Served and running, but not yet verified on a console. |
-| **Alpha** | Being brought up. Expect it not to work. |
+| **Live** | Served and played online on real hardware or verified multi-machine runs (check the title's notes for exact tested modes and remaining gaps). |
+| **Beta** | Backend deployed, but full online play is not yet verified on real hardware. |
+| **Alpha / Research** | Being investigated or brought up. Not a supported alpha game, even if a backend is running. |
 | **Requestable** | No server yet. You can ask for it on the titles page. |
 
-Switch has the most live games so far, among them Mario Kart 8 Deluxe, Splatoon 2 and 3,
-Animal Crossing: New Horizons, Stardew Valley, Terraria, Don't Starve Together and the Risk of
-Rain games. Check the titles page for the current list before you set anything up for one game.
+Check [openpak.org/titles](https://openpak.org/titles) and
+[Verified titles](../contributors/verified-titles.md) for the exact versions tested before setting
+up OpenPak for a specific game.
 
 ## Alpha caveats
 
 - **Data may be reset.** Accounts, friend lists, console links and cloud saves can be reset or
   lost while the network is built. The site will say so before a planned reset.
-- **No uptime promise.** Services can be down without notice. Check
-  [status.openpak.org](https://status.openpak.org).
+- **No uptime promise or staffed support window.** OpenPak is a volunteer project with
+  best-effort support and no guaranteed response times. Check
+  [status.openpak.org](https://status.openpak.org) for outages.
 - **Partial features are partial.** A game that starts online is not proof that every mode
   works. Game invitations are delivered, but joining a game from one does not always work yet.
+- **Parental controls are not enforced.** On Switch, free-communication checks answer fixed-allow
+  during alpha. See [privacy, usage and support](privacy.md#parental-controls-and-moderation-limits).
 - **Bans by the vendor are possible.** Read [before you start](before-you-start.md).
 - **You must be at least 16** to create an account.
 
 ## Next steps
 
-1. Read [before you start](before-you-start.md).
-2. [Create your account](account.md).
-3. Follow the [setup guide](setup/index.md) for your console or emulator.
+1. Follow [Start here](start-here.md) for the Switch hardware or Harbor public-alpha journey.
+2. Read [before you start](before-you-start.md) and [create your account](account.md).
+3. Browse [setup guides](setup/index.md) for all platforms (including development tracks).

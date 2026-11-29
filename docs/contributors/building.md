@@ -1,7 +1,8 @@
 # Building and running a service
 
-Every repository's README is the authority for that repository. This page is the common
-pattern, so the READMEs make sense.
+Every repository's README is the authority for that repository. This page explains the common
+pattern; for exact per-repository commands and test checks, see
+[Repository quickstarts](quickstarts.md).
 
 ## What you need
 
@@ -41,11 +42,12 @@ pieces.
 
 ## Tests
 
-For Go services the definition of done is:
+For Go services the clean-checkout definition of done (matching CI, independent of any local
+`go.work`) is:
 
 ```sh
-go vet ./...
-go test -race ./...
+GOWORK=off go vet ./...
+GOWORK=off go test -race ./...
 ```
 
 Services with a database also have integration tests behind a build tag, run against a
@@ -54,7 +56,7 @@ throwaway PostgreSQL:
 ```sh
 docker run -d --name openpak-pg-test -e POSTGRES_PASSWORD=test \
   -e POSTGRES_DB=account_test -p 54329:5432 postgres:18-alpine
-go test -tags integration -race -count=1 ./...
+GOWORK=off go test -tags integration -race -count=1 ./...
 ```
 
 The integration tests drop and recreate the schema of the test database. Never point them at a
