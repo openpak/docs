@@ -26,7 +26,7 @@ Anything not listed is not verified. A game that starts is not proof that it wor
 - A Linux x86_64 PC, or an Android phone (ARM64, Android 10 or newer). Windows and macOS have
   no builds.
 - From **your own** Switch: `prod.keys`, and the system firmware as a zip or a folder of NCA
-  files. Firmware 23.0.1 is the tested version on desktop; 22.5.0 on Android.
+  files. Firmware 23.0.1 and 23.5.0 are tested on desktop; 22.5.0 on Android.
 - Your own game dumps, with their updates (OpenPak requires the latest version of each game)
   and any DLC.
 

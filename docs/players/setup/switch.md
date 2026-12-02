@@ -10,11 +10,11 @@ NSP, and after that it is updated from the OpenPak eShop like any other software
 
 ## What you need
 
-- A Switch that can run custom firmware, with **hekate** as the bootloader and
-  **Atmosphère 1.12.1** (the official release package) booted from hekate with a standard
-  `pkg3` or `fss0` entry in `bootloader/hekate_ipl.ini`.
+- A Switch that can run custom firmware, with **hekate** as the bootloader (v6.5.5 for
+  firmware 23.5.0) and **Atmosphère 1.12.2** (the official release package) booted from hekate
+  with a standard `pkg3` or `fss0` entry in `bootloader/hekate_ipl.ini`.
 - An NSP installer such as DBI, Goldleaf or Tinfoil.
-- System firmware **22.5.0, 23.0.0 or 23.0.1**. OpenPak Switch Patcher refuses to install on any other
+- System firmware **22.5.0, 23.0.0, 23.0.1 or 23.5.0**. OpenPak Switch Patcher refuses to install on any other
   version and tells you which version the console runs.
 - An emuMMC (strongly recommended).
 - Your OpenPak account ([create one](../account.md)).
@@ -98,7 +98,7 @@ the list:
 The footer shows **A** Select and **B** Exit.
 
 If the console runs an unsupported firmware, selecting OpenPak is refused before anything is
-written: *"OpenPak requires firmware 22.5.0, 23.0.0 or 23.0.1 — this console runs
+written: *"OpenPak requires firmware 22.5.0, 23.0.0, 23.0.1 or 23.5.0 — this console runs
 &lt;version&gt;"*.
 
 ### 3. Select OpenPak
@@ -164,7 +164,7 @@ Selecting OpenPak:
   hekate entries at it; the original package is left untouched;
 - turns on the console's device certificate for the emuMMC (needed to sign in);
 - installs OpenPak's News channels and the patches that let the console's News read them;
-- on firmware 23.0.x, lets Save Data Cloud accept OpenPak's save keys (see below);
+- on firmware 23.0.x and 23.5.0, lets Save Data Cloud accept OpenPak's save keys (see below);
 - installs one small data-only patch for **Crash Team Racing Nitro-Fueled**, which checks a
   key inside the game itself that no console-level change can reach. It is the only game
   patch OpenPak ships, and it is removed when you select Nintendo.
@@ -206,7 +206,7 @@ interrupted write or unsupported firmware update):
 
 ## Cloud saves
 
-On firmware 23.0.0 and 23.0.1 the console's own **Save Data Cloud** screen backs up to
+On firmware 23.0.0, 23.0.1 and 23.5.0 the console's own **Save Data Cloud** screen backs up to
 OpenPak. After selecting OpenPak, reboot through the hekate entry for the system OpenPak runs
 on. See [cloud saves](../cloud-saves.md).
 
@@ -228,8 +228,7 @@ on. See [cloud saves](../cloud-saves.md).
 - Switch parental controls answer **fixed-allow** for free-communication checks during public
   alpha and are not a parental enforcement system (see
   [privacy, usage and support](../privacy.md#parental-controls-and-moderation-limits)).
-- Only firmware 22.5.0, 23.0.0 and 23.0.1 are supported. Some pieces (News patches) wait for
-  matching builds on 23.x.
+- Only firmware 22.5.0, 23.0.0, 23.0.1 and 23.5.0 are supported.
 - A Loader module of your own in `/atmosphere/kips` (an overclock module, for example) is
   loaded ahead of OpenPak's and can stop eShop titles from launching. OpenPak Switch Patcher names it in
   a warning and leaves it alone.

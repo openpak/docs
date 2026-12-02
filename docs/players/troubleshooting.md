@@ -10,8 +10,8 @@ without needing server logs:
 1. **Service status:** Check [status.openpak.org](https://status.openpak.org) to rule out an outage.
 2. **Reboot:** Consoles read their network setup only at boot. After installing, re-applying or
    switching networks, reboot.
-3. **Supported client & firmware:** Verify Switch firmware (`22.5.0`, `23.0.0` or `23.0.1`),
-   Atmosphère `1.12.1` and the latest OpenPak Switch Patcher (or latest Harbor release).
+3. **Supported client & firmware:** Verify Switch firmware (`22.5.0`, `23.0.0`, `23.0.1` or `23.5.0`),
+   Atmosphère `1.12.2` and the latest OpenPak Switch Patcher (or latest Harbor release).
 4. **Account link:** Confirm your console/emulator appears under **Linked platforms** at
    [openpak.org/account](https://openpak.org/account).
 5. **Latest game version & server state:** OpenPak refuses outdated games (`2124-3001`), and
@@ -44,7 +44,7 @@ The console's firmware was updated while OpenPak was selected. Press POWER to co
 OpenPak Switch Patcher and select **Nintendo**. Select OpenPak again once the new firmware is supported.
 
 **OpenPak Switch Patcher refuses to install.**
-The console's firmware is not a supported version (22.5.0, 23.0.0 or 23.0.1). The message names
+The console's firmware is not a supported version (22.5.0, 23.0.0, 23.0.1 or 23.5.0). The message names
 the version the console runs.
 
 **"OpenPak updated the Switch's network redirects."**

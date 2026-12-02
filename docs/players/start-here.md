@@ -18,8 +18,8 @@ Public alpha supports **Nintendo Switch hardware** and **Harbor** (OpenPak's Swi
 
 | Path | Supported platform & versions | What you need | Full guide |
 | --- | --- | --- | --- |
-| **Nintendo Switch (hardware)** | CFW-capable Switch · **hekate** · **Atmosphère 1.12.1** · firmware **22.5.0, 23.0.0 or 23.0.1** only | emuMMC (strongly recommended), NSP installer, OpenPak Switch Patcher release, latest game updates | [Switch setup](setup/switch.md) |
-| **Harbor (Switch emulator)** | **Linux x86_64** (primary desktop build) or **Android ARM64** (Android 10+, legacy APK). **Windows and macOS are not supported.** | Your own Switch `prod.keys`, firmware (23.0.1 tested on desktop; 22.5.0 on Android), latest game dumps | [Harbor setup](setup/emulators/harbor.md) |
+| **Nintendo Switch (hardware)** | CFW-capable Switch · **hekate** (v6.5.5 for 23.5.0) · **Atmosphère 1.12.2** · firmware **22.5.0, 23.0.0, 23.0.1 or 23.5.0** only | emuMMC (strongly recommended), NSP installer, OpenPak Switch Patcher release, latest game updates | [Switch setup](setup/switch.md) |
+| **Harbor (Switch emulator)** | **Linux x86_64** (primary desktop build) or **Android ARM64** (Android 10+, legacy APK). **Windows and macOS are not supported.** | Your own Switch `prod.keys`, firmware (23.0.1 and 23.5.0 tested on desktop; 22.5.0 on Android), latest game dumps | [Harbor setup](setup/emulators/harbor.md) |
 | **Companion app (optional)** | **Android** (`openpak/app` releases). **iOS is not published yet.** | OpenPak account | [Companion app](app.md) |
 
 !!! info "Other consoles and emulators are development tracks, not public alpha"

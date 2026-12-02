@@ -168,7 +168,7 @@ settings in their own `README.md` and `example.env`.
 ### `switch-patcher` — OpenPak Switch Patcher (NSP)
 
 - **Repository:** [github.com/openpak/switch-patcher](https://github.com/openpak/switch-patcher) · **Maturity:** Active (public alpha) · **Licence:** AGPL-3.0-only (supersedes retired `openpak-nro`)
-- **Role & limits:** Switch HOME-menu NSP that toggles between Nintendo and OpenPak, enforces supported firmware (`22.5.0`, `23.0.0`, `23.0.1`), verifies the [signed redirect ceiling](signed-ceiling.md) and keeps reversible backups in `/switch/openpak/system`.
+- **Role & limits:** Switch HOME-menu NSP that toggles between Nintendo and OpenPak, enforces supported firmware (`22.5.0`, `23.0.0`, `23.0.1`, `23.5.0`), verifies the [signed redirect ceiling](signed-ceiling.md) and keeps reversible backups in `/switch/openpak/system`.
 - **Dependencies:** Host C compiler (`make test` for pure host unit tests); `docker.io/devkitpro/devkita64` container for Switch binary builds.
 - **Clean-checkout check (no console or signing keys required):**
   ```sh
