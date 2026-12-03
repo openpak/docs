@@ -11,11 +11,12 @@ hardcodes a colour.**
 
 | Token | Light | Dark | For |
 | --- | --- | --- | --- |
-| `paper` / `paper-2` / `raised` | `#ffffff` / `#f7f7f8` / `#ffffff` | `#101114` / `#191a1f` / `#1c1e24` | page, inset, card |
-| `ink` / `ink-2` / `muted` | `#16161a` / `#3d3f47` / `#6b6e79` | `#e9eaee` / `#b7bac2` / `#8a8e99` | text, secondary, quiet |
-| `line` / `line-2` | `#e4e4e8` / `#c9cad1` | `#26282e` / `#3b3e47` | borders, control borders |
-| `accent` (+ `-weak`, `-line`) | `#4f46e5` | `#818cf8` | the logo's indigo |
-| `ok` / `warn` / `bad` (+ `-weak`, `-line`) | `#1a7f4b` / `#8a5a00` / `#b3261e` | `#4ec98a` / `#e5b169` / `#ff8079` | state |
+| `paper` / `paper-2` / `raised` | `#f1f4f8` / `#e7ecf3` / `#ffffff` | `#0f141d` / `#151c28` / `#1a2232` | page, inset, card |
+| `ink` / `ink-2` / `muted` | `#0f172a` / `#334155` / `#5b697d` | `#f1f5f9` / `#cbd5e1` / `#8b9bb2` | text, secondary, quiet |
+| `line` / `line-2` | `#dce3ed` / `#c2ccdb` | `#243044` / `#33435d` | borders, control borders |
+| `cursor` / `cursor-2` | `#0891b2` / `#22d3ee` | `#22d3ee` / `#7ef2ff` | selection ring (hover/focus/current) |
+| `accent` (+ `-weak`, `-line`) | `#1d4ed8` | `#60a5fa` | Signal Pak cobalt |
+| `ok` / `warn` / `bad` (+ `-weak`, `-line`) | `#0d8a4b` / `#b45309` / `#dc2626` | `#34d399` / `#fbbf24` / `#fb7185` | state |
 
 Where they live:
 
