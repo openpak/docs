@@ -79,7 +79,8 @@ See [Repository quickstarts](quickstarts.md) for exact build and test commands, 
 | [`switch-patcher`](https://github.com/openpak/switch-patcher) | OpenPak Switch Patcher (NSP). |
 | [`harbor`](https://github.com/openpak/harbor) | OpenPak's Switch emulator (built on Eden). |
 | [`wiiu-patcher`](https://github.com/openpak/wiiu-patcher), [`3ds-patcher`](https://github.com/openpak/3ds-patcher), [`wii-patcher`](https://github.com/openpak/wii-patcher), [`ds-patcher`](https://github.com/openpak/ds-patcher) | Console patchers for Wii U, 3DS, Wii and DS (development track). |
-| [`xbox-patcher`](https://github.com/openpak/xbox-patcher), [`x360-patcher`](https://github.com/openpak/x360-patcher), [`ps3-patcher`](https://github.com/openpak/ps3-patcher) | Placeholders for Xbox, Xbox 360 and PS3 patchers (not available yet). |
+| [`ps3-patcher`](https://github.com/openpak/ps3-patcher), [`x360-patcher`](https://github.com/openpak/x360-patcher) | Console patchers for PlayStation 3 and Xbox 360 (development track; not in public alpha). |
+| [`xbox-patcher`](https://github.com/openpak/xbox-patcher) | Placeholder for the original Xbox patcher (not available yet). |
 | [`docs`](https://github.com/openpak/docs) | This documentation site (`docs.openpak.org`). |
 
 ## Retired and superseded projects
@@ -94,7 +95,8 @@ successors instead:
 | Retired Wii emulator fork (`dolphin`) | Retired / archived | [`marina`](https://github.com/openpak/marina) — OpenPak's Wii emulator fork based on Dolphin |
 | `nat-check` | Folded in / retired | [`nn-nncs`](https://github.com/openpak/nn-nncs) — serves NAT check for Wii U, 3DS and Switch |
 | `openpak-nro` | Superseded / retired | [`switch-patcher`](https://github.com/openpak/switch-patcher) — OpenPak Switch Patcher NSP (the old repo survives only as a retired self-update channel) |
-| `nn-wfc` | Split / retired | Independent `wfc-*` services (`wfc-nas`, `wfc-gpcm`, `wfc-gpsp`, `wfc-qr2`, `wfc-natneg`, `wfc-serverbrowser`, `wfc-gamestats`, `wfc-sake`, `wfc-dls`, `wfc-race`, `wfc-api`, `wfc-common`) |
+| `nn-wfc` | Archived / split | Independent `wfc-*` services (`wfc-nas`, `wfc-gpcm`, `wfc-gpsp`, `wfc-qr2`, `wfc-natneg`, `wfc-serverbrowser`, `wfc-gamestats`, `wfc-sake`, `wfc-dls`, `wfc-race`, `wfc-api`, `wfc-common`) |
+| `wfc-content` | Archived / split | Independent [`wfc-sake`](https://github.com/openpak/wfc-sake) and [`wfc-race`](https://github.com/openpak/wfc-race) repositories |
 | `xbox-live` | Archived (public evaluation base) | Independent `xb-*` services (`xb-account`, `xb-auth`, `xb-gateway`, `xb-social`, etc.) |
 
 ## Teams
