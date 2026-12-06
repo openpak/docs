@@ -75,7 +75,7 @@ services:
       POSTGRES_PASSWORD: ${DB_PASSWORD}
       POSTGRES_DB: account
     volumes:
-      - db-data:/var/lib/postgresql/data
+      - db-data:/var/lib/postgresql
       - ./initdb:/docker-entrypoint-initdb.d:ro
 
   account:
@@ -146,3 +146,19 @@ find your account id on your account page, put it in
 Health endpoints on every service let you wire up any monitor. Run the status page somewhere
 other than the machine it watches: a status page on the box it monitors reports "up" right
 until it cannot report at all.
+
+## Staging and pinned releases
+
+For reproducible staging or contributor testing without production credentials:
+
+- Pin container images by immutable `@sha256:...` digest rather than floating `:latest` tags.
+- Use `postgres:18-alpine` mounted at `/var/lib/postgresql` (PostgreSQL 18 stores its cluster
+  directory beneath that mount) and one logical database per owning service (`account`, `website`,
+  `saves`, `news`, `chat`, `nxbaas`, `nxpenne`, `nxshop`).
+- Pair staging with a local mail catcher (for example Mailpit on loopback `127.0.0.1:23020`) so
+  registration and reset flows never send external email.
+- Generate throwaway secrets and signing keys outside any git repository (`NX_PCTL_BLOB_KEY`
+  requires 32 random bytes encoded as base64: `openssl rand -base64 32`).
+- Verify listener boundaries before exposing a host: only edge ports (`80`/`443`), game transport
+  (`22xxx`/`24xxx`), and fixed console ports should be reachable from outside; database, gRPC,
+  internal HTTP (`20xxx`), and metrics (`+2`) listeners must remain internal-only.
