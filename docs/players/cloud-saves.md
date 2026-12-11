@@ -38,7 +38,7 @@ storage.
 Under **Your own storage** you can send saves to storage you own. OpenPak then keeps only the
 index:
 
-- **Google Drive** or **OneDrive**: sign in and OpenPak keeps your saves in a folder there.
+- **Google Drive** or **OneDrive**: sign in and OpenPak keeps your saves in an app folder there (`OpenPak saves` on Google Drive). OpenPak asks only for access to the files it creates, never the rest of your drive.
 - **S3-compatible bucket** (Amazon S3, MinIO, and other providers): endpoint, region, bucket,
   optional folder, access key and secret key.
 - **WebDAV** (Nextcloud, ownCloud, a NAS): the folder URL, a username and a password or app
@@ -47,3 +47,8 @@ index:
 The connection is tested when you save it, and the secret is never shown again. **Move my saves
 here** moves existing backups to the new storage. Disconnecting keeps the list, but versions
 stored there cannot be read until you connect it again.
+
+Saves uploaded to Google Drive or other connected storage are encrypted server-side by OpenPak
+(`AES-256-GCM`) and checked against stored sizes and SHA-256 hashes every time they are read back
+or moved. Editing, truncating, replacing, or swapping save files directly in your Drive will cause
+downloads and restores for that version to fail integrity verification.
