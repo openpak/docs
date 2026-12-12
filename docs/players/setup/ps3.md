@@ -3,14 +3,30 @@
 OpenPak runs a replacement for PlayStation Network sign-in and the PS3 services around it. A real console reaches them through its DNS setting.
 
 !!! warning "Early stage"
-    The servers are running, and the Pier emulator signs in to them and shows friends online. Online games do not work yet. A real PS3 has not been verified, and the **OpenPak PS3 Patcher** is not available yet. Expect problems and report them.
+    The servers are running, and the Pier emulator signs in to them and shows friends online. Online games do not work yet. Neither the DNS path nor **OpenPak PS3 Patcher** has been verified on a real PS3 yet. Expect problems and report them.
 
 ## What you need
 
 - The console on your home network, online.
 - Your OpenPak account ([create one](../account.md)).
 
-## Set the console's DNS
+## OpenPak PS3 Patcher (CFW / HEN)
+
+On firmware **4.93 retail (CEX)** with **Evilnat CFW** or **HFW + HEN** (with Cobra enabled and
+lv2 peek available), **OpenPak PS3 Patcher** switches the console between PSN and OpenPak and back:
+
+1. Download `OpenPak-PS3-Patcher-<tag>.pkg` from the
+   [latest OpenPak PS3 Patcher release](https://github.com/openpak/ps3-patcher/releases/latest)
+   and copy it to the root of a FAT32 USB drive.
+2. On the XMB, open **Game → Package Manager → Install Package Files → Standard** and install the
+   package.
+3. Launch **OpenPak PS3 Patcher** from the Game column and confirm **Switch to OpenPak?** (it backs
+   up stock CA certificates to `/dev_hdd0/openpak/backup/`, installs OpenPak's CA and VSH plugin so
+   the network DNS can stay Automatic).
+4. Reboot and sign in with your OpenPak email address and password. Launch the patcher again and
+   choose **Switch back to PSN?** to revert cleanly.
+
+## Set the console's DNS (manual alternative)
 
 OpenPak's DNS server is **145.241.199.19**. Set it as the console's DNS and leave every other
 network setting automatic.

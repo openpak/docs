@@ -49,9 +49,11 @@ OpenPak's shape, with OpenPak's account integration, error handling and conventi
 ## Never as input
 
 - Leaked or confidential vendor material, including development kits and their documentation.
-- Official signing keys. Never seek or store them; a design that a key would make unnecessary
-  is still the right clean-room answer.
-- Game or firmware files in a repository, ever.
+- Official signing keys, console protocol keys, or proprietary retail blobs/moduli. Never check
+  them into a repository or bake them into container images; design so they are unneeded or, when
+  required at runtime by a server, loaded externally from host mounts or environment variables (and
+  on clients/emulators, supplied locally by the player from their own hardware).
+- Game files, firmware files, or third-party game/console artwork in a repository, ever.
 
 ## Record where a fact came from
 

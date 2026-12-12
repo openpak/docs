@@ -18,7 +18,7 @@ not yet part of the public alpha. Read [before you start](../before-you-start.md
 | DS | The **OpenPak DS Patcher** | [DS](ds.md) |
 | Xbox | DNS setting; **OpenPak Xbox Patcher** not available yet ([repository](https://github.com/openpak/xbox-patcher)) | [Xbox](xbox.md) |
 | Xbox 360 | DNS setting; **OpenPak Xbox 360 Patcher** not available yet ([repository](https://github.com/openpak/x360-patcher)) | [Xbox 360](xbox360.md) |
-| PlayStation 3 | DNS setting; **OpenPak PS3 Patcher** not available yet ([repository](https://github.com/openpak/ps3-patcher)) | [PlayStation 3](ps3.md) |
+| PlayStation 3 | DNS setting or **OpenPak PS3 Patcher** (alpha, unverified on hardware; [repository](https://github.com/openpak/ps3-patcher)) | [PlayStation 3](ps3.md) |
 | PlayStation 4 | Nothing to set up yet | [PlayStation 4](ps4.md) |
 
 ## Emulators
@@ -33,7 +33,7 @@ go online through OpenPak the way a real console would.
 | [Marina](emulators/marina.md) | Wii | Dolphin | Not ready yet, no download |
 | [Azahar for OpenPak](emulators/azahar.md) | 3DS | Azahar | Not ready yet, no download |
 | [melonDS for OpenPak](emulators/melonds.md) | DS | melonDS | Not ready yet, no download |
-| [Wharf](emulators/wharf.md) | Xbox 360 | Xenia Edge | Experimental: dashboard sign-in works, no download |
+| [Wharf](emulators/wharf.md) | Xbox 360 | Xenia Edge | Alpha / Experimental: dashboard sign-in works, test nightly |
 | [Berth](emulators/berth.md) | Xbox | xemu | Experimental: dashboard sign-in works, no download |
 | [Pier](emulators/pier.md) | PlayStation 3 | RPCS3 | Experimental: sign-in works, test nightly |
 

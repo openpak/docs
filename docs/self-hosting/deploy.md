@@ -147,6 +147,19 @@ Health endpoints on every service let you wire up any monitor. Run the status pa
 other than the machine it watches: a status page on the box it monitors reports "up" right
 until it cannot report at all.
 
+## External runtime data and protocol keys
+
+OpenPak repositories and container images do not bundle vendor firmware, game assets, or console
+protocol keys. Services that require external datasets or protocol keys load them at startup from
+host-mounted files and environment variables configured per service:
+
+- Mount external datasets read-only (`:ro`), typically beneath `/etc/openpak/...` as documented in
+  each service's `README.md` and `example.env`.
+- Keep secret files and `.env` configurations outside git with restrictive file permissions
+  (`0600`).
+- Players running OpenPak client patchers or emulators likewise supply any console keys, firmware,
+  or system dumps locally from their own hardware.
+
 ## Staging and pinned releases
 
 For reproducible staging or contributor testing without production credentials:

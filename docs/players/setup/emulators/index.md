@@ -16,7 +16,7 @@ emulator ever downloads any.
 | [Marina](marina.md) | Wii (and GameCube through the Wii) | Dolphin | Early. Builds on Linux; no download. |
 | [Azahar for OpenPak](azahar.md) | 3DS | Azahar | Transitional. Untested; no download. |
 | [melonDS for OpenPak](melonds.md) | DS | melonDS | Transitional. Untested; no download. |
-| [Wharf](wharf.md) | Xbox 360 | Xenia Edge | Experimental. Dashboard sign-in works; no download. |
+| [Wharf](wharf.md) | Xbox 360 | Xenia Edge | Alpha / Experimental. Dashboard sign-in works; test nightly. |
 | [Berth](berth.md) | Xbox | xemu | Experimental. Dashboard sign-in works; no download. |
 | [Pier](pier.md) | PlayStation 3 | RPCS3 | Experimental. Sign-in works; test nightly. |
 
