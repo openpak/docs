@@ -9,8 +9,9 @@ OpenPak keeps backups of your game saves under your account, whichever machine m
 ## How saves get there
 
 - **Switch (firmware 23.0.0, 23.0.1 and 23.5.0):** use the console's own **Save Data Cloud** screen.
-  OpenPak Switch Patcher lets the console accept OpenPak's save keys; reboot through the hekate entry
-  for the system OpenPak runs on after selecting OpenPak.
+  Requires placing your console's 256-byte FS KSP modulus at
+  `sdmc:/config/openpak/ksp-retail-modulus.bin`, selecting **OpenPak** in Switch Patcher, and
+  rebooting through the matching hekate entry — see [Switch setup — Cloud saves](setup/switch.md#cloud-saves).
 - **Harbor:** the same Save Data Cloud screen, in the emulated console.
 - **Other OpenPak emulators** sync saves automatically around a game session, with a conflict
   prompt when both sides changed. Those emulators are not ready yet; see
