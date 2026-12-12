@@ -111,7 +111,7 @@ updated. Reboot to apply?"* if OpenPak was already active), the pill turning to 
 Below the message you may see notes:
 
 - *"Album now opens the Album — hold R on Album for the Homebrew Menu"*: expected.
-- *"Save Data Cloud not set up: place your console's 256-byte FS KSP modulus at sdmc:/config/openpak/ksp-retail-modulus.bin."*: **OpenPak is still enabled** — online play, friends, News and the OpenPak eShop all work after you reboot (you do not need to downgrade). Only Save Data Cloud was skipped; see [Cloud saves](#cloud-saves) to set it up.
+- *"Save Data Cloud not set up: dump prod.keys with Lockpick_RCM to sdmc:/switch/prod.keys and re-apply."* (or asking for `ksp-retail-modulus.bin` on older builds): **OpenPak is still enabled** — online play, friends, News and the OpenPak eShop all work after you reboot (you do not need to downgrade). Only Save Data Cloud was skipped; see [Cloud saves](#cloud-saves) to set it up.
 - *"Store titles will not launch: /atmosphere/kips/&lt;file&gt; replaces OpenPak's Loader."*: a
   Loader module of your own is in the way (see [known limits](#known-limits)).
 
@@ -213,50 +213,40 @@ reboot (online play, Friend List, News and the OpenPak eShop do not need it, and
 to downgrade).
 
 Because OpenPak does not distribute Nintendo's firmware key bytes, hekate needs the 256-byte
-retail FS KSP public modulus extracted from **your own** console's firmware before Switch Patcher
-can add the Save Data Cloud boot patch.
+retail FS KSP public modulus from **your own** console's firmware before applying the Save Data
+Cloud boot patch. **OpenPak Switch Patcher extracts and caches it automatically right on your Switch**
+when your dumped console keys are on the SD card.
 
-### Setting up Save Data Cloud
+### Setting up Save Data Cloud (on your console)
 
-1. Dump your own console keys (`prod.keys`) with **Lockpick_RCM**, and have your own 23.0.0,
-   23.0.1 or 23.5.0 firmware NCA folder on your PC (for example, dumped from your console with
-   TegraExplorer's *Dump Firmware*).
-2. Find the `0100000000000819` (FAT) or `010000000000081b` (exFAT) System Data NCA inside your
-   firmware folder and extract its RomFS (`nx/package2`) using a current **hactoolnet**
-   (recommended for 23.x keygen) or a current `hactool` build:
+1. Dump your console keys with a current **Lockpick_RCM** so `sdmc:/switch/prod.keys` is on your SD
+   card. *(If you see a message asking for `ksp-retail-modulus.bin`, update **OpenPak Switch Patcher**
+   from the OpenPak eShop after rebooting.)*
+2. Open **OpenPak Switch Patcher**, select **OpenPak**, and reboot through the hekate entry for
+   the system OpenPak runs on. Switch Patcher reads the 256-byte modulus directly from your Switch's
+   own firmware `package2` using `prod.keys` and saves it to
+   `sdmc:/config/openpak/ksp-retail-modulus.bin` for future runs.
 
-   ```sh
-   hactoolnet -k prod.keys -t nca --romfsdir fw_out <0100000000000819_or_81b>.nca
-   ```
+??? note "Manual PC extraction (optional fallback)"
+    If you prefer to create `sdmc:/config/openpak/ksp-retail-modulus.bin` on a PC instead of leaving
+    `prod.keys` on the SD card:
 
-   *(If you dumped `BCPKG2-1-Normal-Main` directly from eMMC/emuMMC instead, skip the first
-   `0x4000` bytes to obtain `package2`.)*
-3. Extract `FS.kip1` from `package2` and decompress it:
-
-   ```sh
-   hactoolnet -k prod.keys -t pk21 --ini1dir ini1 fw_out/nx/package2
-   hactool -t kip1 --uncompressed=FS_dec.kip1 ini1/FS.kip1
-   ```
-
-   *(Optional check: `ini1/FS.kip1`'s SHA-256 starts with `34383ee799926340` for 23.0.x FAT,
-   `fdaf163288e10805` for 23.0.x exFAT, `01ed6b874c1fef41` for 23.5.0 FAT, or
-   `7b902837f2002749` for 23.5.0 exFAT.)*
-4. Extract the 256 bytes at `.rodata + 0x5550` into `ksp-retail-modulus.bin`:
-
-   ```sh
-   python3 -c '
-   import struct
-   d = open("FS_dec.kip1", "rb").read()
-   ro = 0x100 + struct.unpack_from("<I", d, 0x28)[0]
-   open("ksp-retail-modulus.bin", "wb").write(d[ro + 0x5550 : ro + 0x5550 + 256])
-   '
-   ```
-
-   Confirm `ksp-retail-modulus.bin` is **exactly 256 bytes**.
-5. Copy `ksp-retail-modulus.bin` to `sdmc:/config/openpak/ksp-retail-modulus.bin` on your Switch
-   SD card.
-6. Open **OpenPak Switch Patcher**, select **OpenPak** again, and reboot through the hekate entry
-   for the system OpenPak runs on.
+    1. Use `prod.keys` (Lockpick_RCM) and your own 23.0.0, 23.0.1 or 23.5.0 firmware NCA folder
+       (dumped with TegraExplorer's *Dump Firmware*).
+    2. Extract `nx/package2` from `0100000000000819` (FAT) or `010000000000081b` (exFAT) with
+       **hactoolnet** (or strip the first `0x4000` bytes from a `BCPKG2-1-Normal-Main` dump):
+       ```sh
+       hactoolnet -k prod.keys -t nca --romfsdir fw_out <0100000000000819_or_81b>.nca
+       hactoolnet -k prod.keys -t pk21 --ini1dir ini1 fw_out/nx/package2
+       hactool -t kip1 --uncompressed=FS_dec.kip1 ini1/FS.kip1
+       ```
+    3. Slice the 256 bytes at `.rodata + 0x5550` into `ksp-retail-modulus.bin`:
+       ```sh
+       python3 -c 'import struct; d=open("FS_dec.kip1","rb").read(); ro=0x100+struct.unpack_from("<I",d,0x28)[0]; open("ksp-retail-modulus.bin","wb").write(d[ro+0x5550:ro+0x5550+256])'
+       ```
+    4. Copy `ksp-retail-modulus.bin` (must be **256 bytes**) to
+       `sdmc:/config/openpak/ksp-retail-modulus.bin`, open **OpenPak Switch Patcher**, select
+       **OpenPak**, and reboot.
 
 !!! note "Safety check at boot"
     hekate checks those 256 bytes against your console's FS at every boot before applying the

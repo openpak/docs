@@ -43,12 +43,12 @@ without needing server logs:
 The console's firmware was updated while OpenPak was selected. Press POWER to continue, open
 OpenPak Switch Patcher and select **Nintendo**. Select OpenPak again once the new firmware is supported.
 
-**"Save Data Cloud not set up: place your console's 256-byte FS KSP modulus at sdmc:/config/openpak/ksp-retail-modulus.bin."**
+**"Save Data Cloud not set up: dump prod.keys with Lockpick_RCM to sdmc:/switch/prod.keys and re-apply."** (or **`ksp-retail-modulus.bin`** on older releases)
 OpenPak itself **is already enabled** — online play, Friend List, News and the OpenPak eShop all
 work after you reboot, and you do not need to downgrade. Only Save Data Cloud was skipped because
-OpenPak does not ship Nintendo's firmware key bytes. See
-[Switch setup — Cloud saves](setup/switch.md#cloud-saves) to extract that 256-byte file from your
-own console's firmware and re-apply OpenPak.
+OpenPak does not ship Nintendo's firmware key bytes. Dump `prod.keys` with Lockpick_RCM to
+`sdmc:/switch/prod.keys`, update Switch Patcher from the OpenPak eShop if needed, select **OpenPak**
+again and reboot — see [Switch setup — Cloud saves](setup/switch.md#cloud-saves).
 
 **OpenPak Switch Patcher refuses to install.**
 The console's firmware is not a supported version (22.5.0, 23.0.0, 23.0.1 or 23.5.0). The message names
