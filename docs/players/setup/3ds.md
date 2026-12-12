@@ -1,13 +1,13 @@
 # Nintendo 3DS
 
-On a 3DS running **Luma3DS**, the **OpenPak 3DS Patcher** (OpenPak's build of Pretendo's nimbus) lets you choose which account and
-network the console uses, and its patches point the console's Nintendo Network services at
-OpenPak. nimbus is a fork of Pretendo Network's nimbus.
+On a 3DS running **Luma3DS**, **OpenPak 3DS Patcher** (OpenPak's fork of Pretendo's nimbus)
+switches the console between Nintendo's servers and OpenPak's, keeping each network's account in
+its own slot.
 
 !!! warning "Alpha, not yet verified on hardware"
-    The OpenPak 3DS servers are running, but the OpenPak build of nimbus has not been verified
-    on a real console. The on-screen artwork still says Pretendo: in the OpenPak build, the
-    **Pretendo** button is the OpenPak choice.
+    OpenPak's 3DS servers are running and `nimbus.cia` / `nimbus.3dsx` now bundle all eight
+    sysmodule and Miiverse `.ips` patches, the OpenPak CA and `nimbus.3gx`, but full end-to-end
+    online play with OpenPak 3DS Patcher has not yet been verified on a real console.
 
 ## What you need
 
@@ -16,26 +16,25 @@ OpenPak. nimbus is a fork of Pretendo Network's nimbus.
 
 ## Install
 
-1. Download `nimbus.cia` (or `nimbus.3dsx`) and `nimbus.3gx` from the
-   [latest OpenPak 3DS Patcher release](https://github.com/openpak/3ds-patcher/releases/latest).
-2. Copy the `3ds/nimbus/` folder from the release to the root of your SD card.
-3. Install `nimbus.cia` with FBI.
-4. Reboot while holding **SELECT**, and make sure **Enable loading external FIRMs and modules**
+1. Download `nimbus.cia` (or `nimbus.3dsx`) from the
+   [latest OpenPak 3DS Patcher release](https://github.com/openpak/3ds-patcher/releases/latest)
+   (release `v2.2.2` or newer). The sysmodule patches, Miiverse patches, OpenPak CA and plugin
+   (`nimbus.3gx`) are carried inside the app.
+2. Install `nimbus.cia` with FBI (or copy `nimbus.3dsx` to `/3ds/` on your SD card).
+3. Reboot while holding **SELECT**, and make sure **Enable loading external FIRMs and modules**
    and **Enable game patching** are both on.
-5. Start nimbus, select the **Pretendo** (OpenPak) account, and sign in.
-6. Open the Rosalina menu and set **Plugin Loader** to **Enabled**.
-
-## What is not ready yet
-
-The game-facing part of nimbus is a set of patches to the console's own system modules. They
-are built from code on each console and are **not included in releases**, so the full patch set
-is **not ready yet** for players. Without it, nimbus still runs and can carry an account, but
-games will not reach OpenPak.
+4. Start **OpenPak 3DS Patcher** from the HOME Menu, select **OpenPak**, and choose **Reboot now**.
+   - Any existing files OpenPak replaces (for example from an earlier Pretendo setup) are backed up
+     in `/3ds/openpak/system` as `<name>.original` (or `<name>.absent` if none existed).
+5. Sign in with your OpenPak account in the console's account settings.
+6. When a game needs the runtime plugin, open **OpenPak 3DS Patcher** and press **Y** to enable
+   the plugin loader for that session, then launch the game from the HOME Menu.
 
 ## Undo
 
-Start nimbus and select the **Nintendo** account. To remove it completely, delete the
-`3ds/nimbus/` folder and uninstall nimbus with FBI.
+Start **OpenPak 3DS Patcher**, select **Nintendo**, and reboot. OpenPak restores your backed-up
+originals from `/3ds/openpak/system` cleanly. To remove it completely afterwards, uninstall the
+app with FBI and delete `/3ds/openpak/`.
 
 ## The emulator
 
