@@ -157,7 +157,7 @@ If something fails during setup, before you can even sign in, use these public r
    - Companion app issues: [github.com/openpak/app/issues](https://github.com/openpak/app/issues)
    - Website / account issues: [github.com/openpak/website/issues](https://github.com/openpak/website/issues)
    - Full bug-reporting checklist: [Reporting bugs](../contributors/reporting.md)
-4. Ask the community on [OpenPak Discord](https://discord.gg/nMhjnsB6F6), or email
+4. Ask the community on [OpenPak Discord](https://discord.gg/dmztkueT5u), or email
    [contact@openpak.org](mailto:contact@openpak.org) for pre-login account lockouts or privacy
    requests.
 5. Once signed in, you can also open a private support ticket at

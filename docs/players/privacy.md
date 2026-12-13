@@ -37,7 +37,7 @@ project**, reachable at [contact@openpak.org](mailto:contact@openpak.org).
     [openpak.org/help](https://openpak.org/help)
   - Public software bugs and game reports (no OpenPak login required): repository Issues under
     [github.com/openpak](https://github.com/openpak) (see [Reporting bugs](../contributors/reporting.md))
-  - Community chat: [OpenPak Discord](https://discord.gg/nMhjnsB6F6)
+  - Community chat: [OpenPak Discord](https://discord.gg/dmztkueT5u)
   - Account lockouts, data requests or Code of Conduct reports:
     [contact@openpak.org](mailto:contact@openpak.org)
   - Security vulnerabilities (private only): [SECURITY.md](https://github.com/openpak/.github/blob/main/SECURITY.md)

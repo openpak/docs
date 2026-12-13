@@ -77,7 +77,7 @@ then report what you saw.
     [`harbor`](https://github.com/openpak/harbor/issues) or
     [`website`](https://github.com/openpak/website/issues)) — see
     [reporting bugs](../contributors/reporting.md) for what to include.
-  - Community help: [OpenPak Discord](https://discord.gg/nMhjnsB6F6)
+  - Community help: [OpenPak Discord](https://discord.gg/dmztkueT5u)
   - Account lockouts or privacy requests: [contact@openpak.org](mailto:contact@openpak.org)
 - **Signed in:** open a private request at [openpak.org/help](https://openpak.org/help). Say what
   happened, on which console or emulator, and what you already tried. You can attach one file
