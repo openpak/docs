@@ -1,5 +1,7 @@
 # Setup guides
 
+[Set up your first online session](first-session.md) on Switch, Linux or Android.
+
 Looking for the supported **public-alpha** setup? Follow [Start here](../start-here.md) for the
 **Nintendo Switch** and **Harbor** paths, downloads, checksums and recovery instructions.
 
@@ -30,9 +32,9 @@ go online through OpenPak the way a real console would.
 | --- | --- | --- | --- |
 | [Harbor](emulators/harbor.md) | Switch | Eden | Alpha, test builds published |
 | [Quay](emulators/quay.md) | Wii U | Cemu | Early: runs games, no online play tried |
-| [Marina](emulators/marina.md) | Wii | Dolphin | Not ready yet, no download |
-| [Azahar for OpenPak](emulators/azahar.md) | 3DS | Azahar | Not ready yet, no download |
-| [melonDS for OpenPak](emulators/melonds.md) | DS | melonDS | Not ready yet, no download |
+| [Marina](emulators/marina.md) | Wii | Dolphin | Early builds available |
+| [Azahar for OpenPak](emulators/azahar.md) | 3DS | Azahar | Early builds available |
+| [melonDS for OpenPak](emulators/melonds.md) | DS | melonDS | Early builds available |
 | [Wharf](emulators/wharf.md) | Xbox 360 | Xenia Edge | Alpha / Experimental: dashboard sign-in works, test nightly |
 | [Berth](emulators/berth.md) | Xbox | xemu | Experimental: dashboard sign-in works, no download |
 | [Pier](emulators/pier.md) | PlayStation 3 | RPCS3 | Experimental: sign-in works, test nightly |

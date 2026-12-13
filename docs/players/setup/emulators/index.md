@@ -12,8 +12,8 @@ emulator ever downloads any.
 | Emulator | Console | Based on | State |
 | --- | --- | --- | --- |
 | [Harbor](harbor.md) | Switch | Eden | Alpha. Test builds published. |
-| [Quay](quay.md) | Wii U | Cemu | Early. Runs games; no online play tried. Windows nightly. |
-| [Marina](marina.md) | Wii (and GameCube through the Wii) | Dolphin | Early. Builds on Linux; no download. |
+| [Quay](quay.md) | Wii U | Cemu | Early. Runs games; no online play tried. Release builds available. |
+| [Marina](marina.md) | Wii (and GameCube through the Wii) | Dolphin | Early. Release builds available. |
 | [Azahar for OpenPak](azahar.md) | 3DS | Azahar | Transitional. Untested; no download. |
 | [melonDS for OpenPak](melonds.md) | DS | melonDS | Transitional. Untested; no download. |
 | [Wharf](wharf.md) | Xbox 360 | Xenia Edge | Alpha / Experimental. Dashboard sign-in works; test nightly. |

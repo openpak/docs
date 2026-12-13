@@ -14,8 +14,9 @@ What exists so far: a **Config → Wii → Connect Nintendo WFC to OpenPak** che
 
 ## Downloads
 
-There is no public download yet: no tagged release and no nightly build exist for Marina.
-It can be built from source from [github.com/openpak/marina](https://github.com/openpak/marina).
+[Download Marina](https://github.com/openpak/marina/releases/latest). Choose the Android APK, Linux x86_64 tarball, macOS ARM64 ZIP or Windows x64 ZIP. Install the APK on Android or extract the desktop archive before launching Marina.
+
+These are development builds. Online play is outside the public alpha.
 
 ## Sign in to OpenPak
 

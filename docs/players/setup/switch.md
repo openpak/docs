@@ -14,7 +14,7 @@ NSP, and after that it is updated from the OpenPak eShop like any other software
   firmware 23.5.0) and **Atmosphère 1.12.2** (the official release package) booted from hekate
   with a standard `pkg3` or `fss0` entry in `bootloader/hekate_ipl.ini`.
 - An NSP installer such as DBI, Goldleaf or Tinfoil.
-- System firmware **22.5.0, 23.0.0, 23.0.1 or 23.5.0**. OpenPak Switch Patcher refuses to install on any other
+- System firmware **22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0**. OpenPak Switch Patcher refuses to install on any other
   version and tells you which version the console runs.
 - An emuMMC (strongly recommended).
 - Your OpenPak account ([create one](../account.md)).
@@ -98,7 +98,7 @@ the list:
 The footer shows **A** Select and **B** Exit.
 
 If the console runs an unsupported firmware, selecting OpenPak is refused before anything is
-written: *"OpenPak requires firmware 22.5.0, 23.0.0, 23.0.1 or 23.5.0 — this console runs
+written: *"OpenPak requires firmware 22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0 — this console runs
 &lt;version&gt;"*.
 
 ### 3. Select OpenPak
@@ -231,7 +231,7 @@ when your dumped console keys are on the SD card.
     If you prefer to create `sdmc:/config/openpak/ksp-retail-modulus.bin` on a PC instead of leaving
     `prod.keys` on the SD card:
 
-    1. Use `prod.keys` (Lockpick_RCM) and your own 23.0.0, 23.0.1 or 23.5.0 firmware NCA folder
+    1. Use `prod.keys` (Lockpick_RCM) and your own 23.0.0, 23.0.1, 23.5.0 or 23.6.0 firmware NCA folder
        (dumped with TegraExplorer's *Dump Firmware*).
     2. Extract `nx/package2` from `0100000000000819` (FAT) or `010000000000081b` (exFAT) with
        **hactoolnet** (or strip the first `0x4000` bytes from a `BCPKG2-1-Normal-Main` dump):

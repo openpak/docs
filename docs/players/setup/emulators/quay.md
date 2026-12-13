@@ -13,11 +13,9 @@ fork have not been verified in Quay, and no online game has been played with it.
 
 ## Downloads
 
-- **Release:** [github.com/openpak/quay/releases](https://github.com/openpak/quay/releases)
-  has a `v0.4.3` entry that contains no files yet.
-- **Nightly:** the rolling [`nightly` pre-release](https://github.com/openpak/quay/releases/tag/nightly)
-  carries Windows builds (a zip and an installer). It is rebuilt when the source changes and
-  is untested against OpenPak: use it to follow progress, not to play online.
+[Download Quay](https://github.com/openpak/quay/releases/latest). Choose the Windows x64 installer, the Linux AppImage for your processor or the macOS ZIP for Intel or Apple Silicon. On Linux, allow the AppImage to run as a program. On macOS, extract the ZIP first.
+
+These are development builds. Online play is outside the public alpha.
 
 ## Sign in to OpenPak
 
