@@ -1,0 +1,12 @@
+[data-md-color-scheme] {
+  --md-primary-fg-color: #142938;
+  --md-primary-fg-color--dark: #0b1c29;
+  --md-primary-bg-color: #fff;
+  --md-typeset-a-color: #006e6a;
+  --md-accent-fg-color: #007d79;
+}
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #53d3c4;
+  --md-accent-fg-color: #92ebdc;
+}
+.md-header a:hover, .md-tabs a:hover { color: #53d3c4; }

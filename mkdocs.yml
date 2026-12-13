@@ -9,7 +9,7 @@ copyright: Text licensed CC BY-SA 4.0. OpenPak is not affiliated with Nintendo, 
 theme:
   name: material
   logo: assets/icon.svg
-  favicon: assets/icon.svg
+  favicon: assets/favicon.svg
   features:
     - navigation.tabs
     - navigation.sections
@@ -20,15 +20,15 @@ theme:
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: blue
-      accent: cyan
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: blue
-      accent: cyan
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
@@ -111,4 +111,5 @@ extra:
 extra_javascript:
   - assets/setup.js
 extra_css:
+  - assets/relay.css
   - assets/setup.css
