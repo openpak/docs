@@ -54,6 +54,16 @@ again and reboot — see [Switch setup — Cloud saves](setup/switch.md#cloud-sa
 The console's firmware is not a supported version (22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0). The message names
 the version the console runs.
 
+**"Boot configuration changed; existing file preserved."**
+Switch Patcher compares your current `bootloader/hekate_ipl.ini` against the backup snapshots it
+saved in `/switch/openpak/system/` (`boot.original`, `boot.managed`, or `boot.absent`) and refuses
+to overwrite if `hekate_ipl.ini` was edited outside the app (for example, when switching from
+`payload=bootloader/payloads/fusee.bin` to `fss0=atmosphere/package3` or updating a CFW pack).
+Make sure `bootloader/hekate_ipl.ini` uses a standard `fss0=atmosphere/package3` (or
+`pkg3=atmosphere/package3`) entry, delete **only** `boot.original`, `boot.managed`, and
+`boot.absent` (whichever exist) inside `/switch/openpak/system/` — keeping the folder and any other
+files like `certificate.*` intact — then select **OpenPak** again.
+
 **"OpenPak updated the Switch's network redirects."**
 OpenPak added or changed services. Select OpenPak again and reboot.
 
