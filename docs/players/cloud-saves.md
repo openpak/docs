@@ -38,14 +38,15 @@ cloud drive.
 
 Under **Your own storage** you can connect your own cloud drive so OpenPak keeps only the index:
 
-- **Google Drive**: sign in and OpenPak keeps your saves in an `OpenPak saves` folder there. OpenPak asks only for access to the files it creates (`drive.file`), never the rest of your drive.
+- **Google Drive**: keeps your saves in an `OpenPak saves` folder (`drive.file` scope — OpenPak never sees the rest of your drive).
+- **OneDrive**, **Dropbox**, and **pCloud** *(when enabled on the deployment)*: each uses an isolated app folder so OpenPak can access only the files it creates.
 
 The connection is tested when you sign in, and any saves already stored on OpenPak's servers are
-copied to your Drive automatically (verified by read-back) and removed from OpenPak's servers once
-each copy is verified. Disconnecting keeps the list, but versions stored in your Drive cannot be
+copied to your drive automatically (verified by read-back) and removed from OpenPak's servers once
+each copy is verified. Disconnecting keeps the list, but versions stored in your drive cannot be
 read until you connect it again.
 
-Saves uploaded to Google Drive are encrypted server-side by OpenPak (`AES-256-GCM`) and checked
-against stored sizes and SHA-256 hashes every time they are read back or moved. Editing, truncating,
-replacing, or swapping save files directly in your Drive will cause downloads and restores for that
-version to fail integrity verification.
+Saves uploaded to connected cloud storage are encrypted server-side by OpenPak (`AES-256-GCM`) and
+checked against stored sizes and SHA-256 hashes every time they are read back or moved. Editing,
+truncating, replacing, or swapping save files directly in your drive will cause downloads and
+restores for that version to fail integrity verification.
