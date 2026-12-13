@@ -36,15 +36,17 @@ cloud drive.
 
 ## Use your own storage
 
-Under **Your own storage** you can connect your own cloud drive so OpenPak keeps only the index:
+Under **Your own storage** you can connect **one** cloud drive at a time so OpenPak keeps only the index:
 
 - **Google Drive**: keeps your saves in an `OpenPak saves` folder (`drive.file` scope — OpenPak never sees the rest of your drive).
 - **OneDrive**, **Dropbox**, and **pCloud** *(when enabled on the deployment)*: each uses an isolated app folder so OpenPak can access only the files it creates.
+- **Nextcloud**: enter your Nextcloud server address and click **Grant access** in your browser (Nextcloud Login Flow v2) — OpenPak automatically stores encrypted saves in `/OpenPak` using a dedicated app password.
 
-The connection is tested when you sign in, and any saves already stored on OpenPak's servers are
-copied to your drive automatically (verified by read-back) and removed from OpenPak's servers once
-each copy is verified. Disconnecting keeps the list, but versions stored in your drive cannot be
-read until you connect it again.
+The connection is tested when you sign in, and any saves already stored on OpenPak's servers (or on
+a previously connected drive when switching drives) are copied to the new drive automatically
+(verified by read-back), deleted from the old storage once each copy is verified, and the old drive
+is disconnected automatically when the transfer finishes. Disconnecting manually keeps the list,
+but versions stored in that drive cannot be read until you connect it again.
 
 Saves uploaded to connected cloud storage are encrypted server-side by OpenPak (`AES-256-GCM`) and
 checked against stored sizes and SHA-256 hashes every time they are read back or moved. Editing,
