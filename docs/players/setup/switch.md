@@ -163,7 +163,7 @@ Selecting OpenPak:
 - installs the OpenPak certificate authority so the console trusts OpenPak's servers;
 - builds `/atmosphere/package3-openpak` (Atmosphère with OpenPak's changes) and points your
   hekate entries at it; the original package is left untouched;
-- turns on the console's device certificate for the emuMMC (needed to sign in);
+- turns on the console's device certificate for the emuMMC (`blank_prodinfo_emummc=0` in `/exosphere.ini`, needed to sign in — see [Exosphère & serial number blanking](#exosphere-serial-number-blanking));
 - installs OpenPak's News channels and the patches that let the console's News read them;
 - on firmware 23.0.x and 23.5.0, lets Save Data Cloud accept OpenPak's save keys when your console's 256-byte FS KSP modulus is on the SD card (see [Cloud saves](#cloud-saves));
 - installs one small data-only patch for **Crash Team Racing Nitro-Fueled**, which checks a
@@ -177,6 +177,16 @@ folder while OpenPak is enabled.**
     System updates, the vendor eShop, telemetry and every third-party service a game dials go
     to OpenPak. Services OpenPak does not answer yet simply fail to connect. Nothing reaches
     the vendor while OpenPak is selected.
+
+### Exosphère & serial number blanking
+
+You cannot currently play online on OpenPak while Exosphère PRODINFO blanking (`blank_prodinfo_emummc=1` in `/exosphere.ini`) is active. Blanking `PRODINFO` hides the console's device certificate, which Switch authentication requires even when connecting to OpenPak's own servers (causing error **`2123-0011`**).
+
+Because of this, **OpenPak Switch Patcher** manages `/exosphere.ini` automatically:
+
+- **OpenPak mode:** sets `blank_prodinfo_emummc=0` on emuMMC and redirects Nintendo's services to OpenPak via `/atmosphere/hosts/emummc.txt`.
+- **Nintendo mode:** restores your previous `blank_prodinfo_emummc` setting on emuMMC when you switch back.
+- **sysMMC is never modified** (`blank_prodinfo_sysmmc` is left untouched).
 
 ## Switch back to Nintendo
 
