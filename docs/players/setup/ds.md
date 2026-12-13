@@ -3,17 +3,18 @@
 DS games used Nintendo Wi-Fi Connection (WFC). OpenPak serves Wii and DS WFC games from the
 same server.
 
-!!! warning "Patcher not released yet"
-    The DS server side is in beta, but the OpenPak DS Patcher has no public release yet. This
-    page will get real steps once it does.
+!!! warning "Development track"
+    DS play is outside the public alpha. The patched game uses unencrypted HTTP. Use a trusted network.
 
-The patched game looks up OpenPak's server names through `*.openpak.org`, so the DS needs no
-special DNS setting: your router's DNS resolves them (the `*.openpak.org` record is live).
+## Install the DS patcher
 
-## What it will look like
+1. Download [OpenPak-DS-Patcher.nds](https://github.com/openpak/ds-patcher/releases/latest/download/OpenPak-DS-Patcher.nds).
+2. Copy the patcher and your own dumped `.nds` games to the same flashcart or DSi/3DS SD card.
+3. Launch the patcher from your flashcart menu or TWiLight Menu++. Choose your game and select **OpenPak**.
+4. Start the patched game and open Nintendo Wi-Fi Connection. Leave your DNS settings unchanged.
 
-The OpenPak DS Patcher is a fork of WfcPatcher (repository: [ds-patcher](https://github.com/openpak/ds-patcher)). It patches a dump of **your own** DS game so
-that its WFC names point at OpenPak. It never ships game files.
+Keep the `.nds.original` backup and `.nds.openpak` file next to the game. To restore the original,
+reopen the patcher, choose the game and select **Nintendo**.
 
 ## Link the console to your account
 

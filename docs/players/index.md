@@ -33,7 +33,7 @@ and will be promoted independently after their own acceptance. The live per-feat
 | Wii U | Development track (not in alpha) | Accounts, friends and NAT check. Miiverse, SpotPass and eShop are alpha. OpenPak Wii U Patcher has not been verified on a real console yet. |
 | 3DS | Development track (not in alpha) | As for Wii U. OpenPak 3DS Patcher is alpha. |
 | Wii | Development track (not in alpha) | Nintendo Wi-Fi Connection. OpenPak Wii Patcher has not been verified on a real console yet. |
-| DS | Development track (not in alpha) | Nintendo Wi-Fi Connection. OpenPak DS Patcher has no public release yet. |
+| DS | Development track (not in alpha) | Nintendo Wi-Fi Connection. [Install OpenPak DS Patcher](setup/ds.md) on your flashcart or SD card. |
 | Xbox (original) | Development track (not in alpha) | Services run and Berth signs in to the dashboard; no real console or online game verified. |
 | Xbox 360 | Development track (not in alpha) | Services run and Wharf signs in to the dashboard; no real console or online game verified. |
 | PlayStation 3 | Development track (not in alpha) | Services run and Pier signs in; no real console or online game verified. |
