@@ -19,9 +19,21 @@ Check the [Switch requirements](switch.md) before changing anything on the SD ca
 3. Follow the [patcher installation steps](switch.md) to install the NSP, select **OpenPak** in the patcher and reboot.
 4. Open **System Settings → Users**, choose your user and select **Link Nintendo Account**. Continue only if the page shows OpenPak. Follow the [account linking steps](../account.md#linking-a-switch) to approve the link.
 
+## Harbor on Windows
+
+1. Open **Settings → System → About** and check **System type**. In [Harbor releases](https://github.com/openpak/harbor/releases/latest), choose the ZIP ending in `windows-x86_64.zip` for an x64 processor or `windows-arm64.zip` for an ARM64 processor.
+2. Right-click the ZIP and choose **Extract All**. Open the extracted folder and launch `harbor.exe`. Keep the other files alongside it.
+3. Follow the [Harbor setup wizard](emulators/harbor.md#install-and-sign-in-to-openpak) to add your own Switch keys, firmware and game folder, then sign in to OpenPak.
+
+## Harbor on macOS
+
+1. Open **Apple menu → About This Mac**. If **Chip** shows an Apple M-series chip, download the file ending in `macos-arm64.dmg` from [Harbor releases](https://github.com/openpak/harbor/releases/latest). This build requires Apple silicon.
+2. Open the DMG, copy Harbor to **Applications**, eject the disk image and launch Harbor from **Applications**.
+3. Follow the [Harbor setup wizard](emulators/harbor.md#install-and-sign-in-to-openpak) to select your own Switch keys, firmware and game folder, then sign in to OpenPak.
+
 ## Harbor on Linux
 
-1. Download the **Linux x86_64** archive ending in `.tar.zst` from [Harbor releases](https://github.com/openpak/harbor/releases/latest). The matching `.sha256` file is for [checking the download](../start-here.md).
+1. Download the archive ending in `linux-x86_64.tar.zst` for x64 or `linux-aarch64.tar.zst` for ARM64 from [Harbor releases](https://github.com/openpak/harbor/releases/latest). The matching `.sha256` file is for [checking the download](../start-here.md).
 2. Extract the entire archive into a new folder. Open Harbor from that folder.
 3. In the [Harbor setup wizard](emulators/harbor.md), select your own Switch keys, firmware and game folder. Sign in to OpenPak and check that your game appears in the library.
 

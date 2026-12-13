@@ -1,6 +1,6 @@
 # Setup guides
 
-[Set up your first online session](first-session.md) on Switch, Linux or Android.
+[Set up your first online session](first-session.md) on Switch, Windows, macOS, Linux or Android.
 
 Looking for the supported **public-alpha** setup? Follow [Start here](../start-here.md) for the
 **Nintendo Switch** and **Harbor** paths, downloads, checksums and recovery instructions.

@@ -21,7 +21,7 @@ Public alpha supports **Nintendo Switch hardware** and **Harbor** (OpenPak's Swi
 | Path | Supported platform & versions | What you need | Full guide |
 | --- | --- | --- | --- |
 | **Nintendo Switch (hardware)** | CFW-capable Switch · **hekate** (v6.5.5 for 23.5.0) · **Atmosphère 1.12.2** · firmware **22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0** only | emuMMC (strongly recommended), NSP installer, OpenPak Switch Patcher release, latest game updates | [Switch setup](setup/switch.md) |
-| **Harbor (Switch emulator)** | **Linux x86_64** (primary desktop build) or **Android ARM64** (Android 10+, legacy APK). **Windows and macOS are not supported.** | Your own Switch `prod.keys`, firmware (23.0.1 and 23.5.0 tested on desktop; 22.5.0 on Android), latest game dumps | [Harbor setup](setup/emulators/harbor.md) |
+| **Harbor (Switch emulator)** | **Windows** (x64 or ARM64), **macOS** (Apple silicon), **Linux** (x86_64 or ARM64) or **Android** (ARM64, Android 10+, legacy APK). | Your own Switch `prod.keys`, firmware (23.0.1 and 23.5.0 tested on desktop; 22.5.0 on Android), latest game dumps | [Harbor setup](setup/emulators/harbor.md) |
 | **Companion app (optional)** | **Android** (`openpak/app` releases). **iOS is not published yet.** | OpenPak account | [Companion app](app.md) |
 
 !!! info "Other consoles and emulators are development tracks, not public alpha"
@@ -40,7 +40,7 @@ builds, third-party mirrors or retired forks.
 - **Switch hardware:** [OpenPak Switch Patcher latest release](https://github.com/openpak/switch-patcher/releases/latest)
   (`OpenPak-Switch-Patcher-Boot-<version>.zip` and `OpenPak-Switch-Patcher-<version>.nsp`)
 - **Harbor (Switch emulator):** [Harbor latest release](https://github.com/openpak/harbor/releases/latest)
-  (Linux archive, or Android **legacy** APK). Avoid the rolling `nightly` pre-release unless a
+  (Windows ZIP, macOS DMG, Linux archive or Android **legacy** APK). Avoid the rolling `nightly` pre-release unless a
   maintainer specifically asks you to test it.
 - **Companion app (Android):** [OpenPak app latest release](https://github.com/openpak/app/releases/latest)
 

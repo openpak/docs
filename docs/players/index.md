@@ -20,7 +20,7 @@ OpenPak's servers are free software (AGPL-3.0). Nothing depends on a vendor stay
 ## What works today
 
 OpenPak is in **public alpha**. The public alpha covers **Nintendo Switch hardware** and the
-**Harbor** Switch emulator (Linux x86_64 and Android ARM64). Start with
+**Harbor** Switch emulator (Windows, macOS, Linux and Android). Start with
 [Start here](start-here.md) for the supported setup, download and recovery journey.
 
 All other platforms below are **visible development tracks**: they are **not in the public alpha**

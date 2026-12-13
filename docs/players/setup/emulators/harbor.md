@@ -23,8 +23,8 @@ Anything not listed is not verified. A game that starts is not proof that it wor
 
 ## What you need
 
-- A Linux x86_64 PC, or an Android phone (ARM64, Android 10 or newer). Windows and macOS have
-  no builds.
+- A Windows PC (x64 or ARM64), a Mac with Apple silicon, a Linux PC (x86_64 or ARM64)
+  or an Android device (ARM64, Android 10 or newer).
 - From **your own** Switch: `prod.keys`, and the system firmware as a zip or a folder of NCA
   files. Firmware 23.0.1 and 23.5.0 are tested on desktop; 22.5.0 on Android.
 - Your own game dumps, with their updates (OpenPak requires the latest version of each game)
@@ -33,8 +33,11 @@ Anything not listed is not verified. A game that starts is not proof that it wor
 ## Downloads
 
 - **Release:** [github.com/openpak/harbor/releases/latest](https://github.com/openpak/harbor/releases/latest).
-  Take the Linux archive, or on Android the **legacy** APK (the one that has been run on a
-  phone).
+  Choose the file for your device. The online play results above cover specific test sessions and do not establish compatibility on every platform.
+    - [Windows](../first-session.md#harbor-on-windows) — `windows-x86_64.zip` or `windows-arm64.zip`.
+    - [macOS](../first-session.md#harbor-on-macos) — `macos-arm64.dmg` for Apple silicon.
+    - [Linux](../first-session.md#harbor-on-linux) — `linux-x86_64.tar.zst` or `linux-aarch64.tar.zst`.
+    - [Android](../first-session.md#harbor-on-android) — the tested `android-legacy.apk`.
 - **Nightly:** the rolling [`nightly` pre-release](https://github.com/openpak/harbor/releases/tag/nightly),
   rebuilt when the source changes and untested. The nightly installs as a separate app,
   **Harbor Nightly**, so it sits next to the release instead of replacing it, with its own
