@@ -1,0 +1,246 @@
+{
+  "firmware": "22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0",
+  "choices": [
+    {
+      "repo": "switch-patcher",
+      "tag": "v0.3.39",
+      "device": "Nintendo Switch",
+      "os": "",
+      "cpu": "",
+      "files": [
+        "OpenPak-Switch-Patcher-Boot-v0.3.39.zip",
+        "OpenPak-Switch-Patcher-v0.3.39.nsp"
+      ]
+    },
+    {
+      "repo": "harbor",
+      "tag": "v0.3.16",
+      "device": "Harbor",
+      "os": "Windows",
+      "cpu": "x64",
+      "files": [
+        "harbor-v0.3.16-windows-x86_64.zip"
+      ]
+    },
+    {
+      "repo": "harbor",
+      "tag": "v0.3.16",
+      "device": "Harbor",
+      "os": "Windows",
+      "cpu": "ARM64",
+      "files": [
+        "harbor-v0.3.16-windows-arm64.zip"
+      ]
+    },
+    {
+      "repo": "harbor",
+      "tag": "v0.3.16",
+      "device": "Harbor",
+      "os": "macOS",
+      "cpu": "Apple silicon",
+      "files": [
+        "harbor-v0.3.16-macos-arm64.dmg"
+      ]
+    },
+    {
+      "repo": "harbor",
+      "tag": "v0.3.16",
+      "device": "Harbor",
+      "os": "Linux",
+      "cpu": "x86_64",
+      "files": [
+        "harbor-v0.3.16-linux-x86_64.tar.zst"
+      ]
+    },
+    {
+      "repo": "harbor",
+      "tag": "v0.3.16",
+      "device": "Harbor",
+      "os": "Linux",
+      "cpu": "ARM64",
+      "files": [
+        "harbor-v0.3.16-linux-aarch64.tar.zst"
+      ]
+    },
+    {
+      "repo": "harbor",
+      "tag": "v0.3.16",
+      "device": "Harbor",
+      "os": "Android",
+      "cpu": "ARM64",
+      "files": [
+        "harbor-v0.3.16-android-legacy.apk"
+      ]
+    },
+    {
+      "repo": "app",
+      "tag": "v0.34.1",
+      "device": "Companion app",
+      "os": "Android",
+      "cpu": "arm64-v8a",
+      "files": [
+        "app-arm64-v8a-release.apk"
+      ]
+    },
+    {
+      "repo": "app",
+      "tag": "v0.34.1",
+      "device": "Companion app",
+      "os": "Android",
+      "cpu": "armeabi-v7a",
+      "files": [
+        "app-armeabi-v7a-release.apk"
+      ]
+    },
+    {
+      "repo": "app",
+      "tag": "v0.34.1",
+      "device": "Companion app",
+      "os": "Android",
+      "cpu": "x86_64",
+      "files": [
+        "app-x86_64-release.apk"
+      ]
+    },
+    {
+      "repo": "ds-patcher",
+      "tag": "v2.0.0",
+      "device": "Nintendo DS",
+      "os": "",
+      "cpu": "",
+      "files": [
+        "OpenPak-DS-Patcher.nds"
+      ]
+    },
+    {
+      "repo": "3ds-patcher",
+      "tag": "v2.2.3",
+      "device": "Nintendo 3DS",
+      "os": "",
+      "cpu": "",
+      "files": [
+        "nimbus.cia"
+      ]
+    },
+    {
+      "repo": "wiiu-patcher",
+      "tag": "v0.6.5",
+      "device": "Wii U",
+      "os": "",
+      "cpu": "",
+      "files": [
+        "Inkay-openpak.wms"
+      ]
+    },
+    {
+      "repo": "wii-patcher",
+      "tag": "v0.2.1",
+      "device": "Wii",
+      "os": "",
+      "cpu": "",
+      "files": [
+        "openpak-wfc-launcher.dol"
+      ]
+    },
+    {
+      "repo": "ps3-patcher",
+      "tag": "v0.2.21",
+      "device": "PlayStation 3",
+      "os": "",
+      "cpu": "",
+      "files": [
+        "OpenPak-PS3-Patcher-v0.2.21.pkg"
+      ]
+    },
+    {
+      "repo": "quay",
+      "tag": "v0.4.9",
+      "device": "Quay",
+      "os": "Windows",
+      "cpu": "x64",
+      "files": [
+        "quay-bin-windows-x64-v0.4.9.zip"
+      ]
+    },
+    {
+      "repo": "quay",
+      "tag": "v0.4.9",
+      "device": "Quay",
+      "os": "macOS",
+      "cpu": "Intel",
+      "files": [
+        "quay-bin-macos-x86_64-v0.4.9.zip"
+      ]
+    },
+    {
+      "repo": "quay",
+      "tag": "v0.4.9",
+      "device": "Quay",
+      "os": "macOS",
+      "cpu": "Apple silicon",
+      "files": [
+        "quay-bin-macos-arm64-v0.4.9.zip"
+      ]
+    },
+    {
+      "repo": "quay",
+      "tag": "v0.4.9",
+      "device": "Quay",
+      "os": "Linux",
+      "cpu": "x64",
+      "files": [
+        "quay-bin-linux-x64-v0.4.9.zip"
+      ]
+    },
+    {
+      "repo": "quay",
+      "tag": "v0.4.9",
+      "device": "Quay",
+      "os": "Linux",
+      "cpu": "ARM",
+      "files": [
+        "quay-bin-linux-arm-v0.4.9.zip"
+      ]
+    },
+    {
+      "repo": "marina",
+      "tag": "v0.1.2",
+      "device": "Marina",
+      "os": "Android",
+      "cpu": "",
+      "files": [
+        "dolphin-openpak-v0.1.2-android.apk"
+      ]
+    },
+    {
+      "repo": "marina",
+      "tag": "v0.1.2",
+      "device": "Marina",
+      "os": "Windows",
+      "cpu": "x64",
+      "files": [
+        "dolphin-openpak-v0.1.2-windows-x64.zip"
+      ]
+    },
+    {
+      "repo": "marina",
+      "tag": "v0.1.2",
+      "device": "Marina",
+      "os": "macOS",
+      "cpu": "Apple silicon",
+      "files": [
+        "dolphin-openpak-v0.1.2-macos-arm64.zip"
+      ]
+    },
+    {
+      "repo": "marina",
+      "tag": "v0.1.2",
+      "device": "Marina",
+      "os": "Linux",
+      "cpu": "x86_64",
+      "files": [
+        "dolphin-openpak-v0.1.2-linux-x86_64.tar.gz"
+      ]
+    }
+  ]
+}

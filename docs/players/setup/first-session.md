@@ -9,6 +9,12 @@ The [Android companion app](../app.md) is optional. It cannot run Switch games.
 2. [Create and verify your OpenPak account](../account.md). Keep your phone or browser handy for sign-in.
 3. Pick a game you own and install its latest update. If playing with a friend, check that your game versions match.
 
+<section id="setup-picker" hidden aria-label="Find your download">
+  <h2>Find your download</h2>
+  <div id="setup-fields"></div>
+  <div id="setup-result" role="status"></div>
+</section>
+
 ## Nintendo Switch
 
 Use a separate **emuMMC**. Connecting a modified system to Nintendo carries a ban risk.

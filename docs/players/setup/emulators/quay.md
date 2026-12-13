@@ -13,7 +13,7 @@ fork have not been verified in Quay, and no online game has been played with it.
 
 ## Downloads
 
-[Download Quay](https://github.com/openpak/quay/releases/latest). Choose the Windows x64 installer, the Linux AppImage for your processor or the macOS ZIP for Intel or Apple Silicon. On Linux, allow the AppImage to run as a program. On macOS, extract the ZIP first.
+[Download Quay](https://github.com/openpak/quay/releases/latest). The setup picker offers a ZIP for Windows x64, Linux x64 or ARM, and macOS Intel or Apple silicon. Extract the entire ZIP before opening Quay. Alternatively, use the Windows installer or the Linux AppImage. On Linux, allow the AppImage to run as a program.
 
 These are development builds. Online play is outside the public alpha.
 

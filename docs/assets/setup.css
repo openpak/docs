@@ -1,0 +1,7 @@
+#setup-picker { border: .06rem solid var(--md-default-fg-color--lightest); border-radius: .65rem; padding: 1rem; margin-block: 1rem; }
+#setup-picker h2 { margin: 0 0 .7rem; font-weight: 600; }
+#setup-fields { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,9rem),1fr)); gap: .6rem; }
+#setup-fields label { font-size: .73rem; font-weight: 600; min-width: 0; }
+#setup-fields select { width: 100%; margin-top: .25rem; padding: .5rem; min-height: 44px; border-radius: .25rem; border: 1px solid var(--md-default-fg-color--light); background: var(--md-default-bg-color); color: var(--md-default-fg-color); font: inherit; }
+#setup-result a { display: block; padding-block: .4rem; overflow-wrap: anywhere; }
+#setup-result a:first-of-type { font-weight: bold; }

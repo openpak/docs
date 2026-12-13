@@ -107,3 +107,8 @@ extra:
     - icon: fontawesome/brands/discord
       link: https://discord.gg/nMhjnsB6F6
       name: OpenPak Discord
+
+extra_javascript:
+  - assets/setup.js
+extra_css:
+  - assets/setup.css

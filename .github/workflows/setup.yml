@@ -1,0 +1,30 @@
+name: Sync player downloads
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: setup-downloads
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/sync_setup.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: mkdocs build --strict
+      - run: |
+          git add docs/assets/setup.json docs/players/{setup/switch,start-here,troubleshooting}.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync setup downloads and Switch firmware from published releases"
+          git push origin HEAD:main
