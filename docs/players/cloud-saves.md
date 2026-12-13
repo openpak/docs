@@ -30,26 +30,22 @@ On [openpak.org/account/saves](https://openpak.org/account/saves) or in the app 
 
 ## Storage allowance
 
-OpenPak keeps a small allowance per account, and the newest two versions of each save (plus
-any you pin). When the allowance is full, uploads are refused until you connect your own
-storage.
+OpenPak includes a small **25 MB** allowance per account, and keeps the newest two versions of each
+save (plus any you pin). When the allowance is full, uploads are refused until you connect your own
+cloud drive.
 
 ## Use your own storage
 
-Under **Your own storage** you can send saves to storage you own. OpenPak then keeps only the
-index:
+Under **Your own storage** you can connect your own cloud drive so OpenPak keeps only the index:
 
-- **Google Drive** or **OneDrive**: sign in and OpenPak keeps your saves in an app folder there (`OpenPak saves` on Google Drive). OpenPak asks only for access to the files it creates, never the rest of your drive.
-- **S3-compatible bucket** (Amazon S3, MinIO, and other providers): endpoint, region, bucket,
-  optional folder, access key and secret key.
-- **WebDAV** (Nextcloud, ownCloud, a NAS): the folder URL, a username and a password or app
-  password.
+- **Google Drive**: sign in and OpenPak keeps your saves in an `OpenPak saves` folder there. OpenPak asks only for access to the files it creates (`drive.file`), never the rest of your drive.
 
-The connection is tested when you save it, and the secret is never shown again. **Move my saves
-here** moves existing backups to the new storage. Disconnecting keeps the list, but versions
-stored there cannot be read until you connect it again.
+The connection is tested when you sign in, and any saves already stored on OpenPak's servers are
+copied to your Drive automatically (verified by read-back) and removed from OpenPak's servers once
+each copy is verified. Disconnecting keeps the list, but versions stored in your Drive cannot be
+read until you connect it again.
 
-Saves uploaded to Google Drive or other connected storage are encrypted server-side by OpenPak
-(`AES-256-GCM`) and checked against stored sizes and SHA-256 hashes every time they are read back
-or moved. Editing, truncating, replacing, or swapping save files directly in your Drive will cause
-downloads and restores for that version to fail integrity verification.
+Saves uploaded to Google Drive are encrypted server-side by OpenPak (`AES-256-GCM`) and checked
+against stored sizes and SHA-256 hashes every time they are read back or moved. Editing, truncating,
+replacing, or swapping save files directly in your Drive will cause downloads and restores for that
+version to fail integrity verification.
