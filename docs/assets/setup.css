@@ -5,3 +5,17 @@
 #setup-fields select { width: 100%; margin-top: .25rem; padding: .5rem; min-height: 44px; border-radius: .25rem; border: 1px solid var(--md-default-fg-color--light); background: var(--md-default-bg-color); color: var(--md-default-fg-color); font: inherit; }
 #setup-result a { display: block; padding-block: .4rem; overflow-wrap: anywhere; }
 #setup-result a:first-of-type { font-weight: bold; }
+
+/* Keep white header text and links on white paper readable in daylight. */
+[data-md-color-primary="blue"][data-md-color-scheme="default"] {
+  --md-primary-fg-color: #145caf;
+  --md-typeset-a-color: #145caf;
+  --md-accent-fg-color: #006479;
+}
+[data-md-color-primary="blue"][data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #145caf;
+  --md-typeset-a-color: #89c5ff;
+  --md-accent-fg-color: #70dcf5;
+}
+.md-typeset a:not(.md-button, .headerlink) { text-decoration: underline; text-underline-offset: .15em; }
+.md-footer .md-copyright { color: #b6c0cc; }

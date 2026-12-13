@@ -14,62 +14,62 @@
     },
     {
       "repo": "harbor",
-      "tag": "v0.3.16",
+      "tag": "v0.3.19",
       "device": "Harbor",
       "os": "Windows",
       "cpu": "x64",
       "files": [
-        "harbor-v0.3.16-windows-x86_64.zip"
+        "harbor-v0.3.19-windows-x86_64.zip"
       ]
     },
     {
       "repo": "harbor",
-      "tag": "v0.3.16",
+      "tag": "v0.3.19",
       "device": "Harbor",
       "os": "Windows",
       "cpu": "ARM64",
       "files": [
-        "harbor-v0.3.16-windows-arm64.zip"
+        "harbor-v0.3.19-windows-arm64.zip"
       ]
     },
     {
       "repo": "harbor",
-      "tag": "v0.3.16",
+      "tag": "v0.3.19",
       "device": "Harbor",
       "os": "macOS",
       "cpu": "Apple silicon",
       "files": [
-        "harbor-v0.3.16-macos-arm64.dmg"
+        "harbor-v0.3.19-macos-arm64.dmg"
       ]
     },
     {
       "repo": "harbor",
-      "tag": "v0.3.16",
+      "tag": "v0.3.19",
       "device": "Harbor",
       "os": "Linux",
       "cpu": "x86_64",
       "files": [
-        "harbor-v0.3.16-linux-x86_64.tar.zst"
+        "harbor-v0.3.19-linux-x86_64.tar.zst"
       ]
     },
     {
       "repo": "harbor",
-      "tag": "v0.3.16",
+      "tag": "v0.3.19",
       "device": "Harbor",
       "os": "Linux",
       "cpu": "ARM64",
       "files": [
-        "harbor-v0.3.16-linux-aarch64.tar.zst"
+        "harbor-v0.3.19-linux-aarch64.tar.zst"
       ]
     },
     {
       "repo": "harbor",
-      "tag": "v0.3.16",
+      "tag": "v0.3.19",
       "device": "Harbor",
       "os": "Android",
       "cpu": "ARM64",
       "files": [
-        "harbor-v0.3.16-android-legacy.apk"
+        "harbor-v0.3.19-android-legacy.apk"
       ]
     },
     {
