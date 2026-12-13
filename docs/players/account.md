@@ -10,6 +10,10 @@ One OpenPak account covers every console and emulator you link to it.
 3. Confirm your email address with the link OpenPak sends you. Links expire after 24 hours;
    you can ask for a new one from your account page.
 4. Sign in at [openpak.org/login](https://openpak.org/login).
+5. *(Recommended)* Connect your own cloud drive (**Google Drive**, **Dropbox**, **Nextcloud**, and
+   more) on [openpak.org/account/saves](https://openpak.org/account/saves) for cloud saves —
+   without a connected drive, cloud saves are capped at the 25 MB OpenPak allowance. See
+   [cloud saves](cloud-saves.md).
 
 You must be at least 16. Consoles ask for a country and a date of birth when they link; the
 date of birth is how the minimum age is checked.

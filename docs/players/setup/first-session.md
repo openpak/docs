@@ -6,7 +6,7 @@ The [Android companion app](../app.md) is optional. It cannot run Switch games.
 ## Before you download
 
 1. Read [before you start](../before-you-start.md). Back up your saves locally. During the public alpha, account links and cloud saves may be reset.
-2. [Create and verify your OpenPak account](../account.md). Keep your phone or browser handy for sign-in.
+2. [Create and verify your OpenPak account](../account.md) and connect a personal cloud drive (Google Drive, Dropbox, or Nextcloud) if you want [cloud saves](../cloud-saves.md) beyond the 25 MB allowance. Keep your phone or browser handy for sign-in.
 3. Pick a game you own and install its latest update. If playing with a friend, check that your game versions match.
 
 <section id="setup-picker" hidden aria-label="Find your download">

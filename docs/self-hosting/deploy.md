@@ -136,6 +136,10 @@ find your account id on your account page, put it in
 
 ## Adding more
 
+- **Cloud saves (`openpak/saves`):** clone `openpak/saves`, set `SAVES_DATABASE_URL`,
+  `SAVES_INTERNAL_KEY` and `SAVES_CREDENTIAL_KEY` (plus `SAVES_ALLOWANCE_BYTES`, default 25 MiB).
+  Nextcloud Login Flow v2 works out of the box; enable Google Drive, Dropbox, OneDrive, or pCloud
+  by setting their OAuth client ID/secret env vars from `saves`'s `example.env`.
 - **A console family:** clone its adapter (for example `nx-baas`, `nn-account`), copy its
   `example.env`, give it the core's internal key, and add it to the compose file with the ports
   from the [port plan](../contributors/ports.md).

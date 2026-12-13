@@ -60,9 +60,10 @@ analytics, advertising or tracking**, and never sells or shares personal data fo
 - **Presence and play history:** online status, current game and console/emulator, and play
   session start/end timestamps (used for friend presence, player counts and compatibility tracking).
 - **Cloud saves:** uploaded save files, sizes, checksums and source device (newest two versions
-  plus pinned saves within your allowance). If you connect external storage (Google Drive,
-  OneDrive, S3 or WebDAV), OpenPak stores an encrypted credential and sends save files directly to
-  that provider.
+  plus pinned saves within your 25 MB OpenPak allowance). If you connect a personal cloud drive
+  (Google Drive, Dropbox, Nextcloud, OneDrive, or pCloud), OpenPak stores an encrypted credential
+  (or app password), encrypts save files (`AES-256-GCM`) before writing them to your drive, and
+  removes migrated copies from OpenPak's servers once verified.
 - **Parental controls:** if you pair a console, the settings and device records exchanged with
   OpenPak (see limits below).
 - **Help requests and moderation:** support tickets and attachments you submit (up to 10 MB per
@@ -99,7 +100,7 @@ changeable in settings):
 | **Zoho Mail** (`smtp.zoho.eu`) | Delivers email confirmation, password-reset and email-change messages (receives email address and message). |
 | **Google Firebase Cloud Messaging** | Delivers companion-app notifications (push token and short notification text) only if you opt in. |
 | **GitHub** | Serves public releases and downloads under GitHub's own terms and privacy statement. |
-| **Your external save storage** | Google Drive, OneDrive, S3 or WebDAV receives your saves only if you connect it. |
+| **Your external save storage** | Google Drive, Dropbox, Nextcloud, OneDrive, or pCloud receives your encrypted saves only if you connect it. |
 | **Regional federation node operators** | When approved and active, relay game rooms and see player IP addresses and game traffic for those rooms only — never account data. *Public volunteer node hosting stays closed during public alpha until onboarding drills pass.* |
 | **Other players** | See your handle, display name, avatar, presence and — in direct P2P games — your IP address. |
 
