@@ -12,6 +12,23 @@ pattern; for exact per-repository commands and test checks, see
 - Some game servers are C# (.NET); emulators and console clients use their own toolchains
   (CMake/Ninja, devkitPro, Flutter). Their READMEs say what.
 
+## Updating dependencies
+
+Use the Go version declared by each module. The NEX protocol libraries and the
+patched NEX module require Go 1.25 or newer. When updating a nested module,
+run the checks in that directory and again in its parent service.
+
+For JavaScript projects, use the Node version from the repository's build or CI
+configuration. Judd and the Xbox 360 Black Ops II server use Mongoose 9, which
+requires Node 20.19 or newer. Use Node 22.23.4 or newer in the 22.x line for
+OpenSplat and Node 24 for the Miiverse workspace.
+
+Run `npm ci` from the directory containing the lockfile. In a workspace, run it
+at the workspace root so the shared packages and generated clients are available.
+Check the lockfile with `npm audit --package-lock-only` and run the project's
+build and tests before publishing. Review any package overrides when upgrading
+their parent dependency.
+
 ## Run a Go service
 
 The core services follow one shape. For the account core:
