@@ -27,6 +27,19 @@ Quay has an OpenPak menu and sign-in, but they are not verified yet. On a real W
 - Online multiplayer remains unverified. Connecting to Friends does not establish that a game can join a lobby.
 - You supply the firmware and your own games.
 
+## Mario Kart 8 on Wii U
+
+Add the folder containing your game, matching update and DLC to Quay's game paths.
+Let the library finish scanning, then launch Mario Kart 8 from the library. On the
+European release, check for **Ver. 4.2** on the title screen. If you see the base
+version, let Quay finish scanning and reopen the game.
+
+To check local playback, choose **Single Player → Time Trials**, select a driver
+and kart, then choose **Mushroom Cup → Mario Kart Stadium → View Ghost**.
+The built-in staff ghost played on Linux with Vulkan in a development build
+on 14 December 2026. Downloaded ghosts and online results remain unverified.
+We also saw a crash when leaving Mario Kart TV.
+
 ## Splatoon on Wii U
 
 Use your own game and its matching regional update. The European base game (title version 16)
