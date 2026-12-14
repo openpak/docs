@@ -226,3 +226,17 @@ When adding or updating any active repository's `README.md`, verify every item b
 6. **Contracts & fixtures:** Link to `docs/protocol.md`, `docs/deploy.md`, `docs/provenance.md` (where applicable) and value-stripped test fixtures.
 7. **Public shared docs URLs:** Link to `https://docs.openpak.org/...` rather than relative workspace paths or private repositories.
 8. **Owner & triage route:** Name the owning GitHub team, link to the repository's Issues tab, and link to organisation [CONTRIBUTING.md](https://github.com/openpak/.github/blob/main/CONTRIBUTING.md) and [SECURITY.md](https://github.com/openpak/.github/blob/main/SECURITY.md).
+
+## Connect a game to Rewards
+
+Use [rewards-emit](https://github.com/openpak/rewards-emit) from the game server.
+Report verified events with stable IDs. Configure the metric, mission target,
+point amount and automatic claim setting in Rewards. A game that only reports
+activity needs no shop integration.
+
+For native cosmetic shops, configure the adapter profile with the title and
+identity namespace. Translate the returned balance and offers into the game's
+wire format. Send a stable transaction ID, item reference and displayed price
+for each purchase. Refresh inventory on reconnect and after checkout. Keep
+the ledger and eligibility checks in [Rewards](https://github.com/openpak/rewards).
+Only map a currency whose spending is controlled by the server.

@@ -104,3 +104,21 @@ can add you with them from the website, the app or a console. See
 ## Delete your account
 
 See [privacy and account deletion](privacy.md).
+
+## Shared Rewards points
+
+Games linked to the same OpenPak account can earn and spend the same Rewards
+points. Check your missions in Rewards. Some missions credit points automatically
+when the server records completion. For others, select **Claim**. Repeating a
+claim does not pay twice.
+
+A supported cosmetic shop can show the same points under its own currency name.
+One displayed unit equals one Rewards point. Buying a cosmetic there also reduces
+your Rewards Shop balance. There is no transfer step or real-money purchase.
+Ordinary coins, crafting materials and experience stay in their game.
+
+Support varies by title. A game can earn points without showing a balance or
+offering checkout. If your balance looks old, check the linked account, reopen
+the shop or reconnect. If a purchase was interrupted, check Rewards and your
+inventory before trying again. During an outage, previously loaded cosmetics
+may remain visible even when the balance is unavailable.
