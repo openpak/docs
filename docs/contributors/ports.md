@@ -135,7 +135,7 @@ Every service unit on the primary box, the ports it publishes and its health end
 | `openpak-minecraft-wiiu` | `nex:latest` | (host network) | - | OpenPak NEX title minecraft-wiiu (Wii U / 3DS) |
 | `openpak-minio` | `quay.io/minio/minio:latest` | none | - | OpenPak MinIO (S3 for BOSS and Miiverse content) |
 | `openpak-miracle-cure` | `nex:latest` | (host network) | - | OpenPak NEX title miracle-cure (Wii U / 3DS, Pretendo-derived) |
-| `openpak-mktv` | `mktv:latest` | 127.0.0.1:20190/tcp | `:20190` | OpenKart (kart.openpak.org): Mario Kart 8 highlights, ghosts, rankings and tournaments, HTTP 20190 |
+| `openpak-mktv` | `mktv:latest` | 127.0.0.1:20190/tcp | `:20190` | OpenKart (kart.openpak.org): Mario Kart 8 / 8 Deluxe highlights, ghosts, rankings, and `/cups` Weekend Cups hub, HTTP 20190 |
 | `openpak-mods` | `mods:latest` | 127.0.0.1:20030/tcp | `:20030` | OpenPak mod catalogue (mods: HTTP 20030) |
 | `openpak-monster-hunter-3-ultimate` | `nex:latest` | (host network) | - | OpenPak NEX title monster-hunter-3-ultimate (Wii U, Pretendo-derived) |
 | `openpak-monster-hunter-4-ultimate` | `nex:latest` | (host network) | - | OpenPak NEX title monster-hunter-4-ultimate (Wii U / 3DS, Pretendo-derived) |

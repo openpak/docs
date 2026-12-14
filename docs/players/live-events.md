@@ -1,0 +1,34 @@
+# Live events
+
+OpenPak supports scheduled online events and competitions across Switch and Wii U titles. Events are published on a schedule by OpenPak staff and announced in OpenVerse, News, and the OpenPak Discord.
+
+## Supported games
+
+### Splatoon 3 (Switch)
+
+- **Big Run, Eggstra Work & Challenges:** scheduled shifts, special weapon rotations, score brackets, and Challenge event slots appear automatically in the in-game stage schedule and Salmon Run terminal when active.
+- Linking your Switch to an [OpenPak account](account.md) records event participation for OpenPak Rewards missions and supporter items when available.
+
+### Mario Kart 8 & Mario Kart 8 Deluxe
+
+- **Weekend Cups:** official tournaments (including team-based Weekend Cups with Red vs. Blue team scores) run in-game under **Online Play -> Tournaments** (Wii U and Switch).
+- You can browse active, scheduled, and completed official cups, community codes, and standings on [OpenKart](https://kart.openpak.org/cups).
+- Linked Wii U and Switch accounts qualify for OpenPak Rewards tournament missions (`kart-tournaments-1..100`) and seasonal cup badges.
+
+### ARMS (Switch)
+
+- **Party Crash:** scheduled themed fighter matchups run during the event window with live team scoreboards and match ratings tracked in-game.
+
+### Pokémon Scarlet & Violet (Switch)
+
+- **Tera Raid Battle events:** Poké Portal News event datasets are delivered to your console over OpenPak's Switch BCAT service (`0100abf008968000` / `01008f6008c5e000`). Open **Poké Portal -> Mystery Gift -> Check Poké Portal News** in-game while connected to OpenPak to receive the active Tera Raid event.
+- BCAT datasets sync offline to the save file; individual console completions are not tracked on the server for automated Rewards grants.
+
+### Tetris 99 (Switch)
+
+- **Maximus Cups:** event themes, schedules, and rules are delivered via Switch BCAT (`010040600c5ce000`), and round appearances during active Maximus Cups are recorded by the game server for linked OpenPak accounts.
+
+## Availability and current limits
+
+- Only events scheduled by OpenPak staff appear active; outside scheduled windows, in-game event tabs show the default unscheduled state.
+- Full end-to-end console and Harbor/Quay client playtesting of each event lifecycle runs as live events are scheduled on the network.
