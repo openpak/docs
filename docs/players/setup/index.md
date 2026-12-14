@@ -33,7 +33,7 @@ go online through OpenPak the way a real console would.
 | [Harbor](emulators/harbor.md) | Switch | Eden | Alpha, test builds published |
 | [Quay](emulators/quay.md) | Wii U | Cemu | Early: runs games, no online play tried |
 | [Marina](emulators/marina.md) | Wii | Dolphin | Early builds available |
-| [Azahar for OpenPak](emulators/azahar.md) | 3DS | Azahar | Early builds available |
+| [Azahar for OpenPak](emulators/azahar.md) | 3DS | Azahar | Experimental: source builds only; online play unverified |
 | [melonDS for OpenPak](emulators/melonds.md) | DS | melonDS | Early builds available |
 | [Wharf](emulators/wharf.md) | Xbox 360 | Xenia Edge | Alpha / Experimental: dashboard sign-in works, test nightly |
 | [Berth](emulators/berth.md) | Xbox | xemu | Experimental: dashboard sign-in works, no download |

@@ -14,7 +14,7 @@ emulator ever downloads any.
 | [Harbor](harbor.md) | Switch | Eden | Alpha. Test builds published. |
 | [Quay](quay.md) | Wii U | Cemu | Early. Runs games; no online play tried. Release builds available. |
 | [Marina](marina.md) | Wii (and GameCube through the Wii) | Dolphin | Early. Release builds available. |
-| [Azahar for OpenPak](azahar.md) | 3DS | Azahar | Transitional. Untested; no download. |
+| [Azahar for OpenPak](azahar.md) | 3DS | Azahar | Early (experimental). Source builds only; online play unverified. |
 | [melonDS for OpenPak](melonds.md) | DS | melonDS | Transitional. Untested; no download. |
 | [Wharf](wharf.md) | Xbox 360 | Xenia Edge | Alpha / Experimental. Dashboard sign-in works; test nightly. |
 | [Berth](berth.md) | Xbox | xemu | Experimental. Dashboard sign-in works; no download. |
@@ -57,7 +57,7 @@ Not ready yet. See [Marina](marina.md).
 
 ## Azahar for OpenPak (3DS)
 
-Not ready yet. See [Azahar for OpenPak](azahar.md).
+Early (experimental): source builds add zero-dump HLE and real-NAND OpenPak connectivity, with no download yet and live online play not verified. See [Azahar for OpenPak](azahar.md).
 
 ## melonDS for OpenPak (DS)
 

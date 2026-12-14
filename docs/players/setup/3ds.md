@@ -38,4 +38,4 @@ app with FBI and delete `/3ds/openpak/`.
 
 ## The emulator
 
-Azahar for OpenPak is not ready yet. See [emulators](emulators/azahar.md).
+**Azahar for OpenPak** is in early development (source builds only; live online gameplay is not verified yet). See [Azahar for OpenPak](emulators/azahar.md).

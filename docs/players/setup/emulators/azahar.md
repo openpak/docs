@@ -1,35 +1,50 @@
 # Azahar for OpenPak (3DS)
 
-A fork of Azahar that points the emulated console's HTTP traffic at OpenPak and adds the
-shared OpenPak sign-in, menu and cloud saves.
+OpenPak's fork of Azahar connects 3DS titles to OpenPak either through OpenPak's HLE 3DS
+services (no console system-file dump required) or with your own dumped 3DS system files.
 
 ## Status
 
-**Not ready yet.** None of it has been run against a game. This fork is transitional: a
-successor is planned, and no build is advertised from it until then.
+**Early (experimental): source builds only; live online gameplay is not verified yet.**
+
+- Desktop and Android integration fetch OpenPak's 3DS network profile (`network/profile?platform=3ds`),
+  verify and pin OpenPak's Network CA (`ca.pem`), sign in with two-factor authentication, and
+  persist your OpenPak 3DS identity (`pid`, friend code, Mii, NEX password, and password cache).
+- HLE `frd:u` / `frd:a`, `act:u` / `act:a`, `http:C`, and `soc:U` implement NASC authentication,
+  NAT-check probes, and host/DNS redirection. Live endpoint handshakes (network profile, CA
+  pinning, UDP NAT check, and NASC protocol round-trips) and local title booting have been tested.
+- **Not verified yet:** an end-to-end signed-in online gameplay/matchmaking session in a 3DS title.
 
 ## Downloads
 
-There is no public download: no tagged release and no nightly build exist for this fork.
-It can be built from source from [github.com/openpak/azahar](https://github.com/openpak/azahar).
+- **Release:** none yet; no tagged release or rolling nightly download is published.
+- **Source:** build from source at [github.com/openpak/azahar](https://github.com/openpak/azahar).
 
-## Keys and system files
+## Setup and connecting
 
-Azahar for OpenPak builds with built-in keyblobs and default client certificates disabled. Before
-connecting, supply your own 3DS console's dumped NAND system archives (including `ClCertA` for TLS
-client certificates) and `keys.txt` in Azahar's `sysdata` user directory.
+Azahar for OpenPak builds with built-in proprietary keyblobs and default client certificates
+disabled. You can connect in two ways:
 
-## Sign in to OpenPak
+1. **Zero-dump HLE path (recommended):** Open the **OpenPak** menu to sign in with your OpenPak
+   account (2FA supported) and enable **Configure → General → OpenPak**. Azahar automatically
+   generates and persists a local device profile and uses your OpenPak 3DS identity without
+   requiring dumped console certificates.
+2. **Real-NAND / LLE path (optional):** Place your own dumped `ClCertA` (`sysdata` client
+   certificate/key) and `keys.txt` in Azahar's `sysdata` user directory if you are running real-NAND
+   LLE system modules. HTTP and socket DNS redirects apply in this mode as well.
 
-1. Sign in from the **OpenPak** menu (left of Help).
-2. Turn on the connection under **Configure → General → OpenPak**. It cannot be changed while a
-   game runs.
+You supply your own 3DS games. Never share or redistribute dumped console keys or certificates.
+
+## Cloud saves
+
+Automatic save sync on emulator launch and exit is retired. Use the OpenPak account window inside
+Azahar to upload or download cloud saves manually.
 
 ## Known limits
 
-- Azahar does not emulate NEX, so friends and online play are not available in it; it covers
-  the account and content side only.
-- The fork retires once its successor lands.
+- Live online gameplay and matchmaking with a signed-in OpenPak account have not yet been verified end to end.
+- Friends-list lookups in HLE `frd` still return an empty friends list.
+- Live friend status in external clients and server-side account compatibility updates are still rolling out.
 
 Issues: [github.com/openpak/azahar/issues](https://github.com/openpak/azahar/issues). Say which
-build you used (release or nightly) and what you saw.
+platform and commit/build you used and attach your log when reporting a problem.
