@@ -80,3 +80,13 @@ repository's `Dockerfile`. [Deploying](deploy.md) shows how.
 - Keep admin access closed by default: the website's admin pages open only for the account ids
   you list in `WEBSITE_ADMIN_ACCOUNT_IDS`.
 - Keep the redirect-ceiling signing key off every server.
+
+## Community test environments
+
+Community is an optional pilot across the account website, chat service and
+Pakka. Keep it disabled outside an isolated test environment until you have a
+moderation team, a published data policy and a working appeal route. Use matching
+revisions of all three services, a private database and synthetic participants.
+The chat repository's deployment guide covers the service settings and membership
+setup. Check [Community data use](../players/privacy.md#community-pilot) before
+enabling model processing. The existing friend chat does not require the pilot.

@@ -184,3 +184,19 @@ You can manage your profile, revoke console links, sign out devices, disconnect 
 storage, toggle app notifications and delete your account directly from
 [openpak.org/account](https://openpak.org/account). For data access/export, correction, deletion
 help or privacy questions, email [contact@openpak.org](mailto:contact@openpak.org).
+
+## Community pilot
+
+The optional pilot stores membership, roles, posts, room membership, reactions,
+read positions, mutes and reports. Staff actions leave an audit record. Room
+expiry hides the listing but does not erase the post. Channel participants can
+see the author's account identifier. Staff may change a private channel's audience.
+
+Pakka sends Community posts to its moderation model for screening, including
+posts in private channels. A flag can lead to human review. Friend messages and
+private assistant conversations do not enter this Community screening queue.
+The pilot does not mirror these posts to Discord. Assistant consent is separate
+from channel moderation.
+
+Use synthetic data for testing. Public availability depends on approved
+retention rules, moderation coverage and testing of account deletion.

@@ -48,3 +48,27 @@ Reading them there does not use them up, so the console still receives them.
 !!! note
     Invitations are partial during the alpha: they arrive, but joining a game from an
     invitation does not always work yet.
+
+## Community pilot
+
+Community is in development. It is not open for general use. Pilot builds place
+**Community** beside Chat on the account website and behind the forum icon on
+the app’s Friends tab. The desktop preview opens the same account page and
+uses the same sign-in and [two-factor check](account.md).
+
+Pakka Updates shows news and links to the game sites. Enrolled players can
+choose a channel and send text, reply, react, report a post or start a room.
+Choose a player count before sending to create a two-hour room. Joining a
+room coordinates a group. You still need to join the game separately.
+**Mark read** shares your progress across devices. **Mute** hides the channel
+from the desktop unread count.
+
+Choose **Help** to contact staff. The separate **Ask Pakka** assistant requires
+its own consent. Community posts, including posts in role-restricted channels,
+are screened for moderation. Never post passwords, recovery codes or other
+sensitive information. See [Community data use](privacy.md#community-pilot).
+
+On a desktop with a system tray, closing the preview keeps it running.
+Use the OpenPak icon to restore the window, silence notifications or quit.
+On a desktop without a tray, closing the window exits. If a channel disappears,
+refresh and check your membership with the pilot organiser.
