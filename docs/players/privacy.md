@@ -207,6 +207,16 @@ from channel moderation.
 Use synthetic data for testing. Public availability depends on approved
 retention rules, moderation coverage and testing of account deletion.
 
+A shared channel message stores a post reference and your optional note. The preview
+requires access to the original and disappears on refresh if access is lost or
+the post is removed. Everyone in the destination can read your note.
+Public Community lobbies show membership, host and player counts to eligible
+readers of the source channel. Joining exposes your membership to those readers.
+
+Staff can ask Pakka for a draft or confirm escalation to T3 Code. These actions
+use the ticket subject and player-visible discussion, excluding internal notes
+and attachment files.
+
 ### Community pilot preferences
 
 Following a channel stores the channel and your account together. Unfollow

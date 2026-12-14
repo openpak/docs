@@ -56,8 +56,14 @@ Community is invitation-only. Sign in with the invited adult account. Pilot buil
 the app’s Friends tab. The desktop app has its own Flutter sign-in screen and uses the same OpenPak account and [two-factor check](account.md). Sign in again when moving from the old preview.
 
 Updates shows news and links to the game sites. Enrolled players can
-choose a channel and send text, reply, react, report a post or start a room.
-Choose a player count before sending to create a two-hour room. Joining a
+choose a channel and send text, reply, react or report a post. New messages
+appear by the composer. Scroll up for earlier messages. Choose **Share** on
+a message to send a link and optional note to another channel. Select the
+preview to see the original, then **Latest** to return to current messages.
+
+Open **Lobbies** to browse public Community groups by game. Expand a lobby to see
+players, friend markers, capacity and the local closing time. **Host lobby**
+publishes a group to a game channel for up to two hours. Joining a
 room coordinates a group. You still need to join the game separately.
 Hosts can select **Close room** to end it early. Other players can leave
 without closing it. Posts from blocked players do not trigger unread badges.
@@ -68,7 +74,7 @@ Select an avatar in Friends, DMs, a channel or voice to open a player card. A cu
 
 On desktop, select **Friends** and choose a player, or open **DMs → New message** and search by name. You can start a conversation even with an empty inbox. The desktop sidebar stays visible while you browse. Friends, conversations, tickets and reports open on the right. Select a channel to go straight back to chat. In narrow windows, the left rail keeps the channel picker and shortcuts available. The **Help** group has **help** (English), **ayuda** (Spanish) and **ajuda** (Portuguese). Use **Help & tickets** for a private support request.
 
-**Platforms** includes ps3, ps4, xbox and xbox-360. The private **Staff** group includes staff-chat, tickets, alerts, logs and moderation. The ticket queue requires separate website privileges. Admins can inspect a channel’s audit log. The alerts and moderation rooms link to pending reviews.
+**Platforms** includes ps3, ps4, xbox and xbox-360. The private **Staff** group includes staff-chat, tickets, alerts, logs and moderation. The ticket queue requires site administrator and private ticket channel permissions. Authorized staff can read threads, reply, add internal notes and close or reopen tickets. **Draft with Pakka** prepares an editable suggestion. **Send reply** publishes the reviewed message. Confirm **Open T3 Code thread** only when escalation is needed. Admins can inspect a channel’s audit log. Alerts shows service incidents and community reports. Moderation opens the review queue for each affected channel.
 
 Use the paperclip in a writable Community channel to share one PNG, JPEG, TXT or LOG file per regular message. Use a short filename with letters, numbers, spaces or simple punctuation. The limit is 1 MiB per file and 25 uploads per account in 24 hours. Images are re-encoded and may exceed the limit after processing. Check screenshots and logs for personal information before sending. Members who can read the message can save a copy. Removing a post removes its attachment from chat. Saved copies remain on recipients’ devices.
 
@@ -167,7 +173,7 @@ open, a live reminder appears even in other channels unless you muted the game
 channel. This feature does not send a background push notification.
 
 **Find players** opens the game channel. During the event choose **Plan a
-room**, check your message and player count, then send. Rooms close at
+room**, check your four-player invitation, then send. Rooms close at
 the event end or after two hours, whichever comes first. If a source goes
 offline, use the game site to check the schedule. Joining a room never
 launches a game.
