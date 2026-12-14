@@ -24,9 +24,18 @@ Quay has an OpenPak menu and sign-in, but they are not verified yet. On a real W
 
 ## Known limits
 
-- No online play has been tried.
-- No Linux or macOS download is published.
+- Online multiplayer remains unverified. Connecting to Friends does not establish that a game can join a lobby.
 - You supply the firmware and your own games.
+
+## Splatoon on Wii U
+
+Use your own game and its matching regional update. The European base game (title version 16)
+requests an older stage schedule that the current service does not provide. If you see a
+`schdata` error, check the installed update before troubleshooting sign-in. The schedule on
+OpenSplat alone cannot confirm which stages your game loaded.
+
+Splatfest matchmaking and result uploads remain unverified in Quay. Local developer tests
+use synthetic players and a private test listener. They do not update your public results.
 
 Issues: [github.com/openpak/quay/issues](https://github.com/openpak/quay/issues). Say which
 build you used (release or nightly) and what you saw.
