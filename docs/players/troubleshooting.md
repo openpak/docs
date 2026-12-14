@@ -60,6 +60,7 @@ the error code, game version and whether another network helped.
 | **2618-0201** | The game could not connect to another player. | Follow the [Switch NAT checks](#switch-nat-type-f) on both consoles. |
 | **2618-0006** | A game's NAT check failed, usually at once. The NAT-check names were answered by the console's own host rules instead of a real resolver, often because of a broad wildcard rule (such as `*.nintendo.net`) added by hand or by another tool. | Reapply OpenPak with Switch Patcher v0.3.41 or newer and reboot. It sets competing rules aside automatically. Keep the `.bak` files. If it persists, check the status page: the NAT-check servers may be down. |
 | **2124-5110** | The OpenPak account is suspended or has been deleted. | If you think this is a mistake, write to [contact@openpak.org](mailto:contact@openpak.org). |
+| **2321-2304** | In Pokémon Scarlet or Violet, the online service could not complete sign-in. | Check that the game is up to date and your OpenPak account is linked. From the main menu, press **L** to retry. If it persists, report the edition, version, time and time zone, and whether the game closed or returned to Offline Mode. |
 | **2124-0041** | The console could not get a sign-in token for this game. | Report the game, with its title and version (see below). |
 
 ## Wii U error codes
