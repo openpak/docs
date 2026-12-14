@@ -13,9 +13,12 @@ services (no console system-file dump required) or with your own dumped 3DS syst
 - HLE `frd:u` / `frd:a`, `act:u` / `act:a`, `http:C`, and `soc:U` implement NASC authentication,
   NAT-check probes, and host/DNS redirection. Live endpoint handshakes (network profile, CA
   pinning, UDP NAT check, and NASC protocol round-trips) and local title booting have been tested.
-- On desktop, Mario Kart 7 v1.1 has reached the game server through Online Multiplayer
+- On desktop, Mario Kart 7 v1.1 reached Worldwide, Friends/Opponents and Communities
   with a signed-in OpenPak account. A local staff ghost also played on Toad Circuit.
   Downloaded ghosts and online races still need separate checks.
+- If Communities reports an SD Card error on a new save, open **Mario Kart Channel**
+  from the main menu and follow the setup prompts. Read the StreetPass and SpotPass
+  settings before accepting. Creating a community requires playing an online match first.
 - **Not verified yet:** an end-to-end signed-in online gameplay/matchmaking session in a 3DS title.
 
 ## Downloads
