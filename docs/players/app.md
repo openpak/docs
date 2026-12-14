@@ -10,7 +10,8 @@ previous one.
 ## What it does
 
 - **Sign in** with your OpenPak account (and its two-step code), or create one. A forgotten
-  password is reset by email.
+  password is reset by email. When signing up, choose a permanent handle of 6–15 letters
+  and digits, starting with a letter. You can change your display name later.
 - **Friends** with presence: who is online and what they are playing. Accept or decline
   requests, and unblock people you blocked.
 - **Invitations** waiting for you, with decline. Opening the inbox does not use invitations
@@ -24,10 +25,20 @@ previous one.
   sign-in, linked consoles (link a Wii or DS, unlink any), signed-in devices, and deleting the
   account.
 
+## Connect cloud storage
+
+Open **Saves** and scroll below your games. The available drives depend on your server.
+You can connect one drive at a time. The app hides the connected drive from the list of
+alternatives while keeping its details visible.
+
+For **Nextcloud**, enter your server URL and tap **Continue**. Grant access in the browser,
+return to OpenPak, then tap **Continue** again. If approval is still pending, finish in the
+browser and tap **Continue** to check again. **Cancel** stops checking.
+
 ## Notifications
 
-If you allow notifications, the app tells you about things like new friend requests. The app
-uses a push token for your device to do this; see [privacy](privacy.md).
+Open the app to check friend requests and chat. The current mobile app does not register
+for push notifications.
 
 ## Crash reports
 
