@@ -27,7 +27,13 @@ Sign in, open **Report course** on a course page, select a reason and submit the
 - Clear the filters, check the game and retry with the full course ID. New uploads can take a few minutes to appear.
 - A deleted or hidden course can disappear from search and favourites. [History](https://maker.openpak.org/history) contains credited archive entries for browsing only.
 - An empty Trending list means there are no recorded increases for the selected courses. Try **Newest**. In-game play and rating data can be incomplete.
-- A listing confirms that OpenMaker received the course details. Downloading, playing and recording a clear with another account are still being verified. Multiplayer, challenges, events and Super Worlds are not ready for general use.
+- A listing confirms that OpenMaker received the course details. A listing alone cannot tell you whether the game can load the course. Multiplayer, challenges, events and Super Worlds are not ready for general use.
+
+## Play a Switch course
+
+In Super Mario Maker 2, open **Play → Course World → Courses → New Courses**. Select a course and choose **Play**. You can also use **Detailed Search** or choose **ID** in Course World and enter the nine characters from OpenMaker without the dashes.
+
+Course lookup and play have been tested in Harbor with game version 3.0.3. A missing thumbnail does not necessarily mean the level is unavailable. Some lists, including Hot Courses and Popular Courses, can be empty. Ratings, comments, clear counts and record times are not ready yet.
 
 ## Connection errors in Super Mario Maker 2
 
