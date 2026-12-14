@@ -187,10 +187,16 @@ account. Check that mapping before migrating existing certificate or state mount
 ## Stopping and restarting services
 
 Allow at least 10 seconds between sending `SIGTERM` and forcing a container
-to exit. Account, Chat, Leaderboards, Title Storage, Mods, Switch BAAS and
-NPLN stop accepting new requests and give active requests up to six seconds
-to finish. Long-lived streams can disconnect at the deadline. The remaining
-time lets the process release resources before the container runtime intervenes.
+to exit. Send the signal to the process supervisor when a container runs
+multiple processes. For example, the Among Us entrypoint forwards termination
+to the game server and both frontends. Keep that entrypoint when overriding
+container settings.
+
+Updated HTTP and gRPC services generally allow six seconds for active requests.
+Long-lived streams may disconnect at the deadline. DNS and game servers also
+stop accepting new traffic, so plan updates around active sessions. A successful
+stop does not guarantee that clients received their last response. Check the
+server state before repeating an interrupted write.
 
 Stop dependent services before Account. On startup, wait for Account's
 `/healthz` endpoint to return HTTP 200 before starting its dependents.
