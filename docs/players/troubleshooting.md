@@ -89,6 +89,23 @@ emuMMC rules for the test.
 | **2321-4224** | Pokémon Scarlet or Violet could not complete a server request after sign-in. | Retry from the main menu. If the error returns, report your edition, game version, time and time zone, and the action that triggered it. |
 | **2124-0041** | The console could not get a sign-in token for this game. | Report the game, with its title and version (see below). |
 
+### PICO PARK shows “Not Found”
+
+For a private game, check that both players have the same game update. Wait
+until the host sees **World Lobby** with an empty slot. Choose **Private**
+and enter the seven digits shown on the host’s screen. The game can remember
+an old ID, so check every digit before choosing **OK**.
+
+If the current ID still fails, have the host close the room and create a new
+private room. Enter the new ID or switch hosts. For a public game, try
+leaving and reopening Online Play if the list stays empty after a private
+search. Avoid posting private IDs in support channels.
+
+If it keeps happening, report the time and time zone, both game versions,
+whether you searched Public or Private first, and whether you reached the
+color selection screen. The region warning alone does not establish a
+network problem.
+
 ## Wii U error codes
 
 | Code | What it means | What to do |
