@@ -117,6 +117,12 @@ One displayed unit equals one Rewards point. Buying a cosmetic there also reduce
 your Rewards Shop balance. There is no transfer step or real-money purchase.
 Ordinary coins, crafting materials and experience stay in their game.
 
+In **Don’t Starve Together** on Switch, open **Shop** from the main menu.
+The counter under **Bolts of Cloth** shows your Rewards balance. Each Bolt
+represents one point. If you earned or spent points elsewhere, select
+**Log Out** in the game and then **Play!** to refresh the balance and prices.
+Reopening the Shop alone can leave the old amount on screen.
+
 Support varies by title. A game can earn points without showing a balance or
 offering checkout. If your balance looks old, check the linked account, reopen
 the shop or reconnect. If a purchase was interrupted, check Rewards and your
