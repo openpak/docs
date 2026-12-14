@@ -72,3 +72,9 @@ On a desktop with a system tray, closing the preview keeps it running.
 Use the OpenPak icon to restore the window, silence notifications or quit.
 On a desktop without a tray, closing the window exits. If a channel disappears,
 refresh and check your membership with the pilot organiser.
+
+In policy tests, Pakka warnings appear privately with a case number. Select
+**Appeal** to ask a moderator to review one. A third warning in 14 days can
+pause Community posting for an hour. Repeated restrictions can extend the
+pause to a day. You can still read notices and request help. These test
+restrictions do not affect game access or your Discord account.

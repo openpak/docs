@@ -188,7 +188,7 @@ help or privacy questions, email [contact@openpak.org](mailto:contact@openpak.or
 ## Community pilot
 
 The optional pilot stores membership, roles, posts, room membership, reactions,
-read positions, mutes and reports. Staff actions leave an audit record. Room
+read positions, mutes and reports. Policy tests also store private warnings and appeals. Staff actions leave an audit record. Room
 expiry hides the listing but does not erase the post. Channel participants can
 see the author's account identifier. Staff may change a private channel's audience.
 
