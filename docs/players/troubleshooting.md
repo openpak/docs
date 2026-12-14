@@ -51,6 +51,29 @@ card. It contains the patcher version and check results. It excludes addresses, 
 details and packet contents. Nothing is uploaded automatically. Share just that file,
 the error code, game version and whether another network helped.
 
+### Optional emuMMC NAT test
+
+This [experimental emummc.txt](../assets/switch-nat-trial-1/emummc.txt) sends the
+two NAT checks to separate OpenPak responders, including when a game requests a
+literal percent sign. It may make matchmaking worse. Use it only on an isolated
+test emuMMC already set up for OpenPak live. Skip it on sysMMC, custom networks
+or if you rely on additional hosts rules. This static file replaces your active
+emuMMC rules for the test.
+
+1. Record your NAT type, the game and version, and how far you get with your
+   current settings. Keep the same network and account for both runs.
+2. Power off. Back up the entire SD card folder `/atmosphere/hosts/` to a PC.
+   Confirm that `emummc.txt` is the active file in
+   `/atmosphere/logs/dns_mitm_startup.log`. If another file is active, stop.
+3. Replace only `/atmosphere/hosts/emummc.txt` with the download. Leave
+   `default.txt`, sysMMC files and backups alone. Boot the same emuMMC.
+   Skip hosts repair and reapplying OpenPak during the test.
+4. Repeat the connection test and try the same game with another player. Record
+   the UTC time, NAT type, exact error and whether you finished a match.
+   Reaching a lobby alone does not confirm multiplayer works.
+5. Power off, restore the original `emummc.txt` from your PC and reboot.
+   If your original file was absent, remove only the test file instead.
+
 ## Switch error codes
 
 | Code | What it means | What to do |
