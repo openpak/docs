@@ -101,6 +101,14 @@ Diagnostics**, press **X** to check the hosts files, DNS, sign-in configuration 
 connectivity. See [NAT Type F and connection errors](../troubleshooting.md#switch-nat-type-f)
 for repair steps and how to save a report.
 
+For **Pokémon Scarlet and Violet**, the Switch profile routes only the news host
+`news-lp1.pokemon-home.com` to OpenPak. The page shows an empty bulletin when
+there are no announcements. Close it to return to the game. If the previous
+page still opens, start Switch Patcher while connected to the internet, check
+for signed ceiling **v19** or later, then use **X** for Network Diagnostics,
+select **Repair network configuration** and reboot. This rule leaves other
+Pokémon HOME services unchanged.
+
 If the console runs an unsupported firmware, selecting OpenPak is refused before anything is
 written: *"OpenPak requires firmware 22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0 — this console runs
 &lt;version&gt;"*.
