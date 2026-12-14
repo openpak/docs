@@ -7,11 +7,15 @@ Download: [OpenPak app releases](https://github.com/openpak/app/releases/latest)
 from [openpak.org/downloads](https://openpak.org/downloads)). New releases install over the
 previous one.
 
+The sign-in screen uses the same OpenPak wordmark as the website. After sign-in,
+the highlighted icon in the bottom bar marks your current tab. From **Account**,
+tap **Saves** in the cloud storage prompt to check your allowance and connect a drive.
+
 ## What it does
 
 - **Sign in** with your OpenPak account (and its two-step code), or create one. A forgotten
   password is reset by email. When signing up, choose a permanent handle of 6–15 letters
-  and digits, starting with a letter. You can change your display name later.
+  (A–Z or a–z) and digits (0–9), starting with a letter. You can change your display name later.
 - **Friends** with presence: who is online and what they are playing. Accept or decline
   requests, and unblock people you blocked.
 - **Invitations** waiting for you, with decline. Opening the inbox does not use invitations
