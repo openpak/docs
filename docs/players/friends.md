@@ -66,6 +66,8 @@ from the desktop unread count.
 
 On desktop, select **Friends** and choose a player, or open **DMs → New message** and search by name. You can start a conversation even with an empty inbox. The desktop sidebar stays visible while you browse. Friends, conversations, tickets and reports open on the right. Select a channel to go straight back to chat. In narrow windows, the left rail keeps the channel picker and shortcuts available. The **Help** group has **help** (English), **ayuda** (Spanish) and **ajuda** (Portuguese). Use **Help & tickets** for a private support request.
 
+**Platforms** includes ps3, ps4, xbox and xbox-360. The private **Staff** group includes staff-chat, tickets, alerts, logs and moderation. The ticket queue requires separate website privileges. Admins can inspect a channel’s audit log. The alerts and moderation rooms link to pending reviews.
+
 Use the paperclip in a writable Community channel to share one PNG, JPEG, TXT or LOG file per regular message. Use a short filename with letters, numbers, spaces or simple punctuation. The limit is 1 MiB per file and 25 uploads per account in 24 hours. Images are re-encoded and may exceed the limit after processing. Check screenshots and logs for personal information before sending. Members who can read the message can save a copy. Removing a post removes its attachment from chat. Saved copies remain on recipients’ devices.
 
 Open **Voice channels → Game & code rooms** to join your current game or use a room code. Only share codes with people you want in the room. Joining or creating a room starts microphone access. Use **Mute** or **Leave** before hiding the window. Closing to the tray can keep a call active.
@@ -87,8 +89,7 @@ restrictions do not affect game access or your Discord account.
 
 ### Did online play work?
 
-In the Community pilot, choose **Did online play work?** in the app, desktop
-preview or web account. A signed-in OpenVerse community can also link you to
+On desktop, open **Game reports** or pick a game in the **OpenVerse** sidebar section. Search the catalogue, select the device you tested and use the thumbs-up or thumbs-down button on a game tile. Both views update the same vote. **Open discussion on OpenVerse** opens that community in your browser. The mobile app and web account also offer **Did online play work?**. A signed-in OpenVerse community can also link you to
 this question. When a game matches, the web form selects a setup for that
 game. Check the game, console, device and operating system before voting.
 
@@ -131,13 +132,15 @@ Extract the complete archive. On Linux launch `openpak-community` alongside
 the included `lib` and `data` directories. You need GTK 3, libsecret and
 Ayatana AppIndicator. The Linux tray uses a StatusNotifier host. On Windows,
 run `openpak-community.exe`. The macOS preview targets Apple silicon and Intel.
-Use the channel list on the left, or the # button in a narrow window.
+Use the channel list on the left, or the menu button in a narrow window.
 Game sites open in your default browser. Sign-in, channels, messages and
 game reports run in the app.
 
 ### Cups, rotations and reminders
 
-When the organiser enables the game feeds, Updates shows separate
+On desktop, open **Calendar** and select a marked day to see events in your local time. A multi-day cup appears on each day it runs. Select **Today** to return to the current date. Live events also appear in Updates.
+
+When the organiser enables the game feeds, the schedule shows separate
 Wii U and Switch cups and Splatoon 3 rotations. Check the game, local time
 and code. **Remind me** saves a reminder across devices. While Community is
 open, a live reminder appears even in other channels unless you muted the game
