@@ -28,3 +28,9 @@ Sign in, open **Report course** on a course page, select a reason and submit the
 - A deleted or hidden course can disappear from search and favourites. [History](https://maker.openpak.org/history) contains credited archive entries for browsing only.
 - An empty Trending list means there are no recorded increases for the selected courses. Try **Newest**. In-game play and rating data can be incomplete.
 - A listing confirms that OpenMaker received the course details. Downloading, playing and recording a clear with another account are still being verified. Multiplayer, challenges, events and Super Worlds are not ready for general use.
+
+## Connection errors in Super Mario Maker 2
+
+If Course World opens but search or play fails, record the error code, the time and time zone, and the last menu you selected. Include whether you saw course thumbnails and whether you used a Switch or Harbor. These details help distinguish a sign-in failure from a problem loading a course.
+
+Course World currently has no new in-game notifications to show. Endless Challenge does not yet supply courses. You can still browse Switch listings on OpenMaker.
