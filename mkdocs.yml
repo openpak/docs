@@ -55,6 +55,7 @@ nav:
           - players/setup/index.md
           - players/setup/first-session.md
           - Switch: players/setup/switch.md
+          - Switch SD card checks: players/setup/switch-inspector.md
           - Wii U: players/setup/wiiu.md
           - 3DS: players/setup/3ds.md
           - Wii: players/setup/wii.md

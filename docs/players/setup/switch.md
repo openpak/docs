@@ -192,9 +192,9 @@ Because of this, **OpenPak Switch Patcher** manages `/exosphere.ini` automatical
 
 ## Switch back to Nintendo
 
-Open OpenPak Switch Patcher, select **Nintendo**, and accept the reboot. This is a full revert: the host
-rules, certificate, boot package and patches are removed, and every file OpenPak changed is
-put back the way it was.
+Open OpenPak Switch Patcher, select **Nintendo**, and accept the reboot after it succeeds.
+The patcher restores the saved settings and leaves the inactive boot package on the card.
+If it detects a conflict, follow the [SD card checks](switch-inspector.md) before retrying.
 
 ### Recovery using a PC SD-card reader
 
@@ -222,8 +222,7 @@ interrupted write or unsupported firmware update):
     Select **Nintendo** before you update the console's firmware, then update, then select
     OpenPak again once the new firmware is supported. If you forget, hekate may stop at
     *Failed to apply 'openpak_ksp'*; press POWER to continue booting, then select Nintendo.
-    On an unsupported firmware OpenPak Switch Patcher warns you at launch; selecting Nintendo always
-    works.
+    On an unsupported firmware OpenPak Switch Patcher warns you at launch; you can still select Nintendo to start recovery.
 
 ## Cloud saves
 
