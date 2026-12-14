@@ -104,6 +104,14 @@ Open **Updates** to see announcements reviewed by OpenPak staff. Corrections
 and cancellations replace the earlier text under the same announcement.
 Check the latest revision before joining an event.
 
+### Discuss an event on OpenVerse
+
+On the website or desktop, choose **Share to OpenVerse** on a supported
+event and check the public game destination. **Open composer** starts a
+new draft with the cup link or the rotation time and schedule. Write your
+own text, mark spoilers if needed and review before posting. Opening the
+draft shares no messages, room codes or player lists. Close it to cancel.
+
 ### Channels and pilot builds
 
 Choose **Follow** to move a channel toward the top of your list. **Search**
