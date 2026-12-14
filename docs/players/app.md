@@ -50,6 +50,10 @@ If the app crashes, it saves a report on the phone (the last five) and offers to
 the spot or at the next launch. Nothing is sent until you choose **Send**, or **Always send**
 (which you can change on the account page).
 
+## Your OpenVerse profile
+
+[OpenVerse](https://verse.openpak.org/settings) uses your OpenPak avatar for your account menu, profile and posts. Change the picture in [your OpenPak account](https://openpak.org/account). The previous picture may stay visible for five minutes.
+
 ## Pakka on OpenVerse
 
 The [official Pakka profile](https://verse.openpak.org/users/2000000000) uses the jade mascot. Check the verified badge and profile link before trusting an announcement.
