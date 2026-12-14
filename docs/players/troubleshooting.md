@@ -104,17 +104,28 @@ OpenPak added or changed services. Select OpenPak again and reboot.
 
 <a id="switch-loader-conflicts"></a>
 
-**OpenPak eShop titles do not launch with Horizon-OC installed.**
+**Horizon-OC conflicts or eShop titles that fail to launch**
 
-Atmosphère can load only one Loader. The standard Horizon-OC `/atmosphere/kips/hoc.kip`
-takes precedence over OpenPak’s Loader. The separate `sys-clk-hoc` download does not
-include that file. Switch Patcher warns about external Loaders and leaves them in place.
+Use the [OpenPak + HOC mode](setup/switch.md#optional-horizon-oc-mode) in Switch
+Patcher v0.3.43 or later. A separately installed Loader can override OpenPak’s
+eShop support. Back up the SD card before removing other Loader modules or
+manual HOC boot lines. Do not mix clock modules or edit the managed Loader.
 
-To return to the supported setup, power off and back up your SD card. Disable the
-HOC clock sysmodule and move the conflicting Loader out of `/atmosphere/kips` before
-booting the standard OpenPak entry again. Keep your backups. Changing networks in
-Switch Patcher does not disable external modules. The experimental combined Loader
-has yet to pass console tests and is excluded from standard downloads.
+To turn HOC off, select **OpenPak** or **Nintendo** and reboot. If an install
+was interrupted, reopen the patcher to recover the HOC files. A conflict means
+you should back up and move changed files out of the boot paths before retrying.
+Previous files stay in `/switch/openpak/system/hoc/` as `*.original`.
+
+If the console cannot start, power off and back up the card on a PC. Move these
+patcher-managed files off the SD card, keeping their folder structure in your backup.
+
+- `/atmosphere/kips/hoc.kip`
+- `/switch/openpak/system/hoc/boot/hoc.kip`
+- `/atmosphere/contents/00FF0000636C6BFF/exefs.nsp`
+- `/atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag`
+
+Boot standard OpenPak and select **OpenPak** again to clear the managed state.
+Leave the backups and your clock profiles in place.
 
 **Harbor crashes in a game on Android.**
 Try another GPU driver first. Several crashes have been traced to particular driver versions.

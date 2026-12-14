@@ -36,11 +36,12 @@ software, then OpenPak Switch Patcher itself. Both are on the
    in `switch/openpak/boot-package/`. Your `hekate_ipl.ini` is not changed.
 3. Boot hekate, open **More configs** and choose **OpenPak (emuMMC)**.
 4. Install `OpenPak-Switch-Patcher-<version>.nsp` with your NSP installer.
-5. Start **OpenPak Switch Patcher** from the HOME menu. It shows two entries:
+5. Start **OpenPak Switch Patcher** from the HOME menu. Version 0.3.43 adds a third choice.
 
     ```
     Nintendo                       Active
     OpenPak
+    OpenPak + HOC                  Experimental
     ```
 
 6. Select **OpenPak** with **A**. The change is written at once.
@@ -87,7 +88,7 @@ time."* with **A** Send, **B** Don't send, **X** Always, **Y** Never.
 
 ### 2. The network list
 
-Two rows, **Nintendo** and **OpenPak**. The network in use shows **Active** on its row. Under
+Choose **Nintendo**, **OpenPak** or **OpenPak + HOC**. The selected setup shows **Active**. Under
 the list:
 
 - *"Changes apply at boot — dns_mitm reads the hosts files then."*
@@ -103,6 +104,28 @@ for repair steps and how to save a report.
 If the console runs an unsupported firmware, selecting OpenPak is refused before anything is
 written: *"OpenPak requires firmware 22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0 — this console runs
 &lt;version&gt;"*.
+
+### Optional Horizon-OC mode
+
+!!! warning "Experimental overclocking"
+    Physical console testing is pending. HOC can change clocks even without a profile.
+    Overclocking RAM can corrupt NAND or SD data. Use a separate emuMMC card and
+    keep full backups of NAND, PRODINFO, emuMMC and the SD card.
+
+For normal play, select **OpenPak**. To try overclocking on emuMMC, select
+**OpenPak + HOC** with **A**. Read the first-use warning and press **B** to cancel
+or **Y** to accept. Switch Patcher installs the combined Loader and sys-clk-hoc
+2.6.1.3 from the app. No separate HOC download is needed.
+
+After reboot, use your regular hekate emuMMC launch entry. The **More configs**
+entries are for first installation. Other boot entries can also load external
+modules on the same SD card. Disable HOC before changing firmware or booting
+another system.
+
+Select **OpenPak** or **Nintendo** and reboot to remove the managed components.
+Clock profiles stay in place. The patcher keeps previous HOC and sys-clk files
+inactive in `/switch/openpak/system/hoc/` with the suffix `.original`.
+See [Loader conflicts and recovery](../troubleshooting.md#switch-loader-conflicts).
 
 ### 3. Select OpenPak
 
@@ -293,11 +316,9 @@ See [cloud saves](../cloud-saves.md) for managing your uploaded saves.
   alpha and are not a parental enforcement system (see
   [privacy, usage and support](../privacy.md#parental-controls-and-moderation-limits)).
 - Only the firmware versions listed under [What you need](#what-you-need) are supported.
-- A Loader module of your own in `/atmosphere/kips` (an overclock module, for example) is
-  loaded ahead of OpenPak's and can stop eShop titles from launching. OpenPak Switch Patcher names it in
-  a warning and leaves it alone. This includes the standard Horizon-OC `hoc.kip`.
-  The experimental combined Loader is outside the supported setup. See
-  [Loader conflicts](../troubleshooting.md#switch-loader-conflicts) before changing any files.
+- An unmanaged Loader can stop eShop titles from launching. Before enabling
+  HOC, remove other Loader overrides and manual `kip1=atmosphere/kips/hoc.kip`
+  lines from your own launch configuration. Back up your files first.
 
 Problems: see [troubleshooting](../troubleshooting.md), or report them at
 [OpenPak Switch Patcher issues](https://github.com/openpak/switch-patcher/issues).
