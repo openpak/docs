@@ -92,6 +92,9 @@ also review recent messages and flag concerns for staff. Keep passwords,
 access tokens and personal details out of chat. Automatic filtering can
 miss sensitive information.
 
+Pakka uses a temporary workspace for each model call and removes it when
+the call finishes. Your saved chat history is separate.
+
 OpenPak normally keeps conversations for 30 days after the last message.
 Delete a conversation to remove the saved chat sooner. Withdrawing consent
 stops new chat requests and leaves existing conversations in your history.
@@ -99,5 +102,8 @@ If deletion or withdrawal fails, retry and check that the change took effect.
 Deleting a chat cannot recall information already processed by Google.
 
 ## Pakka on OpenVerse
+
+When Pakka shares a news article on OpenVerse, some emoji and symbols may
+be missing from the preview. The original article in News is unchanged.
 
 The [official Pakka profile](https://verse.openpak.org/users/2000000000) uses the jade mascot. Check the verified badge and profile link before trusting an announcement.
