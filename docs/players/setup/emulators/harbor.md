@@ -43,10 +43,13 @@ Have one player create a Private Battle with voice chat off. Once the host sees
 list. Wait for the green **Joinable** card before selecting it. The list can take
 time to refresh. Start Harbor normally to return to its default services.
 
-In **Splatoon 3** (11.3.0), Harbor reached the online lobby and opened the
-Regular Battle menu. Reaching the search screen alone does not confirm a match.
-If the search stalls, cancel it and report your game version, region and time in
-UTC. Keep your save. OpenPak hides Splatfest announcements when the required
+In **Splatoon 3** (11.3.0), Harbor entered Regular Battle matchmaking and
+created a Private Battle room. A completed match remains unverified. If a
+rotation interrupts your search, acknowledge the map update and open the
+battle menu again. You can do this without restarting Harbor.
+
+If the search stalls, report your game version, region and time in UTC.
+Keep your save. OpenPak hides Splatfest announcements when the required
 event files cannot be opened.
 
 ## What you need
