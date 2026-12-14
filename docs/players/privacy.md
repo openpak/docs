@@ -192,7 +192,7 @@ read positions, mutes and reports. Policy tests also store private warnings and 
 expiry hides the listing but does not erase the post. Channel participants can
 see the author's account identifier. Staff may change a private channel's audience.
 
-An accepted friend can open your avatar to see your OpenPak handle. If both accounts qualify for the Community pilot, the card includes up to five recently played catalogue games, networks and cumulative minutes per game. It omits real names, session times, contact information and friend codes. Removing or blocking a friend prevents future profile requests. OpenVerse profile cards do not look up friends by name.
+Community player cards show your handle and avatar to eligible players. If both accounts qualify for the Community pilot, the card includes up to five recently played catalogue games, networks and cumulative minutes per game. It omits real names, session times, contact information and friend codes. Removing a friend revokes the friend-only details. Blocking prevents access to the player card. Invisible hides friend activity and your identity in public lobby lists from friends. It does not hide you inside a game. The service stores your selected presence, idle flag and expiry. Live app presence expires after 90 seconds without a refresh. OpenVerse profile cards do not look up friends by name.
 
 Opening a game feed signs you into OpenVerse with your linked OpenPak identity. Posts and replies you submit there are public. Local channel messages and votes are never copied into OpenVerse posts.
 

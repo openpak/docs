@@ -61,7 +61,9 @@ appear by the composer. Scroll up for earlier messages. Choose **Share** on
 a message to send a link and optional note to another channel. Select the
 preview to see the original, then **Latest** to return to current messages.
 
-Open **Lobbies** to browse public Community groups by game. Expand a lobby to see
+Open **Lobbies → Game servers** to search supported games. Public matchmaking rooms with players appear first. Expand a room to see occupancy and visible friends. Other players occupy anonymous slots. An unavailable server cannot confirm whether rooms exist. Private and code rooms stay hidden.
+
+Use **Community groups** to browse player-hosted groups by game. Expand a lobby to see
 players, friend markers, capacity and the local closing time. **Host lobby**
 publishes a group to a game channel for up to two hours. Joining a
 room coordinates a group. You still need to join the game separately.
@@ -70,7 +72,7 @@ without closing it. Posts from blocked players do not trigger unread badges.
 **Mark read** shares your progress across devices. **Mute** hides the channel
 from the desktop unread count.
 
-Select an avatar in Friends, DMs, a channel or voice to open a player card. A current friend can see the OpenPak handle and start a message. When both friends qualify for the Community pilot, the card also shows up to five recent games and playtime. It leaves out real names and exact session times. OpenVerse avatars use their public community identity only.
+Select an avatar in Friends, DMs, a channel or voice to open a player card. Select **Add friend** on a profile or enter a handle in Friends. You can accept, decline or cancel requests and remove friends. Only friends can start a message. When both friends qualify for the Community pilot, the card also shows up to five recent games and playtime. It leaves out real names and exact session times. OpenVerse posts show handles. Select an avatar to open the corresponding player card. Posts without a verified author are withheld from the app.
 
 On desktop, select **Friends** and choose a player, or open **DMs → New message** and search by name. You can start a conversation even with an empty inbox. The desktop sidebar stays visible while you browse. Friends, conversations, tickets and reports open on the right. Select a channel to go straight back to chat. In narrow windows, the left rail keeps the channel picker and shortcuts available. The **Help** group has **help** (English), **ayuda** (Spanish) and **ajuda** (Portuguese). Use **Help & tickets** for a private support request.
 
@@ -113,7 +115,7 @@ Use Help for a problem that needs a reply.
 
 ### Your sidebar and search
 
-The profile strip at the bottom of the desktop sidebar opens your display name and avatar editor. The microphone button mutes your current or next call. The headset opens voice rooms. User settings includes Do not disturb, Help & tickets and Sign out.
+Select your desktop sidebar avatar to edit your profile or choose Online, Away, Do not disturb or Invisible. Online switches to Away after five minutes without input in the app and returns when you interact. Do not disturb silences alerts. Invisible appears offline to friends. The arrow beside OpenPak collapses the shortcuts including Rules and Status. The app remembers your choice for this account. The microphone button mutes your current or next call. The headset opens voice rooms. The gear opens searchable preferences including password and two-factor authentication. Help and sign-out are on your avatar menu.
 
 Use the magnifying glass in a channel to open search. Move between matches with the arrows, Enter or Shift+Enter. Escape closes search. A plus beside the count means older results are available.
 
