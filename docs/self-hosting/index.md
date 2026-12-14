@@ -99,7 +99,10 @@ instance and its internal credential. Keep the existing friend chat settings.
 Set `COMMUNITY_ACCOUNT_IDS` on the website and OpenVerse to the invited
 account UUIDs separated by commas. Enrol those accounts in the pilot database
 and remove them from both access lists when access ends. The website still
-checks age, status and supervision.
+checks age, status and supervision. Check `/healthz/community` on the website
+for pilot service health. Keep the pilot connection and key configured while
+it holds data so account erasure still reaches the separate database, even
+for players removed from the invitation list.
 
 With an administrator account,
 select a channel and check current access for a role or enrolled member.
