@@ -3,13 +3,13 @@
   "choices": [
     {
       "repo": "switch-patcher",
-      "tag": "v0.3.41",
+      "tag": "v0.3.43",
       "device": "Nintendo Switch",
       "os": "",
       "cpu": "",
       "files": [
-        "OpenPak-Switch-Patcher-Boot-v0.3.41.zip",
-        "OpenPak-Switch-Patcher-v0.3.41.nsp"
+        "OpenPak-Switch-Patcher-Boot-v0.3.43.zip",
+        "OpenPak-Switch-Patcher-v0.3.43.nsp"
       ]
     },
     {
