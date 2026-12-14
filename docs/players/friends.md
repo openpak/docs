@@ -64,7 +64,7 @@ without closing it. Posts from blocked players do not trigger unread badges.
 **Mark read** shares your progress across devices. **Mute** hides the channel
 from the desktop unread count.
 
-On desktop, select **Friends** and choose a player, or open **DMs → New message** and search by name. You can start a conversation even with an empty inbox. Use the channel picker in narrow windows. The **Help** group has **help** (English), **ayuda** (Spanish) and **ajuda** (Portuguese). Use **Help & tickets** for a private support request.
+On desktop, select **Friends** and choose a player, or open **DMs → New message** and search by name. You can start a conversation even with an empty inbox. The desktop sidebar stays visible while you browse. Friends, conversations, tickets and reports open on the right. Select a channel to go straight back to chat. In narrow windows, the left rail keeps the channel picker and shortcuts available. The **Help** group has **help** (English), **ayuda** (Spanish) and **ajuda** (Portuguese). Use **Help & tickets** for a private support request.
 
 Use the paperclip in a writable Community channel to share one PNG, JPEG, TXT or LOG file per regular message. Use a short filename with letters, numbers, spaces or simple punctuation. The limit is 1 MiB per file and 25 uploads per account in 24 hours. Images are re-encoded and may exceed the limit after processing. Check screenshots and logs for personal information before sending. Members who can read the message can save a copy. Removing a post removes its attachment from chat. Saved copies remain on recipients’ devices.
 
