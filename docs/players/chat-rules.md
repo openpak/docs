@@ -5,6 +5,14 @@ messages, spam and explicit material. Never share someone else's private
 details, threaten people or post scams. You can report abuse privately through
 [OpenPak Help](https://openpak.org/help).
 
+## Asking Pakka for help
+
+Ask in a designated help channel. There you can mention Pakka for support.
+Only authorized staff can use the moderator assistant or approve publication.
+If Pakka cannot cite a check it ran, it reports insufficient evidence for a
+diagnosis. Include the error code and what you tried, and leave out passwords,
+login codes and personal details.
+
 ## How warnings work
 
 **Effective 14 December 2026 at 09:11 UTC.** Everyone starts with zero
