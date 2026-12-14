@@ -31,8 +31,10 @@ Quay has an OpenPak menu and sign-in, but they are not verified yet. On a real W
 
 Use your own game and its matching regional update. The European base game (title version 16)
 requests an older stage schedule that the current service does not provide. If you see a
-`schdata` error, check the installed update before troubleshooting sign-in. The schedule on
-OpenSplat alone cannot confirm which stages your game loaded.
+`schdata` error, check the installed update before troubleshooting sign-in. In a Quay test, the
+European 2.12.1 update (title version 288) downloaded the current schedule and event
+files. The downloaded schedule matched [OpenSplat](https://splat.openpak.org/).
+The lobby display and a stage change during play still need confirmation.
 
 Splatfest matchmaking and result uploads remain unverified in Quay. Local developer tests
 use synthetic players and a private test listener. They do not update your public results.
