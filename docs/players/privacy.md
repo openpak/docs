@@ -122,6 +122,7 @@ OpenPak describes what the running code actually enforces — never more:
   (`nx-pctl`), **but free-communication checks always answer allow** during public alpha. There is
   no policy enforcement engine or enforced play-timer protection yet. **Do not rely on OpenPak as
   a parental-control or child-safety tool.** Minimum account age is **16**.
+- **Discord chat:** See [warnings, timeouts and appeals](chat-rules.md). Discord timeouts affect server communication only.
 - **Reporting players and appealing bans:** There is no separate in-game report button and no
   separate appeal form. Use [openpak.org/help](https://openpak.org/help) (signed in) or
   [contact@openpak.org](mailto:contact@openpak.org) to report abuse or appeal a suspension. Every

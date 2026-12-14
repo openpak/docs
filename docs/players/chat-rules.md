@@ -1,0 +1,47 @@
+# Discord chat rules and appeals
+
+Keep disagreements about the game. Avoid personal attacks, repeated unwanted
+messages, spam and explicit material. Never share someone else's private
+details, threaten people or post scams. You can report abuse privately through
+[OpenPak Help](https://openpak.org/help).
+
+## How warnings work
+
+The policy starts at the time announced in OpenPak News and the Discord
+language channels. Everyone starts with zero strikes. Earlier messages do
+not count, even if reviewed later. Existing restrictions expire as scheduled.
+
+Pakka checks flagged messages in context. A second check or a moderator must
+confirm a warning. A private warning tells you what to change and gives you
+a case number. Keep DMs open to receive it. A failed DM goes to staff and
+does not count as a delivered warning.
+
+| When this happens | What happens next |
+| --- | --- |
+| First warning | You get a private explanation. |
+| Second active warning | You get a final warning. |
+| Third warning within 14 days | You get a 1-hour Discord timeout. |
+| Third 1-hour timeout within 30 days | That timeout becomes 24 hours in total. |
+| Third 24-hour timeout within 90 days | The timeout starts and moderators review whether to kick or ban you. |
+
+Each window rolls forward. Three warnings used for a timeout are spent.
+The timeout itself stays on record for the next threshold. For example, after
+a 1-hour timeout you can receive two new warnings before another timeout.
+Switching channels or languages does not reset your history. A burst of
+messages counts as one incident. Continuing after a warning can lead to
+staff intervention. Staff may act immediately on serious abuse.
+
+A timeout restricts communication on the OpenPak Discord server, including
+voice. It does not suspend your game or OpenPak account. A kick removes you
+but allows you to rejoin. A server ban prevents rejoining. Pakka never
+automatically kicks or permanently bans anyone.
+
+## How to appeal
+
+Use [OpenPak Help](https://openpak.org/help) when signed in or email
+[contact@openpak.org](mailto:contact@openpak.org) even if you have lost
+Discord access. Give the case number if available, your Discord user ID,
+the approximate time and the context you think we missed. Never send
+passwords or login codes. Ask for a different moderator to review the case.
+You can appeal after a timeout expires. A successful appeal removes the
+strike and staff check any restrictions that depended on it.
