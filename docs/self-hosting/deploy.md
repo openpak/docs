@@ -190,8 +190,16 @@ If Super Smash Bros. Ultimate disconnects after sign-in and the Switch NEX log s
 `NotImplemented` for DataStore (`0x73`) methods `0x3D` and `0x53`, check the server
 version. Switch NEX `v0.23.1` restores the empty-list replies for these calls with
 core storage enabled. Keep core storage enabled for standard data operations.
-To verify the change, enter **Online** and check that the menu opens. Successful
-replies alone do not confirm matchmaking or replay sharing.
+If **Online** opens but a communication error follows, check for unsupported
+DataStore methods `0x5F`, `0x54`, `0x3C` and Utility (`0x6E`) method `0x0B`.
+Switch NEX `v0.23.2` restores the legacy empty replies for those DataStore calls,
+returns an empty event list and corrects the format of Utility method `0x09`.
+
+Test the menu and **Quickplay** separately. Leave **Online** open for a minute,
+then try to find a match. If Quickplay reports an unstable connection, record
+the time with time zone, the exact error code if shown and whether an opponent
+was found. The warning alone cannot identify a Wi-Fi issue. Matchmaking and
+replay sharing remain unverified.
 
 ## Stopping and restarting services
 
