@@ -192,7 +192,9 @@ read positions, mutes and reports. Policy tests also store private warnings and 
 expiry hides the listing but does not erase the post. Channel participants can
 see the author's account identifier. Staff may change a private channel's audience.
 
-Pakka sends Community posts to its moderation model for screening, including
+Channel attachments are stored with their post. Members with history access can save files. Removing a post clears the stored attachment. Copies already saved by other people remain on their devices. Pakka screens the message text only. Report harmful files using the post’s **Report** action.
+
+Pakka sends Community post text to its moderation model for screening, including
 posts in private channels. A flag can lead to human review. Friend messages and
 private assistant conversations do not enter this Community screening queue.
 The pilot does not mirror these posts to Discord. Assistant consent is separate
