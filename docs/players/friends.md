@@ -89,7 +89,7 @@ restrictions do not affect game access or your Discord account.
 
 ### Did online play work?
 
-On desktop, open **Game reports** or pick a game in the **OpenVerse** sidebar section. Search the catalogue, select the device you tested and use the thumbs-up or thumbs-down button on a game tile. Both views update the same vote. **Open discussion on OpenVerse** opens that community in your browser. The mobile app and web account also offer **Did online play work?**. A signed-in OpenVerse community can also link you to
+On desktop, open **Game reports** or pick a game in the **OpenVerse** sidebar section. Search the catalogue, select the device you tested and use the thumbs-up or thumbs-down button on a game tile. Both views update the same vote. Select the game under **OpenVerse** to read its posts inside the desktop app. The mobile app and web account also offer **Did online play work?**. A signed-in OpenVerse community can also link you to
 this question. When a game matches, the web form selects a setup for that
 game. Check the game, console, device and operating system before voting.
 
@@ -108,6 +108,12 @@ Use Help for a problem that needs a reply.
 Open **Updates** to see announcements reviewed by OpenPak staff. Corrections
 and cancellations replace the earlier text under the same announcement.
 Check the latest revision before joining an event.
+
+### OpenVerse from desktop
+
+Choose a game under **Games** to open its OpenVerse feed. Use the title menu to switch editions and the chat bubble to open the local Community channel. The **OpenVerse** section also lets you search all supported games.
+
+Switch between **Latest** and **Popular** or open **Replies** to read a thread. Choose **New post** or **Reply**, check the public destination and mark spoilers before choosing **Post to OpenVerse**. Posts are public and limited to 280 characters. If prompted, review OpenVerse’s rules before posting and refresh the feed. A read-only account or closed community can still browse when permitted.
 
 ### Discuss an event on OpenVerse
 
@@ -138,7 +144,7 @@ game reports run in the app.
 
 ### Cups, rotations and reminders
 
-On desktop, open **Calendar** and select a marked day to see events in your local time. A multi-day cup appears on each day it runs. Select **Today** to return to the current date. Live events also appear in Updates.
+On desktop, open **Calendar** and select a marked day to see events in your local time. Choose an event to see the schedule, game cover and available actions. Back returns to the day, then to the month. A multi-day cup appears on each day it runs. Select **Today** to return to the current date. Live events also appear in Updates.
 
 When the organiser enables the game feeds, the schedule shows separate
 Wii U and Switch cups and Splatoon 3 rotations. Check the game, local time
