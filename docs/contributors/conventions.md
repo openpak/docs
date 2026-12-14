@@ -97,3 +97,16 @@ works online. Do not round up.
   "Fixes".
 - One change per pull request. Open an issue first for anything larger than a small fix.
 - Say where any protocol fact in the change comes from.
+
+### Documentation review
+
+Review the guides that readers use for the behavior you change. Update setup, troubleshooting,
+compatibility and deployment instructions where relevant. Include a `Docs:` line in the PR
+description and a commit message in each code push. Choose one of these forms.
+
+- `Docs: local README.md` names a documentation file changed alongside the code.
+- `Docs: openpak/docs@abcdef123456` identifies a published documentation commit. Substitute its actual SHA.
+- `Docs: none - Only test fixtures changed and the public API is unchanged.` explains why no edit applies.
+
+A documentation-only push needs no trailer. Check links and run `mkdocs build --strict`
+in the documentation repository before publishing guide changes.
