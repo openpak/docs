@@ -51,7 +51,7 @@ Reading them there does not use them up, so the console still receives them.
 
 ## Community pilot
 
-Community is in development. It is not open for general use. Pilot builds place
+Community is invitation-only. Sign in with the invited adult account. Pilot builds place
 **Community** beside Chat on the account website and behind the forum icon on
 the app’s Friends tab. The desktop preview opens the same account page and
 uses the same sign-in and [two-factor check](account.md).
@@ -71,7 +71,7 @@ are screened for moderation. Never post passwords, recovery codes or other
 sensitive information. See [Community data use](privacy.md#community-pilot).
 
 On a desktop with a system tray, closing the preview keeps it running.
-Use the OpenPak icon to restore the window, silence notifications or quit.
+Right-click the OpenPak icon for Pakka Updates, Messages, Help, notification controls and Quit. The desktop window has no extra toolbar.
 On a desktop without a tray, closing the window exits. If a channel disappears,
 refresh and check your membership with the pilot organiser.
 
@@ -127,6 +127,8 @@ the Microsoft Edge WebView2 Evergreen Runtime. The macOS preview targets
 Apple silicon and Intel. Linux x64 and ARM64 archives require compatible
 system Qt libraries including WebEngine. Each desktop preview uses the same
 hosted Community page. Channels require an enabled pilot server.
+On Linux, extract the archive and run `bin/openpak-community`. If you see a
+Qt copy relocation error, replace the archive with the latest pilot build.
 
 ### Cups, rotations and reminders
 

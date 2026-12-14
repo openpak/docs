@@ -93,7 +93,15 @@ enabling model processing. The existing friend chat does not require the pilot.
 
 ### Community pilot access rules
 
-Use PostgreSQL 15 or newer for the pilot. With an administrator account,
+Use PostgreSQL 15 or newer and a separate database for the pilot. On the
+website set `COMMUNITY_CHAT_URL` and `COMMUNITY_CHAT_KEY` to the isolated
+instance and its internal credential. Keep the existing friend chat settings.
+Set `COMMUNITY_ACCOUNT_IDS` on the website and OpenVerse to the invited
+account UUIDs separated by commas. Enrol those accounts in the pilot database
+and remove them from both access lists when access ends. The website still
+checks age, status and supervision.
+
+With an administrator account,
 select a channel and check current access for a role or enrolled member.
 Category rules apply first, then channel rules. At each level a member
 exception takes priority over role decisions. A denial wins a tie between
