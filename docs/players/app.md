@@ -49,3 +49,7 @@ for push notifications.
 If the app crashes, it saves a report on the phone (the last five) and offers to send it, on
 the spot or at the next launch. Nothing is sent until you choose **Send**, or **Always send**
 (which you can change on the account page).
+
+## Pakka on OpenVerse
+
+The [official Pakka profile](https://verse.openpak.org/users/2000000000) uses the jade mascot. Check the verified badge and profile link before trusting an announcement.
