@@ -33,7 +33,9 @@ Sign in, open **Report course** on a course page, select a reason and submit the
 
 In Super Mario Maker 2, open **Play → Course World → Courses → New Courses**. Select a course and choose **Play**. You can also use **Detailed Search** or choose **ID** in Course World and enter the nine characters from OpenMaker without the dashes.
 
-Course lookup and play have been tested in Harbor with game version 3.0.3. A missing thumbnail does not necessarily mean the level is unavailable. Some lists, including Hot Courses and Popular Courses, can be empty. Ratings, comments, clear counts and record times are not ready yet.
+Course lookup, thumbnails and play have been tested in Harbor with game version 3.0.3. If you still see a gray thumbnail, leave the course list and reopen **New Courses** to refresh the preview links. You can play a course even if its image is missing.
+
+When you play another maker’s course, the server records the attempts reported by the game. Exiting early counts as a play without a clear. Finishing can earn a first clear or a world record. Earlier plays have no saved times. Some lists, including Hot Courses and Popular Courses, can be empty. Ratings and comments are unavailable.
 
 ## Connection errors in Super Mario Maker 2
 
