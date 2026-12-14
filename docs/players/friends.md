@@ -80,3 +80,20 @@ In policy tests, Pakka warnings appear privately with a case number. Select
 pause Community posting for an hour. Repeated restrictions can extend the
 pause to a day. You can still read notices and request help. These test
 restrictions do not affect game access or your Discord account.
+
+### Did online play work?
+
+In the Community pilot, choose **Did online play work?** in the app, desktop
+preview or web account. A signed-in OpenVerse community can also link you to
+this question. When a game matches, the web form selects a setup for that
+game. Check the game, console, device and operating system before voting.
+
+Choose **Worked** or **Didn’t work** after testing online play. You can
+change your answer after a fix. Each account contributes one result per
+catalogue game, client and operating system across all three clients.
+Hardware and Harbor results are counted separately. The counts show player
+experience. They do not change the official status or request a new game.
+
+The pilot covers live and beta games for eligible adult accounts. If you
+cannot find your game, check the [titles catalogue](https://openpak.org/titles).
+Use Help for a problem that needs a reply.
