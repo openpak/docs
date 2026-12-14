@@ -164,6 +164,18 @@ host-mounted files and environment variables configured per service:
 - Players running OpenPak client patchers or emulators likewise supply any console keys, firmware,
   or system dumps locally from their own hardware.
 
+## Container users and existing volumes
+
+When building from source, the News CDN utility and Azahar room image use UID and GID
+65532. Among Us and Impostor use the .NET base image's unprivileged application UID.
+Before replacing an older image, test startup against a staging copy of any mounted
+data. Check the user mapping of your container runtime and grant access only to the
+paths the service needs. Keep configuration and key mounts read-only where possible.
+
+Some tools inherit the builder's user. Run them with the UID that owns the output
+directory. For rootless deployments, container UID 0 can map to the unprivileged host
+account. Check that mapping before migrating existing certificate or state mounts.
+
 ## Staging and pinned releases
 
 For reproducible staging or contributor testing without production credentials:
