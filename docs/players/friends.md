@@ -61,7 +61,7 @@ appear by the composer. Scroll up for earlier messages. Choose **Share** on
 a message to send a link and optional note to another channel. Select the
 preview to see the original, then **Latest** to return to current messages.
 
-Open **Lobbies → Game servers** to search supported games. Public matchmaking rooms with players appear first. Expand a room to see occupancy and visible friends. Other players occupy anonymous slots. An unavailable server cannot confirm whether rooms exist. Private and code rooms stay hidden.
+Open **Lobbies → Game servers** to search supported games. Only games with occupied public rooms appear. The list refreshes every 20 seconds. Expand a room to see occupancy and visible friends. Other players occupy anonymous slots. An unavailable server cannot confirm whether rooms exist. Private and code rooms stay hidden.
 
 Use **Community groups** to browse player-hosted groups by game. Expand a lobby to see
 players, friend markers, capacity and the local closing time. **Host lobby**
