@@ -112,6 +112,18 @@ Other active core services (`mods`, `news`, `voice`, `parental`, `rewards`, `tur
 Go `GOWORK=off go vet ./... && GOWORK=off go test -race ./...` pattern and document their specific
 settings in their own `README.md` and `example.env`.
 
+### Offline Splatoon 3 festival packs
+
+The [festival pack tool](https://github.com/openpak/news/tree/main/tools/s3fest)
+in the News repository stages original resources for all four BCAT regions.
+Use Python 3.14 and the Python `cryptography` package. From `tools/s3fest`,
+run `python3 -m unittest` to check the tool with synthetic resources.
+
+Keep the private NPLN definition separate from the dataset. The Pakka schedule
+contains no keys. Offline verification checks the encrypted archives against
+your input files. Test the event in an isolated Harbor environment before
+publishing. The sample contains no playable festival content.
+
 ---
 
 ## Switch infrastructure and game servers
