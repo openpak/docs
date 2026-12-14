@@ -98,6 +98,12 @@ The pilot covers live and beta games for eligible adult accounts. If you
 cannot find your game, check the [titles catalogue](https://openpak.org/titles).
 Use Help for a problem that needs a reply.
 
+### Pakka Updates
+
+Open **Updates** to see announcements reviewed by OpenPak staff. Corrections
+and cancellations replace the earlier text under the same announcement.
+Check the latest revision before joining an event.
+
 ### Channels and pilot builds
 
 Choose **Follow** to move a channel toward the top of your list. **Search**

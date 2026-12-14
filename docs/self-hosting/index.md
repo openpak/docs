@@ -107,3 +107,12 @@ the chat service. Use sources that return official public tournaments and
 public rotation schedules. Check planned, live, ended and unavailable states
 with synthetic events before inviting players. Leave an origin unset to
 disable its feed. No publishing or game administration key is required.
+
+### Pakka Updates
+
+To enable reviewed announcements, configure a dedicated publishing key on
+chat and Pakka, enable the announcement category in the publisher and keep
+the publish route private. In the website staff queue, draft a test update
+with revision 1. Have a different administrator approve it, then check the
+Updates channel. Use the next revision of the same key for corrections.
+Remove the dedicated key to stop new publications.
