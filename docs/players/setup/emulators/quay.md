@@ -38,7 +38,7 @@ To check local playback, choose **Single Player → Time Trials**, select a driv
 and kart, then choose **Mushroom Cup → Mario Kart Stadium → View Ghost**.
 The built-in staff ghost played on Linux with Vulkan in a development build
 on 14 December 2026. Downloaded ghosts and online results remain unverified.
-We also saw a crash when leaving Mario Kart TV.
+Quay can crash when leaving Mario Kart TV or quitting a replay.
 
 ## Splatoon on Wii U
 
