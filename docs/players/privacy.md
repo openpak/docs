@@ -192,6 +192,8 @@ read positions, mutes and reports. Policy tests also store private warnings and 
 expiry hides the listing but does not erase the post. Channel participants can
 see the author's account identifier. Staff may change a private channel's audience.
 
+An accepted friend can open your avatar to see your OpenPak handle. If both accounts qualify for the Community pilot, the card includes up to five recently played catalogue games, networks and cumulative minutes per game. It omits real names, session times, contact information and friend codes. Removing or blocking a friend prevents future profile requests. OpenVerse profile cards do not look up friends by name.
+
 Opening a game feed signs you into OpenVerse with your linked OpenPak identity. Posts and replies you submit there are public. Local channel messages and votes are never copied into OpenVerse posts.
 
 Channel attachments are stored with their post. Members with history access can save files. Removing a post clears the stored attachment. Copies already saved by other people remain on their devices. Pakka screens the message text only. Report harmful files using the post’s **Report** action.

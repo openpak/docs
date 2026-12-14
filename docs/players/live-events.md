@@ -2,6 +2,8 @@
 
 OpenPak supports scheduled online events and competitions across Switch and Wii U titles. Events are published on a schedule by OpenPak staff and announced in OpenVerse, News, and the OpenPak Discord.
 
+In the [Community desktop calendar](friends.md), select a day to see scheduled events in local time. Splatfests appear on their battle dates and Challenges have one entry per playable window. The calendar does not guarantee a match is available.
+
 ## Supported games
 
 ### Splatoon 3 (Switch)

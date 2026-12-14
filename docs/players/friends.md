@@ -64,6 +64,8 @@ without closing it. Posts from blocked players do not trigger unread badges.
 **Mark read** shares your progress across devices. **Mute** hides the channel
 from the desktop unread count.
 
+Select an avatar in Friends, DMs, a channel or voice to open a player card. A current friend can see the OpenPak handle and start a message. When both friends qualify for the Community pilot, the card also shows up to five recent games and playtime. It leaves out real names and exact session times. OpenVerse avatars use their public community identity only.
+
 On desktop, select **Friends** and choose a player, or open **DMs → New message** and search by name. You can start a conversation even with an empty inbox. The desktop sidebar stays visible while you browse. Friends, conversations, tickets and reports open on the right. Select a channel to go straight back to chat. In narrow windows, the left rail keeps the channel picker and shortcuts available. The **Help** group has **help** (English), **ayuda** (Spanish) and **ajuda** (Portuguese). Use **Help & tickets** for a private support request.
 
 **Platforms** includes ps3, ps4, xbox and xbox-360. The private **Staff** group includes staff-chat, tickets, alerts, logs and moderation. The ticket queue requires separate website privileges. Admins can inspect a channel’s audit log. The alerts and moderation rooms link to pending reviews.
@@ -144,7 +146,7 @@ game reports run in the app.
 
 ### Cups, rotations and reminders
 
-On desktop, open **Calendar** for a full month. The number beside a date counts its events. Select the day to see them in local time. Stage rotations list modes, rules and stage numbers. Choose an event to see the schedule, game cover and available actions. Back returns to the day, then to the month. A multi-day cup appears on each day it runs. Select **Today** to return to the current date. Live events also appear in Updates.
+On desktop, open **Calendar** for a full month. The number beside a date counts its events. Select the day to see them in local time. Stage rotations list modes, rules and stage numbers. Look for Splatfests on the battle dates. Big Run, Eggstra Work, individual Challenge sessions, ARMS Party Crash, Tetris 99 Maximus Cups and timed Pokémon Tera Raids appear when their services publish a schedule. Calendar times follow your device. A Splatfest halftime marked UTC stays in UTC. Choose an event to see the schedule, game cover and available actions. Back returns to the day, then to the month. A multi-day cup appears on each day it runs. Select **Today** to return to the current date. Live events also appear in Updates.
 
 When the organiser enables the game feeds, the schedule shows separate
 Wii U and Switch cups and Splatoon 3 rotations. Check the game, local time
