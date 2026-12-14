@@ -194,7 +194,9 @@ see the author's account identifier. Staff may change a private channel's audien
 
 Community player cards show your handle and avatar to eligible players. If both accounts qualify for the Community pilot, the card includes up to five recently played catalogue games, networks and cumulative minutes per game. It omits real names, session times, contact information and friend codes. Removing a friend revokes the friend-only details. Blocking prevents access to the player card. Invisible hides friend activity and your identity in public lobby lists from friends. It does not hide you inside a game. The service stores your selected presence, idle flag and expiry. Live app presence expires after 90 seconds without a refresh. OpenVerse profile cards do not look up friends by name.
 
-Opening a game feed signs you into OpenVerse with your linked OpenPak identity. Posts and replies you submit there are public. Local channel messages and votes are never copied into OpenVerse posts.
+During single-account pilot tests, the operator can view private game room occupancy and capacity. Private room summaries contain no join codes, player identities or room identifiers.
+
+Opening a public channel or game feed signs you into OpenVerse with your linked OpenPak identity. Posts and replies you submit there are public. Local channel messages and votes are never copied into OpenVerse posts.
 
 Channel attachments are stored with their post. Members with history access can save files. Removing a post clears the stored attachment. Copies already saved by other people remain on their devices. Pakka screens the message text only. Report harmful files using the post’s **Report** action.
 

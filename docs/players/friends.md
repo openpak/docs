@@ -55,13 +55,13 @@ Community is invitation-only. Sign in with the invited adult account. Pilot buil
 **Community** beside Chat on the account website and behind the forum icon on
 the app’s Friends tab. The desktop app has its own Flutter sign-in screen and uses the same OpenPak account and [two-factor check](account.md). Sign in again when moving from the old preview.
 
-Updates shows news and links to the game sites. Enrolled players can
+Updates shows published announcements. Open Calendar for scheduled events. Enrolled players can
 choose a channel and send text, reply, react or report a post. New messages
 appear by the composer. Scroll up for earlier messages. Choose **Share** on
 a message to send a link and optional note to another channel. Select the
 preview to see the original, then **Latest** to return to current messages.
 
-Open **Lobbies → Game servers** to search supported games. Only games with occupied public rooms appear. The list refreshes every 20 seconds. Expand a room to see occupancy and visible friends. Other players occupy anonymous slots. An unavailable server cannot confirm whether rooms exist. Private and code rooms stay hidden.
+Open **Lobbies → Game servers** to search supported games. Only games with active rooms appear. The list refreshes every 20 seconds. Expand a room to see occupancy and visible friends. Other players occupy anonymous slots. An unavailable server cannot confirm whether rooms exist. Private and code rooms stay out of public discovery. During single-account pilot tests, the operator can also see anonymous occupancy for private rooms on supported servers. Private rooms never expose names, join codes or a join action.
 
 Use **Community groups** to browse player-hosted groups by game. Expand a lobby to see
 players, friend markers, capacity and the local closing time. **Host lobby**
@@ -74,7 +74,7 @@ from the desktop unread count.
 
 Select an avatar in Friends, DMs, a channel or voice to open a player card. Select **Add friend** on a profile or enter a handle in Friends. You can accept, decline or cancel requests and remove friends. Only friends can start a message. When both friends qualify for the Community pilot, the card also shows up to five recent games and playtime. It leaves out real names and exact session times. OpenVerse posts show handles. Select an avatar to open the corresponding player card. Posts without a verified author are withheld from the app.
 
-On desktop, select **Friends** and choose a player, or open **DMs → New message** and search by name. You can start a conversation even with an empty inbox. The desktop sidebar stays visible while you browse. Friends, conversations, tickets and reports open on the right. Select a channel to go straight back to chat. In narrow windows, the left rail keeps the channel picker and shortcuts available. The **Help** group has **help** (English), **ayuda** (Spanish) and **ajuda** (Portuguese). Use **Help & tickets** for a private support request.
+On desktop, open **Friends** and switch between **All friends** and **Online**. Search within the selected list and choose a player, or open **DMs → New message** and search by name. You can start a conversation even with an empty inbox. The desktop sidebar stays visible while you browse. Friends, conversations, tickets and reports open on the right. Select a channel to go straight back to chat. In narrow windows, the left rail keeps the channel picker and shortcuts available. The **Help** group has **help** (English), **ayuda** (Spanish) and **ajuda** (Portuguese). Use **Help & tickets** for a private support request.
 
 **Platforms** includes ps3, ps4, xbox and xbox-360. The private **Staff** group includes staff-chat, tickets, alerts, logs and moderation. The ticket queue requires site administrator and private ticket channel permissions. Authorized staff can read threads, reply, add internal notes and close or reopen tickets. **Draft with Pakka** prepares an editable suggestion. **Send reply** publishes the reviewed message. Confirm **Open T3 Code thread** only when escalation is needed. Admins can inspect a channel’s audit log. Alerts shows service incidents and community reports. Moderation opens the review queue for each affected channel.
 
@@ -130,6 +130,10 @@ The desktop and mobile apps include an archive of previously published Pakka ann
 Open **Updates** to see announcements reviewed by OpenPak staff. Corrections
 and cancellations replace the earlier text under the same announcement.
 Check the latest revision before joining an event.
+
+### Public channels on OpenVerse
+
+Choose a language, a help room, Bugs, Suggestions or a platform in Community to read its OpenVerse discussions. Check the destination before submitting a public post. Use **Earlier messages** to view the old channel archive without publishing it. Welcome, Rules and Updates are read-only in the app. Staff channels, private support tickets, DMs and calls remain separate. Use a private ticket for personal information.
 
 ### OpenVerse from desktop
 
