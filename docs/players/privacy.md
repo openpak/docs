@@ -69,6 +69,9 @@ analytics, advertising or tracking**, and never sells or shares personal data fo
 - **Help requests and moderation:** support tickets and attachments you submit (up to 10 MB per
   attachment), moderation reports filed by or about your account, and suspension records with
   their reason.
+- **Companion Home:** the phone keeps a limited offline copy of your display name,
+  handle, friend names, game names and recent play in device secure storage.
+  Sign out to remove it. Only copies from the past seven days are displayed.
 - **App notifications:** if you allow notifications in the companion app, a device push token.
 - **Votes and compatibility reports:** title requests, votes and compatibility submissions on
   `openpak.org/titles`.
