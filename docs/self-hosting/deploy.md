@@ -172,6 +172,14 @@ Before replacing an older image, test startup against a staging copy of any moun
 data. Check the user mapping of your container runtime and grant access only to the
 paths the service needs. Keep configuration and key mounts read-only where possible.
 
+For source builds of Minecraft Core, Pokémon Legality and Switch NEX, the image
+user is 10001:10001. When the rootless Podman service account already owns the
+mounted data, `UserNS=keep-id:uid=10001,gid=10001` and `User=10001:10001` in
+the Quadlet `[Container]` section map that account to the image user. Check the
+image version and unit together before upgrading. Keep certificate mounts read-only.
+Use a disposable copy to verify that state survives a restart before switching
+an existing world or key volume.
+
 Some tools inherit the builder's user. Run them with the UID that owns the output
 directory. For rootless deployments, container UID 0 can map to the unprivileged host
 account. Check that mapping before migrating existing certificate or state mounts.
@@ -191,3 +199,22 @@ For reproducible staging or contributor testing without production credentials:
 - Verify listener boundaries before exposing a host: only edge ports (`80`/`443`), game transport
   (`22xxx`/`24xxx`), and fixed console ports should be reachable from outside; database, gRPC,
   internal HTTP (`20xxx`), and metrics (`+2`) listeners must remain internal-only.
+
+## Storage and rewards delivery
+
+Monitor free space on the filesystems holding PostgreSQL and object storage.
+Leave space for backups, database maintenance and temporary uploads. An object
+store can refuse new uploads while existing files still download normally.
+Test a small upload, read it back and remove the test object after recovery.
+
+When adding Switch BAAS, back up its entire database, including presence
+renewals. Track table sizes including PostgreSQL TOAST storage. Repeated
+updates to a large JSON document can use much more space than the current
+records occupy.
+
+For Achievements and Leaderboards with rewards enabled, set
+`REWARDS_EMIT_DATABASE_URL` to the event database address reachable from
+each container. On a private container network use the database service name
+and its internal port. Verify both processes report a durable queue in
+PostgreSQL. If a client is buffering events in memory, restore connectivity
+and check delivery before restarting it.

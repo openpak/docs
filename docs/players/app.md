@@ -107,3 +107,9 @@ When Pakka shares a news article on OpenVerse, some emoji and symbols may
 be missing from the preview. The original article in News is unchanged.
 
 The [official Pakka profile](https://verse.openpak.org/users/2000000000) uses the jade mascot. Check the verified badge and profile link before trusting an announcement.
+
+## Claiming rewards
+
+If you claim several missions quickly and see a rate limit message, wait
+30 seconds before trying again. Refresh Rewards and check the points history
+before repeating a claim whose result you didn't receive.
