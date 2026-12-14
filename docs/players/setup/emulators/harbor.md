@@ -21,6 +21,17 @@ invitations, news and cloud saves.
 
 Anything not listed is not verified. A game that starts is not proof that it works online.
 
+### Splatoon online play
+
+In **Splatoon 2** (European version 5.5.2), two Harbor desktop players joined the
+same Regular Battle waiting room. Turf War needs eight players to start. Both players
+could create a Private Battle, but joining a friend's room failed. A completed match
+remains unverified.
+
+In **Splatoon 3** (11.3.0), a communication error can appear after the multiplayer
+maps update. If this happens, report your game version, region and the time in UTC.
+An incomplete Splatfest announcement can affect lobby access. Keep your save.
+
 ## What you need
 
 - A Windows PC (x64 or ARM64), a Mac with Apple silicon, a Linux PC (x86_64 or ARM64)

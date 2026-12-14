@@ -51,7 +51,9 @@ The Regular Battle lobby showed Turf War and both scheduled stages, including af
 restart. The Ranked Battle lobby requires level 10. We verified its stages through the news.
 With the Regular Battle menu open, Quay displayed a news prompt at the stage change.
 After the news, returning to the lobby showed the new stages without a restart.
-This test used the live stage schedule with a previously working festival file.
+A separate test with an empty download cache received the current Splatfest announcement
+and reached the Regular Battle waiting room. Turf War needs eight players. If the
+countdown expires with open slots, the game returns you to the lobby.
 
 If the lobby keeps asking you to receive the latest news after you select **Receive**,
 the festival files on the server may have mismatched IDs. Report your region, game
