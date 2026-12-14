@@ -21,7 +21,7 @@ OpenPak supports scheduled online events and competitions across Switch and Wii 
 
 ### Pokémon Scarlet & Violet (Switch)
 
-- **Tera Raid Battle events:** Poké Portal News event datasets are delivered to your console over OpenPak's Switch BCAT service (`0100abf008968000` / `01008f6008c5e000`). Open **Poké Portal -> Mystery Gift -> Check Poké Portal News** in-game while connected to OpenPak to receive the active Tera Raid event.
+- **Tera Raid Battle events:** Poké Portal News event datasets are delivered to your console over OpenPak's Switch BCAT service (`0100a3d008c5c000` / `01008f6008c5e000`). Open **Poké Portal -> Mystery Gift -> Check Poké Portal News** in-game while connected to OpenPak to receive the active Tera Raid event.
 - BCAT datasets sync offline to the save file; individual console completions are not tracked on the server for automated Rewards grants.
 
 ### Tetris 99 (Switch)
