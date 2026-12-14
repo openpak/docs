@@ -218,3 +218,18 @@ each container. On a private container network use the database service name
 and its internal port. Verify both processes report a durable queue in
 PostgreSQL. If a client is buffering events in memory, restore connectivity
 and check delivery before restarting it.
+
+### Shared wallet administration
+
+Set `PAKKA_REWARDS_URL` and `PAKKA_REWARDS_ADMIN_KEY` on Pakka. Keep the
+admin key on the server. Use the operator command `pakka rewards missions ACTOR_ID`
+to review existing missions and `pakka rewards metrics ACTOR_ID` to check
+event limits. Supply the acting administrator's OpenPak account ID.
+
+To enable automatic credit, review the complete mission definition and set
+`auto_claim` to true. Submit it with
+`pakka rewards missions ACTOR_ID MISSION_ID < mission.json`. This replaces
+the definition. Preserve prerequisites, item grants, dates and point values.
+Existing eligible progress can pay on the next refresh. Test with an isolated
+account before changing a live mission. Setting the flag back to false leaves
+prior payments intact.
