@@ -89,7 +89,7 @@ restrictions do not affect game access or your Discord account.
 
 ### Did online play work?
 
-On desktop, open **Game reports** or pick a game in the **OpenVerse** sidebar section. Search the catalogue, select the device you tested and use the thumbs-up or thumbs-down button on a game tile. Both views update the same vote. Select the game under **OpenVerse** to read its posts inside the desktop app. The mobile app and web account also offer **Did online play work?**. A signed-in OpenVerse community can also link you to
+On desktop, open **Game reports** or pick a game in the **OpenVerse** sidebar section. In Game reports, filter by **Console**, then choose the device under **Tested on**. **Original hardware** shows each game on its own console. Pick the actual device if you used backward compatibility. Consoles without live or beta games show availability instead of voting buttons. Select a game’s cover or name to open its OpenVerse feed when available. Back returns to your filtered results. Use the thumbs-up or thumbs-down button to vote directly on the tile. Both views update the same vote. Select the game under **OpenVerse** to read its posts inside the desktop app. The mobile app and web account also offer **Did online play work?**. A signed-in OpenVerse community can also link you to
 this question. When a game matches, the web form selects a setup for that
 game. Check the game, console, device and operating system before voting.
 
@@ -144,7 +144,7 @@ game reports run in the app.
 
 ### Cups, rotations and reminders
 
-On desktop, open **Calendar** and select a marked day to see events in your local time. Choose an event to see the schedule, game cover and available actions. Back returns to the day, then to the month. A multi-day cup appears on each day it runs. Select **Today** to return to the current date. Live events also appear in Updates.
+On desktop, open **Calendar** for a full month. The number beside a date counts its events. Select the day to see them in local time. Stage rotations list modes, rules and stage numbers. Choose an event to see the schedule, game cover and available actions. Back returns to the day, then to the month. A multi-day cup appears on each day it runs. Select **Today** to return to the current date. Live events also appear in Updates.
 
 When the organiser enables the game feeds, the schedule shows separate
 Wii U and Switch cups and Splatoon 3 rotations. Check the game, local time
