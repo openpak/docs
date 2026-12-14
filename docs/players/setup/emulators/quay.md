@@ -33,8 +33,10 @@ Use your own game and its matching regional update. The European base game (titl
 requests an older stage schedule that the current service does not provide. If you see a
 `schdata` error, check the installed update before troubleshooting sign-in. In a Quay test, the
 European 2.12.1 update (title version 288) downloaded the current schedule and event
-files. The downloaded schedule matched [OpenSplat](https://splat.openpak.org/).
-The lobby display and a stage change during play still need confirmation.
+files. The in-game news showed the same four stages as [OpenSplat](https://splat.openpak.org/).
+The Regular Battle lobby showed Turf War and both scheduled stages, including after a
+restart. The Ranked Battle lobby requires level 10. We verified its stages through the news.
+A stage change with the lobby open still needs confirmation.
 
 Splatfest matchmaking and result uploads remain unverified in Quay. Local developer tests
 use synthetic players and a private test listener. They do not update your public results.
