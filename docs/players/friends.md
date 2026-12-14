@@ -113,3 +113,21 @@ the Microsoft Edge WebView2 Evergreen Runtime. The macOS preview targets
 Apple silicon and Intel. Linux x64 and ARM64 archives require compatible
 system Qt libraries including WebEngine. Each desktop preview uses the same
 hosted Community page. Channels require an enabled pilot server.
+
+### Cups, rotations and reminders
+
+When the organiser enables the game feeds, Pakka Updates shows separate
+Wii U and Switch cups and Splatoon 3 rotations. Check the game, local time
+and code. **Remind me** saves a reminder across devices. While Community is
+open, a live reminder appears even in other channels unless you muted the game
+channel. This feature does not send a background push notification.
+
+**Find players** opens the game channel. During the event choose **Plan a
+room**, check your message and player count, then send. Rooms close at
+the event end or after two hours, whichever comes first. If a source goes
+offline, use the game site to check the schedule. Joining a room never
+launches a game.
+
+If delivery is unconfirmed, reconnect and check access before retrying.
+Resending the unchanged draft retries the same message. Editing starts
+a new one. Losing channel access clears the draft.

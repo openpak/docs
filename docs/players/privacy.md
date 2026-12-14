@@ -200,3 +200,12 @@ from channel moderation.
 
 Use synthetic data for testing. Public availability depends on approved
 retention rules, moderation coverage and testing of account deletion.
+
+### Community pilot preferences
+
+Following a channel stores the channel and your account together. Unfollow
+to remove the preference. A game reminder stores your account, the event ID
+and its expiry. Remove it from the event card or let it expire. Chat checks
+the game feeds on its own schedule without sending your identity. Drafts
+pending a retry stay in the current client session. Closing the session
+can discard them. Account erasure removes follows and reminders.

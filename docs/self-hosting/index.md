@@ -101,3 +101,9 @@ roles. Choose Inherit to remove an exception. Moderation is limited to
 staff and private history requires access to the channel. Test with
 separate accounts before opening a category. Verify the change log, search,
 history, follows and removal of access on each client.
+
+For optional event cards, configure the read-only game service origins in
+the chat service. Use sources that return official public tournaments and
+public rotation schedules. Check planned, live, ended and unavailable states
+with synthetic events before inviting players. Leave an origin unset to
+disable its feed. No publishing or game administration key is required.
