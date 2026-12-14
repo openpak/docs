@@ -60,6 +60,8 @@ Pakka Updates shows news and links to the game sites. Enrolled players can
 choose a channel and send text, reply, react, report a post or start a room.
 Choose a player count before sending to create a two-hour room. Joining a
 room coordinates a group. You still need to join the game separately.
+Hosts can select **Close room** to end it early. Other players can leave
+without closing it. Posts from blocked players do not trigger unread badges.
 **Mark read** shares your progress across devices. **Mute** hides the channel
 from the desktop unread count.
 
