@@ -49,7 +49,13 @@ European 2.12.1 update (title version 288) downloaded the current schedule and e
 files. The in-game news showed the same four stages as [OpenSplat](https://splat.openpak.org/).
 The Regular Battle lobby showed Turf War and both scheduled stages, including after a
 restart. The Ranked Battle lobby requires level 10. We verified its stages through the news.
-A stage change with the lobby open still needs confirmation.
+With the Regular Battle menu open, Quay displayed a news prompt at the stage change.
+After the news, returning to the lobby showed the new stages without a restart.
+This test used the live stage schedule with a previously working festival file.
+
+If the lobby keeps asking you to receive the latest news after you select **Receive**,
+the festival files on the server may have mismatched IDs. Report your region, game
+version and UTC time. You do not need to delete your save.
 
 Splatfest matchmaking and result uploads remain unverified in Quay. Local developer tests
 use synthetic players and a private test listener. They do not update your public results.
