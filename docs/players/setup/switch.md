@@ -295,7 +295,9 @@ See [cloud saves](../cloud-saves.md) for managing your uploaded saves.
 - Only the firmware versions listed under [What you need](#what-you-need) are supported.
 - A Loader module of your own in `/atmosphere/kips` (an overclock module, for example) is
   loaded ahead of OpenPak's and can stop eShop titles from launching. OpenPak Switch Patcher names it in
-  a warning and leaves it alone.
+  a warning and leaves it alone. This includes the standard Horizon-OC `hoc.kip`.
+  The experimental combined Loader is outside the supported setup. See
+  [Loader conflicts](../troubleshooting.md#switch-loader-conflicts) before changing any files.
 
 Problems: see [troubleshooting](../troubleshooting.md), or report them at
 [OpenPak Switch Patcher issues](https://github.com/openpak/switch-patcher/issues).

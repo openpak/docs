@@ -102,9 +102,19 @@ files like `certificate.*` intact — then select **OpenPak** again.
 **"OpenPak updated the Switch's network redirects."**
 OpenPak added or changed services. Select OpenPak again and reboot.
 
-**eShop titles from OpenPak's eShop do not launch.**
-A Loader module of your own in `/atmosphere/kips` (an overclock module, for example) is loaded
-ahead of OpenPak's. OpenPak Switch Patcher names it in a warning. Remove it to use OpenPak's eShop.
+<a id="switch-loader-conflicts"></a>
+
+**OpenPak eShop titles do not launch with Horizon-OC installed.**
+
+Atmosphère can load only one Loader. The standard Horizon-OC `/atmosphere/kips/hoc.kip`
+takes precedence over OpenPak’s Loader. The separate `sys-clk-hoc` download does not
+include that file. Switch Patcher warns about external Loaders and leaves them in place.
+
+To return to the supported setup, power off and back up your SD card. Disable the
+HOC clock sysmodule and move the conflicting Loader out of `/atmosphere/kips` before
+booting the standard OpenPak entry again. Keep your backups. Changing networks in
+Switch Patcher does not disable external modules. The experimental combined Loader
+has yet to pass console tests and is excluded from standard downloads.
 
 **Harbor crashes in a game on Android.**
 Try another GPU driver first. Several crashes have been traced to particular driver versions.
