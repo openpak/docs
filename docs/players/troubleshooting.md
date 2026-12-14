@@ -96,6 +96,12 @@ until the host sees **World Lobby** with an empty slot. Choose **Private**
 and enter the seven digits shown on the host’s screen. The game can remember
 an old ID, so check every digit before choosing **OK**.
 
+On **Harbor v0.3.21 or later**, dismiss the error and retry **Private**
+with the correct ID. Harbor resets the search timer automatically on
+recognized game builds, including PICO PARK 1.0.8. You can stay in the
+online menu. The fix applies on the joining device and leaves game files
+unchanged.
+
 If the current ID still fails, **leave the host in the lobby**. On the
 joining device, return to the PICO PARK title screen, reopen **Online Play
 Mode** and choose **Private** first. Try the same ID again. If the color
