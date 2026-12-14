@@ -119,7 +119,7 @@ public rotation schedules. Check planned, live, ended and unavailable states
 with synthetic events before inviting players. Leave an origin unset to
 disable its feed. No publishing or game administration key is required.
 
-### Pakka Updates
+### Updates
 
 To enable reviewed announcements, configure a dedicated publishing key on
 chat and Pakka, enable the announcement category in the publisher and keep
@@ -127,3 +127,7 @@ the publish route private. In the website staff queue, draft a test update
 with revision 1. Have a different administrator approve it, then check the
 Updates channel. Use the next revision of the same key for corrections.
 Remove the dedicated key to stop new publications.
+
+### Community files
+
+Allow up to 1,500,000 bytes for the native Community JSON endpoint and 4,500,000 bytes for the form-encoded website endpoint. Keep these authenticated routes out of caches. Include attachment storage in database capacity planning. Pakka screens the post text only.

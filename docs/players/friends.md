@@ -55,7 +55,7 @@ Community is invitation-only. Sign in with the invited adult account. Pilot buil
 **Community** beside Chat on the account website and behind the forum icon on
 the app’s Friends tab. The desktop app has its own Flutter sign-in screen and uses the same OpenPak account and [two-factor check](account.md). Sign in again when moving from the old preview.
 
-Pakka Updates shows news and links to the game sites. Enrolled players can
+Updates shows news and links to the game sites. Enrolled players can
 choose a channel and send text, reply, react, report a post or start a room.
 Choose a player count before sending to create a two-hour room. Joining a
 room coordinates a group. You still need to join the game separately.
@@ -64,13 +64,18 @@ without closing it. Posts from blocked players do not trigger unread badges.
 **Mark read** shares your progress across devices. **Mute** hides the channel
 from the desktop unread count.
 
-Choose **Help** to contact staff. The separate **Ask Pakka** assistant requires
-its own consent. Community posts, including posts in role-restricted channels,
+On desktop, select **Friends** and choose a player, or open **DMs → New message** and search by name. You can start a conversation even with an empty inbox. Use the channel picker in narrow windows. The **Help** group has **help** (English), **ayuda** (Spanish) and **ajuda** (Portuguese). Use **Help & tickets** for a private support request.
+
+Use the paperclip in a writable Community channel to share one PNG, JPEG, TXT or LOG file per regular message. Use a short filename with letters, numbers, spaces or simple punctuation. The limit is 1 MiB per file and 25 uploads per account in 24 hours. Images are re-encoded and may exceed the limit after processing. Check screenshots and logs for personal information before sending. Members who can read the message can save a copy. Removing a post removes its attachment from chat. Saved copies remain on recipients’ devices.
+
+Open **Voice channels → Game & code rooms** to join your current game or use a room code. Only share codes with people you want in the room. Joining or creating a room starts microphone access. Use **Mute** or **Leave** before hiding the window. Closing to the tray can keep a call active.
+
+Community posts, including posts in role-restricted channels,
 are screened for moderation. Never post passwords, recovery codes or other
 sensitive information. See [Community data use](privacy.md#community-pilot).
 
 On a desktop with a system tray, closing the preview keeps it running.
-Right-click the OpenPak icon for Pakka Updates, Messages, Help, notification controls and Quit. The desktop window has no extra toolbar.
+Right-click the OpenPak icon for Updates, DMs, Help, notification controls and Quit. The desktop window has no extra toolbar.
 On a desktop without a tray, closing the window exits. If a channel disappears,
 refresh and check your membership with the pilot organiser.
 
@@ -97,7 +102,7 @@ The pilot covers live and beta games for eligible adult accounts. If you
 cannot find your game, check the [titles catalogue](https://openpak.org/titles).
 Use Help for a problem that needs a reply.
 
-### Pakka Updates
+### Updates
 
 Open **Updates** to see announcements reviewed by OpenPak staff. Corrections
 and cancellations replace the earlier text under the same announcement.
@@ -132,7 +137,7 @@ game reports run in the app.
 
 ### Cups, rotations and reminders
 
-When the organiser enables the game feeds, Pakka Updates shows separate
+When the organiser enables the game feeds, Updates shows separate
 Wii U and Switch cups and Splatoon 3 rotations. Check the game, local time
 and code. **Remind me** saves a reminder across devices. While Community is
 open, a live reminder appears even in other channels unless you muted the game
