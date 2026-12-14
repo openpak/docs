@@ -32,6 +32,15 @@ and then approved on the console. So an onlooker with a photograph of the screen
 page; someone who signs in still needs the code from the screen; and the code still needs
 approval from whoever holds the controller.
 
+## Game login after linking
+
+When a linked Switch sends an application token in `appAuthNToken` to
+`POST /1.0.0/login`, the reply includes `summary.nintendo.hasMembership` as
+the boolean `true`. The console caches this field for games that check the
+online licence immediately after login. A successful login alone can leave
+that check without a result if the field is absent. Account setup and
+federation keep their existing response formats.
+
 ## The code
 
 Six digits, shown as `123 456` because six in one run is easy to lose your place in from across
@@ -68,7 +77,7 @@ exactly that moment is worse than one that carries its own copy.
 | Console page (QR, code, approve) | `nx-baas/main.go`, `authorizePage` |
 | Phone pages (sign in, confirm, done) | `nx-baas/link.go` |
 | Codes, pairings, guess cap | `nx-baas/link.go` |
-| The reply the console parses | `nx-baas/main.go`, `userObj` + the `/1.0.0/login` case |
+| The reply the console parses | `nx-baas/internal/friends/objects.go` and `nx-baas/internal/baas/baas.go` |
 | Profile picture hand-off | `nx-baas/avatar.go` → website `POST /internal/avatar` |
 
 ## Looking at it without a console
