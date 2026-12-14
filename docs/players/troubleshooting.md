@@ -116,6 +116,10 @@ was interrupted, reopen the patcher to recover the HOC files. A conflict means
 you should back up and move changed files out of the boot paths before retrying.
 Previous files stay in `/switch/openpak/system/hoc/` as `*.original`.
 
+If an old Loader caused a black screen, leave it out of boot paths. Version
+0.3.43 cannot import its tuning. See [HOC tuning import](setup/switch.md#optional-horizon-oc-mode)
+for the experimental offline option. Cancel if the source is unfamiliar.
+
 If the console cannot start, power off and back up the card on a PC. Move these
 patcher-managed files off the SD card, keeping their folder structure in your backup.
 

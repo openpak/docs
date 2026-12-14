@@ -127,6 +127,26 @@ Clock profiles stay in place. The patcher keeps previous HOC and sys-clk files
 inactive in `/switch/openpak/system/hoc/` with the suffix `.original`.
 See [Loader conflicts and recovery](../troubleshooting.md#switch-loader-conflicts).
 
+**Tuning import is experimental in the 0.3.44 release candidate.** Version
+0.3.43 keeps clock profiles and parks the old Loader, but starts with the
+bundled tuning. If your old Loader prevents boot, keep the working SD intact.
+On a spare emuMMC card, place a copy at `/switch/openpak/hoc-import.kip`
+outside the boot paths. Start with standard OpenPak on official Atmosphère
+1.12.3 and confirm it boots before trying HOC.
+
+When enabling HOC, the candidate checks the offline copy first, then
+`/atmosphere/kips/hoc.kip`, then the parked `hoc.kip.original`. If HOC is
+already active, switch to standard OpenPak and reboot first. Review the
+source and the counts of settings that differ from the bundled defaults.
+Press **Y** to import, **X** to use bundled settings or **B** to cancel.
+
+Supported sources include the original Horizon-OC 2.5.0, 2.5.1, 2.6.0-rel,
+2.6.1 and 2.6.2 release binaries with changes confined to the supported
+RAM timings, latencies, voltages, CPU/GPU undervolts, clocks and modes.
+Custom builds, edits to SoC voltage tables or fine-tuning fields, and values
+outside the import limits can prevent import. The patcher keeps the original
+file. A successful preview cannot predict boot or stability on your hardware.
+
 ### 3. Select OpenPak
 
 Move to **OpenPak** and press **A**. The tool writes everything at once; this takes a few
