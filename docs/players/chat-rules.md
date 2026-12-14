@@ -7,9 +7,9 @@ details, threaten people or post scams. You can report abuse privately through
 
 ## How warnings work
 
-The policy starts at the time announced in OpenPak News and the Discord
-language channels. Everyone starts with zero strikes. Earlier messages do
-not count, even if reviewed later. Existing restrictions expire as scheduled.
+**Effective 14 December 2026 at 09:11 UTC.** Everyone starts with zero
+strikes. Only messages sent from this moment count, even if an earlier
+message is reviewed later. Existing restrictions expire as scheduled.
 
 Pakka checks flagged messages in context. A second check or a moderator must
 confirm a warning. A private warning tells you what to change and gives you
