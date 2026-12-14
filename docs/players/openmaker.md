@@ -37,8 +37,14 @@ Course lookup, thumbnails and play have been tested in Harbor with game version 
 
 When you play another maker’s course, the server records the attempts reported by the game. Exiting early counts as a play without a clear. Finishing can earn a first clear or a world record. Earlier plays have no saved times. Some lists, including Hot Courses and Popular Courses, can be empty. Ratings and comments are unavailable.
 
+## Endless Challenge on Switch
+
+Open **Course World → Endless Challenge → Easy → New Game**. On the map, press **A** to play. Hold **−** during a course to skip it. Select **Next** after a clear to move on.
+
+**Runs are unranked.** Quitting or disconnecting ends the run, even if the game says your progress will be saved. Individual course times are recorded separately. Each difficulty needs published courses by other makers. If there are none, try **Easy** or choose a course directly from **New Courses**.
+
 ## Connection errors in Super Mario Maker 2
 
 If Course World opens but search or play fails, record the error code, the time and time zone, and the last menu you selected. Include whether you saw course thumbnails and whether you used a Switch or Harbor. These details help distinguish a sign-in failure from a problem loading a course.
 
-Course World currently has no new in-game notifications to show. The Endless Challenge difficulty menu opens, but **New Game** can report that the service is inactive. Choose **Courses** to play individual levels. You can still browse Switch listings on OpenMaker.
+Course World currently has no new in-game notifications to show. If **New Game** reports that the service is inactive, close the game and sign in again to refresh the service settings. You can still browse Switch listings on OpenMaker.
