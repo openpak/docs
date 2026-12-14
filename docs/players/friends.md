@@ -69,8 +69,7 @@ publishes a group to a game channel for up to two hours. Joining a
 room coordinates a group. You still need to join the game separately.
 Hosts can select **Close room** to end it early. Other players can leave
 without closing it. Posts from blocked players do not trigger unread badges.
-**Mark read** shares your progress across devices. **Mute** hides the channel
-from the desktop unread count.
+**Mark read** shares your progress across devices. Use the **bell** to mute a channel, its category or the whole Community app. Muting suppresses unread badges and Community reminders across devices. Unmuting a category preserves individual channel mutes. Desktop alerts, mobile push preferences and microphone mute are separate controls.
 
 Select an avatar in Friends, DMs, a channel or voice to open a player card. Select **Add friend** on a profile or enter a handle in Friends. You can accept, decline or cancel requests and remove friends. Only friends can start a message. When both friends qualify for the Community pilot, the card also shows up to five recent games and playtime. It leaves out real names and exact session times. OpenVerse posts show handles. Select an avatar to open the corresponding player card. Posts without a verified author are withheld from the app.
 
@@ -84,7 +83,9 @@ On desktop, select **+** beside **Games** to search OpenVerse by game or console
 
 Use the paperclip in a writable Community channel to share one PNG, JPEG, TXT or LOG file per regular message. Use a short filename with letters, numbers, spaces or simple punctuation. The limit is 1 MiB per file and 25 uploads per account in 24 hours. Images are re-encoded and may exceed the limit after processing. Check screenshots and logs for personal information before sending. Members who can read the message can save a copy. Removing a post removes its attachment from chat. Saved copies remain on recipients’ devices.
 
-Open **Voice channels → Game & code rooms** to join your current game or use a room code. Only share codes with people you want in the room. Joining or creating a room starts microphone access. Use **Mute** or **Leave** before hiding the window. Closing to the tray can keep a call active.
+Open **Voice channels → Voice rooms** to see your current supported game, active public rooms and private code entry. The list refreshes every 20 seconds. Choose **Join room** to talk or **+** to start a public room. Up to eight people can connect. A room disappears from the list when the last person leaves. For an invitation-only conversation, create a code room instead.
+
+For supported Switch games, use the app to join the room associated with your game or enter the code shown on the console. Audio runs on your phone or computer. Only share codes with people you want in the room. Joining or creating a room starts microphone access. Use **Mute** or **Leave** before hiding the window. Closing to the tray can keep a call active.
 
 Community posts, including posts in role-restricted channels,
 are screened for moderation. Never post passwords, recovery codes or other

@@ -135,7 +135,7 @@ OpenPak describes what the running code actually enforces — never more:
   voice rooms on the next heartbeat.
 - **Bans:** A banned account is refused login across every platform and adapter, active sessions
   drop within a minute, and presence/tokens are revoked.
-- **Voice chat:** Voice audio is peer-to-peer with no server media-plane recording and no
+- **Voice chat:** Only explicitly public rooms appear in the Community directory, with a code and participant count. Participants can see your handle when you join a public room. Invite-code rooms and game rooms are unlisted. Voice audio is peer-to-peer with no server media-plane recording and no
   moderator voice-kick tool beyond standard block and ban enforcement.
 
 ## Retention and account deletion
