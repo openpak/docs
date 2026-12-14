@@ -76,7 +76,11 @@ Select an avatar in Friends, DMs, a channel or voice to open a player card. Sele
 
 On desktop, open **Friends** and switch between **All friends** and **Online**. Search within the selected list and choose a player, or open **DMs → New message** and search by name. You can start a conversation even with an empty inbox. The desktop sidebar stays visible while you browse. Friends, conversations, tickets and reports open on the right. Select a channel to go straight back to chat. In narrow windows, the left rail keeps the channel picker and shortcuts available. The **Help** group has **help** (English), **ayuda** (Spanish) and **ajuda** (Portuguese). Use **Help & tickets** for a private support request.
 
-**Platforms** includes ps3, ps4, xbox and xbox-360. The private **Staff** group includes staff-chat, tickets, alerts, logs and moderation. The ticket queue requires site administrator and private ticket channel permissions. Authorized staff can read threads, reply, add internal notes and close or reopen tickets. **Draft with Pakka** prepares an editable suggestion. **Send reply** publishes the reviewed message. Confirm **Open T3 Code thread** only when escalation is needed. Admins can inspect a channel’s audit log. Alerts shows service incidents and community reports. Moderation opens the review queue for each affected channel.
+On desktop, select **+** beside **Games** to search OpenVerse by game or console. Check the communities you want and select **Save**. Use **+** beside **Platforms** to choose your console channels. These choices are saved for your account on this device. Unchecking a shortcut leaves posts intact.
+
+**Platforms** includes ps3, ps4, xbox and xbox-360. The private **Staff** group includes staff-chat, tickets, alerts, logs and moderation. The ticket queue requires site administrator and private ticket channel permissions. Authorized staff can read threads, reply, add internal notes and close or reopen tickets. **Draft with Pakka** prepares an editable suggestion. **Send reply** publishes the reviewed message. Confirm **Open T3 Code thread** only when escalation is needed. Ticket attachments open in the browser and may require an administrator sign-in. Internal notes stay private. Alerts shows failed checks and community reports. For passing checks, open Status.
+
+**Logs** combines recent activity in time order. Developers with Development access see service changes and error counts. Moderators see actions for channels they manage. Community admins who also administer the site can see the latest avatar update per account, identified by handle, and service activity. The feed excludes raw server output and private messages. Moderation opens the review queue for each affected channel.
 
 Use the paperclip in a writable Community channel to share one PNG, JPEG, TXT or LOG file per regular message. Use a short filename with letters, numbers, spaces or simple punctuation. The limit is 1 MiB per file and 25 uploads per account in 24 hours. Images are re-encoded and may exceed the limit after processing. Check screenshots and logs for personal information before sending. Members who can read the message can save a copy. Removing a post removes its attachment from chat. Saved copies remain on recipients’ devices.
 
@@ -99,7 +103,7 @@ restrictions do not affect game access or your Discord account.
 
 ### Did online play work?
 
-On desktop, open **Game reports** or pick a game in the **OpenVerse** sidebar section. In Game reports, filter by **Console**, then choose the device under **Tested on**. **Original hardware** shows each game on its own console. Pick the actual device if you used backward compatibility. Consoles without live or beta games show availability instead of voting buttons. Select a game’s cover or name to open its OpenVerse feed when available. Back returns to your filtered results. Use the thumbs-up or thumbs-down button to vote directly on the tile. Both views update the same vote. Select the game under **OpenVerse** to read its posts inside the desktop app. The mobile app and web account also offer **Did online play work?**. A signed-in OpenVerse community can also link you to
+On desktop, open **Game reports** or pick a game under **Games**. In Game reports, filter by **Console**, then choose the device under **Tested on**. **Original hardware** shows each game on its own console. Pick the actual device if you used backward compatibility. Consoles without live or beta games show availability instead of voting buttons. Select a game’s cover or name to open its OpenVerse feed when available. Back returns to your filtered results. Use the thumbs-up or thumbs-down button to vote directly on the tile. Both views update the same vote. Select the game under **OpenVerse** to read its posts inside the desktop app. The mobile app and web account also offer **Did online play work?**. A signed-in OpenVerse community can also link you to
 this question. When a game matches, the web form selects a setup for that
 game. Check the game, console, device and operating system before voting.
 
@@ -133,7 +137,9 @@ Check the latest revision before joining an event.
 
 ### Public channels on OpenVerse
 
-Choose a language, a help room, Bugs, Suggestions or a platform in Community to read its OpenVerse discussions. Check the destination before submitting a public post. Use **Earlier messages** to view the old channel archive without publishing it. Welcome, Rules and Updates are read-only in the app. Staff channels, private support tickets, DMs and calls remain separate. Use a private ticket for personal information.
+On desktop, expand **Troubleshooting** for **#help** (English), **#ayuda** (Spanish) or **#ajuda** (Portuguese). Include the game, console or emulator, what you tried and any error code. Keep account issues in private tickets. Never share passwords or sign-in codes.
+
+Choose a language, a troubleshooting room, Bugs, Suggestions or a platform in Community to read its OpenVerse discussions. Check the destination before submitting a public post. Use **Earlier messages** to view the old channel archive without publishing it. Rules and Updates are read-only. Each language community has its own welcome from Pakka. Staff channels, private support tickets, DMs and calls remain separate. Use a private ticket for personal information.
 
 ### OpenVerse from desktop
 
