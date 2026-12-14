@@ -3,6 +3,19 @@
 Rules and shapes shared by every OpenPak repository. When a repository has a reason to deviate,
 the reason is written down in that repository.
 
+## Build inputs and permissions
+
+Pin remote GitHub Actions and reusable workflows to a full commit SHA. Keep the upstream
+version in a comment so reviewers can compare updates. Declare workflow token permissions
+explicitly. Start with read access to repository contents and grant publishing permissions
+only to jobs that need them.
+
+Pin external container base images by digest. For multi-platform builds, use the index
+digest and check that it includes each target architecture. Review refreshes regularly,
+including builder stages. Run services as an explicit unprivileged user. Before changing
+the user of an existing service, check volume ownership, writable paths and port bindings.
+Document any exception alongside the build definition.
+
 ## Licences
 
 - **OpenPak's own services and tools:** AGPL-3.0-only.
