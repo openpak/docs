@@ -96,10 +96,14 @@ until the host sees **World Lobby** with an empty slot. Choose **Private**
 and enter the seven digits shown on the host’s screen. The game can remember
 an old ID, so check every digit before choosing **OK**.
 
-If the current ID still fails, have the host close the room and create a new
-private room. Enter the new ID or switch hosts. For a public game, try
-leaving and reopening Online Play if the list stays empty after a private
-search. Avoid posting private IDs in support channels.
+If the current ID still fails, **leave the host in the lobby**. On the
+joining device, return to the PICO PARK title screen, reopen **Online Play
+Mode** and choose **Private** first. Try the same ID again. If the color
+selection screen appears, choose **Connect**.
+
+If that fails, create a new private room or switch hosts. For a public game,
+try returning to the title screen and choosing **Public** first if the list
+stays empty after a private search. Keep private IDs out of support channels.
 
 If it keeps happening, report the time and time zone, both game versions,
 whether you searched Public or Private first, and whether you reached the
