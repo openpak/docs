@@ -233,3 +233,11 @@ the definition. Preserve prerequisites, item grants, dates and point values.
 Existing eligible progress can pay on the next refresh. Test with an isolated
 account before changing a live mission. Setting the flag back to false leaves
 prior payments intact.
+
+For games that issue incremental cosmetic currency, review the metric before
+setting `points_per_unit`. Use a server-verified sum with a stable event ID.
+A rate of one adds one point per verified unit. Leave the rate at zero for
+ordinary progression, balance reads and activity already paid by missions.
+The daily unit cap multiplied by the rate must be at most 1,000. Events
+crossing the cap wait for review. Set the rate explicitly to zero to disable
+new awards. Omitting it preserves the current setting.
