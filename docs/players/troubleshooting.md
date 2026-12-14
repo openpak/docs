@@ -21,12 +21,43 @@ without needing server logs:
    two network-switching tools on one console. Strict NAT / CGNAT can block direct peer-to-peer
    connections in games without relay fallback.
 
+## Switch NAT Type F
+
+If you can sign in but cannot join a race or room, check
+[service status](https://status.openpak.org) first. A failed NAT test alone cannot tell
+you whether the cause is your Switch, router, provider or a service outage.
+
+1. Open **OpenPak Switch Patcher** on your emuMMC. If **X Network Diagnostics** is
+   missing, update the patcher from the OpenPak eShop. On older builds (v0.3.41 or
+   later), select **OpenPak** again and reboot to refresh the hosts files.
+2. With OpenPak active, press **X** from the network list. If the hosts files need
+   attention, back up any custom edits first. Press **A** for **Repair network
+   configuration**, then **A** to confirm or **B** to cancel. Repair replaces managed
+   hosts files and sets competing files aside. An existing `.bak` keeps the original
+   copy, so edits made since that backup can be lost. Leave the backups in place.
+3. **Reboot** after repair, even if you chose Later. The reminder only tracks changes
+   made while the patcher is open. Return to diagnostics and press **X** to retest.
+
+| Result | Next step |
+| --- | --- |
+| DNS fails, returns a blocked address or gives the same address twice | Check for another network tool or DNS filter. Keep OpenPak's protections in place. The UDP checks use OpenPak addresses directly, so they can pass even when DNS fails. |
+| Network profile or sign-in configuration unavailable | Check your internet connection and service status. A successful response only confirms the public endpoint answered. Verify your Switch under **Linked platforms** on [your account](https://openpak.org/account). |
+| One or more UDP replies missing | Compare the test on another trusted network. If it only fails at home, ask your network administrator about outbound UDP 10025 and 10125 and return traffic. |
+| External mapping varies by destination | Your network may restrict direct connections. Compare another network and ask your provider about NAT or CGNAT. This result cannot identify CGNAT by itself. |
+| All checks pass but the game still fails | Check both players' game updates and try another peer. These checks cannot assign a NAT grade or guarantee a match. |
+
+Press **Y** on the results screen to replace `/switch/openpak/diagnostics.txt` on the SD
+card. It contains the patcher version and check results. It excludes addresses, account
+details and packet contents. Nothing is uploaded automatically. Share just that file,
+the error code, game version and whether another network helped.
+
 ## Switch error codes
 
 | Code | What it means | What to do |
 | --- | --- | --- |
 | **2124-3001** | "A software update is required." OpenPak only accepts the latest version of each game. | Update the game to its latest version. OpenPak never forces a download; it only refuses old versions. |
 | **2123-0011** | The console could not register its device certificate, so nothing can sign in. This happens when the emuMMC is set to hide the console's identity (`blank_prodinfo_emummc=1` in `/exosphere.ini`), which tools that prepare a console for Nintendo often set. | Open OpenPak Switch Patcher and select **OpenPak** again: it turns that setting off while OpenPak is active, and back on when you select Nintendo. Reboot afterwards. |
+| **2618-0201** | The game could not connect to another player. | Follow the [Switch NAT checks](#switch-nat-type-f) on both consoles. |
 | **2618-0006** | A game's NAT check failed, usually at once. The NAT-check names were answered by the console's own host rules instead of a real resolver, often because of a broad wildcard rule (such as `*.nintendo.net`) added by hand or by another tool. | Reapply OpenPak with Switch Patcher v0.3.41 or newer and reboot. It sets competing rules aside automatically. Keep the `.bak` files. If it persists, check the status page: the NAT-check servers may be down. |
 | **2124-5110** | The OpenPak account is suspended or has been deleted. | If you think this is a mistake, write to [contact@openpak.org](mailto:contact@openpak.org). |
 | **2124-0041** | The console could not get a sign-in token for this game. | Report the game, with its title and version (see below). |

@@ -95,7 +95,10 @@ the list:
   v&lt;n&gt;"*: where the rules came from. Without a connection it says *"Offline: using the
   saved OpenPak network rules."*
 
-The footer shows **A** Select and **B** Exit.
+Use **A** to select a network and **B** to exit. If the footer shows **X Network
+Diagnostics**, press **X** to check the hosts files, DNS, sign-in configuration and UDP
+connectivity. See [NAT Type F and connection errors](../troubleshooting.md#switch-nat-type-f)
+for repair steps and how to save a report.
 
 If the console runs an unsupported firmware, selecting OpenPak is refused before anything is
 written: *"OpenPak requires firmware 22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0 — this console runs
