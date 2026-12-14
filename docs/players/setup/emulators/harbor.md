@@ -28,9 +28,11 @@ same Regular Battle waiting room. Turf War needs eight players to start. Both pl
 could create a Private Battle, but joining a friend's room failed. A completed match
 remains unverified.
 
-In **Splatoon 3** (11.3.0), a communication error can appear after the multiplayer
-maps update. If this happens, report your game version, region and the time in UTC.
-An incomplete Splatfest announcement can affect lobby access. Keep your save.
+In **Splatoon 3** (11.3.0), Harbor reached the online lobby and opened the
+Regular Battle menu. Reaching the search screen alone does not confirm a match.
+If the search stalls, cancel it and report your game version, region and time in
+UTC. Keep your save. OpenPak hides Splatfest announcements when the required
+event files cannot be opened.
 
 ## What you need
 
