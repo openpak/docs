@@ -20,7 +20,7 @@ Public alpha supports **Nintendo Switch hardware** and **Harbor** (OpenPak's Swi
 
 | Path | Supported platform & versions | What you need | Full guide |
 | --- | --- | --- | --- |
-| **Nintendo Switch (hardware)** | CFW-capable Switch · **hekate** (v6.5.5 for 23.5.0) · **Atmosphère 1.12.2** · firmware **22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0** only | emuMMC (strongly recommended), NSP installer, OpenPak Switch Patcher release, latest game updates | [Switch setup](setup/switch.md) |
+| **Nintendo Switch (hardware)** | CFW-capable Switch · [Matching hekate and Atmosphère builds](setup/switch.md#what-you-need) · firmware **22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0** only | emuMMC (strongly recommended), NSP installer, OpenPak Switch Patcher release, latest game updates | [Switch setup](setup/switch.md) |
 | **Harbor (Switch emulator)** | **Windows** (x64 or ARM64), **macOS** (Apple silicon), **Linux** (x86_64 or ARM64) or **Android** (ARM64, Android 10+, legacy APK). | Your own Switch `prod.keys`, firmware (23.0.1 and 23.5.0 tested on desktop; 22.5.0 on Android), latest game dumps | [Harbor setup](setup/emulators/harbor.md) |
 | **Companion app (optional)** | **Android** (`openpak/app` releases). **iOS is not published yet.** | OpenPak account | [Companion app](app.md) |
 
@@ -118,23 +118,15 @@ You can undo OpenPak at any time, even without signing in to `openpak.org`.
 
 1. Open **OpenPak Switch Patcher** from the HOME menu.
 2. Select **Nintendo** and accept the reboot.
-3. This restores every file backed up in `/switch/openpak/system` and removes OpenPak's host
-   rules, certificate, boot package pointer and patches.
+3. The patcher restores your original hosts files and boot configuration and removes its patches.
 
 ### Switch hardware — recovery if the console will not boot normally
 
 - **After an accidental firmware update (`Failed to apply 'openpak_ksp'`):** press **POWER** to
   continue booting into hekate/Atmosphère, open **OpenPak Switch Patcher**, select **Nintendo**,
   and reboot.
-- **PC SD-card-reader recovery (if you cannot launch Switch Patcher):**
-  1. Power off the Switch and insert the microSD card into a PC.
-  2. **Do not delete `/switch/openpak/system`** until your original files are restored.
-  3. Restore your original `bootloader/hekate_ipl.ini` from `/switch/openpak/system` (or remove
-     any entry pointing to `atmosphere/package3-openpak`) and delete
-     `atmosphere/package3-openpak` and `bootloader/ini/openpak.ini`.
-  4. Open `/atmosphere/hosts/default.txt` and `/atmosphere/hosts/emummc.txt` and remove the
-     OpenPak-marked host block (or restore the backed-up copies from `/switch/openpak/system`).
-  5. Reinsert the SD card and boot your normal hekate entry.
+- **If you cannot launch Switch Patcher**, follow [PC recovery](setup/switch.md#recovery-using-a-pc-sd-card-reader).
+  Keep the backups in both `/atmosphere/hosts/` and `/switch/openpak/system`.
 
 See [Switch setup — Switch back to Nintendo](setup/switch.md#switch-back-to-nintendo) for the
 complete list of files Switch Patcher touches.

@@ -11,13 +11,13 @@ without needing server logs:
 2. **Reboot:** Consoles read their network setup only at boot. After installing, re-applying or
    switching networks, reboot.
 3. **Supported client & firmware:** Verify Switch firmware (`22.5.0`, `23.0.0`, `23.0.1`, `23.5.0` or `23.6.0`),
-   Atmosphère `1.12.2` and the latest OpenPak Switch Patcher (or latest Harbor release).
+   [matching hekate and Atmosphère builds](setup/switch.md#what-you-need) and the latest OpenPak Switch Patcher (or latest Harbor release).
 4. **Account link:** Confirm your console/emulator appears under **Linked platforms** at
    [openpak.org/account](https://openpak.org/account).
 5. **Latest game version & server state:** OpenPak refuses outdated games (`2124-3001`), and
    *Requestable* / *Research* titles on [openpak.org/titles](https://openpak.org/titles) are not
    supported alpha games yet.
-6. **NAT & network rules:** Remove competing wildcard rules in `/atmosphere/hosts/` and never run
+6. **NAT & network rules:** Reapply OpenPak with the latest Switch Patcher and reboot. Never run
    two network-switching tools on one console. Strict NAT / CGNAT can block direct peer-to-peer
    connections in games without relay fallback.
 
@@ -27,7 +27,7 @@ without needing server logs:
 | --- | --- | --- |
 | **2124-3001** | "A software update is required." OpenPak only accepts the latest version of each game. | Update the game to its latest version. OpenPak never forces a download; it only refuses old versions. |
 | **2123-0011** | The console could not register its device certificate, so nothing can sign in. This happens when the emuMMC is set to hide the console's identity (`blank_prodinfo_emummc=1` in `/exosphere.ini`), which tools that prepare a console for Nintendo often set. | Open OpenPak Switch Patcher and select **OpenPak** again: it turns that setting off while OpenPak is active, and back on when you select Nintendo. Reboot afterwards. |
-| **2618-0006** | A game's NAT check failed, usually at once. The NAT-check names were answered by the console's own host rules instead of a real resolver, often because of a broad wildcard rule (such as `*.nintendo.net`) added by hand or by another tool. | Remove your own wildcard rules for Nintendo names from `/atmosphere/hosts/`, re-apply OpenPak with the latest OpenPak Switch Patcher and reboot. If it persists, check the status page: the NAT-check servers may be down. |
+| **2618-0006** | A game's NAT check failed, usually at once. The NAT-check names were answered by the console's own host rules instead of a real resolver, often because of a broad wildcard rule (such as `*.nintendo.net`) added by hand or by another tool. | Reapply OpenPak with Switch Patcher v0.3.41 or newer and reboot. It sets competing rules aside automatically. Keep the `.bak` files. If it persists, check the status page: the NAT-check servers may be down. |
 | **2124-5110** | The OpenPak account is suspended or has been deleted. | If you think this is a mistake, write to [contact@openpak.org](mailto:contact@openpak.org). |
 | **2124-0041** | The console could not get a sign-in token for this game. | Report the game, with its title and version (see below). |
 

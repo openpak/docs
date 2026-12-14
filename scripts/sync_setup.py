@@ -39,6 +39,23 @@ def api(path):
     return json.loads(subprocess.check_output(["gh", "api", "repos/openpak/" + path]))
 
 
+def check_switch_guides(readme, saves):
+    # These requirements change independently of the general firmware list.
+    guide = (PLAYERS / "setup/switch.md").read_text()
+    boot = re.search(r"\[hekate\]\([^)]+\) \(([^)]+)\), \[(Atmosphère [\d.]+)\].*?\(corrected build (`[a-f0-9]+`)\)", readme)
+    if not boot:
+        raise ValueError("Check tagged hekate and Atmosphère requirements")
+    hekate, atmosphere, build = boot.groups()
+    required = ", ".join("v" + pair for pair in hekate.split(", "))
+    if required not in " ".join(guide.split()) or f"**{atmosphere}** (corrected build {build})" not in guide:
+        raise ValueError("Update Switch setup boot requirements from the patcher README")
+    gate = re.search(r"Firmware gate\.\*\* .*?reports ([\d., or]+)\. The", saves)
+    if not gate or f"On firmware **{gate[1]}**" not in guide or (
+        f"Switch (firmware {gate[1]})" not in (PLAYERS / "cloud-saves.md").read_text()
+    ):
+        raise ValueError("Review Save Data Cloud firmware in both player guides")
+
+
 def main():
     choices = []
     for repo, options in PACKAGES.items():
@@ -59,6 +76,8 @@ def main():
             if len(matches) != 1:
                 raise ValueError("Check tagged Switch Patcher firmware requirements")
             firmware = matches[0]
+            saves = api(repo + "/contents/docs/save-data-cloud.md?ref=" + tag)
+            check_switch_guides(readme, base64.b64decode(saves["content"]).decode())
     old = json.loads(OUTPUT.read_text())["firmware"] if OUTPUT.exists() else "22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0"
     updates = {}
     for file, count in [("setup/switch.md", 2), ("start-here.md", 1), ("troubleshooting.md", 2)]:

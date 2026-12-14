@@ -11,7 +11,7 @@ NSP, and after that it is updated from the OpenPak eShop like any other software
 ## What you need
 
 - A Switch that can run custom firmware, with **hekate** as the bootloader (v6.5.5 for
-  firmware 23.5.0) and **Atmosphère 1.12.2** (the official release package) booted from hekate
+  23.5.0, v6.5.6 for 23.6.0) and **Atmosphère 1.12.3** (corrected build `5a18bc2f0`) booted from hekate
   with a standard `pkg3` or `fss0` entry in `bootloader/hekate_ipl.ini`.
 - An NSP installer such as DBI, Goldleaf or Tinfoil.
 - System firmware **22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0**. OpenPak Switch Patcher refuses to install on any other
@@ -156,22 +156,21 @@ If a step looks different, see [troubleshooting](../troubleshooting.md).
 
 Selecting OpenPak:
 
-- writes a marked block of host rules into `/atmosphere/hosts/default.txt` and
-  `/atmosphere/hosts/emummc.txt`, pointing the services OpenPak serves at OpenPak. Anything
-  else in those files is kept. Other tools' redirects for the same names are commented out so
-  the choice really decides where the console goes;
+- saves existing `default.txt` and `emummc.txt` in `/atmosphere/hosts/` as `.txt.bak` files
+  and writes only OpenPak rules to the active files. Since v0.3.41, the patcher also moves
+  `sysmmc.txt` and `emummc_*.txt` aside with the same `.bak` suffix. Reapplying OpenPak
+  keeps the original backups. Selecting **Nintendo** restores them.
 - installs the OpenPak certificate authority so the console trusts OpenPak's servers;
 - builds `/atmosphere/package3-openpak` (Atmosphère with OpenPak's changes) and points your
   hekate entries at it; the original package is left untouched;
 - turns on the console's device certificate for the emuMMC (`blank_prodinfo_emummc=0` in `/exosphere.ini`, needed to sign in — see [Exosphère & serial number blanking](#exosphere-serial-number-blanking));
 - installs OpenPak's News channels and the patches that let the console's News read them;
-- on firmware 23.0.x and 23.5.0, lets Save Data Cloud accept OpenPak's save keys when your console's 256-byte FS KSP modulus is on the SD card (see [Cloud saves](#cloud-saves));
+- on [supported cloud save firmware](#cloud-saves), lets Save Data Cloud accept OpenPak's save keys when your console's 256-byte FS KSP modulus is on the SD card (see [Cloud saves](#cloud-saves));
 - installs one small data-only patch for **Crash Team Racing Nitro-Fueled**, which checks a
   key inside the game itself that no console-level change can reach. It is the only game
   patch OpenPak ships, and it is removed when you select Nintendo.
 
-Backups of every file it changes are kept in `/switch/openpak/system`. **Do not delete that
-folder while OpenPak is enabled.**
+**Keep both `/switch/openpak/system` and the backups in `/atmosphere/hosts/` while OpenPak is enabled.**
 
 !!! info "A console on OpenPak reaches only OpenPak"
     System updates, the vendor eShop, telemetry and every third-party service a game dials go
@@ -200,12 +199,20 @@ If the Switch will not boot into the HOME menu so you can open Switch Patcher (f
 interrupted write or unsupported firmware update):
 
 1. Power off the console and put the microSD card in a PC.
-2. Keep `/switch/openpak/system` intact — it holds your backed-up original files.
-3. Restore `bootloader/hekate_ipl.ini` from `/switch/openpak/system` (or remove references to
-   `atmosphere/package3-openpak`), and delete `atmosphere/package3-openpak` and
-   `bootloader/ini/openpak.ini`.
-4. Remove the OpenPak-marked host block from `/atmosphere/hosts/default.txt` and
-   `/atmosphere/hosts/emummc.txt` (or restore the backups from `/switch/openpak/system`).
+2. Copy `/switch/openpak/system`, `/bootloader` and `/atmosphere/hosts` to your PC before editing.
+3. Restore `/switch/openpak/system/boot.original` as `/bootloader/hekate_ipl.ini` if available.
+   Otherwise remove references to `atmosphere/package3-openpak` and remove only `openpak_ksp`
+   from any `kip1patch` lists, dropping the line if empty. Move `atmosphere/package3-openpak`
+   and `bootloader/ini/openpak.ini` off the card.
+4. In `/atmosphere/hosts/`, restore each patcher backup by removing its final `.bak` suffix.
+   For example, `default.txt.bak` replaces `default.txt`. Check `emummc.txt.bak`,
+   `sysmmc.txt.bak` and `emummc_*.txt.bak` too. Leave unrelated backups alone.
+
+    - If no backup exists for `default.txt` or `emummc.txt` and it contains only OpenPak rules,
+      move that file off the card.
+    - For v0.3.40 or earlier with mixed rules and no backup, remove only the marked OpenPak
+      block and strip the `#openpak-off#` prefix from rules the patcher disabled.
+
 5. Reinsert the SD card and boot your normal hekate entry.
 
 !!! warning "Before a firmware update"
@@ -217,7 +224,7 @@ interrupted write or unsupported firmware update):
 
 ## Cloud saves
 
-On firmware **23.0.0, 23.0.1 and 23.5.0**, the console's own **Save Data Cloud** screen can back up
+On firmware **23.0.0, 23.0.1, 23.5.0 or 23.6.0**, the console's own **Save Data Cloud** screen can back up
 to OpenPak. Setting this up is **optional**: if you skip it, OpenPak still works normally after you
 reboot (online play, Friend List, News and the OpenPak eShop do not need it, and you do not need
 to downgrade).
@@ -241,7 +248,7 @@ when your dumped console keys are on the SD card.
     If you prefer to create `sdmc:/config/openpak/ksp-retail-modulus.bin` on a PC instead of leaving
     `prod.keys` on the SD card:
 
-    1. Use `prod.keys` (Lockpick_RCM) and your own 23.0.0, 23.0.1 or 23.5.0 firmware NCA folder
+    1. Use `prod.keys` (Lockpick_RCM) and your own matching firmware NCA folder
        (dumped with TegraExplorer's *Dump Firmware*).
     2. Extract `nx/package2` from `0100000000000819` (FAT) or `010000000000081b` (exFAT) with
        **hactoolnet** (or strip the first `0x4000` bytes from a `BCPKG2-1-Normal-Main` dump):
@@ -283,7 +290,7 @@ See [cloud saves](../cloud-saves.md) for managing your uploaded saves.
 - Switch parental controls answer **fixed-allow** for free-communication checks during public
   alpha and are not a parental enforcement system (see
   [privacy, usage and support](../privacy.md#parental-controls-and-moderation-limits)).
-- Only firmware 22.5.0, 23.0.0, 23.0.1 and 23.5.0 are supported.
+- Only the firmware versions listed under [What you need](#what-you-need) are supported.
 - A Loader module of your own in `/atmosphere/kips` (an overclock module, for example) is
   loaded ahead of OpenPak's and can stop eShop titles from launching. OpenPak Switch Patcher names it in
   a warning and leaves it alone.

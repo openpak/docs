@@ -8,7 +8,7 @@ OpenPak keeps backups of your game saves under your account, whichever machine m
 
 ## How saves get there
 
-- **Switch (firmware 23.0.0, 23.0.1 and 23.5.0):** use the console's own **Save Data Cloud** screen.
+- **Switch (firmware 23.0.0, 23.0.1, 23.5.0 or 23.6.0):** use the console's own **Save Data Cloud** screen.
   Requires your own `prod.keys` (`sdmc:/switch/prod.keys` from Lockpick_RCM) so Switch Patcher can
   extract and cache your firmware's 256-byte FS KSP modulus on the console before you reboot
   through the matching hekate entry — see [Switch setup — Cloud saves](setup/switch.md#cloud-saves).
