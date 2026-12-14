@@ -83,6 +83,21 @@ the spot or at the next launch. Nothing is sent until you choose **Send**, or **
 
 [OpenVerse](https://verse.openpak.org/settings) uses your OpenPak avatar for your account menu, profile and posts. Change the picture in [your OpenPak account](https://openpak.org/account). The previous picture may stay visible for five minutes.
 
+## Talking to Pakka
+
+Pakka chat is available to adults with unsupervised accounts after they
+accept the data-use notice. Google Antigravity processes messages and short
+summaries of any lookups needed to answer you. Automated safety checks can
+also review recent messages and flag concerns for staff. Keep passwords,
+access tokens and personal details out of chat. Automatic filtering can
+miss sensitive information.
+
+OpenPak normally keeps conversations for 30 days after the last message.
+Delete a conversation to remove the saved chat sooner. Withdrawing consent
+stops new chat requests and leaves existing conversations in your history.
+If deletion or withdrawal fails, retry and check that the change took effect.
+Deleting a chat cannot recall information already processed by Google.
+
 ## Pakka on OpenVerse
 
 The [official Pakka profile](https://verse.openpak.org/users/2000000000) uses the jade mascot. Check the verified badge and profile link before trusting an announcement.
