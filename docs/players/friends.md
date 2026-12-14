@@ -97,3 +97,19 @@ experience. They do not change the official status or request a new game.
 The pilot covers live and beta games for eligible adult accounts. If you
 cannot find your game, check the [titles catalogue](https://openpak.org/titles).
 Use Help for a problem that needs a reply.
+
+### Channels and pilot builds
+
+Choose **Follow** to move a channel toward the top of your list. **Search**
+looks through the selected channel. Choose **Older messages** to go back
+and **Latest** to return. Your access is checked again on every request.
+If slow mode is on, wait the displayed number of seconds between posts.
+A moderator can see how many posts still await screening.
+
+The pilot builds are for testing. Android test APKs use a temporary key.
+Keep your existing signed installation if you rely on updates. The unsigned
+iOS bundle requires developer signing. Windows x64 and ARM64 packages need
+the Microsoft Edge WebView2 Evergreen Runtime. The macOS preview targets
+Apple silicon and Intel. Linux x64 and ARM64 archives require compatible
+system Qt libraries including WebEngine. Each desktop preview uses the same
+hosted Community page. Channels require an enabled pilot server.

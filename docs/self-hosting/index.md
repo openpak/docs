@@ -90,3 +90,14 @@ revisions of all three services, a private database and synthetic participants.
 The chat repository's deployment guide covers the service settings and membership
 setup. Check [Community data use](../players/privacy.md#community-pilot) before
 enabling model processing. The existing friend chat does not require the pilot.
+
+### Community pilot access rules
+
+Use PostgreSQL 15 or newer for the pilot. With an administrator account,
+select a channel and check current access for a role or enrolled member.
+Category rules apply first, then channel rules. At each level a member
+exception takes priority over role decisions. A denial wins a tie between
+roles. Choose Inherit to remove an exception. Moderation is limited to
+staff and private history requires access to the channel. Test with
+separate accounts before opening a category. Verify the change log, search,
+history, follows and removal of access on each client.
