@@ -53,8 +53,7 @@ Reading them there does not use them up, so the console still receives them.
 
 Community is invitation-only. Sign in with the invited adult account. Pilot builds place
 **Community** beside Chat on the account website and behind the forum icon on
-the app’s Friends tab. The desktop preview opens the same account page and
-uses the same sign-in and [two-factor check](account.md).
+the app’s Friends tab. The desktop app has its own Flutter sign-in screen and uses the same OpenPak account and [two-factor check](account.md). Sign in again when moving from the old preview.
 
 Pakka Updates shows news and links to the game sites. Enrolled players can
 choose a channel and send text, reply, react, report a post or start a room.
@@ -106,7 +105,7 @@ Check the latest revision before joining an event.
 
 ### Discuss an event on OpenVerse
 
-On the website or desktop, choose **Share to OpenVerse** on a supported
+On the website, choose **Share to OpenVerse** on a supported
 event and check the public game destination. **Open composer** starts a
 new draft with the cup link or the rotation time and schedule. Write your
 own text, mark spoilers if needed and review before posting. Opening the
@@ -122,13 +121,14 @@ A moderator can see how many posts still await screening.
 
 The pilot builds are for testing. Android test APKs use a temporary key.
 Keep your existing signed installation if you rely on updates. The unsigned
-iOS bundle requires developer signing. Windows x64 and ARM64 packages need
-the Microsoft Edge WebView2 Evergreen Runtime. The macOS preview targets
-Apple silicon and Intel. Linux x64 and ARM64 archives require compatible
-system Qt libraries including WebEngine. Each desktop preview uses the same
-hosted Community page. Channels require an enabled pilot server.
-On Linux, extract the archive and run `bin/openpak-community`. If you see a
-Qt copy relocation error, replace the archive with the latest pilot build.
+iOS bundle requires developer signing. Desktop packages for Linux, Windows and macOS contain the Flutter app.
+Extract the complete archive. On Linux launch `openpak-community` alongside
+the included `lib` and `data` directories. You need GTK 3, libsecret and
+Ayatana AppIndicator. The Linux tray uses a StatusNotifier host. On Windows,
+run `openpak-community.exe`. The macOS preview targets Apple silicon and Intel.
+Use the channel list on the left, or the # button in a narrow window.
+Game sites open in your default browser. Sign-in, channels, messages and
+game reports run in the app.
 
 ### Cups, rotations and reminders
 
