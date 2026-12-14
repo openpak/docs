@@ -39,4 +39,4 @@ Course lookup and play have been tested in Harbor with game version 3.0.3. A mis
 
 If Course World opens but search or play fails, record the error code, the time and time zone, and the last menu you selected. Include whether you saw course thumbnails and whether you used a Switch or Harbor. These details help distinguish a sign-in failure from a problem loading a course.
 
-Course World currently has no new in-game notifications to show. Endless Challenge does not yet supply courses. You can still browse Switch listings on OpenMaker.
+Course World currently has no new in-game notifications to show. The Endless Challenge difficulty menu opens, but **New Game** can report that the service is inactive. Choose **Courses** to play individual levels. You can still browse Switch listings on OpenMaker.
