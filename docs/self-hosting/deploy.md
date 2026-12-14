@@ -184,6 +184,19 @@ Some tools inherit the builder's user. Run them with the UID that owns the outpu
 directory. For rootless deployments, container UID 0 can map to the unprivileged host
 account. Check that mapping before migrating existing certificate or state mounts.
 
+## Stopping and restarting services
+
+Allow at least 10 seconds between sending `SIGTERM` and forcing a container
+to exit. Account, Chat, Leaderboards, Title Storage, Mods, Switch BAAS and
+NPLN stop accepting new requests and give active requests up to six seconds
+to finish. Long-lived streams can disconnect at the deadline. The remaining
+time lets the process release resources before the container runtime intervenes.
+
+Stop dependent services before Account. On startup, wait for Account's
+`/healthz` endpoint to return HTTP 200 before starting its dependents.
+A normal stop exits with status zero. If a service exits with a nonzero
+status, inspect the service and container logs before retrying.
+
 ## Staging and pinned releases
 
 For reproducible staging or contributor testing without production credentials:
