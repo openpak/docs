@@ -105,7 +105,19 @@ The pilot covers live and beta games for eligible adult accounts. If you
 cannot find your game, check the [titles catalogue](https://openpak.org/titles).
 Use Help for a problem that needs a reply.
 
+### Your sidebar and search
+
+The profile strip at the bottom of the desktop sidebar opens your display name and avatar editor. The microphone button mutes your current or next call. The headset opens voice rooms. User settings includes Do not disturb, Help & tickets and Sign out.
+
+Use the magnifying glass in a channel to open search. Move between matches with the arrows, Enter or Shift+Enter. Escape closes search. A plus beside the count means older results are available.
+
+### Rules and network status
+
+**Rules** shows Pakka’s published Discord rules as a dated copy. **Status** opens the [network dashboard](https://status.openpak.org/). Expand a network for individual checks. The native view refreshes every minute while active. A failed refresh labels the last known results.
+
 ### Updates
+
+The desktop and mobile apps include an archive of previously published Pakka announcements with their original dates and available pictures. The archive is a snapshot. Later Discord edits do not update it automatically.
 
 Open **Updates** to see announcements reviewed by OpenPak staff. Corrections
 and cancellations replace the earlier text under the same announcement.
@@ -146,7 +158,7 @@ game reports run in the app.
 
 ### Cups, rotations and reminders
 
-On desktop, open **Calendar** for a full month. The number beside a date counts its events. Select the day to see them in local time. Stage rotations list modes, rules and stage numbers. Look for Splatfests on the battle dates. Big Run, Eggstra Work, individual Challenge sessions, ARMS Party Crash, Tetris 99 Maximus Cups and timed Pokémon Tera Raids appear when their services publish a schedule. Calendar times follow your device. A Splatfest halftime marked UTC stays in UTC. Choose an event to see the schedule, game cover and available actions. Back returns to the day, then to the month. A multi-day cup appears on each day it runs. Select **Today** to return to the current date. Live events also appear in Updates.
+On desktop, open **Calendar** for a full month. The number beside a date counts its events. Select the day to see them in local time. Stage rotations list modes, rules and stage numbers. Look for Splatfests on the battle dates. Big Run, Eggstra Work, individual Challenge sessions, ARMS Party Crash, Tetris 99 Maximus Cups and timed Pokémon Tera Raids appear when their services publish a schedule. Calendar times follow your device. A Splatfest halftime marked UTC stays in UTC. Choose an event to see the schedule, game cover and available actions. Back returns to the day, then to the month. A multi-day cup appears on each day it runs. Select **Today** to return to the current date. The desktop Updates feed keeps announcements separate from live rotations.
 
 When the organiser enables the game feeds, the schedule shows separate
 Wii U and Switch cups and Splatoon 3 rotations. Check the game, local time
