@@ -194,6 +194,7 @@ Every service unit on the primary box, the ports it publishes and its health end
 | `openpak-registry` | `website:latest` | 127.0.0.1:20140/tcp | - | OpenPak v2 network registry (/api/v2/network) |
 | `openpak-resident-evil-the-mercenaries-3d` | `nex:latest` | (host network) | - | OpenPak NEX title resident-evil-the-mercenaries-3d (Wii U / 3DS) |
 | `openpak-rewards` | `rewards:latest` | 127.0.0.1:20180/tcp | `:20180` | OpenPak rewards (points, missions and the reward shop; HTTP 20180) |
+| `openpak-rotationator-api` | `rotationator:latest` | none | - | OpenPak Rotationator Splatfest API (Wii U BOSS publisher) |
 | `openpak-rotationator` | `rotationator:latest` | none | - | OpenPak Splatoon 1 rotation generator (rotationator, oneshot, fired by openpak-rotationator.timer) |
 | `openpak-saves` | `saves:latest` | 127.0.0.1:20020/tcp | - | OpenPak cloud saves |
 | `openpak-shiro` | `shiro:latest` | none | - | OpenPak Shiro Games backend (Northgard first): logging stubs until captures |
