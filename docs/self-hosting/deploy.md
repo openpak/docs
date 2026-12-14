@@ -184,6 +184,15 @@ Some tools inherit the builder's user. Run them with the UID that owns the outpu
 directory. For rootless deployments, container UID 0 can map to the unprivileged host
 account. Check that mapping before migrating existing certificate or state mounts.
 
+## Smash Ultimate Online startup
+
+If Super Smash Bros. Ultimate disconnects after sign-in and the Switch NEX log shows
+`NotImplemented` for DataStore (`0x73`) methods `0x3D` and `0x53`, check the server
+version. Switch NEX `v0.23.1` restores the empty-list replies for these calls with
+core storage enabled. Keep core storage enabled for standard data operations.
+To verify the change, enter **Online** and check that the menu opens. Successful
+replies alone do not confirm matchmaking or replay sharing.
+
 ## Stopping and restarting services
 
 Allow at least 10 seconds between sending `SIGTERM` and forcing a container
