@@ -140,7 +140,15 @@ In **Don’t Starve Together** on Switch, open **Shop** from the main menu.
 The counter under **Bolts of Cloth** shows your Rewards balance. Each Bolt
 represents one point. If you earned or spent points elsewhere, select
 **Log Out** in the game and then **Play!** to refresh the balance and prices.
-Reopening the Shop alone can leave the old amount on screen.
+Without the optional refresh, reopening the Shop alone can leave the old
+amount on screen.
+
+For **Harbor** with Switch version **1.29.0** of the game, the optional
+[Shop refresh tool](https://github.com/openpak/klei/tree/main/tools/wallet)
+uses your own game files. With it installed, opening the Shop requests your
+balance again. The Shop checks about every 30 seconds while it is active.
+Sign in again for updated prices or if the game clears its update cache.
+On a physical Switch, use **Log Out** and **Play!**.
 
 Support varies by title. A game can earn points without showing a balance or
 offering checkout. If your balance looks old, check the linked account, reopen
