@@ -112,6 +112,21 @@ points. Check your missions in Rewards. Some missions credit points automaticall
 when the server records completion. For others, select **Claim**. Repeating a
 claim does not pay twice.
 
+Your first qualifying online session earns **5 points per game** in Splatoon,
+Splatoon 2, Mario Kart 8 Deluxe, ARMS, Terraria, Minecraft: Wii U Edition,
+Clubhouse Games: 51 Worldwide Classics, Super Mario 3D World + Bowser’s Fury,
+Super Mario Bros. Wonder, Human: Fall Flat and Duck Game. In Super Mario Maker 2,
+playing different courses and uploading courses earn separate milestone rewards.
+You earn **2 points** for the first of each. These rewards are automatic.
+Past activity can count when your missions next update. Already claimed rewards
+stay claimed.
+
+Spend points on the **Rewards Shop** on the OpenPak website, including
+Stumble Guys cosmetics for your linked account. Sign back in to Stumble Guys
+to pick up new items. In Fall Guys the game server reports the balance as
+**Kudos** when the game requests its wallet. This is display only. If the
+account is unlinked or Rewards is unavailable, the server returns zero.
+
 A supported cosmetic shop can show the same points under its own currency name.
 One displayed unit equals one Rewards point. Buying a cosmetic there also reduces
 your Rewards Shop balance. There is no transfer step or real-money purchase.
