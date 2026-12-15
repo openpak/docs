@@ -189,6 +189,16 @@ While the desktop window is focused, use **Ctrl+Shift+M** to toggle your microph
 
 Open **Voice channels → Voice rooms** to see your current supported game, active public rooms and private code entry. The list refreshes every 20 seconds. Choose **Join room** to talk or **+** to start a public room. Up to eight people can connect. A room disappears from the list when the last person leaves. For an invitation-only conversation, create a code room instead.
 
+### Share video in a call
+
+In the native app, join a voice room, select **Turn on camera**, then confirm **Share camera**. Allow camera access if prompted. Joining alone leaves your camera off. Anyone in the room can choose **Watch camera**, including people who join later. Use an invite code if you want to limit the audience.
+
+- Your preview shows how many people have requested video. Select **End video** or the red camera icon in the call strip to stop sharing.
+- **Stop watching** closes someone else's video for you. Muting or deafening affects audio only.
+- Your camera stays on while you browse OpenPak. Minimizing the desktop window, closing to the tray or putting the app in the background stops video. Turn it back on explicitly when you return.
+
+A video stream uses extra upload bandwidth for each viewer. If the picture stalls, stop video and continue on voice. Participants with an older client can still use voice.
+
 For supported Switch games, use the app to join the room associated with your game or enter the code shown on the console. Audio runs on your phone or computer. Only share codes with people you want in the room. Joining or creating a room starts microphone access. Use **Mute** or **Leave** before hiding the window. Closing to the tray can keep a call active.
 
 Community posts, including posts in role-restricted channels,
