@@ -186,20 +186,28 @@ account. Check that mapping before migrating existing certificate or state mount
 
 ## Smash Ultimate Online startup
 
-If Super Smash Bros. Ultimate disconnects after sign-in and the Switch NEX log shows
-`NotImplemented` for DataStore (`0x73`) methods `0x3D` and `0x53`, check the server
-version. Switch NEX `v0.23.1` restores the empty-list replies for these calls with
-core storage enabled. Keep core storage enabled for standard data operations.
-If **Online** opens but a communication error follows, check for unsupported
-DataStore methods `0x5F`, `0x54`, `0x3C` and Utility (`0x6E`) method `0x0B`.
-Switch NEX `v0.23.2` restores the legacy empty replies for those DataStore calls,
-returns an empty event list and corrects the format of Utility method `0x09`.
+If Super Smash Bros. Ultimate disconnects after sign-in, drops with `2306-0332`
+after sitting in the **Online** menu for two minutes, or shows an unstable
+connection warning when entering **Quickplay**, check the Switch NEX server
+version:
 
-Test the menu and **Quickplay** separately. Leave **Online** open for a minute,
-then try to find a match. If Quickplay reports an unstable connection, record
-the time with time zone, the exact error code if shown and whether an opponent
-was found. The warning alone cannot identify a Wi-Fi issue. Matchmaking and
-replay sharing remain unverified.
+- Switch NEX `v0.23.1` and `v0.23.2` restored baseline startup replies when
+  core storage (`SWITCH_NEX_CORE_STORAGE=datastore`) is enabled. Keep core
+  storage enabled for standard data operations.
+- Switch NEX `v0.23.17` answers the Smash Ultimate startup DataStore (`0x73`)
+  extensions with their structured shapes (`0x3C`, `0x3D`, `0x53`, `0x54`,
+  `0x5F`, `0x61`) in both core-backed and legacy modes, returns the structured
+  pre-Quickplay eligibility reply for Utility (`0x6E`) method `0x0A`,
+  title-gates MatchmakeExtension (`0x6D`) method `0x3A` for Smash queue groups,
+  and keeps idle secure PRUDPLite/WebSocket sessions alive with keepalive pings
+  and control-frame deadline refreshes.
+
+Test the menu and **Quickplay** separately. Leave **Online** open for more than
+two minutes, then try to find a match. If a `2306-0502` or unstable connection
+error still appears, record the time with time zone, the exact error code and
+whether an opponent was found so it can be correlated with the service log.
+Matchmaking and replay sharing still require live console or Harbor
+verification.
 
 ## Stopping and restarting services
 
