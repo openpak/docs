@@ -146,7 +146,9 @@ Choose a language, a troubleshooting room, Bugs, Suggestions or a platform in Co
 
 ### OpenVerse from desktop
 
-Choose a game under **Games** to open its OpenVerse feed. Use the title menu to switch editions and the chat bubble to open the local Community channel. The **OpenVerse** section also lets you search all supported games.
+**Games** starts empty and shows only your selected OpenVerse communities. Choose **+** to add games by title or console. Select a saved title to open its feed. If you remove the last title, **+** stays available.
+
+In **Updates**, Pakka’s announcements omit automatic discussion links that lead back to the same post. Links to other destinations remain available.
 
 Switch between **Latest** and **Popular** or open **Replies** to read a thread. Choose **New post** or **Reply**, check the game and console, then write your message. Select **Spoiler** to hide the text until readers reveal it. **Preview** shows the draft without publishing. Return with **Edit**, or use the filled post button to publish. Closing an unsent draft asks whether to keep editing or discard it. Posts are public and limited to 280 characters. If prompted, review OpenVerse’s rules before posting and refresh the feed. A read-only account or closed community can still browse when permitted.
 
