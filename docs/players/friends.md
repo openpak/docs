@@ -228,7 +228,7 @@ Open **Voice channels → Voice rooms** to see your current supported game, acti
 
 ### Share video in a call
 
-In the native app, join a voice room, select **Turn on camera**, then confirm **Share camera**. Allow camera access if prompted. Joining alone leaves your camera off. Anyone in the room can choose **Watch camera**, including people who join later. Use an invite code if you want to limit the audience.
+In the native app, join a voice room and select **Turn on camera**. On desktop, select a webcam and check the private preview. If the picture is wrong, select **Choose another**. Confirm **Share camera** to go live. On a phone, use **Switch camera** on your own video to change lenses during the call. If switching fails, video stops and voice stays connected. Allow camera access if prompted. Joining alone leaves your camera off. Anyone in the room can choose **Watch camera**, including people who join later. Use an invite code if you want to limit the audience.
 
 - Your preview shows how many people have requested video. Select **End video** or the red camera icon in the call strip to stop sharing.
 - **Stop watching** closes someone else's video for you. Muting or deafening affects audio only.
@@ -431,3 +431,9 @@ launches a game.
 If delivery is unconfirmed, reconnect and check access before retrying.
 Resending the unchanged draft retries the same message. Editing starts
 a new one. Losing channel access clears the draft.
+
+### Automatic updates for the Linux Community pilot
+
+With the pilot updater installed, an hourly check downloads successful Linux builds from GitHub Actions for your processor. It uses your existing GitHub CLI sign-in. The launcher applies a verified update the next time you fully quit and reopen Community. Closing to the tray leaves your current call running. If a download or library check fails, you keep the installed version.
+
+Run `~/.local/bin/openpak-community-update status` to see the active and pending build numbers. Zero means the original installation. Use `check` to check now or quit the app and use `rollback` to restore the previous build. To stop checks, run `systemctl --user disable --now openpak-community-update.timer`.
