@@ -90,7 +90,9 @@ protocol family, with one small package per game:
 - **NEX/PRUDP** (`nex`, `switch-nex`): one image; a container runs one title.
 - **NPLN** (`npln`) runs one title per container. Pokémon Scarlet and Violet
   share a server. Link Battle requests a matchmaking ticket, while joining a
-  room by code uses the game session service. Online sign-in can succeed even
+  Union Circle by code uses the game session service. Each player receives
+  their own session first in the ticket response so GameSync can use the
+  correct token. The room roster keeps its original order. Online sign-in can succeed even
   when a battle or Tera Raid fails. Both modes still need a full hardware test.
 - **Per-publisher backends** (`photon`, `demonware`, `eos`, `t17`, `klei`, `playfab` and
   others): one process for every title that uses that backend.
