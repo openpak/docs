@@ -2,9 +2,6 @@
 
 The record of online results observed on real hardware and OpenPak emulators, newest first. Each entry separates the owner's device test from server-side evidence; untested features stay explicit. Method: [Bringing a game online](online-compatibility.md). Served catalogue: [openpak.org/titles](https://openpak.org/titles).
 
-Project-wide record of observed online results. Each entry distinguishes the
-owner's device test from server-side evidence; untested features stay explicit.
-
 | Game | Platform / build | Backend | Verified result | Last verified |
 | --- | --- | --- | --- | --- |
 | Pokémon Violet (`01008F6008C5E000`) | Switch 4.0.0, Harbor desktop (`e2e7d811a9`) | NPLN `v0.16.2` | Entered Online Mode, opened the news page, disconnected and reconnected. The server created the player document on first sign-in and read it on reconnect. Scarlet, physical hardware and multiplayer features remain unverified. | 2026-12-14 |
