@@ -140,6 +140,12 @@ certificate and the private account adapter address. Keep the website and other 
 their existing TLS settings. The handler checks the HTTP host and path after the handshake
 and only forwards supported Nintendo account, NASC, CBVC and connection-test requests.
 
+If the handshake succeeds but **Next** still shows the connection prompt, check the
+status of `GET /v1/api/admin/mapped_ids` without logging query strings. Use
+[nn-account](https://github.com/openpak/nn-account) v0.19.4 or newer. A valid lookup
+for an unknown ID should return HTTP 200 with an empty `out_id`. A 404 can stop
+linking before the player reaches sign-in.
+
 ## 6. First account and admin
 
 Register on your site, confirm the email (the core sends it through the SMTP relay you set),
