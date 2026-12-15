@@ -5,7 +5,7 @@ switches the console between Nintendo's servers and OpenPak's, keeping each netw
 its own slot.
 
 !!! warning "Alpha, not yet verified on hardware"
-    OpenPak's 3DS servers are running and `nimbus.cia` / `nimbus.3dsx` now bundle all eight
+    OpenPak's 3DS servers are running and `nimbus.cia` / `nimbus.3dsx` now bundle all seven
     sysmodule and Miiverse `.ips` patches, the OpenPak CA and `nimbus.3gx`, but full end-to-end
     online play with OpenPak 3DS Patcher has not yet been verified on a real console.
 
@@ -18,7 +18,7 @@ its own slot.
 
 1. Download `nimbus.cia` (or `nimbus.3dsx`) from the
    [latest OpenPak 3DS Patcher release](https://github.com/openpak/3ds-patcher/releases/latest)
-   (release `v2.2.2` or newer). The sysmodule patches, Miiverse patches, OpenPak CA and plugin
+   (release `v2.2.3` or newer). The sysmodule patches, Miiverse patches, OpenPak CA and plugin
    (`nimbus.3gx`) are carried inside the app.
 2. Install `nimbus.cia` with FBI (or copy `nimbus.3dsx` to `/3ds/` on your SD card).
 3. Reboot while holding **SELECT**, and make sure **Enable loading external FIRMs and modules**
@@ -29,6 +29,16 @@ its own slot.
 5. Sign in with your OpenPak account in the console's account settings.
 6. When a game needs the runtime plugin, open **OpenPak 3DS Patcher** and press **Y** to enable
    the plugin loader for that session, then launch the game from the HOME Menu.
+
+## Internet connection prompt in NNID Settings
+
+If **Next** asks for an Internet connection even while the top screen says **Internet**, run
+the Connection Test in System Settings. If it passes, confirm the patcher shows **OPENPAK**
+after rebooting. Version 2.2.3 uses slot 3, separate from Pretendo in slot 2.
+
+If linking still fails, report the time you tapped **Next**, your time zone, the patcher
+version and any error code. Leave your account linked and keep your backups. Never share
+your password or device certificates. Linking on retail hardware is still under verification.
 
 ## Undo
 

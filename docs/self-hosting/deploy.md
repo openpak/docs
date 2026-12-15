@@ -128,6 +128,18 @@ Publish the website through a TLS terminator on your own domain (Traefik, Caddy,
 the core, its gRPC port and every metrics port private. Console-facing names are served by the
 adapters, never by the website, so give them their own routes when you add adapters.
 
+### Nintendo 3DS account linking
+
+Some 3DS clients offer TLS 1.1 without sending a server name (SNI). A successful Internet
+Connection Test only verifies the connection check. NNID Settings can still fail before sign-in
+if the TLS listener rejects the next connection.
+
+When sharing a listener with PS3 Matching2, use the optional 3DS handler in
+[np-matching2](https://github.com/openpak/np-matching2) from v0.2.33. Configure a console
+certificate and the private account adapter address. Keep the website and other services on
+their existing TLS settings. The handler checks the HTTP host and path after the handshake
+and only forwards supported Nintendo account, NASC, CBVC and connection-test requests.
+
 ## 6. First account and admin
 
 Register on your site, confirm the email (the core sends it through the SMTP relay you set),
