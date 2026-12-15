@@ -8,8 +8,7 @@ applets and send only the network side to OpenPak.
 
 **Early.** Quay builds, starts as Quay, and runs commercial Wii U games the way Cemu does
 (New Super Mario Bros. U was run to in-game on 2026-10-27). The Wii U Menu and system
-applets have not been booted yet. The OpenPak menu and sign-in carried over from the earlier
-fork have not been verified in Quay, and no online game has been played with it.
+applets have not been booted yet. OpenPak sign-in and private room entry have been tested on Linux.
 
 ## Downloads
 
@@ -19,12 +18,13 @@ These are development builds. Online play is outside the public alpha.
 
 ## Sign in to OpenPak
 
-Quay has an OpenPak menu and sign-in, but they are not verified yet. On a real Wii U, see the
+Choose **OpenPak → Sign in to OpenPak** and sign in with your OpenPak account.
+Use separate accounts for two players on different consoles. On a real Wii U, see the
 [Wii U guide](../wiiu.md).
 
 ## Known limits
 
-- Online multiplayer remains unverified. Connecting to Friends does not establish that a game can join a lobby.
+- Entering a private room does not verify a full online race.
 - You supply the firmware and your own games.
 
 ## Mario Kart 8 on Wii U
@@ -33,6 +33,13 @@ Add the folder containing your game, matching update and DLC to Quay's game path
 Let the library finish scanning, then launch Mario Kart 8 from the library. On the
 European release, check for **Ver. 4.2** on the title screen. If you see the base
 version, let Quay finish scanning and reopen the game.
+
+For a private room, both players need to be Wii U friends. Choose **Online – One Player
+→ Friends and Rivals**. One player selects **Create Room** and finishes choosing a kart.
+The other selects the host marked with a checkered flag and chooses **Join**.
+Two Linux development builds reached the same private room. If the names are blank
+or the game closes when a friend starts hosting, update both clients to a build
+with the friends-only join fix. This test covered Wii U players only.
 
 To check local playback, choose **Single Player → Time Trials**, select a driver
 and kart, then choose **Mushroom Cup → Mario Kart Stadium → View Ghost**.

@@ -51,6 +51,15 @@ card. It contains the patcher version and check results. It excludes addresses, 
 details and packet contents. Nothing is uploaded automatically. Share just that file,
 the error code, game version and whether another network helped.
 
+### Mario Kart 8 Deluxe stops at Friends
+
+If **Friends** opens but **Create Room** returns a communication error, leave Online
+Play and reconnect. A server fix lets the game load the full tournament list before
+creating a private room. You do not need to delete your save or favorites.
+If the error persists, report the game version, time in UTC and whether the host
+saw a room ID. If the host received an ID and only the second player fails to join,
+check both players’ NAT types.
+
 ### Strict or low NAT in peer-to-peer rooms
 
 In peer-to-peer games without server relay (including *Mario Kart 8 Deluxe* on Switch,
