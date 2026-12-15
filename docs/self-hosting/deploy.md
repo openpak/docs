@@ -236,6 +236,24 @@ For reproducible staging or contributor testing without production credentials:
   (`22xxx`/`24xxx`), and fixed console ports should be reachable from outside; database, gRPC,
   internal HTTP (`20xxx`), and metrics (`+2`) listeners must remain internal-only.
 
+## Checking title services
+
+For titles served by `openpak/nex`, check `/healthz` from the website's network
+as well as from the game host. A successful loopback request alone cannot
+confirm that a container can reach the same endpoint. From NEX v1.25.2,
+`NEX_HTTP_ADDR` accepts a comma-separated list of listen addresses. If both
+paths are needed, specify loopback and the private address reached by your
+bridge, each with its port. Restrict ingress before enabling the second
+listener. Both listeners serve the same internal routes. Avoid wildcard
+bindings and keep the port off public networks.
+
+For Splatoon 3 on NPLN v0.18.9 or later, a rejected `CommitDocuments` log
+entry identifies the operation number, type, redacted path and reason.
+Check whether a required document or attachment was missing. A rejected
+batch applies none of its writes. A missing document on a read alone does
+not establish that a write failed. Keep player identifiers and payloads
+out of support reports.
+
 ## Switch title updates
 
 If you use the Switch NEX drain timer, put per-title image pins in the base
