@@ -132,6 +132,9 @@ Remove the dedicated key to stop new publications.
 
 Route the native live WebSocket and voice endpoints to the same website instance. The website tracks active calls in memory and checks DM access with the account service and group membership with the chat service. A website restart ends active calls. To test response synchronization, sign in on two clients with one account and call it from a consenting friend. Decline on one client and check that both banners disappear. Repeat with a group and verify that the other participants stay connected. Keep the existing STUN and TURN configuration for clients behind restrictive networks. Test with two consenting accounts and verify that an unrelated account cannot join using the call ID.
 
+The website migration `0031_private_call_history` creates a table for per-account call metadata. Expired entries are hidden after 720 hours and purged on startup and hourly. Check that the website can delete rows. History is saved on normal room closure, so an interrupted call can be missing after a restart.
+
+
 ### Community files
 
 Allow up to 1,500,000 bytes for the native Community JSON endpoint and 4,500,000 bytes for the form-encoded website endpoint. Keep these authenticated routes out of caches. Include attachment storage in database capacity planning. Pakka screens the post text only.

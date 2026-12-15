@@ -185,6 +185,9 @@ While the app is connected, incoming calls show an **Answer** button for 30 seco
 
 An unanswered outgoing call stops after 45 seconds. In a DM, the call ends when the other person hangs up. In a group, use **Leave** when you are finished. Do Not Disturb and group mute suppress incoming alerts.
 
+Open **DMs → Call history** to see up to 50 recent calls from the last 30 days. Choose **Missed** to filter them. Select **Call back** and confirm before the microphone starts. Calls appear when the room closes and only while you have access to the conversation. **Clear history** removes your records across devices. Other people keep their own history.
+
+
 ### Stay in voice while browsing
 
 **Your microphone stays active when you switch pages.** Select the call strip to return to the room, or use its microphone and hang-up buttons. On desktop, closing to the tray mutes the microphone and keeps the call connected. Minimizing keeps your current mute setting. You can unmute or leave from the tray. Signing out ends the call. If disconnected, rejoin from Voice rooms.
