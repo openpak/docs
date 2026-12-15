@@ -199,6 +199,14 @@ In the native app, join a voice room, select **Turn on camera**, then confirm **
 
 A video stream uses extra upload bandwidth for each viewer. If the picture stalls, stop video and continue on voice. Participants with an older client can still use voice.
 
+### Share your screen
+
+In a desktop voice room, select **Share screen** and choose a window or display. On Wayland, use the system picker. Review the private preview before selecting **Start sharing**. If the picture shows more than you intended, cancel and choose again.
+
+Anyone in the room can select **Watch screen** on desktop or mobile, even if they join later. Camera and screen sharing work independently. Your microphone keeps its existing setting. System audio stays off.
+
+Use the red screen icon in the call strip to stop sharing while browsing. Minimizing or closing to the tray also stops the stream.
+
 For supported Switch games, use the app to join the room associated with your game or enter the code shown on the console. Audio runs on your phone or computer. Only share codes with people you want in the room. Joining or creating a room starts microphone access. Use **Mute** or **Leave** before hiding the window. Closing to the tray can keep a call active.
 
 Community posts, including posts in role-restricted channels,
