@@ -45,6 +45,14 @@ Select **Unread** in DMs to see conversations with new messages. Select the unre
 
 Opening the latest messages in the foreground app clears the count. While you are searching or reading older messages, new messages stay unread. Your friend does not receive a read receipt. Messages from before this feature launched start as read.
 
+### Follow replies and pin messages
+
+Choose **Message actions → Reply** on a text message. A reply links to the original within the same conversation. An edit changes the preview. Deleting the original removes its text from the preview. **Quote reply** in the app copies an excerpt instead.
+
+In the app, select a reply count or preview to read that branch of the conversation. The composer shows which message you are replying to. Select **Back to conversation** to return. Reading replies or pins alone keeps unrelated messages unread.
+
+Either friend can pin or unpin a text message for both people. Select the pin icon in the app to filter the conversation. On the website, expand **Pinned on this page**. The website shows up to 200 messages per page. Select **Newer messages** for the next page. A preview is unavailable when the original is outside the current page.
+
 ### Edit, delete or react to a direct message
 
 In the app, open **Message actions** beside the timestamp. On the [website](https://openpak.org/account/chat), expand **Message actions** under the message.
