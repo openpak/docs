@@ -345,7 +345,7 @@ In a private conversation, type a member’s `@handle`. Only current participant
 
 ### React to an OpenVerse post
 
-Select the heart below a post or reply to react. Select it again to remove your heart. The app and website share the same count. You can react in **Updates** without starting a thread. In read-only feeds, **View discussion** appears only when there are existing replies.
+Choose **Add reaction** below an OpenVerse post or reply to search for emoji. On the OpenVerse website, paste one emoji. Select an existing reaction to join it or select your own to remove it. Each post or reply can have 20 different emoji plus the original heart. Select the heart below a post or reply to react. Select it again to remove your heart. The app and website share the same count. You can react in **Updates** without starting a thread. In read-only feeds, **View discussion** appears only when there are existing replies.
 
 ### Share a video on OpenVerse
 

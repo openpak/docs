@@ -241,6 +241,10 @@ the game feeds on its own schedule without sending your identity. Drafts
 pending a retry stay in the current client session. Closing the session
 can discard them. Account erasure removes follows and reminders.
 
+### OpenVerse emoji reactions
+
+Readers see emoji counts and their own selections. The reaction buttons do not list other players. OpenVerse stores a hashed account reference for each additional emoji so you can remove it from either client. Account erasure removes these selections on the connected service.
+
 ### OpenVerse video
 
 A clip on a public post or reply is public, including its sound. A spoiler hides the player until revealed but anyone with the clip link can watch it. Removing the post stops playback through OpenVerse. People may already have saved copies.

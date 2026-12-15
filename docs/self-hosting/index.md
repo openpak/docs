@@ -128,6 +128,10 @@ with revision 1. Have a different administrator approve it, then check the
 Updates channel. Use the next revision of the same key for corrections.
 Remove the dedicated key to stop new publications.
 
+### OpenVerse emoji reactions
+
+Deploy OpenVerse first with `OPENVERSE_DATABASE_URL` and `COMMUNITY_VERSE_KEY`. Grant the database role permission to create the `openverse_reactions` table on startup. Then upgrade the website with `COMMUNITY_VERSE_URL` and the matching key so account erasure reaches OpenVerse. Update clients last. Check that an emoji added to a test reply on the web appears selected in the app and can be removed there. Hearts continue to use the console Yeah feature.
+
 ### Private message reactions
 
 Roll out chat before the website and update clients last. No schema change is needed. Use two permitted test accounts to add the same emoji to a DM and a private group message, then add a second emoji. Verify that removing one leaves the other intact after a reload. Legacy DM clients display only the first reaction per person and replace their whole set on write.
