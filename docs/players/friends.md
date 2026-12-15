@@ -120,6 +120,12 @@ The pilot covers live and beta games for eligible adult accounts. If you
 cannot find your game, check the [titles catalogue](https://openpak.org/titles).
 Use Help for a problem that needs a reply.
 
+### Members and game activity
+
+Select the people icon beside OpenPak to open or hide the right sidebar. Wide desktop windows remember your choice. In smaller windows, close the panel to return to the conversation. The list shows active Community desktop sessions grouped by role. Select an avatar to open a player card.
+
+In **Preferences → Privacy**, choose who can see your current game. **Friends only** is the default. Choose **Community members** to share with the pilot or **Nobody** to hide it. Away, automatic idle and Do not disturb hide the game. Invisible removes you from the list. Changes appear on the next refresh. Recent games on your friend card are separate.
+
 ### Your sidebar and search
 
 Select your desktop sidebar avatar to edit your profile or choose Online, Away, Do not disturb or Invisible. Online switches to Away after five minutes without input in the app and returns when you interact. Do not disturb silences alerts. Invisible appears offline to friends. The arrow beside OpenPak collapses the shortcuts including Rules and Status. The app remembers your choice for this account. The microphone button mutes your current or next call. The headset opens voice rooms. The gear opens searchable preferences including password and two-factor authentication. Help and sign-out are on your avatar menu.
