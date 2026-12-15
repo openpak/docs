@@ -52,6 +52,10 @@ Open **Development → #bugs**, choose **Create thread**, and use a **private** 
 
 Type `!restart` before the last answer to begin again. Pakka confirms when the ticket reaches staff. Keep follow-ups in the same thread. Staff can read private tickets. Never post credentials, keys or unredacted logs. Use **#suggestions** for public ideas.
 
+If you can send messages in **#bugs**, the exact command `!ticket` also starts a private thread. Do not write your report in the public channel.
+
+For a Fluxer ticket, Pakka may send you a direct message with the ticket number. **Use Reply on that specific message** to share your text with the administrators in that ticket. An ordinary, unrelated DM is not copied. Use the private thread for screenshots. Support requests started on OpenPak or Discord continue through their original support channels.
+
 ## Turn on two-step sign-in (recommended)
 
 On your [account page](https://openpak.org/account), turn on two-factor sign-in. Add the key to
