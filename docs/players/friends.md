@@ -234,6 +234,12 @@ In the native app, join a voice room, select **Turn on camera**, then confirm **
 
 A video stream uses extra upload bandwidth for each viewer. If the picture stalls, stop video and continue on voice. Participants with an older client can still use voice.
 
+### Expand a camera or shared screen
+
+Select **Expand camera** or **Expand screen** on a video tile to fill the call area. Pinch or scroll to zoom, then drag to pan. **Reset zoom** or Ctrl+0 (Command+0 on Mac) fits the picture again. **Switch video** lists your own broadcasts and the streams you are already watching. Switching keeps those streams connected.
+
+Use **Return to voice room**, Escape or the system Back action to leave the expanded view. **Stop watching** closes only that stream. If the selected stream ends, the room reappears automatically.
+
 ### Share your screen
 
 In a desktop voice room, select **Share screen** and choose a window or display. On Wayland, use the system picker. Review the private preview before selecting **Start sharing**. If the picture shows more than you intended, cancel and choose again.
