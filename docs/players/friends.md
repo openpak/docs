@@ -181,6 +181,12 @@ Friends can see a brief typing indicator unless you are Invisible. The indicator
 
 **Your microphone stays active when you switch pages.** Select the call strip to return to the room, or use its microphone and hang-up buttons. On desktop, closing to the tray mutes the microphone and keeps the call connected. Minimizing keeps your current mute setting. You can unmute or leave from the tray. Signing out ends the call. If disconnected, rejoin from Voice rooms.
 
+**Deafen** turns off incoming voice and mutes your microphone. Select the headphones on the call strip or beside your name. **Undeafen** restores your previous microphone setting. Closing to the tray keeps your microphone muted when you undeafen. Choosing **Unmute** while deafened turns both directions back on.
+
+Select the sliders beside another participant to change their volume or **Mute for me**. These choices affect only what you hear in this call. Use **Reset listening controls** to return to 100%. Start low if you use headphones.
+
+While the desktop window is focused, use **Ctrl+Shift+M** to toggle your microphone and **Ctrl+Shift+D** to deafen or undeafen. Use **⌘** instead of **Ctrl** on Mac. Both controls are also available from the tray during a call.
+
 Open **Voice channels → Voice rooms** to see your current supported game, active public rooms and private code entry. The list refreshes every 20 seconds. Choose **Join room** to talk or **+** to start a public room. Up to eight people can connect. A room disappears from the list when the last person leaves. For an invitation-only conversation, create a code room instead.
 
 For supported Switch games, use the app to join the room associated with your game or enter the code shown on the console. Audio runs on your phone or computer. Only share codes with people you want in the room. Joining or creating a room starts microphone access. Use **Mute** or **Leave** before hiding the window. Closing to the tray can keep a call active.
