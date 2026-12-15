@@ -327,6 +327,14 @@ On desktop, expand **Troubleshooting** for **#help** (English), **#ayuda** (Span
 
 Choose a language, a troubleshooting room, Bugs, Suggestions or a platform in Community to read its OpenVerse discussions. Check the destination before submitting a public post. Use **Earlier messages** to view the old channel archive without publishing it. Rules and Updates are read-only. Each language community has its own welcome from Pakka. Staff channels, private support tickets, DMs and calls remain separate. Use a private ticket for personal information.
 
+### Paste a screenshot on desktop
+
+Copy a screenshot, click the message box and press **Ctrl+V** on Linux or Windows, or **Command+V** on Mac. You can also choose **Paste image** in the message box’s context menu. For OpenVerse, open a post or reply editor first.
+
+Review the thumbnail and remove any sensitive details before sending. Pasting stages a PNG in the draft. It does not publish the image. Remove an existing attachment before pasting another. If the clipboard contains only text, the keyboard shortcut pastes text as usual.
+
+If the screenshot is too large, crop it and copy it again. The PNG limit is 1 MiB and 8 million pixels in chat, or 8 MiB and 12 million pixels in OpenVerse. Keep both dimensions at or below 4096 pixels. To share an animated GIF, attach the original file.
+
 ### Drag a file into Community on desktop
 
 Drag one local file over a writable conversation and release it when **Drop to attach** appears. Review the attachment and select **Send** when ready. Remove the current attachment before dropping a replacement.
