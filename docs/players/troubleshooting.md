@@ -60,6 +60,7 @@ If **Join** is greyed out on the friend card, use the five-character room ID.
 The host selects **Create Room**, chooses a kart and presses **+** to show the ID.
 The other player opens **Friends** or **Friends and Rivals**, chooses **Search by
 Room ID** and enters the code. Share the ID only with the intended players.
+If an older server gives you an ID containing **Z**, recreate the room. The game disables that key.
 
 If the error persists, report the game version, time in UTC and whether the host
 saw a room ID. If the code was accepted but only the second player fails to join,
