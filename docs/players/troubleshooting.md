@@ -51,6 +51,16 @@ card. It contains the patcher version and check results. It excludes addresses, 
 details and packet contents. Nothing is uploaded automatically. Share just that file,
 the error code, game version and whether another network helped.
 
+### Strict or low NAT in peer-to-peer rooms
+
+In peer-to-peer Switch games without server relay (including *Mario Kart 8 Deluxe*),
+OpenPak checks each player's reported NAT properties before admitting them to an active
+room. Players with strict NAT (NAT Type C or D) are not seated into rooms containing
+incompatible peers (NAT Type B, C, or D) so the existing room stays connected instead of
+disconnecting everyone. Auto-matchmaking places them into an open-NAT (NAT Type A) room or
+starts a separate room, and direct friend or code joins to an incompatible room are
+refused. Consoles on the same home LAN can still join each other directly.
+
 ### Optional emuMMC NAT test
 
 This [experimental emummc.txt](../assets/switch-nat-trial-1/emummc.txt) sends the
