@@ -169,12 +169,11 @@ Open **Lobbies → Game servers** to search supported games. Only games with act
 
 The desktop **Lobbies** badge counts occupied rooms reported by game servers. Open the list to see when it last checked and how many servers responded. If rooms disappear, the last occupied time tells you when this session last saw one. It does not mean that room is still open.
 
-Use **Community groups** to browse player-hosted groups by game. Expand a lobby to see
-players, friend markers, capacity and the local closing time. **Host lobby**
-publishes a group to a game channel for up to two hours. Joining a
-room coordinates a group. You still need to join the game separately.
-Hosts can select **Close room** to end it early. Other players can leave
-without closing it. Posts from blocked players do not trigger unread badges.
+To organise a game in v0.37.1 or later, open **Lobbies → Community groups → Host lobby**. Choose a console or search the whole game catalogue. Check the console under the game title, select a game, optionally describe the mode, then choose a player limit. Confirm with **Host lobby**. Hosting requires permission to post on that platform. A catalogue listing does not guarantee working online play.
+
+The group is public for up to two hours. Keep private codes out of the description. Expand a card to see available handles, the host and the local closing time. Joining a group helps you coordinate with other players. Join the actual match separately in your game. Choose **Leave lobby** to leave or **Close lobby** to end a group you host.
+
+Posts from blocked players do not trigger unread badges.
 **Mark read** shares your progress across devices. Use the **bell** to mute a channel, its category or the whole Community app. Muting suppresses unread badges and Community reminders across devices. Unmuting a category preserves individual channel mutes. Desktop alerts, mobile push preferences and microphone mute are separate controls.
 
 Select an avatar in Friends, DMs, a channel or voice to open a player card. Select **Add friend** on a profile or enter a handle in Friends. You can accept, decline or cancel requests and remove friends. Only friends can start a message. When both friends qualify for the Community pilot, the card also shows up to five recent games and playtime. It leaves out real names and exact session times. OpenVerse posts show handles. Select an avatar to open the corresponding player card. Posts without a verified author are withheld from the app.
