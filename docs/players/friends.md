@@ -66,7 +66,7 @@ Open **DMs → New group** in the app or [Group messages](https://openpak.org/ac
 Open **Message actions** beside a group message. In the app, select the three dots.
 
 - Choose **Reply** to link to a message. The preview follows edits when you refresh. You can only see a preview if you could read the original after joining.
-- Choose an emoji to react. Each member can use each of the six emoji once per message. Tap your selected reaction again to remove it, or use **Remove** on the website.
+- Choose an emoji to react. Each member can use each emoji once per message. Tap your selected reaction again to remove it, or use **Remove** on the website.
 - Choose **Pin** to save a message for the group. Members can unpin it. Open **Pinned messages** in the app or **Pins** on the website.
 - Use **Search group** to find text across the history you can read. You can search within pins. **Earlier messages** continues through matching results. Reading search results or pins does not clear the conversation’s unread count.
 - On your own message, use **Edit message** or **Delete message**. Confirming deletion clears the text, reactions and pin for everyone and leaves a deletion marker.
@@ -121,7 +121,7 @@ In the app, open **Message actions** beside the timestamp. On the [website](http
 
 - Choose **Edit message** in the app or change your text on the website, then save. The message keeps its place and shows an edited label.
 - Choose **Delete message** on your own text and confirm to remove it for both people. Copies, notifications and excerpts that someone already quoted may remain.
-- Choose **React** in the app or select an emoji on the website. Each person can leave one reaction per text message. Select another to replace it, or use **Remove reaction**.
+- Choose **React** in the app or select an emoji on the website. Select another to add it. Tap a selected reaction to remove it.
 
 The app catches up on changes after reconnecting. Refresh the website to see a friend's changes. Older console clients may keep a local copy.
 
@@ -305,13 +305,19 @@ In **Updates**, Pakka’s announcements omit automatic discussion links that lea
 
 Switch between **Latest** and **Popular** or open **Replies** to read a thread. Choose **New post** or **Reply**, check the game and console, then write your message. Select **Spoiler** to hide the text until readers reveal it. **Preview** shows the draft without publishing. Return with **Edit**, or use the filled post button to publish. Closing an unsent draft asks whether to keep editing or discard it. Posts are public and limited to 280 characters. If prompted, review OpenVerse’s rules before posting and refresh the feed. A read-only account or closed community can still browse when permitted.
 
+### React to a private message
+
+Open **Message actions** on a DM and choose **React**. In private groups the quick choices appear directly in the menu. Use **More emoji** to search. You can also tap the plus beside existing reactions to open the picker. On the website, choose a quick reaction or paste a single emoji and choose **Add reaction**.
+
+Each message can have up to 20 distinct emoji. At that limit you can still join an existing reaction. The count shows how many people chose it. Select your highlighted reaction again to remove just that one. On the website use **Remove** beside your emoji. Older DM clients may show only one reaction per person and replace all your choices if you react from them.
+
 ### Insert emoji
 
 Select the smiley beside a new DM, group message, channel message or OpenVerse draft. Browse categories, search by English name or paste an emoji into search. For skin tone variants, try `thumbs up medium`. Select a result to replace the current selection or insert it at the cursor. You can review your message before sending.
 
 On a keyboard, Ctrl+Shift+E (Command+Shift+E on Mac) opens the picker. You can also type `:joy` or `:gamepad` at the start of a message or after a space. Use ↑ and ↓ to choose a suggestion, Enter or Tab to insert it and Escape to dismiss suggestions.
 
-The native picker searches offline. **Recent** keeps up to 24 choices in memory for the current session. Newer emoji may need updated system fonts. Some emoji use several characters, so a choice that exceeds the message limit leaves your draft unchanged. Message reactions still use a separate set of choices.
+The native picker searches offline. **Recent** keeps up to 24 choices in memory for the current session. Newer emoji may need updated system fonts. Some emoji use several characters, so a choice that exceeds the message limit leaves your draft unchanged. DM and private group reactions use this catalog too.
 
 ### Format a Community message
 

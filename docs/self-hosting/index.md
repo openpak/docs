@@ -128,6 +128,10 @@ with revision 1. Have a different administrator approve it, then check the
 Updates channel. Use the next revision of the same key for corrections.
 Remove the dedicated key to stop new publications.
 
+### Private message reactions
+
+Roll out chat before the website and update clients last. No schema change is needed. Use two permitted test accounts to add the same emoji to a DM and a private group message, then add a second emoji. Verify that removing one leaves the other intact after a reload. Legacy DM clients display only the first reaction per person and replace their whole set on write.
+
 ### Community mentions
 
 The website migration `0032_verse_mentions` stores account-scoped post references for 30 days. Expired records are purged hourly and at startup. Configure the native OpenVerse integration and account handle resolution before testing. With two eligible test accounts, post a mention in a shared public test community. Check unread state on the second account, open the original, then verify that blocking the author hides the entry. No extra service is required.
