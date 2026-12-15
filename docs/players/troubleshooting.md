@@ -56,8 +56,13 @@ the error code, game version and whether another network helped.
 If **Friends** opens but **Create Room** returns a communication error, leave Online
 Play and reconnect. A server fix lets the game load the full tournament list before
 creating a private room. You do not need to delete your save or favorites.
+If **Join** is greyed out on the friend card, use the five-character room ID.
+The host selects **Create Room**, chooses a kart and presses **+** to show the ID.
+The other player opens **Friends** or **Friends and Rivals**, chooses **Search by
+Room ID** and enters the code. Share the ID only with the intended players.
+
 If the error persists, report the game version, time in UTC and whether the host
-saw a room ID. If the host received an ID and only the second player fails to join,
+saw a room ID. If the code was accepted but only the second player fails to join,
 check both players’ NAT types.
 
 ### Strict or low NAT in peer-to-peer rooms
