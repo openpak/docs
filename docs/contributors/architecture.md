@@ -92,8 +92,12 @@ protocol family, with one small package per game:
   share a server. Link Battle requests a matchmaking ticket, while joining a
   Union Circle by code uses the game session service. Each player receives
   their own session first in the ticket response so GameSync can use the
-  correct token. The room roster keeps its original order. Online sign-in can succeed even
-  when a battle or Tera Raid fails. Both modes still need a full hardware test.
+  correct token. The room roster keeps its original order.
+  In Union Circle, GameSync forwards peer messages in write order and
+  removes a guest from the roster when the guest leaves, even if the old
+  connection is still open. A successful room join confirms only the first
+  step. Union Circle gameplay, Link Battle and Tera Raids still need
+  separate hardware tests.
 - **Per-publisher backends** (`photon`, `demonware`, `eos`, `t17`, `klei`, `playfab` and
   others): one process for every title that uses that backend.
 
