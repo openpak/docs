@@ -177,6 +177,14 @@ Open a DM and use the magnifying glass to search messages loaded in that convers
 
 Friends can see a brief typing indicator unless you are Invisible. The indicator sends no draft text. Open chats refresh on live updates and check periodically if the connection drops. Posts made directly on another service may take longer to appear.
 
+### Call a friend or group
+
+In the native app, open a DM or joined group and select the phone icon. Confirm **Start call** or **Join call**. Up to eight people can connect. Select the call strip to see participants and video controls.
+
+While the app is connected, incoming calls show an **Answer** button for 30 seconds. Dismiss the banner to ignore the call. If you miss it, open the conversation and select the phone to join while the call is active. There is no incoming-call push when the app is closed.
+
+An unanswered outgoing call stops after 45 seconds. In a DM, the call ends when the other person hangs up. In a group, use **Leave** when you are finished. Do Not Disturb and group mute suppress incoming alerts.
+
 ### Stay in voice while browsing
 
 **Your microphone stays active when you switch pages.** Select the call strip to return to the room, or use its microphone and hang-up buttons. On desktop, closing to the tray mutes the microphone and keeps the call connected. Minimizing keeps your current mute setting. You can unmute or leave from the tray. Signing out ends the call. If disconnected, rejoin from Voice rooms.

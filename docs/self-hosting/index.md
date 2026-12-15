@@ -128,6 +128,10 @@ with revision 1. Have a different administrator approve it, then check the
 Updates channel. Use the next revision of the same key for corrections.
 Remove the dedicated key to stop new publications.
 
+### Private calls
+
+Route the native live WebSocket and voice endpoints to the same website instance. The website tracks active calls in memory and checks DM access with the account service and group membership with the chat service. A website restart ends active calls. Keep the existing STUN and TURN configuration for clients behind restrictive networks. Test with two consenting accounts and verify that an unrelated account cannot join using the call ID.
+
 ### Community files
 
 Allow up to 1,500,000 bytes for the native Community JSON endpoint and 4,500,000 bytes for the form-encoded website endpoint. Keep these authenticated routes out of caches. Include attachment storage in database capacity planning. Pakka screens the post text only.
