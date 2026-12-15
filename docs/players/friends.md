@@ -39,6 +39,10 @@ There is one conversation with each friend, on every surface: the website
 ([openpak.org/account/chat](https://openpak.org/account/chat)), the app and the console. A
 message sent on the website is the one their console shows. You can only message friends.
 
+### Video on Windows ARM64
+
+The native ARM64 desktop build uses Windows Media Foundation to play OpenVerse clips. Playback depends on the codecs installed on the device. If a clip does not play, check that the device can play the same video format in Windows Media Player.
+
 ### Start a private group
 
 Open **DMs → New group** in the app or [Group messages](https://openpak.org/account/chat/groups) on the website. Name the group, select two to nine friends and send invitations. Everyone must be allowed to message each other. You can have up to 32 groups and invitations combined.
