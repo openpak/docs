@@ -117,6 +117,7 @@ emuMMC rules for the test.
 | **2321-4224 after posting in Splatoon 3** | OpenVerse can save your post before the game uploads its own drawing attachment. | Check OpenVerse before retrying to avoid duplicate posts. If the post is there, report the error time and time zone. The plaza does not currently list player drawings. |
 | **2321-4224** | Pokémon Scarlet or Violet could not complete a server request after sign-in. | Retry from the main menu. If the error returns, report your edition, game version, time and time zone, and the action that triggered it. |
 | **2124-0041** | The console could not get a sign-in token for this game. | Report the game, with its title and version (see below). |
+| **2219-4001** | In *Animal Crossing: New Horizons*, the online service rejected the save's stored island or resident credentials (for example, a save that previously went online on another network or was transferred from another console). | Confirm your OpenPak account is linked at [openpak.org/account](https://openpak.org/account) and that OpenPak is active after a reboot, then retry at the airport. If it persists, report the game version, time and time zone, and whether the save previously went online elsewhere or was transferred. |
 
 ### PICO PARK shows “Not Found”
 
