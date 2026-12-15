@@ -24,7 +24,7 @@ Use separate accounts for two players on different consoles. On a real Wii U, se
 
 ## Known limits
 
-- Entering a private room does not verify a full online race.
+- Private races can still disconnect. A full online cup remains unverified.
 - You supply the firmware and your own games.
 
 ## Mario Kart 8 on Wii U
@@ -37,9 +37,15 @@ version, let Quay finish scanning and reopen the game.
 For a private room, both players need to be Wii U friends. Choose **Online – One Player
 → Friends and Rivals**. One player selects **Create Room** and finishes choosing a kart.
 The other selects the host marked with a checkered flag and chooses **Join**.
-Two Linux development builds reached the same private room. If the names are blank
-or the game closes when a friend starts hosting, update both clients to a build
-with the friends-only join fix. This test covered Wii U players only.
+If the names are blank or the game closes when a friend starts hosting, update both clients to a build
+with the friends-only join fix.
+
+Two Quay v0.4.10 clients on Linux reached the results screen together
+on Baby Park at 150cc with no items or CPU racers. The game awarded the
+second player a place while they were still on the last lap. Both returned
+to course selection. Keep both karts moving from the start. Leaving one
+on the grid can end the race for both players with a communication error.
+This test covered Wii U players only.
 
 To check local playback, choose **Single Player → Time Trials**, select a driver
 and kart, then choose **Mushroom Cup → Mario Kart Stadium → View Ghost**.
