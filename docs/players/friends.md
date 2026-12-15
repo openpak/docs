@@ -331,7 +331,7 @@ Check the latest revision before joining an event.
 
 On desktop, expand **Troubleshooting** for **#help** (English), **#ayuda** (Spanish) or **#ajuda** (Portuguese). Include the game, console or emulator, what you tried and any error code. Keep account issues in private tickets. Never share passwords or sign-in codes.
 
-Choose a language, a troubleshooting room, Bugs, Suggestions or a platform in Community to read its OpenVerse discussions. Check the destination before submitting a public post. Use **Earlier messages** to view the old channel archive without publishing it. Rules and Updates are read-only. Each language community has its own welcome from Pakka. Staff channels, private support tickets, DMs and calls remain separate. Use a private ticket for personal information.
+Choose a language, a troubleshooting room, Bugs, Suggestions or a platform in Community to read its OpenVerse discussions. Check the destination before submitting a public post. Use **Earlier messages** to view the old channel archive without publishing it. Rules and Updates are read-only. Each language community has its own welcome from Pakka. Staff channels, private support tickets, DMs and calls remain separate. Use a private ticket for personal information. Public-facing support replies appear as Pakka. Staff can draft or write these replies. Staff reviewing a linked ticket can see the creator’s current OpenPak handle and avatar. Unlinked tickets use a generic player label in Community. Internal notes stay private.
 
 ### Paste a screenshot on desktop
 
@@ -474,6 +474,16 @@ launches a game.
 If delivery is unconfirmed, reconnect and check access before retrying.
 Resending the unchanged draft retries the same message. Editing starts
 a new one. Losing channel access clears the draft.
+
+### Desktop release updates
+
+When a stable [OpenPak release](https://github.com/openpak/app/releases/latest) includes an **OpenPak-Community** ZIP for your desktop, extract the entire folder and start the top-level application. Keep the launcher and its client folder together. On macOS open **OpenPak Community.app**. A manually extracted preview such as Build 78 needs a one-time switch to this package. The separate pilot helpers below continue to follow test builds.
+
+The release launcher checks for newer stable versions at startup and hourly while running. It downloads the matching package for your system and checks its length and SHA-256 digest against GitHub. No GitHub account is required. The digest and the download come from the same source. The desktop packages do not yet have independent publisher signing or Apple notarization. If your system blocks a build, keep the previous version and report the issue.
+
+Use **Preferences → App updates** to check manually or turn automatic downloads off. A settings badge means an update is ready. Save drafts and leave any call before choosing **Restart to update**, or fully quit and reopen the same launcher. Closing to the tray keeps the current version running. If a staged version fails before its first frame, the launcher retries the previous version.
+
+Signed Android releases offer updates separately and require installation approval. Test APKs use a temporary key. An unsigned iOS package cannot be installed directly.
 
 ### Automatic updates for the Linux Community pilot
 
