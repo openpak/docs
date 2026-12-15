@@ -181,7 +181,9 @@ Friends can see a brief typing indicator unless you are Invisible. The indicator
 
 In the native app, open a DM or joined group and select the phone icon. Confirm **Start call** or **Join call**. Up to eight people can connect. Select the call strip to see participants and video controls.
 
-While the app is connected, incoming calls show an **Answer** button for 30 seconds. Select the red phone to decline. Answering or declining clears the invitation on your other connected devices. Declining a DM ends the call and tells the caller. Declining a group invitation leaves the group call running. To ignore an invitation without responding, let the banner time out. If you miss it, open the conversation and select the phone to join while the call is active. There is no incoming-call push when the app is closed.
+While the app is connected, incoming calls show an **Answer** button for 30 seconds. Select the red phone to decline. Answering or declining clears the invitation on your other connected devices. Declining a DM ends the call and tells the caller. Declining a group invitation leaves the group call running. To ignore an invitation without responding, let the banner time out. If you miss it, open the conversation and select the phone to join while the call is active.
+
+On configured mobile builds, enable **Push notifications** in your account to receive an incoming call alert while the app is closed. Open the alert to see call history. If the invitation is still active, select **Answer** to join. Opening a notification never turns on the microphone. Delivery is best effort. If the switch is missing, the build has no push configuration.
 
 An unanswered outgoing call stops after 45 seconds. In a DM, the call ends when the other person hangs up. In a group, use **Leave** when you are finished. Do Not Disturb and group mute suppress incoming alerts.
 
