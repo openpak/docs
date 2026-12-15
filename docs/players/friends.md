@@ -202,6 +202,10 @@ Open **DMs → Call history** to see up to 50 recent calls from the last 30 days
 
 **Deafen** turns off incoming voice and mutes your microphone. Select the headphones on the call strip or beside your name. **Undeafen** restores your previous microphone setting. Closing to the tray keeps your microphone muted when you undeafen. Choosing **Unmute** while deafened turns both directions back on.
 
+The call bar shows who is speaking while you browse. It skips disconnected participants and people you silenced or turned down to zero. When nobody is speaking or you deafen, the bar shows the participant count.
+
+Expand a participant’s listening controls to check audio quality. **Ping** shows the round-trip delay and **Jitter** shows variation in audio packet arrival times, both in milliseconds. **Loss** estimates the percentage of incoming audio packets lost since that stream started. Available readings refresh about every two seconds while the controls are open. Some platforms omit readings. The app does not upload these measurements.
+
 Select the sliders beside another participant to change their volume or **Mute for me**. These choices affect only what you hear in this call. Use **Reset listening controls** to return to 100%. Start low if you use headphones.
 
 On desktop, open **Voice devices** (the sliders in the Voice rooms header) to choose a microphone and speakers before joining or switch during a call. A check mark shows your choice. Select **Refresh** after plugging in a headset. Choices last until you quit OpenPak.
