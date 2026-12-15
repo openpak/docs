@@ -88,6 +88,14 @@ In a DM or private group, choose the paperclip in the app or the file picker on 
 
 Add an optional caption and send. Without one, the filename becomes the message text. Choose the filename to save a copy. Editing changes only the caption. To replace a file, delete the message and send a new one. The app keeps unsent attachments with drafts for the current session.
 
+### View pictures in Community
+
+In the mobile and desktop apps, select a PNG or JPEG thumbnail beside your draft to check the picture before you send it. Received pictures load inline in DMs, private groups and chat channels. Select a thumbnail to open it. Select the filename only if you want to save a copy.
+
+Use **Zoom in**, **Zoom out** or pinch to resize, then drag to pan. Double-tap to zoom in or return to the full picture. **Fit image** resets the view. OpenVerse images and drawings use the same controls after you reveal any spoilers.
+
+The app checks access again when opening or saving a chat attachment. If a preview is unavailable, select **Retry**. A deleted message or a change in permissions may prevent access. TXT and LOG files remain download-only.
+
 ### Return to an unfinished message
 
 Open **DMs** and select **Drafts** to find unfinished messages, including
