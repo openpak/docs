@@ -42,6 +42,11 @@ stay in your list.
 **Block** stops someone from sending you requests, messages or invitations. Blocked accounts
 are listed on the friends page with **Unblock**.
 
+In the upcoming network update, blocking cancels pending requests. Unblocking
+does not resend them. An accepted friendship is hidden while either person has
+a block in place and becomes visible again when both blocks are gone. Use
+**Remove friend** to end a friendship.
+
 ## Chat
 
 There is one conversation with each friend, on every surface: the website
