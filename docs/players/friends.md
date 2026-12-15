@@ -441,3 +441,14 @@ Choose **Restart to update**, save any unsent work, then confirm **Restart now**
 With the pilot updater installed, an hourly check downloads successful Linux builds from GitHub Actions for your processor. It uses your existing GitHub CLI sign-in. The launcher applies a verified update the next time you fully quit and reopen Community. Closing to the tray leaves your current call running. If a download or library check fails, you keep the installed version.
 
 Run `~/.local/bin/openpak-community-update status` to see the active and pending build numbers. Zero means the original installation. Use `check` to check now or quit the app and use `rollback` to restore the previous build. To stop checks, run `systemctl --user disable --now openpak-community-update.timer`.
+
+### Automatic updates for the Windows and macOS pilot
+
+This optional helper downloads successful pilot builds hourly while you are signed in. It supports Windows x64, Windows ARM64 and universal macOS builds. A running app stays open. Fully quit and reopen **OpenPak Community Pilot** to use an update.
+
+1. Install Python 3.12 or later and GitHub CLI, then sign in with `gh auth login`. On Windows use the native Python installation for your processor with pythonw.exe.
+2. From [Community builds](https://github.com/openpak/app/actions/workflows/community.yml), choose a trusted push to **community-pilot-468** and extract **OpenPak-pilot-updater**. Keep both Python files together. Use this only if you trust the pilot branch. The updater checks GitHub's artifact digest. Pilot builds lack independent publisher signing and Apple notarization.
+3. Open a terminal in the extracted folder. Run `py -3 pilot.py install` on Windows or `python3 pilot.py install` on macOS. This creates a personal scheduled task or LaunchAgent.
+4. Use **OpenPak Community Pilot** in the Start menu or your Mac's **~/Applications** folder. Existing shortcuts to manually downloaded copies stay unchanged.
+
+Replace `install` with `status` to see which build opens next, `check` to download now, `disable` to pause automatic checks, `enable` to resume them or `rollback` to restore the previous build. If the operating system blocks a build, keep the previous version and report the issue. The included PILOT.md explains removal and troubleshooting.
