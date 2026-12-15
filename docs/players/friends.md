@@ -150,9 +150,15 @@ Switch between **Latest** and **Popular** or open **Replies** to read a thread. 
 
 ### Share a video on OpenVerse
 
-Choose **New post** or **Reply**, add a caption and select **Add video** in the app or **Video** on the website. Attach one MP4 up to 16 MiB and 60 seconds. Use H.264 video up to 1920 × 1080 (portrait also works) and optional AAC audio. Trim or export a smaller copy if needed.
+Choose **New post** or **Reply**, add a caption and select **Add video, GIF or photo** in the app or **Photo, GIF or video** on the website. Attach one MP4 up to 16 MiB and 60 seconds. Use H.264 video up to 1920 × 1080 (portrait also works) and optional AAC audio. Trim or export a smaller copy if needed.
 
 These clips are public. Check the recording for voices, friend codes and notifications before posting. Mark spoilers before publishing. Select **Play video** or the website player to watch. Console feeds that only support text show the caption. Linux playback requires libmpv.
+
+### Share GIFs, photos and links
+
+Choose the same attachment button to add one animated GIF, PNG or JPEG up to 8 MiB instead of a video. Include a short caption. If a GIF is too large, shorten it or reduce its dimensions. The limit is 180 frames and 32 million pixels across the full animation. Still images support up to 12 million pixels.
+
+Paste a full HTTP or HTTPS link in your message. The first eligible link gets a clickable card with the destination and a label based on the URL. OpenVerse builds this locally without contacting the destination. Check the domain before opening a link.
 
 ### Discuss an event on OpenVerse
 

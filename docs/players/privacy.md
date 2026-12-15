@@ -231,3 +231,5 @@ can discard them. Account erasure removes follows and reminders.
 ### OpenVerse video
 
 A clip on a public post or reply is public, including its sound. A spoiler hides the player until revealed but anyone with the clip link can watch it. Removing the post stops playback through OpenVerse. People may already have saved copies.
+
+OpenVerse image attachments and links are public too. Link previews use the URL itself. Opening a link takes you to the external site, which can see your visit.
