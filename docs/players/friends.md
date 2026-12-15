@@ -39,6 +39,18 @@ There is one conversation with each friend, on every surface: the website
 ([openpak.org/account/chat](https://openpak.org/account/chat)), the app and the console. A
 message sent on the website is the one their console shows. You can only message friends.
 
+### Start a private group
+
+Open **DMs → New group** in the app or [Group messages](https://openpak.org/account/chat/groups) on the website. Name the group, select two to nine friends and send invitations. Everyone must be allowed to message each other. You can have up to 32 groups and invitations combined.
+
+- Accept or decline an invitation in DMs. You can read only messages sent after you join. The owner can start chatting when someone accepts.
+- Open a group to see participants and messages. Select **Earlier messages** to go back in pages of 100. **Latest messages** returns to the newest page.
+- Use **Group actions → Mute** to exclude that group from the desktop badge and tray count. You can still read it and see unread counts in DMs.
+- If someone blocks another participant or a friendship ends, the affected accounts lose access to the conversation. They can still leave it.
+- **Leave group** deletes your group messages for everyone. If you own the group, **Close group** deletes the entire group and its messages. Both actions ask for confirmation in the app. On the website, expand the action and select the deletion button.
+
+Group messages currently support text. Membership is fixed after invitations go out. Start a new group to include someone else.
+
 ### Find unread messages
 
 Select **Unread** in DMs to see conversations with new messages. Select the unread count beside a conversation to clear it without opening the conversation. On the website, use **Mark as read**. These changes apply across devices.
