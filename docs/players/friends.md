@@ -101,6 +101,12 @@ Signing out or quitting clears them. Drafts stay on this device.
 If a send was unconfirmed, retrying the same message reuses its original identifier
 so the server can recognize duplicates.
 
+### Search private messages
+
+In the native app, open **DMs** and select **Search all messages** at the right of **Find a conversation**. Enter part of a message or filename and press Enter or the search icon. Choose **Files** or **Pinned** with or without a search term. The app checks friend DMs and joined groups. It skips deleted messages and masks spoiler text. Select a match to open it in context. Choose **Latest messages** to return to the newest messages.
+
+Search downloads up to 12 history pages per batch. A plus beside the count means more history is available. Choose **Search more messages** to continue. The app checks the text on your device without sending your search term or marking results read. Results clear after two minutes without another batch, when the app is hidden, or when a private conversation update arrives. If a conversation is unavailable, retry the search.
+
 ### Find unread messages
 
 Select **Unread** in DMs to see conversations with new messages. Select the unread count beside a conversation to clear it without opening the conversation. On the website, use **Mark as read**. These changes apply across devices.
