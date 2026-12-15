@@ -18,8 +18,21 @@ One OpenPak account covers every console and emulator you link to it.
 You must be at least 16. Consoles ask for a country and a date of birth when they link; the
 date of birth is how the minimum age is checked.
 
+If the sign-in form offers a handle, you can enter your permanent OpenPak handle
+with or without `@`, or use your email address. Your display name is separate.
+Use your email address to restore a closed account.
+
 If you forget your password, use **Forgot password** on the sign-in page and follow the
 emailed link.
+
+## Sign in to Fluxer
+
+This option is in testing. On a connected instance, choose **Sign in with OpenPak**.
+Check that the browser opens **openpak.org** before entering your password and
+two-step code. Review the destination on the approval page. Continue only if you
+started the request and recognize the instance. OpenPak shares your handle and a
+unique identifier with that instance. Your email and password stay with OpenPak.
+Sign out of Fluxer separately when you finish on a shared device.
 
 ## Turn on two-step sign-in (recommended)
 
