@@ -434,6 +434,10 @@ a new one. Losing channel access clears the draft.
 
 ### Automatic updates for the Linux Community pilot
 
+Open **Preferences → App updates** to see your installed build and last check, choose **Check now**, or switch **Automatic updates** on or off. This section appears when you launch a managed Linux pilot installation. A dot on the settings icon means a build is ready.
+
+Choose **Restart to update**, save any unsent work, then confirm **Restart now**. During a call, leave voice first. Choosing **Later** keeps the download for your next launch. Disabling checks also keeps a build that has already downloaded.
+
 With the pilot updater installed, an hourly check downloads successful Linux builds from GitHub Actions for your processor. It uses your existing GitHub CLI sign-in. The launcher applies a verified update the next time you fully quit and reopen Community. Closing to the tray leaves your current call running. If a download or library check fails, you keep the installed version.
 
 Run `~/.local/bin/openpak-community-update status` to see the active and pending build numbers. Zero means the original installation. Use `check` to check now or quit the app and use `rollback` to restore the previous build. To stop checks, run `systemctl --user disable --now openpak-community-update.timer`.
