@@ -29,6 +29,12 @@ selection. Other attempts disconnected, so a full cup remains unverified.
 Use [Search by Room ID](../../troubleshooting.md#mario-kart-8-deluxe-stops-at-friends)
 if the friend entry is greyed out. Wii U players need a separate room.
 
+If you lose the connection during a race, check whether both players
+returned to the menu. A room can disconnect even after a successful first
+race. When reporting it, include the course, lap, race number, UTC time
+and any freeze or audio interruption just before the error. Leave the room
+ID and account details out of the report.
+
 If Harbor hangs when you close the game, wait for the process to exit before
 launching it again. When reporting a hang, include the Harbor version, whether
 you closed the window or left through HOME, and whether a race was active.
