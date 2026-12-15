@@ -62,6 +62,14 @@ Open **DMs → New group** in the app or [Group messages](https://openpak.org/ac
 
 Group messages currently support text. Membership is fixed after invitations go out. Start a new group to include someone else.
 
+### Return to an unfinished message
+
+In the native app, leave a DM or private group and reopen it to resume typing.
+The app remembers up to 64 drafts in memory for the current session.
+Signing out or quitting clears them. Drafts stay on this device.
+If a send was unconfirmed, retrying the same message reuses its original identifier
+so the server can recognize duplicates.
+
 ### Find unread messages
 
 Select **Unread** in DMs to see conversations with new messages. Select the unread count beside a conversation to clear it without opening the conversation. On the website, use **Mark as read**. These changes apply across devices.
