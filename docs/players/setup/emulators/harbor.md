@@ -21,6 +21,18 @@ invitations, news and cloud saves.
 
 Anything not listed is not verified. A game that starts is not proof that it works online.
 
+### Mario Kart 8 Deluxe private races
+
+Two Harbor desktop players on version 4.0.0 finished a private race on Mario
+Kart Stadium at 150cc with no items or CPU drivers. Both reached the next course
+selection. Other attempts disconnected, so a full cup remains unverified.
+Use [Search by Room ID](../../troubleshooting.md#mario-kart-8-deluxe-stops-at-friends)
+if the friend entry is greyed out. Wii U players need a separate room.
+
+If Harbor hangs when you close the game, wait for the process to exit before
+launching it again. When reporting a hang, include the Harbor version, whether
+you closed the window or left through HOME, and whether a race was active.
+
 ### Splatoon online play
 
 In **Splatoon 2** (European version 5.5.2), two Harbor desktop players joined the
