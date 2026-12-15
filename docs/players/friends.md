@@ -155,6 +155,8 @@ Sign in with your OpenPak account. No invitation is needed. Community chat requi
 **Community** beside Chat on the account website and behind the forum icon on
 the app’s Friends tab. The desktop app has its own Flutter sign-in screen and uses the same OpenPak account and [two-factor check](account.md). Sign in again when moving from the old preview.
 
+New members see a private welcome from Pakka in **Updates**. Open the [setup guides](setup/index.md), read the rules or get help. Choose **Got it** to dismiss the welcome across your devices. You can still open Rules and Help afterward.
+
 Updates shows published announcements. Pakka checks its public Discord updates every minute. Keep Updates open to receive new posts automatically, or reopen Community on the website. Open Calendar for scheduled events. Enrolled players can
 choose a channel and send text, reply, react or report a post. New messages
 appear by the composer. Scroll up for earlier messages. Choose **Share** on
