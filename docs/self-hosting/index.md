@@ -130,7 +130,7 @@ Remove the dedicated key to stop new publications.
 
 ### Private calls
 
-Route the native live WebSocket and voice endpoints to the same website instance. The website tracks active calls in memory and checks DM access with the account service and group membership with the chat service. A website restart ends active calls. Keep the existing STUN and TURN configuration for clients behind restrictive networks. Test with two consenting accounts and verify that an unrelated account cannot join using the call ID.
+Route the native live WebSocket and voice endpoints to the same website instance. The website tracks active calls in memory and checks DM access with the account service and group membership with the chat service. A website restart ends active calls. To test response synchronization, sign in on two clients with one account and call it from a consenting friend. Decline on one client and check that both banners disappear. Repeat with a group and verify that the other participants stay connected. Keep the existing STUN and TURN configuration for clients behind restrictive networks. Test with two consenting accounts and verify that an unrelated account cannot join using the call ID.
 
 ### Community files
 
