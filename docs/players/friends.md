@@ -85,6 +85,16 @@ On desktop, select **+** beside **Games** to search OpenVerse by game or console
 
 Use the paperclip in a writable Community channel to share one PNG, JPEG, TXT or LOG file per regular message. Use a short filename with letters, numbers, spaces or simple punctuation. The limit is 1 MiB per file and 25 uploads per account in 24 hours. Images are re-encoded and may exceed the limit after processing. Check screenshots and logs for personal information before sending. Members who can read the message can save a copy. Removing a post removes its attachment from chat. Saved copies remain on recipients’ devices.
 
+### Live conversations
+
+Open a DM and use the magnifying glass to search messages loaded in that conversation. Choose **Message actions** beside a timestamp to copy text or quote up to 120 characters. A quote sends a copy of the excerpt. If delivery is unconfirmed, choose **Retry** in the same conversation without changing the text. The app reuses the message identifier to avoid a second copy.
+
+Friends can see a brief typing indicator unless you are Invisible. The indicator sends no draft text. Open chats refresh on live updates and check periodically if the connection drops. Posts made directly on another service may take longer to appear.
+
+### Stay in voice while browsing
+
+**Your microphone stays active when you switch pages.** Select the call strip to return to the room, or use its microphone and hang-up buttons. On desktop, closing to the tray mutes the microphone and keeps the call connected. Minimizing keeps your current mute setting. You can unmute or leave from the tray. Signing out ends the call. If disconnected, rejoin from Voice rooms.
+
 Open **Voice channels → Voice rooms** to see your current supported game, active public rooms and private code entry. The list refreshes every 20 seconds. Choose **Join room** to talk or **+** to start a public room. Up to eight people can connect. A room disappears from the list when the last person leaves. For an invitation-only conversation, create a code room instead.
 
 For supported Switch games, use the app to join the room associated with your game or enter the code shown on the console. Audio runs on your phone or computer. Only share codes with people you want in the room. Joining or creating a room starts microphone access. Use **Mute** or **Leave** before hiding the window. Closing to the tray can keep a call active.
