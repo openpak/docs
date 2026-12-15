@@ -39,6 +39,12 @@ There is one conversation with each friend, on every surface: the website
 ([openpak.org/account/chat](https://openpak.org/account/chat)), the app and the console. A
 message sent on the website is the one their console shows. You can only message friends.
 
+### Find unread messages
+
+Select **Unread** in DMs to see conversations with new messages. Select the unread count beside a conversation to clear it without opening the conversation. On the website, use **Mark as read**. These changes apply across devices.
+
+Opening the latest messages in the foreground app clears the count. While you are searching or reading older messages, new messages stay unread. Your friend does not receive a read receipt. Messages from before this feature launched start as read.
+
 ### Edit, delete or react to a direct message
 
 In the app, open **Message actions** beside the timestamp. On the [website](https://openpak.org/account/chat), expand **Message actions** under the message.
