@@ -135,6 +135,7 @@ OpenPak describes what the running code actually enforces — never more:
   voice rooms on the next heartbeat.
 - **Bans:** A banned account is refused login across every platform and adapter, active sessions
   drop within a minute, and presence/tokens are revoked.
+- **Direct message changes** replace the stored text. Deleting a text clears its body and both reactions. A marker with the message ID, participants, time and retry information remains to prevent duplicate delivery. Quoted excerpts are separate messages.
 - **Typing indicators** show a friend when you are typing in a direct message. The app sends a temporary signal with your account ID and no draft text. Invisible suppresses delivery.
 - **Voice chat:** Switching pages inside the app keeps the call and microphone active. Use the call strip to mute or leave. Closing the desktop window to the tray mutes the microphone. Only explicitly public rooms appear in the Community directory, with a code and participant count. Participants can see your handle when you join a public room. Invite-code rooms and game rooms are unlisted. Voice audio is peer-to-peer with no server media-plane recording and no
   moderator voice-kick tool beyond standard block and ban enforcement.

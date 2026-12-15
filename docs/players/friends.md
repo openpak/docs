@@ -39,6 +39,16 @@ There is one conversation with each friend, on every surface: the website
 ([openpak.org/account/chat](https://openpak.org/account/chat)), the app and the console. A
 message sent on the website is the one their console shows. You can only message friends.
 
+### Edit, delete or react to a direct message
+
+In the app, open **Message actions** beside the timestamp. On the [website](https://openpak.org/account/chat), expand **Message actions** under the message.
+
+- Choose **Edit message** in the app or change your text on the website, then save. The message keeps its place and shows an edited label.
+- Choose **Delete message** on your own text and confirm to remove it for both people. Copies, notifications and excerpts that someone already quoted may remain.
+- Choose **React** in the app or select an emoji on the website. Each person can leave one reaction per text message. Select another to replace it, or use **Remove reaction**.
+
+The app catches up on changes after reconnecting. Refresh the website to see a friend's changes. Older console clients may keep a local copy.
+
 ## Game invitations
 
 Invitations sent from a game are delivered and listed at
