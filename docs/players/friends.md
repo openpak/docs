@@ -305,6 +305,14 @@ In **Updates**, Pakka’s announcements omit automatic discussion links that lea
 
 Switch between **Latest** and **Popular** or open **Replies** to read a thread. Choose **New post** or **Reply**, check the game and console, then write your message. Select **Spoiler** to hide the text until readers reveal it. **Preview** shows the draft without publishing. Return with **Edit**, or use the filled post button to publish. Closing an unsent draft asks whether to keep editing or discard it. Posts are public and limited to 280 characters. If prompted, review OpenVerse’s rules before posting and refresh the feed. A read-only account or closed community can still browse when permitted.
 
+### OpenVerse mentions
+
+In a new Community post or reply, type a space followed by `@handle`. Use the player’s OpenPak handle. The first five distinct handles are checked. Mentioning someone gives them no extra access.
+
+Choose **Mentions** in the desktop sidebar or the **@** icon at the top of Community on mobile. Select **Unread** to filter. Open an entry to see the tagged post or reply first in the thread. Spoiler previews stay hidden. The single check marks one item read and the double check marks the displayed page. Read state follows your account.
+
+The inbox covers the last 30 days of public OpenVerse posts and replies sent through the Community app since this feature was enabled. Posts sent directly from the OpenVerse website, private chats and older posts are outside this inbox. Delivery is best effort. If access changes, some pages may have fewer than ten entries. Choose **Older** to continue.
+
 ### React to an OpenVerse post
 
 Select the heart below a post or reply to react. Select it again to remove your heart. The app and website share the same count. You can react in **Updates** without starting a thread. In read-only feeds, **View discussion** appears only when there are existing replies.
