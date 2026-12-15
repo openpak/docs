@@ -373,6 +373,12 @@ In a private conversation, type a member’s `@handle`. Only current participant
 
 Choose **Add reaction** below an OpenVerse post or reply to search for emoji. On the OpenVerse website, paste one emoji. Select an existing reaction to join it or select your own to remove it. Each post or reply can have 20 different emoji plus the original heart. Select the heart below a post or reply to react. Select it again to remove your heart. The app and website share the same count. You can react in **Updates** without starting a thread. In read-only feeds, **View discussion** appears only when there are existing replies.
 
+### Report an OpenVerse post or reply
+
+Select the flag on another member’s post or reply. Choose a reason, add up to 280 characters of context if needed, then send the report. You can also report in read-only channels such as Updates when your account can react there.
+
+OpenVerse moderators receive your report with your account identity. Your note stays out of the conversation. Reporting does not automatically remove the post or penalize its author. If sending fails, keep the dialog open to retry with the same note.
+
 ### Delete your own OpenVerse post or reply
 
 In a writable Community feed, select the trash icon on your own post or reply and confirm **Delete**. Choose **Cancel** to keep it. Deleting a reply leaves the rest of the discussion open. Removing the original post makes its discussion unavailable in Community. Other people's replies are not yours to erase.

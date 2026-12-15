@@ -128,6 +128,12 @@ with revision 1. Have a different administrator approve it, then check the
 Updates channel. Use the next revision of the same key for corrections.
 Remove the dedicated key to stop new publications.
 
+### OpenVerse report routing
+
+Update OpenVerse and the website bridge before rolling out native report controls. Both services check the signed-in viewer and target. The flag requires reaction access to someone else’s content. Read-only posting policies can remain in place.
+
+Reports use the existing OpenVerse moderator queue and its duplicate handling. Review them there. They do not generate a separate Community staff ticket. No new schema or credentials are required.
+
 ### OpenVerse author deletion
 
 Deploy OpenVerse before the website bridge and Community clients. No migration is required. The native feed exposes author deletion only for writable destinations and authenticated owners. The bridge verifies the account binding before requesting deletion. OpenVerse verifies the viewer, community and post again, uses the existing store removal operation, and cleans up local attachments and emoji. Keep the existing clip directory writable. Verify with a disposable post and reply in a test instance. Check that a second account cannot delete either item, and that shared links lose the preview after refresh.
