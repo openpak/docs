@@ -165,6 +165,8 @@ preview to see the original, then **Latest** to return to current messages.
 
 Open **Lobbies → Game servers** to search supported games. Only games with active rooms appear. The game server list refreshes every five seconds while open. Very brief rooms can disappear between checks. The numbers and bar show how many slots are occupied. Expand a public room to see visible friends. A **Restricted** room shows only occupancy. The server does not specify how to join it. Other players occupy anonymous slots. An unavailable server cannot confirm whether rooms exist. Private and code rooms stay out of public discovery. During single-account pilot tests, the operator can also see anonymous occupancy for private rooms on supported servers. Private rooms never expose names, join codes or a join action.
 
+The desktop **Lobbies** badge counts occupied rooms reported by game servers. Open the list to see when it last checked and how many servers responded. If rooms disappear, the last occupied time tells you when this session last saw one. It does not mean that room is still open.
+
 Use **Community groups** to browse player-hosted groups by game. Expand a lobby to see
 players, friend markers, capacity and the local closing time. **Host lobby**
 publishes a group to a game channel for up to two hours. Joining a
@@ -300,6 +302,8 @@ Select the people icon to open or hide the right sidebar. You can also close it 
 In **Preferences → Privacy**, choose who can see your current game. **Friends only** is the default. Choose **Community members** to share with the pilot or **Nobody** to hide it. Away, automatic idle and Do not disturb hide the game. Invisible removes you from the list. Changes appear on the next refresh. Recent games on your friend card are separate.
 
 ### Your sidebar and search
+
+Scroll the entire left sidebar from anywhere over the navigation, including the shortcuts. Scroll down to reach your profile and preferences on small screens. The conversation keeps its own position.
 
 Select your desktop sidebar avatar to edit your profile or choose Online, Away, Do not disturb or Invisible. Online switches to Away after five minutes without input in the app and returns when you interact. Do not disturb silences alerts. Invisible appears offline to friends. The arrow beside OpenPak collapses the shortcuts including Rules and Status. The app remembers your choice for this account. The microphone button mutes your current or next call. The headset opens voice rooms. The gear opens searchable preferences including password and two-factor authentication. Help and sign-out are on your avatar menu.
 
