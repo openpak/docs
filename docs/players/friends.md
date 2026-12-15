@@ -373,6 +373,12 @@ In a private conversation, type a member’s `@handle`. Only current participant
 
 Choose **Add reaction** below an OpenVerse post or reply to search for emoji. On the OpenVerse website, paste one emoji. Select an existing reaction to join it or select your own to remove it. Each post or reply can have 20 different emoji plus the original heart. Select the heart below a post or reply to react. Select it again to remove your heart. The app and website share the same count. You can react in **Updates** without starting a thread. In read-only feeds, **View discussion** appears only when there are existing replies.
 
+### Delete your own OpenVerse post or reply
+
+In a writable Community feed, select the trash icon on your own post or reply and confirm **Delete**. Choose **Cancel** to keep it. Deleting a reply leaves the rest of the discussion open. Removing the original post makes its discussion unavailable in Community. Other people's replies are not yours to erase.
+
+After refresh, links to the removed item show **Original unavailable**. Deleting a post cannot recall copies someone saved or text they quoted. If you see **Deletion unconfirmed**, check the refreshed discussion before retrying.
+
 ### Share a video on OpenVerse
 
 Choose **New post** or **Reply**, add a caption and select **Add video, GIF or photo** in the app or **Photo, GIF or video** on the website. Attach one MP4 up to 16 MiB and 60 seconds. Use H.264 video up to 1920 × 1080 (portrait also works) and optional AAC audio. Trim or export a smaller copy if needed.

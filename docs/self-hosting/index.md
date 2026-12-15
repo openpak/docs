@@ -128,6 +128,10 @@ with revision 1. Have a different administrator approve it, then check the
 Updates channel. Use the next revision of the same key for corrections.
 Remove the dedicated key to stop new publications.
 
+### OpenVerse author deletion
+
+Deploy OpenVerse before the website bridge and Community clients. No migration is required. The native feed exposes author deletion only for writable destinations and authenticated owners. The bridge verifies the account binding before requesting deletion. OpenVerse verifies the viewer, community and post again, uses the existing store removal operation, and cleans up local attachments and emoji. Keep the existing clip directory writable. Verify with a disposable post and reply in a test instance. Check that a second account cannot delete either item, and that shared links lose the preview after refresh.
+
 ### OpenVerse emoji reactions
 
 Deploy OpenVerse first with `OPENVERSE_DATABASE_URL` and `COMMUNITY_VERSE_KEY`. Grant the database role permission to create the `openverse_reactions` table on startup. Then upgrade the website with `COMMUNITY_VERSE_URL` and the matching key so account erasure reaches OpenVerse. Update clients last. Check that an emoji added to a test reply on the web appears selected in the app and can be removed there. Hearts continue to use the console Yeah feature.
