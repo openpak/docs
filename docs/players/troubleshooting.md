@@ -53,13 +53,16 @@ the error code, game version and whether another network helped.
 
 ### Strict or low NAT in peer-to-peer rooms
 
-In peer-to-peer Switch games without server relay (including *Mario Kart 8 Deluxe*),
-OpenPak checks each player's reported NAT properties before admitting them to an active
-room. Players with strict NAT (NAT Type C or D) are not seated into rooms containing
-incompatible peers (NAT Type B, C, or D) so the existing room stays connected instead of
-disconnecting everyone. Auto-matchmaking places them into an open-NAT (NAT Type A) room or
-starts a separate room, and direct friend or code joins to an incompatible room are
-refused. Consoles on the same home LAN can still join each other directly.
+In peer-to-peer games without server relay (including *Mario Kart 8 Deluxe* on Switch,
+Wii U / 3DS NEX titles such as *Mario Kart 8*, *Mario Kart 7* and *Splatoon*, Wii / DS WFC
+titles such as *Mario Kart Wii*, and PS3 / Xbox peer-to-peer rooms), OpenPak checks
+reported NAT compatibility before admitting players to an active room. Players with strict
+or symmetric NAT (Switch NAT Type C or D, PS3 NAT Type 3, Xbox Strict NAT) are not seated
+into rooms containing incompatible peers (moderate or strict NAT) so the existing room
+stays connected instead of disconnecting everyone. Auto-matchmaking places them into an
+open-NAT room or starts a separate room, and direct friend or code joins to an
+incompatible room are refused. Consoles on the same home LAN can still join each other
+directly.
 
 ### Optional emuMMC NAT test
 
