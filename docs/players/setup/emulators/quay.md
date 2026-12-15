@@ -40,17 +40,21 @@ The other selects the host marked with a checkered flag and chooses **Join**.
 If the names are blank or the game closes when a friend starts hosting, update both clients to a build
 with the friends-only join fix.
 
-Two Quay v0.4.10 clients on Linux reached the results screen together
-on Baby Park at 150cc with no items or CPU racers. The game awarded the
-second player a place while they were still on the last lap. Both returned
-to course selection. Keep both karts moving from the start. Leaving one
-on the grid can end the race for both players with a communication error.
-This test covered Wii U players only.
+Two Quay v0.4.10 clients on Linux reached the same results screen on
+Mario Kart Stadium and Baby Park at 150cc with no items or CPU racers.
+The game can award second place while that driver is still on the last lap.
+Keep both karts moving from the start. Leaving one on the grid can end
+the race for both players with a communication error.
+
+Both players returned to course selection on both tracks. On Stadium,
+either player could host. One earlier attempt ended with a communication
+error after the results. These tests covered Wii U players only.
 
 To check local playback, choose **Single Player → Time Trials**, select a driver
 and kart, then choose **Mushroom Cup → Mario Kart Stadium → View Ghost**.
-The built-in staff ghost played on Linux with Vulkan in a development build
-on 14 December 2026. Downloaded ghosts and online results remain unverified.
+On Linux with Vulkan, Quay played the staff ghost and saved a new local
+ghost after a completed time trial. Press **Minus** during the race to
+toggle the map. Downloaded ghosts and online time-trial results remain unverified.
 Quay can crash when leaving Mario Kart TV or quitting a replay.
 
 ## Splatoon on Wii U
