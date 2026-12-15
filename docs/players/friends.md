@@ -313,7 +313,11 @@ Choose a language, a troubleshooting room, Bugs, Suggestions or a platform in Co
 
 In **Updates**, Pakka’s announcements omit automatic discussion links that lead back to the same post. Links to other destinations remain available.
 
-Switch between **Latest** and **Popular** or open **Replies** to read a thread. Choose **New post** or **Reply**, check the game and console, then write your message. Select **Spoiler** to hide the text until readers reveal it. **Preview** shows the draft without publishing. Return with **Edit**, or use the filled post button to publish. Closing an unsent draft asks whether to keep editing or discard it. Posts are public and limited to 280 characters. If prompted, review OpenVerse’s rules before posting and refresh the feed. A read-only account or closed community can still browse when permitted.
+Close a new post or reply and choose **Save draft**. Open **OpenVerse drafts** from any native feed to resume or delete a draft. The app checks posting access again and keeps replies attached to their original thread. Saving a revision replaces that draft. Publishing or choosing **Discard** removes it. Shared links, spoiler choices and attachments stay with the draft. Keep the original video available and unchanged until you post.
+
+Drafts stay in memory for the current session on this device. You can keep up to 32 OpenVerse drafts with 32 MiB of attachments in total. Sign-out, session replacement or quitting clears them. If you reach a limit, delete another draft or remove the attachment.
+
+Switch between **Latest** and **Popular** or open **Replies** to read a thread. Choose **New post** or **Reply**, check the game and console, then write your message. Select **Spoiler** to hide the text until readers reveal it. **Preview** shows the draft without publishing. Return with **Edit**, or use the filled post button to publish. Closing an unsent draft lets you save it, keep editing or discard it. Posts are public and limited to 280 characters. If prompted, review OpenVerse’s rules before posting and refresh the feed. A read-only account or closed community can still browse when permitted.
 
 ### React to a private message
 

@@ -241,6 +241,10 @@ the game feeds on its own schedule without sending your identity. Drafts
 pending a retry stay in the current client session. Closing the session
 can discard them. Account erasure removes follows and reminders.
 
+### OpenVerse drafts
+
+Saving a draft keeps its text, destination, attachment and spoiler choice in memory in the native app. Other players cannot see it. Anyone using your active session can open your drafts. Signing out, replacing the session or quitting clears the draft list. Publishing sends the draft to OpenVerse.
+
 ### OpenVerse emoji reactions
 
 Readers see emoji counts and their own selections. The reaction buttons do not list other players. OpenVerse stores a hashed account reference for each additional emoji so you can remove it from either client. Account erasure removes these selections on the connected service.
