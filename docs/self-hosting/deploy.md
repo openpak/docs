@@ -236,6 +236,14 @@ For reproducible staging or contributor testing without production credentials:
   (`22xxx`/`24xxx`), and fixed console ports should be reachable from outside; database, gRPC,
   internal HTTP (`20xxx`), and metrics (`+2`) listeners must remain internal-only.
 
+## Switch title updates
+
+If you use the Switch NEX drain timer, put per-title image pins in the base
+Quadlet or its `.container.d/*.conf` files. The updater skips titles whose
+last image setting differs from its configured release image. Reload the user
+manager after changing a pin and check `sh deploy/drain-update.sh --dry-run`
+before restarting an idle title.
+
 ## Storage and rewards delivery
 
 Monitor free space on the filesystems holding PostgreSQL and object storage.
@@ -252,7 +260,10 @@ For Achievements and Leaderboards with rewards enabled, set
 `REWARDS_EMIT_DATABASE_URL` to the event database address reachable from
 each container. On a private container network use the database service name
 and its internal port. Verify both processes report a durable queue in
-PostgreSQL. If a client is buffering events in memory, restore connectivity
+PostgreSQL. If many game servers share the emit database, a transaction pool can reduce
+idle database sessions. Route only the emit URL through it. Enable support for
+protocol-level prepared statements and verify durable delivery before migrating
+more clients. If a client is buffering events in memory, restore connectivity
 and check delivery before restarting it.
 
 ### Shared wallet administration
