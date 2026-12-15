@@ -151,11 +151,11 @@ Reading them there does not use them up, so the console still receives them.
 
 ## Community pilot
 
-Community is invitation-only. Sign in with the invited adult account. Pilot builds place
+Sign in with your OpenPak account. No invitation is needed. Community chat requires an active, unsupervised adult account with a recorded birthday. Opening the channel list creates ordinary membership without staff permissions. Pilot builds place
 **Community** beside Chat on the account website and behind the forum icon on
 the app’s Friends tab. The desktop app has its own Flutter sign-in screen and uses the same OpenPak account and [two-factor check](account.md). Sign in again when moving from the old preview.
 
-Updates shows published announcements. Open Calendar for scheduled events. Enrolled players can
+Updates shows published announcements. Pakka checks its public Discord updates every minute. Keep Updates open to receive new posts automatically, or reopen Community on the website. Open Calendar for scheduled events. Enrolled players can
 choose a channel and send text, reply, react or report a post. New messages
 appear by the composer. Scroll up for earlier messages. Choose **Share** on
 a message to send a link and optional note to another channel. Select the
@@ -163,7 +163,7 @@ preview to see the original, then **Latest** to return to current messages.
 
 **Online** counts signed-in players. **In a game** counts players reporting a game, including people in menus or playing solo. A lobby appears only when a connected game server reports an occupied multiplayer room. Some games report activity without providing a lobby feed.
 
-Open **Lobbies → Game servers** to search supported games. Only games with active rooms appear. The game server list refreshes every five seconds while open. Very brief rooms can disappear between checks. The numbers and bar show how many slots are occupied. Expand a public room to see visible friends. A **Restricted** room shows only occupancy. The server does not specify how to join it. Other players occupy anonymous slots. An unavailable server cannot confirm whether rooms exist. Private and code rooms stay out of public discovery. During single-account pilot tests, the operator can also see anonymous occupancy for private rooms on supported servers. Private rooms never expose names, join codes or a join action.
+Open **Lobbies → Game servers** to search supported games. Only games with active rooms appear. The game server list refreshes every five seconds while open. Very brief rooms can disappear between checks. The numbers and bar show how many slots are occupied. Expand a public room to see visible friends. A **Restricted** room shows only occupancy. The server does not specify how to join it. Other players occupy anonymous slots. An unavailable server cannot confirm whether rooms exist. Private and code rooms stay out of public discovery. Private game rooms are excluded from open enrollment.
 
 The desktop **Lobbies** badge counts occupied rooms reported by game servers. Open the list to see when it last checked and how many servers responded. If rooms disappear, the last occupied time tells you when this session last saw one. It does not mean that room is still open.
 
@@ -269,7 +269,7 @@ sensitive information. See [Community data use](privacy.md#community-pilot).
 On a desktop with a system tray, closing the preview keeps it running.
 Right-click the OpenPak icon for Updates, DMs, Help, notification controls and Quit. The desktop window has no extra toolbar.
 On a desktop without a tray, closing the window exits. If a channel disappears,
-refresh and check your membership with the pilot organiser.
+refresh and check your account eligibility. Private channels require the appropriate role.
 
 In policy tests, Pakka warnings appear privately with a case number. Select
 **Appeal** to ask a moderator to review one. A third warning in 14 days can
