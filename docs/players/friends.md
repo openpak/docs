@@ -1,7 +1,16 @@
 # Friends and chat
 
-OpenPak has **one friend list across every platform**. A friend you add from a Switch is also
-your friend on a Wii U, in an emulator, on the website and in the app.
+OpenPak keeps **one account friend list**. A request appears as sent for the sender
+and received for the other player. You can send a request from one device and
+accept it on another linked to the receiving account. One acceptance is enough.
+
+Open **Friends** in the app or [your account](https://openpak.org/account) to check
+both directions. If a console does not show the request, refresh its friend list
+or use the app. A notification depends on the device and its connection.
+
+Wii and DS games keep separate in-game lists. Some consoles only show requests
+or require mutual registration. Signing into the Fluxer pilot does not yet sync
+friends or requests.
 
 ## Friend codes
 
