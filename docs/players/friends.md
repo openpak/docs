@@ -122,7 +122,9 @@ Use Help for a problem that needs a reply.
 
 ### Members and game activity
 
-Select the people icon beside OpenPak to open or hide the right sidebar. Wide desktop windows remember your choice. In smaller windows, close the panel to return to the conversation. The list shows active Community desktop sessions grouped by role. Select an avatar to open a player card.
+The desktop header spans the window. Select **Collapse navigation** beside OpenPak to keep just the icon rail. Use the top button on the rail to expand it again. The **Channels** button opens the full list without changing your layout. Very narrow windows use the rail automatically. Your navigation choice is saved for your account.
+
+Select the people icon to open or hide the right sidebar. You can also close it from the Members heading. Wide desktop windows remember your choice. In smaller windows, close the panel to return to the conversation. The list shows active Community desktop sessions grouped by role. Select an avatar to open a player card.
 
 In **Preferences → Privacy**, choose who can see your current game. **Friends only** is the default. Choose **Community members** to share with the pilot or **Nobody** to hide it. Away, automatic idle and Do not disturb hide the game. Invisible removes you from the list. Changes appear on the next refresh. Recent games on your friend card are separate.
 
