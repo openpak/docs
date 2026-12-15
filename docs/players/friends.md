@@ -79,7 +79,13 @@ Open the conversation and select **Manage group** in the header or expand **Mana
 - **Remove member** ends access and deletes that member’s messages for everyone. Review the confirmation before continuing. Someone you invite back can only read messages sent after they rejoin.
 - **Transfer ownership** to a member who has joined. First resolve any pending invitations. After confirmation you remain a member and the new owner can manage or close the group. To leave without closing the group, transfer ownership first.
 
-Group messages currently support text. If an action is unavailable, refresh to check the latest membership and make sure everyone can message each other. Use the latest app or the website to close a group or decline an invitation.
+If an action is unavailable, refresh to check the latest membership and make sure everyone can message each other. Use the latest app or the website to close a group or decline an invitation.
+
+### Send a private file
+
+In a DM or private group, choose the paperclip in the app or the file picker on the website. Attach one PNG, JPEG, TXT or LOG up to 1 MiB. Use a short filename starting with a letter or number. Check screenshots and logs for personal information and credentials before sending.
+
+Add an optional caption and send. Without one, the filename becomes the message text. Choose the filename to save a copy. Editing changes only the caption. To replace a file, delete the message and send a new one. The app keeps unsent attachments with drafts for the current session.
 
 ### Return to an unfinished message
 
