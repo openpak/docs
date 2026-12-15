@@ -132,6 +132,8 @@ Remove the dedicated key to stop new publications.
 
 The website migration `0032_verse_mentions` stores account-scoped post references for 30 days. Expired records are purged hourly and at startup. Configure the native OpenVerse integration and account handle resolution before testing. With two eligible test accounts, post a mention in a shared public test community. Check unread state on the second account, open the original, then verify that blocking the author hides the entry. No extra service is required.
 
+Apply the chat update before the website migration `0033_private_mentions`. The chat response includes a new group message ID only on a fresh send. Test with two eligible accounts. Mention a joined member and verify that leaving and rejoining does not recover the old preview. No separate private message text store is needed.
+
 ### Private calls
 
 For optional mobile alerts, mount the Firebase service account file read-only on the website and set `FCM_CREDENTIALS_FILE` to its path. Keep that file out of app builds. The Community workflows read public Firebase client settings from repository variables `FCM_PROJECT_ID`, `FCM_SENDER_ID`, `FCM_ANDROID_APP_ID`, `FCM_ANDROID_API_KEY`, `FCM_IOS_APP_ID` and `FCM_IOS_API_KEY`. For iOS configure APNs in Firebase and sign with push entitlements. Unsigned CI bundles cannot receive alerts as built. Test with two consenting accounts and a signed build. Opt in on one phone, close the app, call it, tap the notification and check that joining requires Answer. Repeat with Do Not Disturb or a muted group and verify no alert arrives.
