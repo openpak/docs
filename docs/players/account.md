@@ -32,7 +32,9 @@ Check that the browser opens **openpak.org** before entering your password and
 two-step code. Review the destination on the approval page. Continue only if you
 started the request and recognize the instance. OpenPak shares your handle and a
 unique identifier with that instance. Your email and password stay with OpenPak.
-Sign out of Fluxer separately when you finish on a shared device.
+If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked to copy your current OpenPak picture. Uncheck it to skip the copy. Existing Fluxer pictures are preserved. Later OpenPak changes do not replace the copy. If you already signed in before this option was available, sign out of the OpenPak instance in Fluxer and choose **Sign in with OpenPak** again.
+
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-openpak-avatar-1.tar.gz) is available under the AGPL.
 
 ## Turn on two-step sign-in (recommended)
 
