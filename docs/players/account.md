@@ -40,6 +40,18 @@ If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked t
 
 Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-openpak-avatar-1.tar.gz) is available under the AGPL.
 
+### Report a bug in Fluxer
+
+Open **Development → #bugs**, choose **Create thread**, and use a **private** thread. Give it a short title, turn off invitations and send a brief description. Wait for Pakka to ask each question before answering. It checks for new replies about every ten seconds.
+
+1. Name the console or platform.
+2. Give the game title and version, or say it affects several games.
+3. Specify hardware or emulator. Include the emulator build and operating system if applicable.
+4. Give your firmware and patcher versions. “Unknown” is fine.
+5. Describe how to reproduce the bug, what you expected and any error code. You can include a redacted screenshot with your message.
+
+Type `!restart` before the last answer to begin again. Pakka confirms when the ticket reaches staff. Keep follow-ups in the same thread. Staff can read private tickets. Never post credentials, keys or unredacted logs. Use **#suggestions** for public ideas.
+
 ## Turn on two-step sign-in (recommended)
 
 On your [account page](https://openpak.org/account), turn on two-factor sign-in. Add the key to
