@@ -54,7 +54,7 @@ Type `!restart` before the last answer to begin again. Pakka confirms when the t
 
 If you can send messages in **#bugs**, the exact command `!ticket` also starts a private thread. Do not write your report in the public channel.
 
-For a Fluxer ticket, Pakka may send you a direct message with the ticket number. **Use Reply on that specific message** to share your text with the administrators in that ticket. An ordinary, unrelated DM is not copied. Use the private thread for screenshots. Support requests started on OpenPak or Discord continue through their original support channels. The restricted admin forum shows the subject, an excerpt of the report, recent replies and timestamps. Internal notes and attachment files are excluded. Avoid sending personal information even in a private ticket.
+For a Fluxer ticket, Pakka may send you a direct message with the ticket number. **Use Reply on that specific message** to share your text with the administrators in that ticket. An ordinary, unrelated DM is not copied. Use the private thread for screenshots. Support requests started on OpenPak or Discord continue through their original support channels. After the five questions, Pakka summarizes your issue, console, game, setup, firmware and latest private thread follow-up for administrators. For existing OpenPak reports, the restricted admin forum shows the subject, an excerpt of the report, recent replies and timestamps. Internal notes and attachment files are excluded. Avoid sending personal information even in a private ticket.
 
 ## Turn on two-step sign-in (recommended)
 
