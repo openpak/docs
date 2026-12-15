@@ -241,6 +241,10 @@ the game feeds on its own schedule without sending your identity. Drafts
 pending a retry stay in the current client session. Closing the session
 can discard them. Account erasure removes follows and reminders.
 
+### Microphone checks
+
+**Test microphone** opens the microphone for up to 15 seconds before joining a call. Two local WebRTC endpoints measure input on this device. The check does not join a room, send audio to other users or save a recording. Select **Stop test** to end it early.
+
 ### OpenVerse drafts
 
 Saving a draft keeps its text, destination, attachment and spoiler choice in memory in the native app. Other players cannot see it. Anyone using your active session can open your drafts. Signing out, replacing the session or quitting clears the draft list. Publishing sends the draft to OpenVerse.
