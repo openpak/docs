@@ -27,7 +27,7 @@ emailed link.
 
 ## Sign in to Fluxer
 
-This option is in testing. On a connected instance, choose **Sign in with OpenPak**.
+[OpenPak Community](https://community.openpak.org) is in alpha testing. In the official Fluxer app, choose **Add another instance** and enter `https://community.openpak.org`. Select **Sign in with OpenPak**. You do not need a separate Fluxer password.
 Check that the browser opens **openpak.org** before entering your password and
 two-step code. Review the destination on the approval page. Continue only if you
 started the request and recognize the instance. OpenPak shares your handle and a
