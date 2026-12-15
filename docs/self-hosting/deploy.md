@@ -194,7 +194,7 @@ version:
 - Switch NEX `v0.23.1` and `v0.23.2` restored baseline startup replies when
   core storage (`SWITCH_NEX_CORE_STORAGE=datastore`) is enabled. Keep core
   storage enabled for standard data operations.
-- Switch NEX `v0.23.17` answers the Smash Ultimate startup DataStore (`0x73`)
+- Switch NEX `v0.23.18` answers the Smash Ultimate startup DataStore (`0x73`)
   extensions with their structured shapes (`0x3C`, `0x3D`, `0x53`, `0x54`,
   `0x5F`, `0x61`) in both core-backed and legacy modes, returns the structured
   pre-Quickplay eligibility reply for Utility (`0x6E`) method `0x0A`,
