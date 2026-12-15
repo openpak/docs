@@ -60,7 +60,16 @@ Open **DMs → New group** in the app or [Group messages](https://openpak.org/ac
 - If someone blocks another participant or a friendship ends, the affected accounts lose access to the conversation. They can still leave it.
 - **Leave group** deletes your group messages for everyone. If you own the group, **Close group** deletes the entire group and its messages. Both actions ask for confirmation in the app. On the website, expand the action and select the deletion button.
 
-Group messages currently support text. Membership is fixed after invitations go out. Start a new group to include someone else.
+### Manage a private group
+
+Open the conversation and select **Manage group** in the header or expand **Manage group** on the website. Only the owner sees these controls.
+
+- **Rename** updates the title for members and invited friends.
+- **Invite** a friend to join. The limit of ten people includes you and pending invitations. Only the owner sees the list of pending invitations. **Cancel invitation** frees a place.
+- **Remove member** ends access and deletes that member’s messages for everyone. Review the confirmation before continuing. Someone you invite back can only read messages sent after they rejoin.
+- **Transfer ownership** to a member who has joined. First resolve any pending invitations. After confirmation you remain a member and the new owner can manage or close the group. To leave without closing the group, transfer ownership first.
+
+Group messages currently support text. If an action is unavailable, refresh to check the latest membership and make sure everyone can message each other. Use the latest app or the website to close a group or decline an invitation.
 
 ### Return to an unfinished message
 
