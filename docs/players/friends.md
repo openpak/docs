@@ -39,6 +39,13 @@ There is one conversation with each friend, on every surface: the website
 ([openpak.org/account/chat](https://openpak.org/account/chat)), the app and the console. A
 message sent on the website is the one their console shows. You can only message friends.
 
+### Desktop quick switcher
+
+Press **Ctrl+K** (**⌘K** on Mac) or click the OpenPak logo in the expanded sidebar.
+Type a page, channel or game name. You can include a console to narrow game results.
+Use **↑** and **↓** to select a result, **Enter** to open it and **Esc** to cancel.
+Opening a game this way leaves your pinned games unchanged.
+
 ### Video on Windows ARM64
 
 The native ARM64 desktop build uses Windows Media Foundation to play OpenVerse clips. Playback depends on the codecs installed on the device. If a clip does not play, check that the device can play the same video format in Windows Media Player.
