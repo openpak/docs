@@ -60,6 +60,16 @@ Open **DMs → New group** in the app or [Group messages](https://openpak.org/ac
 - If someone blocks another participant or a friendship ends, the affected accounts lose access to the conversation. They can still leave it.
 - **Leave group** deletes your group messages for everyone. If you own the group, **Close group** deletes the entire group and its messages. Both actions ask for confirmation in the app. On the website, expand the action and select the deletion button.
 
+### Group message actions
+
+Open **Message actions** beside a group message. In the app, select the three dots.
+
+- Choose **Reply** to link to a message. The preview follows edits when you refresh. You can only see a preview if you could read the original after joining.
+- Choose an emoji to react. Each member can use each of the six emoji once per message. Tap your selected reaction again to remove it, or use **Remove** on the website.
+- Choose **Pin** to save a message for the group. Members can unpin it. Open **Pinned messages** in the app or **Pins** on the website.
+- Use **Search group** to find text across the history you can read. You can search within pins. **Earlier messages** continues through matching results. Reading search results or pins does not clear the conversation’s unread count.
+- On your own message, use **Edit message** or **Delete message**. Confirming deletion clears the text, reactions and pin for everyone and leaves a deletion marker.
+
 ### Manage a private group
 
 Open the conversation and select **Manage group** in the header or expand **Manage group** on the website. Only the owner sees these controls.
