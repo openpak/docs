@@ -63,7 +63,7 @@ preview to see the original, then **Latest** to return to current messages.
 
 **Online** counts signed-in players. **In a game** counts players reporting a game, including people in menus or playing solo. A lobby appears only when a connected game server reports an occupied multiplayer room. Some games report activity without providing a lobby feed.
 
-Open **Lobbies → Game servers** to search supported games. Only games with active rooms appear. The list refreshes every 20 seconds. Expand a room to see occupancy and visible friends. Other players occupy anonymous slots. An unavailable server cannot confirm whether rooms exist. Private and code rooms stay out of public discovery. During single-account pilot tests, the operator can also see anonymous occupancy for private rooms on supported servers. Private rooms never expose names, join codes or a join action.
+Open **Lobbies → Game servers** to search supported games. Only games with active rooms appear. The game server list refreshes every five seconds while open. Very brief rooms can disappear between checks. Expand a room to see occupancy and visible friends. Other players occupy anonymous slots. An unavailable server cannot confirm whether rooms exist. Private and code rooms stay out of public discovery. During single-account pilot tests, the operator can also see anonymous occupancy for private rooms on supported servers. Private rooms never expose names, join codes or a join action.
 
 Use **Community groups** to browse player-hosted groups by game. Expand a lobby to see
 players, friend markers, capacity and the local closing time. **Host lobby**
