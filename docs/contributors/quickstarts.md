@@ -212,6 +212,22 @@ publishing. The sample contains no playable festival content.
   ```
 - **Owner / triage:** `clients` team · [Issues](https://github.com/openpak/app/issues)
 
+#### Community plugin preview
+
+The [Community pilot branch](https://github.com/openpak/app/tree/community-pilot-468/electron) includes a Sharkord SDK 2 plugin. The Flutter release is unchanged. With Node 22, run the following from the app checkout.
+
+```sh
+cd electron
+npm ci --ignore-scripts
+npm run check
+npm test
+npm run plugin
+```
+
+The build downloads the public title catalogue. Install the generated `dist/openpak` folder in an isolated Sharkord 0.0.34 server. Enable the plugin for test members. OpenVerse lists game communities and opens their official pages by default.
+
+Account linking is experimental and requires a separately configured test website. Use synthetic accounts. In the plugin, select **Connect**, sign in on the website, enter your own five-minute code and approve access. Never share a code. **Disconnect** ends that link. The website can revoke all links for the account. Connections expire after eight hours or when the approving session ends. This flow is unavailable on an unconfigured server.
+
 ### `docs` — `docs.openpak.org`
 
 - **Repository:** [github.com/openpak/docs](https://github.com/openpak/docs) · **Maturity:** Active · **Licence:** CC BY-SA 4.0
