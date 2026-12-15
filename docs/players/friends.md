@@ -277,6 +277,8 @@ In **Preferences → Privacy**, choose who can see your current game. **Friends 
 
 Select your desktop sidebar avatar to edit your profile or choose Online, Away, Do not disturb or Invisible. Online switches to Away after five minutes without input in the app and returns when you interact. Do not disturb silences alerts. Invisible appears offline to friends. The arrow beside OpenPak collapses the shortcuts including Rules and Status. The app remembers your choice for this account. The microphone button mutes your current or next call. The headset opens voice rooms. The gear opens searchable preferences including password and two-factor authentication. Help and sign-out are on your avatar menu.
 
+In OpenVerse, choose **Search posts** or press Ctrl+F (Command+F on Mac) while the feed has focus. Type a handle or part of a post. Searches stay on your device and skip hidden spoiler text. The counter shows matches on the current page. Move between them with the arrows, Enter or Shift+Enter. **Older** and **Newer** check up to five pages at a time and stop at the first page with matches. Open a discussion to search its loaded replies. Press Escape to close search. For archived chat, choose **Earlier messages** before searching.
+
 Use the magnifying glass in a channel to open search. Move between matches with the arrows, Enter or Shift+Enter. Escape closes search. A plus beside the count means older results are available.
 
 ### Rules and network status
