@@ -148,6 +148,12 @@ Choose a game under **Games** to open its OpenVerse feed. Use the title menu to 
 
 Switch between **Latest** and **Popular** or open **Replies** to read a thread. Choose **New post** or **Reply**, check the game and console, then write your message. Select **Spoiler** to hide the text until readers reveal it. **Preview** shows the draft without publishing. Return with **Edit**, or use the filled post button to publish. Closing an unsent draft asks whether to keep editing or discard it. Posts are public and limited to 280 characters. If prompted, review OpenVerse’s rules before posting and refresh the feed. A read-only account or closed community can still browse when permitted.
 
+### Share a video on OpenVerse
+
+Choose **New post** or **Reply**, add a caption and select **Add video** in the app or **Video** on the website. Attach one MP4 up to 16 MiB and 60 seconds. Use H.264 video up to 1920 × 1080 (portrait also works) and optional AAC audio. Trim or export a smaller copy if needed.
+
+These clips are public. Check the recording for voices, friend codes and notifications before posting. Mark spoilers before publishing. Select **Play video** or the website player to watch. Console feeds that only support text show the caption. Linux playback requires libmpv.
+
 ### Discuss an event on OpenVerse
 
 On the website, choose **Share to OpenVerse** on a supported

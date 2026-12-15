@@ -227,3 +227,7 @@ and its expiry. Remove it from the event card or let it expire. Chat checks
 the game feeds on its own schedule without sending your identity. Drafts
 pending a retry stay in the current client session. Closing the session
 can discard them. Account erasure removes follows and reminders.
+
+### OpenVerse video
+
+A clip on a public post or reply is public, including its sound. A spoiler hides the player until revealed but anyone with the clip link can watch it. Removing the post stops playback through OpenVerse. People may already have saved copies.
