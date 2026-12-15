@@ -185,6 +185,10 @@ Friends can see a brief typing indicator unless you are Invisible. The indicator
 
 Select the sliders beside another participant to change their volume or **Mute for me**. These choices affect only what you hear in this call. Use **Reset listening controls** to return to 100%. Start low if you use headphones.
 
+On desktop, select **Open mic** at the top of Voice rooms and choose **Push to talk** with F6, F7, F8 or F9. OpenPak remembers the choice on this device. Hold the selected key while the app has focus to speak. Release it to stop. If you switch windows, press the key again after returning. The call strip shows when you are transmitting.
+
+Mute and deafen take priority. Unmute before pressing the key. Switching back to **Open microphone** during a call leaves you muted until you unmute.
+
 While the desktop window is focused, use **Ctrl+Shift+M** to toggle your microphone and **Ctrl+Shift+D** to deafen or undeafen. Use **⌘** instead of **Ctrl** on Mac. Both controls are also available from the tray during a call.
 
 Open **Voice channels → Voice rooms** to see your current supported game, active public rooms and private code entry. The list refreshes every 20 seconds. Choose **Join room** to talk or **+** to start a public room. Up to eight people can connect. A room disappears from the list when the last person leaves. For an invitation-only conversation, create a code room instead.
