@@ -319,6 +319,15 @@ On desktop, expand **Troubleshooting** for **#help** (English), **#ayuda** (Span
 
 Choose a language, a troubleshooting room, Bugs, Suggestions or a platform in Community to read its OpenVerse discussions. Check the destination before submitting a public post. Use **Earlier messages** to view the old channel archive without publishing it. Rules and Updates are read-only. Each language community has its own welcome from Pakka. Staff channels, private support tickets, DMs and calls remain separate. Use a private ticket for personal information.
 
+### Drag a file into Community on desktop
+
+Drag one local file over a writable conversation and release it when **Drop to attach** appears. Review the attachment and select **Send** when ready. Remove the current attachment before dropping a replacement.
+
+- DMs, private groups and chat channels with a paperclip accept a PNG, JPEG, TXT or LOG file up to 1 MiB. Use a short filename starting with a letter or number.
+- For public OpenVerse posts and replies, open the editor first. Drop a GIF, PNG or JPEG up to 8 MiB or an MP4 up to 16 MiB. Add a caption and check the destination before publishing.
+
+If the drag source only provides a link or your system restricts access, use the attachment button to select the original file.
+
 ### OpenVerse from desktop
 
 **Games** starts empty and shows only your selected OpenVerse communities. Choose **+** to add games by title or console. Select a saved title to open its feed. If you remove the last title, **+** stays available.
