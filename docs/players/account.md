@@ -32,6 +32,9 @@ Check that the browser opens **openpak.org** before entering your password and
 two-step code. Review the destination on the approval page. Continue only if you
 started the request and recognize the instance. OpenPak shares your handle and a
 unique identifier with that instance. Your email and password stay with OpenPak.
+
+**Finish desktop sign-in.** If the app says **Continue in your browser**, leave it open. Select the same OpenPak account in the browser, check the device and approve **Sign in**. Return to the app. If the browser opens the wrong app, choose **Signing in on another device?** in Fluxer. Visit the address shown on your own device, check that it uses `https://community.openpak.org`, and enter the pairing code there. Never send this code to Pakka or another person.
+
 If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked to copy your current OpenPak picture. Uncheck it to skip the copy. Existing Fluxer pictures are preserved. Later OpenPak changes do not replace the copy. If you already signed in before this option was available, sign out of the OpenPak instance in Fluxer and choose **Sign in with OpenPak** again.
 
 **Friends and requests.** OpenPak automatically enrolls eligible existing and new accounts in its Fluxer community. Your handle can be visible to members before your first sign-in. Enrollment requires an active OpenPak account, a handle, Community access, age 18 or older and no supervision. Supervised accounts remain excluded even with OpenVerse posting permission.
