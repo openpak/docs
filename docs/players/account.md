@@ -42,7 +42,7 @@ Open **Friends → All** to see offline friends. **Pending** shows incoming and 
 
 **Updates.** Pakka mirrors the text of new public announcements in the read-only **#updates** channel. Earlier posts, attachments and subsequent edits are not mirrored.
 
-**Message Pakka.** Open Pakka’s profile from **#updates** and choose **Message**. Send commands as new messages in that private conversation. Use Reply only when answering a specific support ticket.
+**Message Pakka.** Open Pakka’s profile from **#updates** and choose **Message**. Send `!help` to see the available commands. Send each command as a new message in that private conversation. Use Reply only when answering a specific support ticket.
 
 **My account.** On the hosted alpha, send Pakka a new one-to-one DM with `!account` to see your game sharing setting and these options.
 
@@ -97,7 +97,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-account-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-help-468-1.tar.gz) is available under the AGPL.
 
 ### Find teammates in Fluxer
 
