@@ -213,13 +213,19 @@ account. Check that mapping before migrating existing certificate or state mount
 ## Smash Ultimate Online startup
 
 If Super Smash Bros. Ultimate disconnects after sign-in, drops with `2306-0332`
-after sitting in the **Online** menu for two minutes, or shows an unstable
-connection warning when entering **Quickplay**, check the Switch NEX server
-version:
+while idling in the **Online** menu, **Quickplay**, or a **Battle Arena**, or
+shows an unstable connection warning when entering **Quickplay**, check the
+Switch NEX server version:
 
 - Switch NEX `v0.23.1` and `v0.23.2` restored baseline startup replies when
   core storage (`SWITCH_NEX_CORE_STORAGE=datastore`) is enabled. Keep core
   storage enabled for standard data operations.
+- Switch NEX `v0.23.20` acknowledges connected PRUDPLite packets outside types
+  `0..4` when `NeedsAck` is set (covering Pia 5.19's periodic type-8 secure
+  keepalive), mirrors each packet's virtual ports on ACK, and records unknown
+  packet types and short `<5B` `DATA` frames in the close summary, fixing the
+  ~35–60 second `2306-0332` idle disconnect in the **Online** menu,
+  **Quickplay**, and **Battle Arenas**.
 - Switch NEX `v0.23.19` adds the remaining Smash Ultimate DataStore (`0x73`)
   Quickplay and Shared Content extension shapes (`0x42`, `0x50`, `0x52`, `0x5E`),
   enables outbound PRUDPLite `DATA` fragmentation for Smash Ultimate, carries the
