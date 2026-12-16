@@ -38,7 +38,14 @@ after rebooting. Version 2.2.3 uses slot 3, separate from Pretendo in slot 2.
 
 If linking still fails, report the time you tapped **Next**, your time zone, the patcher
 version and any error code. Leave your account linked and keep your backups. Never share
-your password or device certificates. Linking on retail hardware is still under verification.
+your password or device certificates. A retail tester has confirmed that linking succeeded. Friend List sign-in is a separate step.
+
+## Friend List error 002-0102
+
+On OpenPak, this code alone does not establish a ban. The 3DS can finish NNID linking
+and still fail to sign in to Friend List. Keep your linked account and slot 3 intact.
+Report the time you opened Friend List, including seconds and time zone if possible,
+and the error code. Do not send passwords, friend codes or console identifiers.
 
 ## Undo
 
