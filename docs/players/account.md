@@ -173,7 +173,7 @@ stay claimed.
 Spend points on the **Rewards Shop** on the OpenPak website, including
 Stumble Guys cosmetics for your linked account. Sign back in to Stumble Guys
 to pick up new items. At sign-in, the server sends your verified balance as
-**coins**. Use the website for purchases. If your account or balance cannot
+**Stumble Tokens**. Opening the Shop requests an updated balance. Gems stay separate. Use the website for purchases. If your account or balance cannot
 be verified, the game receives no Rewards balance.
 
 In Fall Guys the game server reports the balance as
