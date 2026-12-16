@@ -36,6 +36,8 @@ If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked t
 
 **Friends and requests.** The hosted alpha still has a separate Fluxer Friends list. Importing your avatar does not import your friends or pending requests. Automatic enrollment and native friend synchronization are in testing. Supervised accounts cannot currently sign in, even with OpenVerse posting permission.
 
+**Family settings in testing.** The hosted alpha does not yet offer these controls. On a test instance with Fluxer supervision enabled, an active supervisor can choose **Off**, **Chat**, or **Chat with voice** under **Parental controls → Accounts you supervise**. The account must still be 18 or older. Off is the default. Chat permits public posts, friend requests and private messages. Chat with voice also permits calls, video and screen sharing. Switching to Chat ends active calls while keeping chat available. Stricter communication limits can block access entirely. Changing OpenVerse settings does not grant Fluxer access.
+
 **Updates.** Pakka mirrors the text of new public announcements in the read-only **#updates** channel. Earlier posts, attachments and subsequent edits are not mirrored.
 
 Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-openpak-avatar-1.tar.gz) is available under the AGPL.
