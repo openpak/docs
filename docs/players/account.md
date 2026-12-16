@@ -46,6 +46,10 @@ If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked t
 - **#lobbies** lists games with occupied public rooms and shows the combined occupied seats and capacity for each game. Check how many servers answered. A game can have online players without a public room. Private rooms, player identities and join codes stay out of this view. Join matches from the game.
 - **#alerts** lists failed checks for authorized staff.
 
+**Staff activity in testing.** On a test instance with native staff views enabled, open the Pakka post in **#logs** for service changes and errors or **#moderation** for actions in rooms you manage. **#admin-log** combines authorized activity, including account avatar changes, for site administrators with Community admin access. Each reader sees only the entries their OpenPak account can access.
+
+Reload to refresh the snapshot. If you see only the access notice, check that you signed in with the right OpenPak account. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
+
 Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-openpak-avatar-1.tar.gz) is available under the AGPL.
 
 ### Report a bug in Fluxer
