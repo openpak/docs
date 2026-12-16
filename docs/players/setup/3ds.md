@@ -47,6 +47,13 @@ and still fail to sign in to Friend List. Keep your linked account and slot 3 in
 Report the time you opened Friend List, including seconds and time zone if possible,
 and the error code. Do not send passwords, friend codes or console identifiers.
 
+## 3DS eShop
+
+OpenPak has partial support for the shop’s account status and content metadata requests.
+The full 3DS storefront is unavailable. Error **011-2421** has been reported on hardware
+after account linking. Keep your linked account intact and include the time and time zone
+of the attempt when reporting shop errors.
+
 ## Undo
 
 Start **OpenPak 3DS Patcher**, select **Nintendo**, and reboot. OpenPak restores your backed-up

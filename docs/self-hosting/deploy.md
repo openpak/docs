@@ -146,6 +146,14 @@ status of `GET /v1/api/admin/mapped_ids` without logging query strings. Use
 for an unknown ID should return HTTP 200 with an empty `out_id`. A 404 can stop
 linking before the player reaches sign-in.
 
+### Optional 3DS shop requests
+
+With np-matching2 v0.2.34 or newer, set `NP_CTR_SHOP_TARGET` to the private
+`host:port` of [nn-soap](https://github.com/openpak/nn-soap) v0.2.10 or newer
+alongside the 3DS account settings. The shop uses a separate upstream for ECS
+account status and ticket lists, plus CCS title metadata. This does not provide
+a full storefront. Leave the variable unset to disable shop forwarding.
+
 ## 6. First account and admin
 
 Register on your site, confirm the email (the core sends it through the SMTP relay you set),
