@@ -37,38 +37,41 @@ lists have not been transferred.
 2. Check that the sign-in page is on **openpak.org** before entering your
    OpenPak credentials and two-step code.
 3. Check that the destination is **community.openpak.org** and select
-   **Continue to Sharkord**. The first successful sign-in creates a Community
-   profile for eligible accounts. OpenPak shares your handle and a unique
-   identifier. Your password and email stay with OpenPak.
+   **Continue to Sharkord**. Eligible accounts appear in the member list
+   before their first sign-in. Other members can see your OpenPak handle.
+   Your password and email stay with OpenPak. Choose whether to share your
+   avatar when prompted. Existing Sharkord pictures are preserved.
 
 You can chat in **general**, choose a language channel or open **help**,
 **ayuda** or **ajuda**. These are shared channels. Keep personal details,
 account codes and private logs out of messages. **bugs** is public too.
 
-### Calendar, Lobbies and OpenVerse
+### Find players and friends
 
-Look in the sidebar. The server supplies these pages automatically. If they
-are missing, reload the server in Sharkord.
+Sign in once with OpenPak. The pages appear in the Sharkord sidebar.
+Reload the server if you still see the previous layout. New members and
+handle changes can take a few minutes to appear.
 
-**Connect your account.** The plugin needs separate permission to access
-your OpenPak data. Select **Connect** on a page, follow the OpenPak link and
-enter the code from your own screen within five minutes. Review the request
-and select **Allow access**. Never share a code or enter one sent in chat.
-Return to Sharkord and wait a few seconds for the page to update.
-
+- **Find players** shows connected players by network. Select a console
+  to narrow the game list. Someone can play without joining a room.
+  **With friends** shows games your friends are sharing. **Public spots**
+  finds public rooms with space. Open a game to see its reported rooms.
+  Only supported Switch games currently supply room details.
+- A private room shows occupancy, such as **1/12**. You can see friends
+  who share their activity when the server verifies them. Other private
+  players and join codes stay hidden. An open spot does not guarantee entry.
+  Join through the game on your console.
+- Choose **Discuss on OpenVerse** where available to arrange a match.
+  Posts there are public. Keep private codes out of posts.
+- **OpenPak Friends** shows your OpenPak friends, including offline friends.
+  Search by handle. The Sharkord member list includes other eligible users.
 - **Calendar** shows scheduled events in your local time. Choose a day, then
   an event for its details. Filter by game or select **Today** to return.
-- **OpenPak Lobbies** shows reported game rooms and player-organized groups.
-  Joining a group does not connect your console to a match. A game can have
-  players online without reporting an active room.
 - **OpenVerse** lets you find communities by title or console. Check which
   game is selected before publishing a public post.
 
-Select **Disconnect** to remove the plugin connection. You can also revoke
-links on the [connection page](https://openpak.org/account/community/connect).
-The connection expires after eight hours at most and may end earlier if your
-OpenPak session ends or the service restarts. On a shared computer, sign out
-of both Sharkord and OpenPak.
+On shared devices sign out of both Sharkord and OpenPak. Signing out of
+the website alone leaves the Sharkord session active.
 
 ## Turn on two-step sign-in (recommended)
 
