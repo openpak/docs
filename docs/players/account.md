@@ -128,7 +128,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-emoji-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-helpdesk-468-1.tar.gz) is available under the AGPL.
 
 ### Find public game rooms in Fluxer
 
@@ -220,7 +220,11 @@ Check that the preview lists the attachment type and size. The short fingerprint
 
 ### Report a bug in Fluxer
 
-Open **Development → #bugs**, choose **Create thread**, and use a **private** thread. Give it a short title, turn off invitations and send a brief description. Wait for Pakka to ask each question before answering. It checks for new replies about every ten seconds.
+Message Pakka **Hi** and tap 🎫 **My tickets**. Tap a thread to reply or add a redacted screenshot. 🔄 refreshes your list of active Fluxer reports. Website and Discord support requests stay in their original channels.
+
+For a new report, tap ➕ **New report** and then ✅ **Create ticket**. Follow the private thread link and answer Pakka there. Staff can read the thread. If the confirmation is interrupted, refresh **My tickets** before trying again. Allow a minute between attempts.
+
+You can also open **Development → #bugs**, choose **Create thread**, and use a **private** thread. Give it a short title, turn off invitations and send a brief description. Wait for Pakka to ask each question before answering. It checks for new replies about every ten seconds.
 
 1. Name the console or platform.
 2. Give the game title and version, or say it affects several games.
