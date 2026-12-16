@@ -68,6 +68,17 @@ This feature is in testing. On an enabled instance, open a direct message with *
 
 A new result replaces your previous vote for that game and setup across OpenPak and Fluxer. Editing or deleting a DM does not change a vote. The conversation stays in your DM history. Other players see aggregate counts. Reports cover live and beta games and are separate from official verification.
 
+### Use OpenVerse in Fluxer
+
+This text feature is in testing for eligible, unsupervised accounts. On an enabled instance, send **Pakka** a new direct message. Read results, draft text and confirmation codes stay in your Fluxer DM history. Old copies can remain there after an OpenVerse post changes or disappears.
+
+- Send `!games` to find a game number, then `!verse 42` for recent posts or `!verse 42 popular` for popular ones. Replace `42` with the actual number. A connected public channel such as `#english` also works in place of the number.
+- Use `!verse 42 thread POST` to read replies. Replace `POST` with the post ID beside the author. Use `reveal` instead of `thread` to show spoilers throughout that discussion. Follow the next-page command for more results.
+- Where emoji reactions are enabled, `!verse 42 react POST 🎮` adds a reaction under your account. Use `unreact` to remove it. Reactions take effect immediately.
+- Preview a public post with `!verse 42 draft Anyone playing tonight?` or a reply with `!verse 42 reply POST I can join`. Use `spoiler` or `spoiler-reply` for spoiler text. Use one line of up to 280 characters without backticks. Media uploads are unavailable in these commands.
+
+**Check the destination and text before publishing.** Send the exact `!verse publish` command from Pakka's preview as a separate message within five minutes. This publishes publicly under your OpenPak account. Use the cancel command to discard it. A new preview replaces the previous one. Editing or deleting a DM does not cancel a draft or remove a published post. If confirmation is interrupted, check the feed before retrying.
+
 ### Report a bug in Fluxer
 
 Open **Development → #bugs**, choose **Create thread**, and use a **private** thread. Give it a short title, turn off invitations and send a brief description. Wait for Pakka to ask each question before answering. It checks for new replies about every ten seconds.
