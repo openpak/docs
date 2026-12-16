@@ -90,7 +90,7 @@ Only your own records are available. These replies remain in your DM history eve
 
 Click a friend's avatar in Fluxer to see **Recently played · OpenPak** below their bio. The card can show up to five recent games, the console network and total playtime for each. A long bio can leave less space. This section does not change anyone's saved bio.
 
-Both players must be eligible friends on OpenPak and Fluxer. Blocking, limiting profile access, hiding game activity from everyone in OpenPak, or choosing Away, Do Not Disturb or Invisible hides the section on the next authorized lookup. Fluxer also hides the card on the next lookup when you go idle automatically or disconnect. If you use multiple devices, an active session can keep you online. Turn the card off to hide it across all devices. Recent games alone don't mean someone is online. Where live games are enabled, **Playing now** shows the current title and console separately.
+Both players must be eligible friends on OpenPak and Fluxer. Blocking, limiting profile access, hiding game activity from everyone in OpenPak, or choosing Away, Do Not Disturb or Invisible hides the section on the next authorized lookup. Fluxer also hides the card on the next lookup when you go idle automatically or disconnect. If you use multiple devices, an active session can keep you online. Turn the card off to hide it across all devices. Recent games alone don't mean someone is online. Where live games are enabled, **Connected** shows an open game session. **In lobby** means the game server confirms that friend is in a listed public room. For example, a Mario Kart 8 Deluxe lobby may still be waiting for racers. Private rooms and unavailable room reports keep the Connected label.
 
 **Game sharing.** Send **Hi** to Pakka in a private message and tap 🔒 **Game sharing**. Your current audience is marked **Current**. Tap the reaction for a different audience to see who would gain or lose access. Tap ✅ **Confirm** within five minutes to save, or ↩️ **Cancel** to keep your setting. If the reply is interrupted, reopen Game sharing to check what was saved.
 
@@ -138,7 +138,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-invitations-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/lobby-presence-561-1.tar.gz) is available under the AGPL.
 
 ### Test OpenPak in Fluxer
 
