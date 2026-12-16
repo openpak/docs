@@ -61,9 +61,10 @@ Seeing your character in the lobby with **1/10** players confirms that
 you reached the game server. **Find Game** can be empty if no one is
 hosting a public room in your region.
 
-The December 16, 2026 Harbor test verified sign-in and private hosting
-with one player. Joining from another account and completing a match
-still need verification. **Beans and Stars do not display OpenPak Rewards
+If the screen stays black when you create another room, close Among Us
+and relaunch it. In the December 16, 2026 Harbor test, sign-in persisted
+and private hosting worked again after a restart. Joining from another
+account and completing a match still need verification. **Beans and Stars do not display OpenPak Rewards
 points.** Opening the shop does not transfer your balance.
 
 ### Mario Kart 8 Deluxe stops at Friends
