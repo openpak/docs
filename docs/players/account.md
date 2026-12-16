@@ -176,7 +176,8 @@ The game server must record the session. Signing in alone earns no points.
 In **Stumble Guys** on Switch, your linked Rewards balance appears as
 **Stumble Tokens**. Each Token represents one point. Open **Shop** to
 refresh the balance. If the balance cannot be verified, the counter can
-show zero. Gems stay separate.
+show zero. Gems stay separate. Lucky Wheel spins start at zero and do
+not use your Stumble Tokens.
 
 Choose an **OpenPak Rewards** offer and check the Token price before
 confirming. After checkout, choose **Equip now** or **OK** to return to
