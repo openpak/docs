@@ -77,6 +77,14 @@ Community groups are in testing. On an enabled instance, use an eligible, unsupe
 
 The group and the game can have different numbers. Old previews and group listings can remain in your DM history after a group expires.
 
+#### Find players for a live event
+
+Where enabled, send Pakka `!lobby events` or use the **Find players** command on a live Calendar post or reminder. Send `!lobby event CODE` with the event’s 12-character code to see just its groups. Use the join command beside the group you want.
+
+To host, send `!lobby event CODE 4 Friendly race`. Replace 4 with the group size and change or omit the plan. Check the public message, channel and end time before confirming. You need permission to post in the event channel. If the event changes, request a fresh preview.
+
+Event groups last up to two hours and close sooner when the event ends. A cancelled event can disappear from the list. Joining a group still requires entering the match separately in your game.
+
 ### Browse the Games forum
 
 The **Games forum** is in testing. Where enabled, open **#games** and filter by console or **Live** and **Beta**. Look for the console beside the title if a game has several versions. Follow a thread to keep it handy.
