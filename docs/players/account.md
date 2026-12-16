@@ -179,16 +179,22 @@ In Stumble Guys, stay together in the same room for three uninterrupted
 minutes. In Fall Guys, time can add up across rounds of the same show.
 The game server must record the session. Signing in alone earns no points.
 
-Use the **Rewards Shop** on the OpenPak website to check your balance
-and buy Stumble Guys cosmetics for your linked account. Sign back in to
-Stumble Guys to pick up new items. Your linked balance appears as
-**Stumble Tokens** in the lobby and Shop. Each token represents one point.
-Open the in-game Shop to request a balance refresh. If the balance cannot
-be verified, the counter can show zero. Gems stay separate. Buy cosmetics
-on the website while in-game checkout is in testing. After signing back
-in, open **Customize → Skins**, choose your skin and select **Use**.
-If a test purchase ends on an empty rewards screen, restart the game and
-check your inventory and website balance before trying again.
+In **Stumble Guys** on Switch, your linked Rewards balance appears as
+**Stumble Tokens**. Each Token represents one point. Open **Shop** to
+refresh the balance. If the balance cannot be verified, the counter can
+show zero. Gems stay separate.
+
+Choose an **OpenPak Rewards** offer and check the Token price before
+confirming. After checkout, choose **Equip now** or **OK** to return to
+the shop. You can buy skins, emotes, animations and footsteps. Some
+items display a short code on the reward screen.
+
+The **Rewards Shop** on the OpenPak website uses the same balance.
+Use it if one item remains. The Switch shop needs another offer to return
+to after checkout, so the final item is available on the website only.
+Sign back in after a website purchase, then open **Customize** and choose
+**Use** on the item. If the shop was already open and a purchase fails,
+check the website balance and inventory before trying again.
 
 In **Fall Guys**, the server can report one **Kudo** per Rewards point.
 The Switch test build requests the wallet during sign-in, but it can stay
