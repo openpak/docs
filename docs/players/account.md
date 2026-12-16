@@ -196,10 +196,11 @@ Sign back in after a website purchase, then open **Customize** and choose
 **Use** on the item. If the shop was already open and a purchase fails,
 check the website balance and inventory before trying again.
 
-In **Fall Guys**, the server can report one **Kudo** per Rewards point.
-The Switch test build requests the wallet during sign-in, but it can stay
-on the loading screen before you see the balance. In-game Rewards purchases
-are unavailable.
+In **Fall Guys** on Switch, the lobby and shop tab show your linked Rewards
+balance in the upper-right corner. One **Kudo** equals one point. If you
+earned or spent points elsewhere, restart the game and sign in again to
+refresh the balance. The shop tab can show `[coming_soon]` while the counter
+works. In-game Rewards purchases are unavailable.
 
 A supported cosmetic shop can show the same points under its own currency name.
 One displayed unit equals one Rewards point. Buying a cosmetic there also reduces
