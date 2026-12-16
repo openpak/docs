@@ -11,11 +11,20 @@ The sign-in screen uses the same OpenPak wordmark as the website. After sign-in,
 the highlighted icon in the bottom bar marks your current tab. From **Account**,
 tap **Saves** in the cloud storage prompt to check your allowance and connect a drive.
 
-## Community Alpha in v0.37
+## Community in v0.38
 
-On Android, open **Friends** and tap the forum icon. For desktop, choose a Community ZIP from [OpenPak releases](https://github.com/openpak/app/releases/latest). Windows and Linux have separate x64 and ARM64 packages. The universal macOS ZIP works on Intel and Apple Silicon. Keep the extracted folder intact and start the top-level app. See [desktop release updates](friends.md#desktop-release-updates) for automatic downloads, installation and rollback.
+On desktop, OpenPak Community ships as an Electron application (with a shared web frontend) in [OpenPak releases](https://github.com/openpak/app/releases/latest), replacing the earlier Flutter desktop packages:
 
-Sign in with an active, unsupervised adult OpenPak account. Your private welcome in Updates links to setup and support. Add a friend, start a DM, join a voice room or open the calendar. The [Community guide](friends.md#community-pilot) covers permissions, reporting and ticket privacy.
+- **Linux (x64 and ARM64):** `.AppImage`, `.deb`, or `.tar.gz`
+- **Windows (x64 and ARM64):** `.exe` installer or portable `.zip`
+- **macOS (Intel x64 and Apple Silicon ARM64):** `.dmg` or `.zip`
+- **Web bundle:** `openpak-community-<version>-web.tar.gz`
+
+Desktop builds check GitHub Releases automatically and verify SHA-256 digests before staging updates under **Preferences → App updates** (see [desktop release updates](friends.md#desktop-release-updates)). Earlier v0.37 Flutter desktop installations require a one-time switch to a v0.38 package.
+
+On Android, signed split-ABI APKs continue to ship in the same release and update in place over earlier signed installations. Open **Friends** and tap the forum icon to access Community features on mobile.
+
+Sign in with an active, unsupervised adult OpenPak account. Add a friend, start a DM, join a voice room, open native OpenVerse communities, manage cloud saves and rewards, or check the calendar and live lobbies. The [Community guide](friends.md#community-pilot) covers permissions, reporting and ticket privacy.
 
 ## Home and offline access in v0.36
 

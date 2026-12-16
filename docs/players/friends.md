@@ -494,11 +494,11 @@ a new one. Losing channel access clears the draft.
 
 ### Desktop release updates
 
-When a stable [OpenPak release](https://github.com/openpak/app/releases/latest) includes an **OpenPak-Community** ZIP for your desktop, extract the entire folder and start the top-level application. Keep the launcher and its client folder together. On macOS open **OpenPak Community.app**. A manually extracted preview such as Build 78 needs a one-time switch to this package. The separate pilot helpers below continue to follow test builds.
+Download the matching OpenPak Community package for your operating system and processor from [OpenPak releases](https://github.com/openpak/app/releases/latest): `.AppImage`, `.deb`, or `.tar.gz` on Linux (x64/ARM64), `.exe` installer or `.zip` on Windows (x64/ARM64), and `.dmg` or `.zip` on macOS (Intel x64 or Apple Silicon ARM64). Earlier v0.37 Flutter desktop ZIP installations need a one-time switch to a v0.38 desktop package.
 
-The release launcher checks for newer stable versions at startup and hourly while running. It downloads the matching package for your system and checks its length and SHA-256 digest against GitHub. No GitHub account is required. The digest and the download come from the same source. The desktop packages do not yet have independent publisher signing or Apple notarization. If your system blocks a build, keep the previous version and report the issue.
+The desktop app checks for newer stable versions on GitHub Releases hourly while running (no GitHub account required). It downloads the matching asset for your platform and architecture and verifies its SHA-256 digest against the release metadata and `SHA256SUMS.txt` before staging the update.
 
-Use **Preferences → App updates** to check manually or turn automatic downloads off. A settings badge means an update is ready. Save drafts and leave any call before choosing **Restart to update**, or fully quit and reopen the same launcher. Closing to the tray keeps the current version running. If a staged version fails before its first frame, the launcher retries the previous version.
+Use **Preferences → App updates** to check manually, toggle automatic downloads, or install a staged update. Save drafts and leave any voice call before choosing **Install & restart**. Closing to the system tray keeps the current version running until you quit or restart.
 
 Signed Android releases offer updates separately and require installation approval. Test APKs use a temporary key. An unsigned iOS package cannot be installed directly.
 
