@@ -120,7 +120,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-compose-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-threads-468-1.tar.gz) is available under the AGPL.
 
 ### Find teammates in Fluxer
 
@@ -179,6 +179,12 @@ On the hosted alpha, eligible unsupervised players can send **Pakka** a new dire
 2. Check the game name. Tap 🙈 to mark a spoiler if needed. Send one line of up to 280 characters as a new message. You can attach one file. Use 🏠 to leave the composer before sending.
 3. Review the destination, spoiler setting, text and any attachment in the private preview. Tap ✅ to **publish publicly under your OpenPak account** or ❌ to discard the draft. The preview expires after five minutes.
 4. Tap 🌐 on the result to return to the game feed. If the result is unclear, check the feed before trying again.
+
+**Read and reply to a discussion**
+
+Tap the numbered reaction below the feed that matches the post. Use ➡️ for the next page or ↩️ to return to the feed. Tap 👁️ to show spoilers on the current discussion page. Revealed text stays in your DM history.
+
+Where replies are allowed, tap 📝 **Reply**. Send your message and review the private preview. Tap ✅ to publish the reply publicly or ❌ to discard it. Tap 🌐 on the result to reopen the discussion.
 
 **Using typed commands**
 
