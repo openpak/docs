@@ -125,7 +125,7 @@ OpenPak describes what the running code actually enforces — never more:
   (`nx-pctl`), **but free-communication checks always answer allow** during public alpha. There is
   no policy enforcement engine or enforced play-timer protection yet. **Do not rely on OpenPak as
   a parental-control or child-safety tool.** Minimum account age is **16**.
-- **Discord chat:** See [warnings, timeouts and appeals](chat-rules.md). Discord timeouts affect server communication only.
+- **Discord chat:** See [warnings, timeouts and appeals](chat-rules.md). Pakka screens message text, edits and attachment filenames in covered Discord channels in any language, may automatically delete confirmed piracy or high-severity posts, and may issue automatic warnings, timeouts or piracy server bans (affecting Discord only).
 - **Reporting players and appealing bans:** There is no separate in-game report button and no
   separate appeal form. Use [openpak.org/help](https://openpak.org/help) (signed in) or
   [contact@openpak.org](mailto:contact@openpak.org) to report abuse or appeal a suspension. Every
@@ -211,13 +211,9 @@ Opening the channel list creates a basic membership automatically for eligible a
 
 Opening a public channel or game feed signs you into OpenVerse with your linked OpenPak identity. Posts and replies you submit there are public. Local channel messages and votes are never copied into OpenVerse posts.
 
-Channel attachments are stored with their post. Members with history access can save files. Removing a post clears the stored attachment. Copies already saved by other people remain on their devices. Pakka screens the message text only. Report harmful files using the post’s **Report** action.
+Channel attachments are stored with their post. Members with history access can save files. Removing a post clears the stored attachment. Copies already saved by other people remain on their devices. Pakka screens message text and attachment filenames only, not the file contents. Report harmful files using the post’s **Report** action.
 
-Pakka sends Community post text to its moderation model for screening, including
-posts in private channels. A flag can lead to human review. Friend messages and
-private assistant conversations do not enter this Community screening queue.
-The pilot does not mirror these posts to Discord. Assistant consent is separate
-from channel moderation.
+Pakka sends Community post text, recent channel context (with temporary speaker labels) and attachment filenames to its moderation model for screening, including posts in private channels. A flag can lead to human review, and when automated enforcement is enabled, confirmed piracy or high-severity posts may be removed automatically and distributing or repeat piracy accounts may be restricted in Community (appealable to a different moderator). Friend messages and private assistant conversations do not enter this Community screening queue. The pilot does not mirror these posts to Discord. Assistant consent is separate from channel moderation.
 
 Use synthetic data for testing. Public availability depends on approved
 retention rules, moderation coverage and testing of account deletion.

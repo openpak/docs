@@ -2,7 +2,11 @@
 
 Keep disagreements about the game. Avoid personal attacks, repeated unwanted
 messages, spam and explicit material. Never share someone else's private
-details, threaten people or post scams. You can report abuse privately through
+details, threaten people or post scams. Piracy is prohibited in any language:
+do not ask for, link, share, upload or explain how to obtain pirated games,
+ROMs, keys or firmware. Discussing OpenPak's own software (such as OpenPak
+Switch Patcher or OpenPak eShop homebrew) and dumping your own legally owned
+consoles or games is allowed. You can report abuse privately through
 [OpenPak Help](https://openpak.org/help).
 
 ## Asking Pakka for help
@@ -19,10 +23,13 @@ login codes and personal details.
 strikes. Only messages sent from this moment count, even if an earlier
 message is reviewed later. Existing restrictions expire as scheduled.
 
-Pakka checks flagged messages in context. A second check or a moderator must
-confirm a warning. A private warning tells you what to change and gives you
-a case number. Keep DMs open to receive it. A failed DM goes to staff and
-does not count as a delivered warning.
+Pakka checks flagged messages, edits and attachment filenames in context and
+in any language. A second check or a moderator must confirm a warning or
+automated action. When confirmed, Pakka automatically deletes piracy posts and
+high-severity violations (such as scams, doxxing, explicit material, threats or
+hate speech). A private warning tells you what to change and gives you a case
+number. Keep DMs open to receive it. A failed DM goes to staff and does not
+count as a delivered warning.
 
 | When this happens | What happens next |
 | --- | --- |
@@ -31,18 +38,22 @@ does not count as a delivered warning.
 | Third warning within 14 days | You get a 1-hour Discord timeout. |
 | Third 1-hour timeout within 30 days | That timeout becomes 24 hours in total. |
 | Third 24-hour timeout within 90 days | The timeout starts and moderators review whether to kick or ban you. |
+| First confirmed piracy request or mention | Your message is deleted and you get a private warning (which also counts on the strike ladder) noting that another piracy violation triggers a server ban. |
+| Piracy distribution/facilitation, or repeat piracy within 90 days | Your message is deleted and Pakka automatically bans you from the Discord server (sending a private notice with an appeal link when DMs are open). |
 
 Each window rolls forward. Three warnings used for a timeout are spent.
 The timeout itself stays on record for the next threshold. For example, after
 a 1-hour timeout you can receive two new warnings before another timeout.
 Switching channels or languages does not reset your history. A burst of
-messages counts as one incident. Continuing after a warning can lead to
-staff intervention. Staff may act immediately on serious abuse.
+messages counts as one incident (confirmed piracy distribution still triggers an
+immediate ban). Continuing after a warning can lead to staff intervention.
+Staff may act immediately on serious abuse.
 
-A timeout restricts communication on the OpenPak Discord server, including
-voice. It does not suspend your game or OpenPak account. A kick removes you
-but allows you to rejoin. A server ban prevents rejoining. Pakka never
-automatically kicks or permanently bans anyone.
+A timeout or server ban affects the OpenPak Discord server only (including
+voice). It does not suspend your game or OpenPak account. A kick removes you
+but allows you to rejoin. A server ban prevents rejoining. Outside confirmed
+piracy distribution and repeat piracy, Pakka never automatically kicks or
+permanently bans anyone; non-piracy permanent bans require two moderators.
 
 ## How to appeal
 
@@ -51,5 +62,6 @@ Use [OpenPak Help](https://openpak.org/help) when signed in or email
 Discord access. Give the case number if available, your Discord user ID,
 the approximate time and the context you think we missed. Never send
 passwords or login codes. Ask for a different moderator to review the case.
-You can appeal after a timeout expires. A successful appeal removes the
-strike and staff check any restrictions that depended on it.
+You can appeal a warning (even after a timeout expires) or an automatic piracy
+ban. A successful appeal reverses the warning or unbans your account, and staff
+check any restrictions that depended on it.
