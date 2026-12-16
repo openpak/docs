@@ -55,6 +55,8 @@ Open **Friends → All** to see offline friends. **Pending** shows incoming and 
 
 **Find a game.** In 🎮 **Game reports** or 🌐 **OpenVerse**, tap 🔎 under the game list. Wait for Pakka to ask for a title, then send a new message such as **Mario Kart Switch**. Tap the number beside your game. If no games match, try fewer words. Tap 🏠 to cancel.
 
+**React on OpenVerse.** In Pakka’s 🌐 **OpenVerse** menu, pick a game, open a discussion and tap the number for a post or reply. Check the excerpt before tapping an emoji. **Add** makes your reaction public on OpenVerse. **Remove yours** takes it back. Tap ↩️ to return without choosing. Hidden spoilers need to be revealed first. If you see no numbers, reactions may be unavailable for that discussion.
+
 **Switching devices.** Open your conversation with Pakka and scroll to the latest reply. On narrow screens the reactions can wrap onto a second row. Tap the reaction below the message, not the emoji in its text. If an older menu no longer responds, send **Hi** for a fresh one.
 
 Opening a section does not publish anything or change your settings. You can still send commands as new messages. Use Fluxer’s built-in **Reply** on a Pakka message only when answering a specific support ticket. For OpenVerse, tap the 📝 reaction below the discussion and send your text as a new DM. Never send passwords or verification codes.
@@ -126,7 +128,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-rooms-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-emoji-468-1.tar.gz) is available under the AGPL.
 
 ### Find public game rooms in Fluxer
 
