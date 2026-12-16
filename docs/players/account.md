@@ -185,11 +185,15 @@ Stumble Guys to pick up new items. Your linked balance appears as
 **Stumble Tokens** in the lobby and Shop. Each token represents one point.
 Open the in-game Shop to request a balance refresh. If the balance cannot
 be verified, the counter can show zero. Gems stay separate. Buy cosmetics
-on the website while the in-game shop is unavailable.
+on the website while in-game checkout is in testing. After signing back
+in, open **Customize → Skins**, choose your skin and select **Use**.
+If a test purchase ends on an empty rewards screen, restart the game and
+check your inventory and website balance before trying again.
 
 In **Fall Guys**, the server can report one **Kudo** per Rewards point.
-Sign-in can fail before the game requests the balance. In-game Rewards
-purchases are unavailable.
+The Switch test build requests the wallet during sign-in, but it can stay
+on the loading screen before you see the balance. In-game Rewards purchases
+are unavailable.
 
 A supported cosmetic shop can show the same points under its own currency name.
 One displayed unit equals one Rewards point. Buying a cosmetic there also reduces
