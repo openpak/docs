@@ -42,22 +42,24 @@ Open **Friends → All** to see offline friends. **Pending** shows incoming and 
 
 **Updates.** Pakka mirrors the text of new public announcements in the read-only **#updates** channel. Earlier posts, attachments and subsequent edits are not mirrored.
 
-**My account in testing.** Where enabled, send Pakka a new one-to-one DM with `!account` to see your game sharing setting and these options.
+**Message Pakka.** Open Pakka’s profile from **#updates** and choose **Message**. Send commands as new messages in that private conversation. Use Reply only when answering a specific support ticket.
+
+**My account.** On the hosted alpha, send Pakka a new one-to-one DM with `!account` to see your game sharing setting and these options.
 
 - `!account play` shows session counts, playtime and last played dates for up to 20 recent games per responding network. Totals cover those results. If a network is unavailable, its games may be missing.
 - `!account trophies` shows PS3 trophy counts by grade, points, and the number earned per game. Games appear by trophy communication code because the trophy service doesn't provide names.
-- Where enabled, `!account rewards` shows your point balance, lifetime earnings, today's play points and mission progress. Missions ready to claim appear first. On the hosted alpha, use the OpenPak app or website to claim rewards or spend points.
+- On test instances with rewards enabled, `!account rewards` shows your point balance, lifetime earnings, today's play points and mission progress. Missions ready to claim appear first. On the hosted alpha, use the OpenPak app or website to claim rewards or spend points.
 - Send `!account play 2`, `!account trophies 2` or `!account rewards 2` for the second page. Each page holds up to eight games or missions. Dates use UTC.
 
 **Mission claims in testing.** On instances with claims enabled, send the exact `!account claim` command shown beneath a completed mission as a new DM within five minutes. Confirm only your own mission. If the reply is missing or unclear, check `!account rewards` again. The same mission pays once per period. Badge activity follows your OpenVerse sharing setting.
 
 Only your own records are available. These replies remain in your DM history even if you later hide game sharing. Never send Pakka a password or verification code.
 
-**Friend profiles in testing.** Where enabled, click a friend's avatar in Fluxer to see **Recently played · OpenPak** below their bio. The card can show up to five recent games, the console network and total playtime for each. A long bio can leave less space. This section does not change anyone's saved bio.
+**Friend profiles in testing.** The hosted alpha keeps this feature off. Where enabled, click a friend's avatar in Fluxer to see **Recently played · OpenPak** below their bio. The card can show up to five recent games, the console network and total playtime for each. A long bio can leave less space. This section does not change anyone's saved bio.
 
 Both players must be eligible friends on OpenPak and Fluxer. Blocking, limiting profile access, hiding game activity from everyone in OpenPak, or choosing Away, Do Not Disturb or Invisible hides the section on the next authorized lookup. Only players with an Online status setting in Fluxer can share recent games. Recent games alone don't mean someone is online. Where live games are enabled, **Playing now** shows the current title and console separately.
 
-**Game sharing in testing.** Where enabled, send Pakka a direct message with `!visibility` to check your setting. Send a new message rather than replying to a previous one.
+**Game sharing.** On the hosted alpha, send Pakka a direct message with `!visibility` to check your setting. Send a new message rather than replying to a previous one.
 
 - `!visibility nobody` hides your live game in OpenPak and the entire games section on your Fluxer profile.
 - `!visibility friends` shares with eligible friends.
@@ -77,9 +79,9 @@ The stock client can reuse a previously viewed card for about a minute. An open 
 
 If you lose staff access or the role service is unavailable, the synced roles can disappear at the next check. They return automatically when your eligibility is confirmed. Checks usually run every 30 seconds.
 
-**Calendar in testing.** Where enabled, open **#calendar** to browse event discussions. Choose **Upcoming** or **Live** to narrow the list, or search for a game or event. Titles use UTC. Open a post to see the schedule in your local time. Choose **Follow** for start and schedule updates, subject to your Fluxer notification settings. Reply in the thread to find teammates. Pakka locks ended and cancelled events. Only events from enabled game feeds appear.
+**Calendar.** In the OpenPak category, open **#calendar** to browse event discussions. Choose **Upcoming** or **Live** to narrow the list, or search for a game or event. Titles use UTC. Open a post to see the schedule in your local time. Choose **Follow** for start and schedule updates, subject to your Fluxer notification settings. Reply in the thread to find teammates. Pakka locks ended and cancelled events. Only events from enabled game feeds appear.
 
-**Private event reminders** are also in testing. Where enabled, eligible unsupervised players can send Pakka a new direct message with `!events`. Use the 12-character event code in the reply or on an upcoming Calendar post.
+**Private event reminders.** Eligible unsupervised players can send Pakka a new direct message with `!events`. Use the 12-character event code in the reply or on an upcoming Calendar post.
 
 - Send `!remind CODE` before the event starts to save it in Community and request a DM from Pakka when it goes live.
 - Send `!reminders` to see saved events, including ones saved in the app. For those events, send `!remind CODE` to request a DM too.
@@ -95,11 +97,11 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-native-468-8.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-account-468-1.tar.gz) is available under the AGPL.
 
 ### Find teammates in Fluxer
 
-Community groups are in testing. On an enabled instance, use an eligible, unsupervised account and send **Pakka** a new direct message for each step. Group membership is visible in the Community app. You still join the match separately in your game.
+On the hosted alpha, use an eligible, unsupervised account and send **Pakka** a new direct message for each step. Group membership is visible in the Community app. You still join the match separately in your game.
 
 - Send `!lobbies` to see current groups, available places and expiry times. Follow **Next** for more. Use the group number beside **Join**, for example `!lobby join 12`. Send `!lobby leave 12` to leave.
 - To host, search by game or console with `!lobby games kart` or `!lobby games Wii U`. Only platforms where you can host appear. Use the **game number** from the results, for example `!lobby host 42 4 Friendly race`. Choose 2–64 players. The optional plan can have up to 100 characters.
@@ -110,7 +112,7 @@ The group and the game can have different numbers. Old previews and group listin
 
 #### Find players for a live event
 
-Where enabled, send Pakka `!lobby events` or use the **Find players** command on a live Calendar post or reminder. Send `!lobby event CODE` with the event’s 12-character code to see just its groups. Use the join command beside the group you want.
+Send Pakka `!lobby events` or use the **Find players** command on a live Calendar post or reminder. Send `!lobby event CODE` with the event’s 12-character code to see just its groups. Use the join command beside the group you want.
 
 To host, send `!lobby event CODE 4 Friendly race`. Replace 4 with the group size and change or omit the plan. Check the public message, channel and end time before confirming. You need permission to post in the event channel. If the event changes, request a fresh preview.
 
@@ -118,7 +120,7 @@ Event groups last up to two hours and close sooner when the event ends. A cancel
 
 ### Browse the Games forum
 
-The **Games forum** is in testing. Where enabled, open **#games** and filter by console or **Live** and **Beta**. Look for the console beside the title if a game has several versions. Follow a thread to keep it handy.
+In the OpenPak category, open **#games** and filter by console or **Live** and **Beta**. Look for the console beside the title if a game has several versions. Follow a thread to keep it handy. Pakka adds live and beta games with an OpenVerse community gradually. If a game is missing, message Pakka with `!games` followed by its title to search the catalogue.
 
 Open the thread to see player report counts and up to three recent OpenVerse posts available to your account. Spoilers stay hidden. The list preview only shows public catalogue information. If the thread only shows instructions, use the commands in a direct message with **Pakka** to check access.
 
@@ -126,7 +128,7 @@ Open the thread to see player report counts and up to three recent OpenVerse pos
 
 ### Report online play in Fluxer
 
-This feature is in testing. On an enabled instance, open a direct message with **Pakka** using an eligible, unsupervised OpenPak account. Send each command as a new message. Keep ticket replies separate.
+On the hosted alpha, open a direct message with **Pakka** using an eligible, unsupervised OpenPak account. Send each command as a new message. Keep ticket replies separate.
 
 1. Send `!games mario kart` to search by title, or `!games` to browse. Add a console name to narrow the results. Follow the next-page command if shown.
 2. Send the command beside the game, for example `!game 42`. Use the number from your own results. Pakka lists supported setups and their worked and failed counts.
@@ -136,7 +138,7 @@ A new result replaces your previous vote for that game and setup across OpenPak 
 
 ### Use OpenVerse in Fluxer
 
-This text feature is in testing for eligible, unsupervised accounts. On an enabled instance, send **Pakka** a new direct message. Read results, draft text and confirmation codes stay in your Fluxer DM history. Old copies can remain there after an OpenVerse post changes or disappears.
+On the hosted alpha, eligible unsupervised players can send **Pakka** a new direct message. Read results, draft text and confirmation codes stay in your Fluxer DM history. Old copies can remain there after an OpenVerse post changes or disappears.
 
 - Send `!games` to find a game number, then `!verse 42` for recent posts or `!verse 42 popular` for popular ones. Replace `42` with the actual number. A connected public channel such as `#english` also works in place of the number.
 - Use `!verse 42 thread POST` to read replies. Replace `POST` with the post ID beside the author. Use `reveal` instead of `thread` to show spoilers throughout that discussion. Follow the next-page command for more results.
