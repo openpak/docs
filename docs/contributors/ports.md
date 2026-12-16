@@ -170,6 +170,7 @@ Every service unit on the primary box, the ports it publishes and its health end
 | `openpak-nx-penne` | `nx-penne:latest` | none | - | OpenPak nx-penne (Switch push channel, split from nx-baas) |
 | `openpak-nx-share` | `nx-share:latest` | none | - | OpenPak nx-share (Switch Album Post -> OpenVerse) |
 | `openpak-nx-shop` | `nx-shop:latest` | none | - | OpenPak nx-shop (native eShop, split from nx-baas) |
+| `openpak-open-smash` | `open-smash:latest` | 127.0.0.1:20162/tcp | - | OpenSmash, the Shared Content site for Super Smash Bros. Ultimate (smash.openpak.org) |
 | `openpak-openverse` | `openverse:latest` | 127.0.0.1:20195/tcp, 127.0.0.1:20100/tcp | `:20195` | OpenVerse (verse.openpak.org): OpenPak's community web app, HTTP 20195 |
 | `openpak-pakka` | `pakka:latest` | 127.0.0.1:24800/tcp | - | OpenPak Pakka REST-only alerts instance (port 24800) |
 | `openpak-parental` | `parental:latest` | none | `:20170` | OpenPak parental controls core (supervision, profiles, OpenVerse level; HTTP 20170, gRPC 20171) |
