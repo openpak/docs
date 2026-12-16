@@ -169,6 +169,9 @@ find your account id on your account page, put it in
   Saves v0.9.3 buffers Google Drive multipart components up to 4 MiB after
   encryption to check their length before sending. Allow memory for concurrent
   uploads. Larger components use resumable transfers.
+  From v0.9.5, budget another 72 MiB for up to eight incoming Switch
+  components. A 408 after 30 seconds without input means the component
+  needs a retry. A successful upload start alone does not confirm a backup.
 - **A console family:** clone its adapter (for example `nx-baas`, `nn-account`), copy its
   `example.env`, give it the core's internal key, and add it to the compose file with the ports
   from the [port plan](../contributors/ports.md).
@@ -306,6 +309,15 @@ NPLN v0.18.13 enables the Messaging stream for Monster Hunter Rise and
 Hydro content storage for Pokémon Legends: Arceus. Configure
 `NPLN_DATABASE_URL` for persistence across restarts. A registered RPC
 does not confirm that players can complete a session.
+
+For Wonder and Super Mario Party Jamboree, pair NPLN v0.18.14 or later
+with nx-share v0.1.5 or later. Give the share service private access to
+the title health listeners for attachment uploads. The relay accepts a
+single upload of up to 256 KiB per grant. Resumable uploads and attachment
+download links are not supported for these titles.
+
+Xbox 360 DNS owns `notice.xbox.com` and `nexus.passport.com`. These records
+are intentionally absent from the website's signed console profiles.
 
 For Splatoon 3 on NPLN v0.18.9 or later, a rejected `CommitDocuments` log
 entry identifies the operation number, type, redacted path and reason.
