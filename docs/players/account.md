@@ -120,7 +120,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-threads-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-discussion-media-468-1.tar.gz) is available under the AGPL.
 
 ### Find teammates in Fluxer
 
@@ -184,6 +184,8 @@ On the hosted alpha, eligible unsupervised players can send **Pakka** a new dire
 
 Tap the numbered reaction below the feed that matches the post. Use ➡️ for the next page or ↩️ to return to the feed. Tap 👁️ to show spoilers on the current discussion page. Revealed text stays in your DM history.
 
+**View an attachment.** Tap 📎 below a discussion to copy the image, GIF or video into your DM. For a spoiler, tap 👁️ first. Tap ↩️ to return to the discussion and ➡️ to find more files. **The copy stays in your DM history** even if someone removes the original or blocks access later.
+
 You can start on one device and continue on another using the same account. Open the latest Pakka message and check the game and post before replying.
 
 Where replies are allowed, tap 📝 **Reply**. Send your message and review the private preview. Tap ✅ to publish the reply publicly or ❌ to discard it. Tap 🌐 on the result to reopen the discussion.
@@ -196,7 +198,7 @@ Where replies are allowed, tap 📝 **Reply**. Send your message and review the 
 - Preview a public post with `!verse 42 draft Anyone playing tonight?` or a reply with `!verse 42 reply POST I can join`. Use `spoiler` or `spoiler-reply` for spoiler text. Use one line of up to 280 characters without backticks.
 - Where uploads are enabled, attach **one file** to the draft or reply message in Pakka’s DM. Include the caption in the command. Choose a PNG, JPEG or GIF up to 8 MiB, or an MP4 up to 16 MiB and 60 seconds with H.264 video up to 1920 × 1080 and optional AAC audio. Still images can have up to 12 million pixels. GIFs can have up to 180 frames and 32 million total canvas pixels. Fluxer may impose a lower limit.
 
-With **inline previews** enabled, Pakka can include one image, animated GIF or video in each feed or thread reply. Use the **Next** command to see more. Hidden spoilers have no attached file until you request `reveal`. If an attachment is unavailable, you can still read the text. A preview is a separate copy in your Fluxer DM history. A later OpenVerse removal or block does not retract that copy.
+With **inline previews** enabled, typed commands can include one image, animated GIF or video in each feed or thread reply. Use the **Next** command to see more. Hidden spoilers have no attached file until you request `reveal`. If an attachment is unavailable, you can still read the text. A preview is a separate copy in your Fluxer DM history. A later OpenVerse removal or block does not retract that copy.
 
 Check that the preview lists the attachment type and size. The short fingerprint identifies the file stored by Fluxer, which can differ from your original. Confirmation uses that saved copy. OpenVerse checks and processes the file before serving it. To change the attachment, cancel and create another draft. Attach nothing to the confirmation. Cancelling leaves your upload in DM history.
 
