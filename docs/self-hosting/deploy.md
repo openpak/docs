@@ -220,6 +220,11 @@ version:
 - Switch NEX `v0.23.1` and `v0.23.2` restored baseline startup replies when
   core storage (`SWITCH_NEX_CORE_STORAGE=datastore`) is enabled. Keep core
   storage enabled for standard data operations.
+- Switch NEX `v0.23.19` adds the remaining Smash Ultimate DataStore (`0x73`)
+  Quickplay and Shared Content extension shapes (`0x42`, `0x50`, `0x52`, `0x5E`),
+  enables outbound PRUDPLite `DATA` fragmentation for Smash Ultimate, carries the
+  negotiated PRUDPLite minor version on `CONNECT-ACK`, and uses WebSocket `Ping`
+  (`0x9`) frames for idle secure WebSocket keepalives.
 - Switch NEX `v0.23.18` answers the Smash Ultimate startup DataStore (`0x73`)
   extensions with their structured shapes (`0x3C`, `0x3D`, `0x53`, `0x54`,
   `0x5F`, `0x61`) in both core-backed and legacy modes, returns the structured
