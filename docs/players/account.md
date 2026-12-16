@@ -81,6 +81,8 @@ If you lose staff access or the role service is unavailable, the synced roles ca
 
 **Calendar.** In the OpenPak category, open **#calendar** to browse event discussions. Choose **Upcoming** or **Live** to narrow the list, or search for a game or event. Titles use UTC. Open a post to see the schedule in your local time. Choose **Follow** for start and schedule updates, subject to your Fluxer notification settings. Reply in the thread to find teammates. Pakka locks ended and cancelled events. Only events from enabled game feeds appear.
 
+In **#calendar** and **#games**, open **Sort & view** and choose **Gallery** for larger covers. List view keeps the titles compact. Pakka adds artwork gradually where the catalogue has an image. If a thumbnail is missing, open the post to see the details.
+
 **Private event reminders.** Eligible unsupervised players can send Pakka a new direct message with `!events`. Use the 12-character event code in the reply or on an upcoming Calendar post.
 
 - Send `!remind CODE` before the event starts to save it in Community and request a DM from Pakka when it goes live.
