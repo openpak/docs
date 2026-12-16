@@ -120,7 +120,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-sharing-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-compose-468-1.tar.gz) is available under the AGPL.
 
 ### Find teammates in Fluxer
 
@@ -173,6 +173,15 @@ A new result replaces your previous vote for that game and setup across OpenPak 
 
 On the hosted alpha, eligible unsupervised players can send **Pakka** a new direct message. Read results, draft text and confirmation codes stay in your Fluxer DM history. Old copies can remain there after an OpenVerse post changes or disappears.
 
+**Create a post from the game feed**
+
+1. Send **Hi** to Pakka, tap 🌐 **OpenVerse** and choose a game. Tap 📝 **New post** under its feed. This option appears only where you can post.
+2. Check the game name. Tap 🙈 to mark a spoiler if needed. Send one line of up to 280 characters as a new message. You can attach one file. Use 🏠 to leave the composer before sending.
+3. Review the destination, spoiler setting, text and any attachment in the private preview. Tap ✅ to **publish publicly under your OpenPak account** or ❌ to discard the draft. The preview expires after five minutes.
+4. Tap 🌐 on the result to return to the game feed. If the result is unclear, check the feed before trying again.
+
+**Using typed commands**
+
 - Send `!games`, choose a game and look for the number beside `!verse`. Send `!verse 42` for recent posts or `!verse 42 popular` for popular ones. Replace `42` with the actual number. A connected public channel such as `#english` also works in place of the number.
 - Use `!verse 42 thread POST` to read replies. Replace `POST` with the post ID beside the author. Use `reveal` instead of `thread` to show spoilers throughout that discussion. Follow the next-page command for more results.
 - Where emoji reactions are enabled, `!verse 42 react POST 🎮` adds a reaction under your account. Use `unreact` to remove it. Reactions take effect immediately.
@@ -183,7 +192,7 @@ With **inline previews** enabled, Pakka can include one image, animated GIF or v
 
 Check that the preview lists the attachment type and size. The short fingerprint identifies the file stored by Fluxer, which can differ from your original. Confirmation uses that saved copy. OpenVerse checks and processes the file before serving it. To change the attachment, cancel and create another draft. Attach nothing to the confirmation. Cancelling leaves your upload in DM history.
 
-**Check the destination and text before publishing.** Send the exact `!verse publish` command from Pakka's preview as a separate message within five minutes. This publishes publicly under your OpenPak account. Use the cancel command to discard it. A new preview replaces the previous one. Editing or deleting a DM does not cancel a draft or remove a published post. If confirmation is interrupted, check the feed before retrying.
+**Check the destination and text before publishing.** For a draft created by command, send the exact `!verse publish` command from Pakka's preview as a separate message within five minutes. This publishes publicly under your OpenPak account. Use the cancel command to discard it. A new preview replaces the previous one. Editing or deleting a DM does not cancel a draft or remove a published post. If confirmation is interrupted, check the feed before retrying.
 
 ### Report a bug in Fluxer
 
