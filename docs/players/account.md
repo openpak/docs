@@ -68,7 +68,11 @@ You can also send `!account` in a private DM to check your game sharing setting 
 - On test instances with rewards enabled, `!account rewards` shows your point balance, lifetime earnings, today's play points and mission progress. Missions ready to claim appear first. On the hosted alpha, use the OpenPak app or website to claim rewards or spend points.
 - Send `!account play 2`, `!account trophies 2` or `!account rewards 2` for the second page. Each page holds up to eight games or missions. Dates use UTC.
 
-**Mission claims in testing.** On instances with claims enabled, send the exact `!account claim` command shown beneath a completed mission as a new DM within five minutes. Confirm only your own mission. If the reply is missing or unclear, check `!account rewards` again. The same mission pays once per period. Badge activity follows your OpenVerse sharing setting.
+**Rewards in testing.** On test instances with the rewards menu enabled, send **Hi** to Pakka and tap 🎁 **Rewards**. Use ⬅️ and ➡️ to browse your missions. Read-only instances show progress without claim controls.
+
+Where claims are enabled, tap a numbered mission to review the reward. Tap ✅ to claim it or ↩️ to cancel. Offers expire five minutes after the list was requested. Tap 🎁 to refresh your balance if a reply is missing or unclear. Each mission pays once per period. Badge activity follows your OpenVerse sharing setting.
+
+If you use typed commands, send the exact `!account claim` command shown beneath your completed mission as a new DM within five minutes.
 
 Only your own records are available. These replies remain in your DM history even if you later hide game sharing. Never send Pakka a password or verification code.
 
