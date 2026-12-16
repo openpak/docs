@@ -103,11 +103,17 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-game-actions-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-group-actions-468-1.tar.gz) is available under the AGPL.
 
 ### Find teammates in Fluxer
 
-On the hosted alpha, use an eligible, unsupervised account and send **Pakka** a new direct message for each step. Group membership is visible in the Community app. You still join the match separately in your game.
+On the hosted alpha, send **Pakka** a private message with `!lobbies` from an eligible, unsupervised account. Membership is visible in the Community app. Join the match separately in your game.
+
+- **Find a group** — Tap a numbered reaction and review the group. Choose ✅ to join or ❌ to cancel. To leave or close a group you host, select it again and confirm.
+- **Host** — Tap 🎮 or send `!lobby games kart`. Choose a game and group size, including yourself. Check the preview before tapping ✅ to publish publicly.
+- **Refresh** — Tap 🔄 for groups, 📅 for live events or ➡️ for more results. Use the latest group menu within five minutes. If a menu expires, send `!lobbies` again. Removing a reaction does not undo a change.
+
+You can also use text commands. Send each as a new message. **Join, leave and close commands take effect immediately.**
 
 - Send `!lobbies` to see current groups, available places and expiry times. Follow **Next** for more. Use the group number beside **Join**, for example `!lobby join 12`. Send `!lobby leave 12` to leave.
 - To host, search by game or console with `!lobby games kart` or `!lobby games Wii U`. Only platforms where you can host appear. Use the **game number** from the results, for example `!lobby host 42 4 Friendly race`. Choose 2–64 players. The optional plan can have up to 100 characters.
