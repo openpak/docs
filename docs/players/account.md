@@ -78,9 +78,11 @@ If you use typed commands, send the exact `!account claim` command shown beneath
 
 Only your own records are available. These replies remain in your DM history even if you later hide game sharing. Never send Pakka a password or verification code.
 
-**Friend profiles in testing.** The hosted alpha keeps this feature off. Where enabled, click a friend's avatar in Fluxer to see **Recently played · OpenPak** below their bio. The card can show up to five recent games, the console network and total playtime for each. A long bio can leave less space. This section does not change anyone's saved bio.
+**Fluxer game cards.** Your card starts off. To share, send **Hi** to Pakka privately, select 🔒 **Game sharing**, then 🪪 **Fluxer game card** and confirm. Choose Friends or Community first if your audience is Nobody. Turning the card off leaves your OpenPak audience unchanged. Choosing Nobody clears the card setting, so changing back to Friends won’t turn it on again.
 
-Both players must be eligible friends on OpenPak and Fluxer. Blocking, limiting profile access, hiding game activity from everyone in OpenPak, or choosing Away, Do Not Disturb or Invisible hides the section on the next authorized lookup. Only players with an Online status setting in Fluxer can share recent games. Recent games alone don't mean someone is online. Where live games are enabled, **Playing now** shows the current title and console separately.
+Click a friend's avatar in Fluxer to see **Recently played · OpenPak** below their bio. The card can show up to five recent games, the console network and total playtime for each. A long bio can leave less space. This section does not change anyone's saved bio.
+
+Both players must be eligible friends on OpenPak and Fluxer. Blocking, limiting profile access, hiding game activity from everyone in OpenPak, or choosing Away, Do Not Disturb or Invisible hides the section on the next authorized lookup. Only players with an Online status setting in Fluxer can share recent games. Fluxer’s automatic idle indicator may leave that setting on. For privacy, switch the card off or set your status manually. Recent games alone don't mean someone is online. Where live games are enabled, **Playing now** shows the current title and console separately.
 
 **Game sharing.** Send **Hi** to Pakka in a private message and tap 🔒 **Game sharing**. Your current audience is marked **Current**. Tap the reaction for a different audience to see who would gain or lose access. Tap ✅ **Confirm** within five minutes to save, or ↩️ **Cancel** to keep your setting. If the reply is interrupted, reopen Game sharing to check what was saved.
 
@@ -128,7 +130,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-friend-events-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-game-cards-468-1.tar.gz) is available under the AGPL.
 
 ### Find public game rooms in Fluxer
 
