@@ -126,7 +126,13 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-history-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-rooms-468-1.tar.gz) is available under the AGPL.
+
+### Find public game rooms in Fluxer
+
+Send **Hi** to Pakka and tap 🕹️ **Game servers**, or send `!lobby servers`. Tap 🔎 and send a game title to filter the list. Tap a number to see each room’s occupied seats and capacity. Use ↩️ to return, ⬅️ and ➡️ to change pages, or 🔄 to refresh. Counts can take ten seconds to update.
+
+Only occupied public rooms appear. Check how many servers answered before assuming a game is empty. Room numbers can change on refresh. Join through the game itself. A free seat doesn’t guarantee entry. Tap 👥 to find player-organized groups.
 
 ### Find teammates in Fluxer
 
