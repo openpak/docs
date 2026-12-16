@@ -59,7 +59,9 @@ Open **Friends → All** to see offline friends. **Pending** shows incoming and 
 
 Opening a section does not publish anything or change your settings. You can still send commands as new messages. Use Fluxer’s built-in **Reply** on a Pakka message only when answering a specific support ticket. For OpenVerse, tap the 📝 reaction below the discussion and send your text as a new DM. Never send passwords or verification codes.
 
-**My account.** On the hosted alpha, send Pakka a new one-to-one DM with `!account` to see your game sharing setting and these options.
+**My account.** Send **Hi** to Pakka and tap 🕒 **Play history** or 🏆 **PS3 trophies**. Use ⬅️ and ➡️ to move between pages. Tap a numbered game in your history to open its OpenVerse feed, then tap 🎮 for game reports. Opening reports does not vote. Games without a unique catalogue match have no number.
+
+You can also send `!account` in a private DM to check your game sharing setting and see the available commands.
 
 - `!account play` shows session counts, playtime and last played dates for up to 20 recent games per responding network. Totals cover those results. If a network is unavailable, its games may be missing.
 - `!account trophies` shows PS3 trophy counts by grade, points, and the number earned per game. Games appear by trophy communication code because the trophy service doesn't provide names.
@@ -120,7 +122,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-discussion-media-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-history-468-1.tar.gz) is available under the AGPL.
 
 ### Find teammates in Fluxer
 
