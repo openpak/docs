@@ -87,9 +87,13 @@ If you lose staff access or the role service is unavailable, the synced roles ca
 
 Following a forum thread controls Fluxer notifications separately. Muting the event channel, its category or the app in OpenPak suppresses the private start reminder. Fluxer notification settings still control push alerts. Delivery can be delayed or missed if services or DMs are unavailable.
 
-**Staff activity in testing.** On a test instance with native staff views enabled, open the Pakka post in **#logs** for service changes and errors or **#moderation** for actions in rooms you manage. **#admin-log** combines authorized activity, including account avatar changes, for site administrators with Community admin access. Each reader sees only the entries their OpenPak account can access.
+**Private staff activity.** On the hosted alpha, open a staff channel to see Pakka's activity summary. Fluxer controls which channels you can open. OpenPak checks your permissions again when you load the post.
 
-Reload to refresh the snapshot. If you see only the access notice, check that you signed in with the right OpenPak account. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
+- **#logs** shows service changes and error counts for readers with service access.
+- **#moderation** shows decisions in rooms you manage.
+- **#admin-log** combines authorized events, including avatar changes and admin-only service alerts. It requires both site administrator and Community administrator access.
+
+Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
 Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-native-468-8.tar.gz) is available under the AGPL.
 
