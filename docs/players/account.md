@@ -58,6 +58,17 @@ Reload to refresh the snapshot. If you see only the access notice, check that yo
 
 Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-openpak-avatar-1.tar.gz) is available under the AGPL.
 
+### Find teammates in Fluxer
+
+Community groups are in testing. On an enabled instance, use an eligible, unsupervised account and send **Pakka** a new direct message for each step. Group membership is visible in the Community app. You still join the match separately in your game.
+
+- Send `!lobbies` to see current groups, available places and expiry times. Follow **Next** for more. Use the group number beside **Join**, for example `!lobby join 12`. Send `!lobby leave 12` to leave.
+- To host, search by game or console with `!lobby games kart` or `!lobby games Wii U`. Only platforms where you can host appear. Use the **game number** from the results, for example `!lobby host 42 4 Friendly race`. Choose 2–64 players. The optional plan can have up to 100 characters.
+- Review the public group preview. Keep personal details and private codes out. Send the exact confirm or cancel command within five minutes. A new preview replaces the previous one.
+- Send `!lobbies` again to check membership or find the **group number** for `!lobby close 12`. Only the host can close the group. Groups expire within two hours. If a reply is missing, refresh the list before hosting again.
+
+The group and the game can have different numbers. Old previews and group listings can remain in your DM history after a group expires.
+
 ### Browse the Games forum
 
 The **Games forum** is in testing. Where enabled, open **#games** and filter by console or **Live** and **Beta**. Look for the console beside the title if a game has several versions. Follow a thread to keep it handy.
