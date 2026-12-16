@@ -57,7 +57,7 @@ Open **Friends → All** to see offline friends. **Pending** shows incoming and 
 
 **Switching devices.** Open your conversation with Pakka and scroll to the latest reply. On narrow screens the reactions can wrap onto a second row. Tap the reaction below the message, not the emoji in its text. If an older menu no longer responds, send **Hi** for a fresh one.
 
-Opening a section does not publish anything or change your settings. You can still send commands as new messages. Use Reply only when answering a specific support ticket. Never send passwords or verification codes.
+Opening a section does not publish anything or change your settings. You can still send commands as new messages. Use Fluxer’s built-in **Reply** on a Pakka message only when answering a specific support ticket. For OpenVerse, tap the 📝 reaction below the discussion and send your text as a new DM. Never send passwords or verification codes.
 
 **My account.** On the hosted alpha, send Pakka a new one-to-one DM with `!account` to see your game sharing setting and these options.
 
@@ -183,6 +183,8 @@ On the hosted alpha, eligible unsupervised players can send **Pakka** a new dire
 **Read and reply to a discussion**
 
 Tap the numbered reaction below the feed that matches the post. Use ➡️ for the next page or ↩️ to return to the feed. Tap 👁️ to show spoilers on the current discussion page. Revealed text stays in your DM history.
+
+You can start on one device and continue on another using the same account. Open the latest Pakka message and check the game and post before replying.
 
 Where replies are allowed, tap 📝 **Reply**. Send your message and review the private preview. Tap ✅ to publish the reply publicly or ❌ to discard it. Tap 🌐 on the result to reopen the discussion.
 
