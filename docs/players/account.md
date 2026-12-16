@@ -37,8 +37,6 @@ unique identifier with that instance. Your email and password stay with OpenPak.
 
 If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked to copy your current OpenPak picture. Uncheck it to skip the copy. Existing Fluxer pictures are preserved. Later OpenPak changes do not replace the copy. If you already signed in before this option was available, sign out of the OpenPak instance in Fluxer and choose **Sign in with OpenPak** again.
 
-**Copy a new OpenPak picture.** If the avatar menu is enabled, send **Hi** to Pakka, select 🖼️ **OpenPak avatar** and choose **Preview**. The image stays in your private conversation even if you cancel. Tap ✅ **Use picture** to replace your Fluxer avatar or ↩️ **Cancel** to keep it. If either picture changed while you were deciding, start again with a fresh preview. This copies the picture once and leaves OpenPak unchanged.
-
 **Friends and requests.** OpenPak automatically enrolls eligible existing and new accounts in its Fluxer community. Your handle can be visible to members before your first sign-in. Enrollment requires an active OpenPak account, a handle, Community access, age 18 or older and no supervision. Supervised accounts remain excluded even with OpenVerse posting permission.
 
 Open **Friends → All** to see offline friends. **Pending** shows incoming and outgoing requests. Friendships and requests sync between eligible linked accounts and can trigger notifications. For two enrolled accounts, Fluxer checks for changes every few seconds. A new account or an interrupted connection can take a few minutes to catch up. If a friend is still missing, check that both accounts are eligible. Fluxer blocks take precedence.
@@ -62,10 +60,6 @@ Open **Friends → All** to see offline friends. **Pending** shows incoming and 
 **Switching devices.** Open your conversation with Pakka and scroll to the latest reply. On narrow screens the reactions can wrap onto a second row. Tap the reaction below the message, not the emoji in its text. If an older menu no longer responds, send **Hi** for a fresh one.
 
 Opening a section does not publish anything or change your settings. You can still send commands as new messages. Use Fluxer’s built-in **Reply** on a Pakka message only when answering a specific support ticket. For OpenVerse, tap the 📝 reaction below the discussion and send your text as a new DM. Never send passwords or verification codes.
-
-**Cloud saves.** On instances where this option is enabled, send **Hi** to Pakka and tap 💾 **Cloud saves**. Check your OpenPak storage allowance and total backup size. Tap a numbered game to see its backup versions, sizes and dates in UTC. The latest version is marked **Current**. Look for **Pinned** and **Conflict** on individual versions.
-
-Use the arrows to turn pages, 🔄 to refresh and ↩️ to return to the game list. This view only reads backup details. It cannot download, restore or delete files. Game names and version details remain in your DM history.
 
 **Game invitations.** Send **Hi** to Pakka and tap 📨 **Game invitations**. Opening the list leaves invitations available on your console. Use 🔄 to refresh and the arrows to change pages. A friend’s handle appears only when messaging is allowed. The list stays in your DM history.
 
@@ -144,7 +138,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-avatar-refresh-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/lobby-presence-561-1.tar.gz) is available under the AGPL.
 
 ### Test OpenPak in Fluxer
 
@@ -156,8 +150,6 @@ the reactions on the newest menu. Send **Hi** again if it has expired.
 | Open **Friends → All**, then **Pending** | Eligible offline friends and outstanding requests appear in separate lists. |
 | Open **#updates**, **#status** and **#lobbies** | Announcements are read-only. Check the dashboards for service health and public rooms. Players can be online without hosting a room. |
 | Open **#calendar** and **#games** | Open a forum post to see the event or game. A forum reply stays in Fluxer. |
-| Choose 💾 **Cloud saves** | Check storage usage and select a game to see backup versions. An empty account has no games to select. |
-| Choose 🖼️ **OpenPak avatar** | Choose **Preview**, then ↩️ **Cancel**. Your Fluxer picture should stay unchanged. |
 | Choose 📨 **Game invitations** | Open a pending invitation and choose ↩️ **Keep invitation**. Refresh to check it remains until your console receives it or it expires. |
 | Choose 📊 **Rankings** and search for a game | Select a game and board to see scores or an empty board. Use ↩️ to return to the game list. |
 | Choose 🎮 **Game reports** or 🌐 **OpenVerse** | Browse a game without voting or publishing. Cancel any draft. |
