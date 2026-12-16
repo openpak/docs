@@ -45,7 +45,7 @@ Open **Friends → All** to see offline friends. **Pending** shows incoming and 
 
 **Family settings in testing.** The hosted alpha does not yet offer these controls. On a test instance with Fluxer supervision enabled, an active supervisor can choose **Off**, **Chat**, or **Chat with voice** under **Parental controls → Accounts you supervise**. The account must still be 18 or older. Off is the default. Chat permits public posts, friend requests and private messages. Chat with voice also permits calls, video and screen sharing. Switching to Chat ends active calls while keeping chat available. Stricter communication limits can block access entirely. Changing OpenVerse settings does not grant Fluxer access.
 
-**Updates.** Pakka mirrors the text of new public announcements in the read-only **#updates** channel. Earlier posts, attachments and subsequent edits are not mirrored.
+**Updates.** Pakka mirrors new public announcements in the read-only **#updates** channel. Recent announcements can receive corrections and one JPEG or PNG image. If an image fails to load, the text can appear first. Older posts are not backfilled, and deleting the original leaves the Fluxer copy in place.
 
 **Message Pakka.** Open Pakka’s profile from **#updates** and choose **Message**. Send **Hi** or 👋 as a new private message. The `!help` command still works. Tap a reaction **under Pakka’s latest reply** to open a section. Tap 🏠 to return. A new command replaces the controls. Send **Hi** again if they expire after five minutes.
 
