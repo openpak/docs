@@ -83,7 +83,11 @@ If you lose staff access or the role service is unavailable, the synced roles ca
 
 In **#calendar** and **#games**, open **Sort & view** and choose **Gallery** for larger covers. List view keeps the titles compact. Pakka adds artwork gradually where the catalogue has an image. If a thumbnail is missing, open the post to see the details.
 
-**Private event reminders.** Eligible unsupervised players can send Pakka a new direct message with `!events`. Use the 12-character event code in the reply or on an upcoming Calendar post.
+**Private event reminders.** Eligible unsupervised players can send Pakka a new direct message with `!events`. Tap the number **below Pakka’s reply** matching the upcoming event. Wait for **Saved**. Tap the arrow for the next page when available.
+
+To cancel, send `!reminders` and tap the number under that list. Wait for **Reminder removed**. This removes the reminder in the OpenPak app too. Removing a reaction or reacting in the public forum has no effect.
+
+Each number works once on the latest list for five minutes. If a number no longer responds, request a fresh list. If reactions are unavailable, use the 12-character code in Pakka's reply or on the Calendar post.
 
 - Send `!remind CODE` before the event starts to save it in Community and request a DM from Pakka when it goes live.
 - Send `!reminders` to see saved events, including ones saved in the app. For those events, send `!remind CODE` to request a DM too.
@@ -99,7 +103,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-help-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-calendar-actions-468-1.tar.gz) is available under the AGPL.
 
 ### Find teammates in Fluxer
 
