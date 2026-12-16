@@ -1,7 +1,7 @@
 # The companion app
 
-The OpenPak app puts your account, friends, invitations and saves on your phone. It is one
-codebase for Android and iOS; **Android** builds are published, iOS is not yet.
+The OpenPak app puts your account, friends, invitations and saves across desktop, web and mobile.
+From v0.39 onwards, desktop, web, **Android**, and unsigned **iOS** builds share one unified codebase.
 
 Download: [OpenPak app releases](https://github.com/openpak/app/releases/latest) (also linked
 from [openpak.org/downloads](https://openpak.org/downloads)). New releases install over the
@@ -11,18 +11,25 @@ The sign-in screen uses the same OpenPak wordmark as the website. After sign-in,
 the highlighted icon in the bottom bar marks your current tab. From **Account**,
 tap **Saves** in the cloud storage prompt to check your allowance and connect a drive.
 
-## Community in v0.38
+## Community in v0.39
 
-On desktop, OpenPak Community ships as an Electron application (with a shared web frontend) in [OpenPak releases](https://github.com/openpak/app/releases/latest), replacing the earlier Flutter desktop packages:
+OpenPak Community now shares one React and TypeScript application across desktop (Electron), web, Android, and iOS (Capacitor) in [OpenPak releases](https://github.com/openpak/app/releases/latest):
 
+- **Android:** Signed universal APK (`openpak-community-<version>-android.apk`, plus `app-<abi>-release.apk` aliases so earlier signed Flutter Android installs update cleanly in place).
+- **iOS:** Unsigned arm64 `.ipa` (`openpak-community-<version>-ios-unsigned.ipa`) for developer signing or sideloading, plus Safari "Add to Home Screen" PWA support on the web bundle.
 - **Linux (x64 and ARM64):** `.AppImage`, `.deb`, or `.tar.gz`
 - **Windows (x64 and ARM64):** `.exe` installer or portable `.zip`
 - **macOS (Intel x64 and Apple Silicon ARM64):** `.dmg` or `.zip`
 - **Web bundle:** `openpak-community-<version>-web.tar.gz`
 
-Desktop builds check GitHub Releases automatically and verify SHA-256 digests before staging updates under **Preferences → App updates** (see [desktop release updates](friends.md#desktop-release-updates)). Earlier v0.37 Flutter desktop installations require a one-time switch to a v0.38 package.
+Key features in v0.39 include:
 
-On Android, signed split-ABI APKs continue to ship in the same release and update in place over earlier signed installations. Open **Friends** and tap the forum icon to access Community features on mobile.
+- **Members & Activity:** Role-grouped online and offline members (`Admin`, `Developer`, `Moderator`, `Online`, `Offline`), an `Activity` section for active players, interactive profile popovers, and live console/emulator presence across Nintendo, PlayStation, and Xbox platforms.
+- **Lobbies & Games:** Game-themed lobby cards with seat-occupancy bars and emulator labels, detailed game progress cards with completion rings and feature checklists, collapsible sidebar sections, and duplicate-free game/channel pickers.
+- **Rewards & Customization:** A multi-column visual Rewards shop, live app themes from purchased shop themes, immediate badge equip sync, and a combined avatar picker for standard avatars and purchased shop profile icons.
+- **Cloud Saves & Support:** Streamlined provider controls including pCloud and Nextcloud, masked Google Drive connection status (hiding the connected account email), Support Tickets naming, and expanded multilingual OpenVerse/help channels.
+
+Desktop builds check GitHub Releases automatically and verify SHA-256 digests before staging updates under **Preferences → App updates** (see [desktop release updates](friends.md#desktop-release-updates)).
 
 Sign in with an active, unsupervised adult OpenPak account. Add a friend, start a DM, join a voice room, open native OpenVerse communities, manage cloud saves and rewards, or check the calendar and live lobbies. The [Community guide](friends.md#community-pilot) covers permissions, reporting and ticket privacy.
 
