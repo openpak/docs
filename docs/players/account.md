@@ -42,7 +42,13 @@ Open **Friends → All** to see offline friends. **Pending** shows incoming and 
 
 **Updates.** Pakka mirrors the text of new public announcements in the read-only **#updates** channel. Earlier posts, attachments and subsequent edits are not mirrored.
 
-**Message Pakka.** Open Pakka’s profile from **#updates** and choose **Message**. Send `!help` to see the available commands. Send each command as a new message in that private conversation. Use Reply only when answering a specific support ticket.
+**Message Pakka.** Open Pakka’s profile from **#updates** and choose **Message**. Send `!help` as a new private message. Tap a reaction **under Pakka’s latest reply** to open a section. Tap 🏠 to return. A new command replaces the controls. Send `!help` again if they expire after five minutes.
+
+- 👥 **Groups**, 📅 **Events** and 🔔 **My reminders** open the corresponding lists.
+- 🎮 **Game reports** lets you select a title and setup. 🌐 **OpenVerse** opens a game picker. Select a game to read posts, then use ⭐ for popular posts or 🕒 for the latest. You can also tap 🌐 under a game’s setup list.
+- 🕒 **Play history**, 🏆 **PS3 trophies** and 🔒 **Game sharing** show your own information. The results stay in your DM history.
+
+Opening a section does not publish anything or change your settings. You can still send commands as new messages. Use Reply only when answering a specific support ticket. Never send passwords or verification codes.
 
 **My account.** On the hosted alpha, send Pakka a new one-to-one DM with `!account` to see your game sharing setting and these options.
 
@@ -103,7 +109,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-group-actions-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-home-468-1.tar.gz) is available under the AGPL.
 
 ### Find teammates in Fluxer
 
