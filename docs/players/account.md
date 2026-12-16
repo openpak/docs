@@ -27,30 +27,19 @@ emailed link.
 
 ## Sign in to OpenPak Community
 
-Open [OpenPak Community](https://community.openpak.org) in a browser or add
-`https://community.openpak.org` in the [Sharkord desktop app](https://github.com/Sharkord/sharkord-desktop/releases).
-The hosted pilot now uses Sharkord. If you have an older Fluxer connection,
-open the address in Sharkord instead. Fluxer conversations, roles and friend
-lists have not been transferred.
+Get the current [OpenPak Community app](https://github.com/openpak/app/releases/latest)
+for your device. The old Fluxer and Sharkord connections are retired.
 
-1. Choose OpenPak sign-in if it doesn't start automatically.
-2. Check that the sign-in page is on **openpak.org** before entering your
-   OpenPak credentials and two-step code.
-3. Check that the destination is **community.openpak.org** and select
-   **Continue to Sharkord**. Eligible accounts appear in the member list
-   before their first sign-in. Other members can see your OpenPak handle.
-   Your password and email stay with OpenPak. Choose whether to share your
-   avatar when prompted. Existing Sharkord pictures are preserved.
+1. Open the app and sign in with your OpenPak account.
+2. Enter your two-step code if prompted.
+3. Open **Friends** to see your account's friend list. Access to Community
+   features depends on your account and the current rollout.
 
-You can chat in **general**, choose a language channel or open **help**,
-**ayuda** or **ajuda**. These are shared channels. Keep personal details,
-account codes and private logs out of messages. **bugs** is public too.
+If Community is unavailable, check **Community API** on the
+[status page](https://status.openpak.org). This checks the chat backend.
+It cannot verify your sign-in or access to a particular channel.
 
 ### Find players and friends
-
-Sign in once with OpenPak. The pages appear in the Sharkord sidebar.
-Reload the server if you still see the previous layout. New members and
-handle changes can take a few minutes to appear.
 
 - **Find players** shows connected players by network. Select a console
   to narrow the game list. Someone can play without joining a room.
@@ -64,14 +53,13 @@ handle changes can take a few minutes to appear.
 - Choose **Discuss on OpenVerse** where available to arrange a match.
   Posts there are public. Keep private codes out of posts.
 - **OpenPak Friends** shows your OpenPak friends, including offline friends.
-  Search by handle. The Sharkord member list includes other eligible users.
+  Search by handle.
 - **Calendar** shows scheduled events in your local time. Choose a day, then
   an event for its details. Filter by game or select **Today** to return.
 - **OpenVerse** lets you find communities by title or console. Check which
   game is selected before publishing a public post.
 
-On shared devices sign out of both Sharkord and OpenPak. Signing out of
-the website alone leaves the Sharkord session active.
+On shared devices, sign out of the app and the website separately.
 
 ## Turn on two-step sign-in (recommended)
 
