@@ -34,7 +34,9 @@ started the request and recognize the instance. OpenPak shares your handle and a
 unique identifier with that instance. Your email and password stay with OpenPak.
 If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked to copy your current OpenPak picture. Uncheck it to skip the copy. Existing Fluxer pictures are preserved. Later OpenPak changes do not replace the copy. If you already signed in before this option was available, sign out of the OpenPak instance in Fluxer and choose **Sign in with OpenPak** again.
 
-**Friends and requests.** The hosted alpha still has a separate Fluxer Friends list. It opens on **Online**. Select **All** to see offline friends or **Pending** to review incoming and outgoing requests. Importing your avatar does not import your friends or pending requests. Automatic enrollment and native friend synchronization are in testing. Supervised accounts cannot currently sign in, even with OpenVerse posting permission.
+**Friends and requests.** OpenPak automatically enrolls eligible existing and new accounts in its Fluxer community. Your handle can be visible to members before your first sign-in. Enrollment requires an active OpenPak account, a handle, Community access, age 18 or older and no supervision. Supervised accounts remain excluded even with OpenVerse posting permission.
+
+Open **Friends → All** to see offline friends. **Pending** shows incoming and outgoing requests. Friendships and requests sync between eligible linked accounts and can trigger notifications. If a friend is missing, allow a few minutes for synchronization and check whether both accounts are eligible. Fluxer blocks take precedence.
 
 **Family settings in testing.** The hosted alpha does not yet offer these controls. On a test instance with Fluxer supervision enabled, an active supervisor can choose **Off**, **Chat**, or **Chat with voice** under **Parental controls → Accounts you supervise**. The account must still be 18 or older. Off is the default. Chat permits public posts, friend requests and private messages. Chat with voice also permits calls, video and screen sharing. Switching to Chat ends active calls while keeping chat available. Stricter communication limits can block access entirely. Changing OpenVerse settings does not grant Fluxer access.
 
@@ -63,7 +65,7 @@ To share more widely, send Pakka the exact confirmation command it gives you wit
 
 The stock client can reuse a previously viewed card for about a minute. An open card may stay visible longer. Close it and reload Fluxer to request a fresh copy. A privacy change cannot retract information someone has already seen.
 
-**Network and game dashboards.** Where enabled, Pakka edits one post in each channel about once a minute. Check the UTC time at the bottom before relying on an old result.
+**Network and game dashboards.** On the hosted alpha, Pakka updates one post per dashboard about once a minute. Check the UTC time at the bottom before relying on an old result.
 
 - **#status** shows how many checks passed on each network. If the checker is unavailable, the network's health is unknown.
 - **#lobbies** lists games with occupied public rooms and shows the combined occupied seats and capacity for each game. Check how many servers answered. A game can have online players without a public room. Private rooms, player identities and join codes stay out of this view. Join matches from the game.
@@ -87,7 +89,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only the access notice, check that you signed in with the right OpenPak account. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-openpak-avatar-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-native-468-8.tar.gz) is available under the AGPL.
 
 ### Find teammates in Fluxer
 
