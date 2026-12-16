@@ -103,7 +103,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-calendar-actions-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-game-actions-468-1.tar.gz) is available under the AGPL.
 
 ### Find teammates in Fluxer
 
@@ -136,9 +136,13 @@ Open the thread to see player report counts and up to three recent OpenVerse pos
 
 On the hosted alpha, open a direct message with **Pakka** using an eligible, unsupervised OpenPak account. Send each command as a new message. Keep ticket replies separate.
 
-1. Send `!games mario kart` to search by title, or `!games` to browse. Add a console name to narrow the results. Follow the next-page command if shown.
-2. Send the command beside the game, for example `!game 42`. Use the number from your own results. Pakka lists supported setups and their worked and failed counts.
-3. Send a result using that number and the setup you tested, for example `!result 42 switch worked` or `!result 42 harbor-linux failed`. Check for **Saved** in the reply.
+1. Send `!games mario kart` to search by title, or `!games` to browse. Add a console name to narrow the results.
+2. Tap a numbered reaction under Pakka’s latest reply to choose the game. Use ➡️ for more results. Choose the number for the console or Harbor setup you tested.
+3. Check the game and setup. Only the final 👍 (worked) or 👎 (failed) submits your vote. Wait for **Saved**.
+
+Each menu expires after five minutes. If it expires, start again with `!games`. Removing a reaction does not undo a vote.
+
+You can also use the number in **#games**. Send `!game 42` to see results, then `!result 42 switch worked` or `!result 42 harbor-linux failed`. Replace `42` and the setup with yours.
 
 A new result replaces your previous vote for that game and setup across OpenPak and Fluxer. Editing or deleting a DM does not change a vote. The conversation stays in your DM history. Other players see aggregate counts. Reports cover live and beta games and are separate from official verification.
 
@@ -146,7 +150,7 @@ A new result replaces your previous vote for that game and setup across OpenPak 
 
 On the hosted alpha, eligible unsupervised players can send **Pakka** a new direct message. Read results, draft text and confirmation codes stay in your Fluxer DM history. Old copies can remain there after an OpenVerse post changes or disappears.
 
-- Send `!games` to find a game number, then `!verse 42` for recent posts or `!verse 42 popular` for popular ones. Replace `42` with the actual number. A connected public channel such as `#english` also works in place of the number.
+- Send `!games`, choose a game and look for the number beside `!verse`. Send `!verse 42` for recent posts or `!verse 42 popular` for popular ones. Replace `42` with the actual number. A connected public channel such as `#english` also works in place of the number.
 - Use `!verse 42 thread POST` to read replies. Replace `POST` with the post ID beside the author. Use `reveal` instead of `thread` to show spoilers throughout that discussion. Follow the next-page command for more results.
 - Where emoji reactions are enabled, `!verse 42 react POST 🎮` adds a reaction under your account. Use `unreact` to remove it. Reactions take effect immediately.
 - Preview a public post with `!verse 42 draft Anyone playing tonight?` or a reply with `!verse 42 reply POST I can join`. Use `spoiler` or `spoiler-reply` for spoiler text. Use one line of up to 280 characters without backticks.
