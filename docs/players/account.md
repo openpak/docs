@@ -52,6 +52,14 @@ If you lose staff access or the role service is unavailable, the synced roles ca
 
 **Calendar in testing.** Where enabled, open **#calendar** to browse event discussions. Choose **Upcoming** or **Live** to narrow the list, or search for a game or event. Titles use UTC. Open a post to see the schedule in your local time. Choose **Follow** for start and schedule updates, subject to your Fluxer notification settings. Reply in the thread to find teammates. Pakka locks ended and cancelled events. Only events from enabled game feeds appear.
 
+**Private event reminders** are also in testing. Where enabled, eligible unsupervised players can send Pakka a new direct message with `!events`. Use the 12-character event code in the reply or on an upcoming Calendar post.
+
+- Send `!remind CODE` before the event starts to save it in Community and request a DM from Pakka when it goes live.
+- Send `!reminders` to see saved events, including ones saved in the app. For those events, send `!remind CODE` to request a DM too.
+- Send `!forget CODE` to remove the shared reminder. You can also remove it in the app.
+
+Following a forum thread controls Fluxer notifications separately. Muting the event channel, its category or the app in OpenPak suppresses the private start reminder. Fluxer notification settings still control push alerts. Delivery can be delayed or missed if services or DMs are unavailable.
+
 **Staff activity in testing.** On a test instance with native staff views enabled, open the Pakka post in **#logs** for service changes and errors or **#moderation** for actions in rooms you manage. **#admin-log** combines authorized activity, including account avatar changes, for site administrators with Community admin access. Each reader sees only the entries their OpenPak account can access.
 
 Reload to refresh the snapshot. If you see only the access notice, check that you signed in with the right OpenPak account. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
