@@ -196,7 +196,12 @@ Sign back in after a website purchase, then open **Customize** and choose
 **Use** on the item. If the shop was already open and a purchase fails,
 check the website balance and inventory before trying again.
 
-In **Fall Guys** on Switch, the lobby and shop show your linked balance
+**Fall Guys** was tested in Harbor with the Switch 11.6.1 update.
+For this build, follow the [OpenPak gateway setup](https://github.com/openpak/fall-guys/blob/v0.5.4/docs/deploy.md#testing-the-switch-gateway)
+using your own game files. The gateway override applies only to the
+profile where you install it.
+
+Once connected, the lobby and shop show your linked balance
 as **Kudos**. One Kudo equals one Rewards point. Open the **Shop** tab
 and choose **OpenPak Rewards** to preview the **Caramel** colour for
 **30 Kudos**. Check the price, then hold **A** to buy. The preview
