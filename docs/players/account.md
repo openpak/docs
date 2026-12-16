@@ -55,6 +55,8 @@ Open **Friends → All** to see offline friends. **Pending** shows incoming and 
 
 **Find a game.** In 🎮 **Game reports** or 🌐 **OpenVerse**, tap 🔎 under the game list. Wait for Pakka to ask for a title, then send a new message such as **Mario Kart Switch**. Tap the number beside your game. If no games match, try fewer words. Tap 🏠 to cancel.
 
+**Switching devices.** Open your conversation with Pakka and scroll to the latest reply. On narrow screens the reactions can wrap onto a second row. Tap the reaction below the message, not the emoji in its text. If an older menu no longer responds, send **Hi** for a fresh one.
+
 Opening a section does not publish anything or change your settings. You can still send commands as new messages. Use Reply only when answering a specific support ticket. Never send passwords or verification codes.
 
 **My account.** On the hosted alpha, send Pakka a new one-to-one DM with `!account` to see your game sharing setting and these options.
