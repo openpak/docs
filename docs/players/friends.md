@@ -33,9 +33,13 @@ remove a friend at any time.
 
 ## Presence
 
-Friends see whether you are **online**, **in a game** (and which one, on which console or
-emulator) or **offline**. Presence works on the Switch but is still partial; offline friends
-stay in your list.
+On versions with lobby status, Friends and the Community member list distinguish three states.
+
+- **Online** means the person is signed in without a visible game.
+- **Connected · Mario Kart 8 Deluxe** means the game has a live session. They could be in a menu, playing solo or in a room that isn’t listed.
+- **In lobby · Mario Kart 8 Deluxe** means the game server lists that person in a public room. They may still be waiting for opponents. It doesn’t tell you whether a race has started or whether you can join.
+
+Only supported games report public rooms. Leaving a room while keeping the game open returns the label to **Connected** on refresh. Private rooms, missing reports and temporary service failures also show **Connected**. Game sharing settings still apply. Offline friends stay in your list.
 
 ## Blocking
 
