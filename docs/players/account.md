@@ -55,7 +55,7 @@ Open **Friends → All** to see offline friends. **Pending** shows incoming and 
 
 **Find a game.** In 🎮 **Game reports** or 🌐 **OpenVerse**, tap 🔎 under the game list. Wait for Pakka to ask for a title, then send a new message such as **Mario Kart Switch**. Tap the number beside your game. If no games match, try fewer words. Tap 🏠 to cancel.
 
-**React on OpenVerse.** In Pakka’s 🌐 **OpenVerse** menu, pick a game, open a discussion and tap the number for a post or reply. Check the excerpt before tapping an emoji. **Add** makes your reaction public on OpenVerse. **Remove yours** takes it back. Tap ↩️ to return without choosing. Hidden spoilers need to be revealed first. If you see no numbers, reactions may be unavailable for that discussion.
+**React on OpenVerse.** In Pakka’s 🌐 **OpenVerse** menu, pick a game, open a discussion and tap the number for a post or reply. Check the excerpt before tapping an emoji. **Add** makes your reaction public on OpenVerse. **Remove yours** takes it back. Tap ↩️ to return without choosing. Hidden spoilers need to be revealed first. To check a change from another device, reopen the discussion and select the same post. Older Pakka messages keep the counts they showed when sent. If you see no numbers, reactions may be unavailable for that discussion.
 
 **Switching devices.** Open your conversation with Pakka and scroll to the latest reply. On narrow screens the reactions can wrap onto a second row. Tap the reaction below the message, not the emoji in its text. If an older menu no longer responds, send **Hi** for a fresh one.
 
