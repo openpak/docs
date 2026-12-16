@@ -40,6 +40,12 @@ If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked t
 
 **Updates.** Pakka mirrors the text of new public announcements in the read-only **#updates** channel. Earlier posts, attachments and subsequent edits are not mirrored.
 
+**Friend profiles in testing.** Where enabled, click a friend's avatar in Fluxer to see **Recently played · OpenPak** below their bio. The card can show up to five recent games, the console network and total playtime for each. A long bio can leave less space. This section does not change anyone's saved bio.
+
+Both players must be eligible friends on OpenPak and Fluxer. Blocking, limiting profile access, hiding game activity from everyone in OpenPak, or choosing Away, Do Not Disturb or Invisible hides the section on the next authorized lookup. Only players with an Online status setting in Fluxer can share recent games. This is play history and does not indicate who is currently online.
+
+The stock client can reuse a previously viewed card for about a minute. An open card may stay visible longer. Close it and reload Fluxer to request a fresh copy. A privacy change cannot retract information someone has already seen.
+
 **Network and game dashboards.** Where enabled, Pakka edits one post in each channel about once a minute. Check the UTC time at the bottom before relying on an old result.
 
 - **#status** shows how many checks passed on each network. If the checker is unavailable, the network's health is unknown.
