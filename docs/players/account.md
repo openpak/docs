@@ -222,6 +222,8 @@ Check that the preview lists the attachment type and size. The short fingerprint
 
 Message Pakka **Hi** and tap 🎫 **My tickets**. Tap a thread to reply or add a redacted screenshot. 🔄 refreshes your list of active Fluxer reports. Website and Discord support requests stay in their original channels.
 
+On desktop, the private thread can open to the right of **#bugs**. If the main channel says you can’t send messages, type in the **Bug report** panel instead. On a narrow screen, the thread opens full-screen. Check the date and time in the thread title before sending a reply or attaching a screenshot.
+
 For a new report, tap ➕ **New report** and then ✅ **Create ticket**. Follow the private thread link and answer Pakka there. Staff can read the thread. If the confirmation is interrupted, refresh **My tickets** before trying again. Allow a minute between attempts.
 
 You can also open **Development → #bugs**, choose **Create thread**, and use a **private** thread. Give it a short title, turn off invitations and send a brief description. Wait for Pakka to ask each question before answering. It checks for new replies about every ten seconds.
