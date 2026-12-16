@@ -50,6 +50,8 @@ If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked t
 
 If you lose staff access or the role service is unavailable, the synced roles can disappear at the next check. They return automatically when your eligibility is confirmed. Checks usually run every 30 seconds.
 
+**Calendar in testing.** Where enabled, open **#calendar** to browse event discussions. Choose **Upcoming** or **Live** to narrow the list, or search for a game or event. Titles use UTC. Open a post to see the schedule in your local time. Choose **Follow** for start and schedule updates, subject to your Fluxer notification settings. Reply in the thread to find teammates. Pakka locks ended and cancelled events. Only events from enabled game feeds appear.
+
 **Staff activity in testing.** On a test instance with native staff views enabled, open the Pakka post in **#logs** for service changes and errors or **#moderation** for actions in rooms you manage. **#admin-log** combines authorized activity, including account avatar changes, for site administrators with Community admin access. Each reader sees only the entries their OpenPak account can access.
 
 Reload to refresh the snapshot. If you see only the access notice, check that you signed in with the right OpenPak account. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
