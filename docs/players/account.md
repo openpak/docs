@@ -41,6 +41,8 @@ If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked t
 
 Open **Friends → All** to see offline friends. **Pending** shows incoming and outgoing requests. Friendships and requests sync between eligible linked accounts and can trigger notifications. If a friend is missing, allow a few minutes for synchronization and check whether both accounts are eligible. Fluxer blocks take precedence.
 
+**Voice and video.** The hosted alpha has calls turned off. You may still see **General** under **Voice channels**. A Fluxer channel and a console voice room are separate. Joining one does not connect you to the other.
+
 **Family settings in testing.** The hosted alpha does not yet offer these controls. On a test instance with Fluxer supervision enabled, an active supervisor can choose **Off**, **Chat**, or **Chat with voice** under **Parental controls → Accounts you supervise**. The account must still be 18 or older. Off is the default. Chat permits public posts, friend requests and private messages. Chat with voice also permits calls, video and screen sharing. Switching to Chat ends active calls while keeping chat available. Stricter communication limits can block access entirely. Changing OpenVerse settings does not grant Fluxer access.
 
 **Updates.** Pakka mirrors the text of new public announcements in the read-only **#updates** channel. Earlier posts, attachments and subsequent edits are not mirrored.
