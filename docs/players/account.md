@@ -58,6 +58,14 @@ Reload to refresh the snapshot. If you see only the access notice, check that yo
 
 Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-openpak-avatar-1.tar.gz) is available under the AGPL.
 
+### Browse the Games forum
+
+The **Games forum** is in testing. Where enabled, open **#games** and filter by console or **Live** and **Beta**. Look for the console beside the title if a game has several versions. Follow a thread to keep it handy.
+
+Open the thread to see player report counts and up to three recent OpenVerse posts available to your account. Spoilers stay hidden. The list preview only shows public catalogue information. If the thread only shows instructions, use the commands in a direct message with **Pakka** to check access.
+
+**Replies in the thread stay in Fluxer.** To vote or publish on OpenVerse, use the game's number in the instructions below.
+
 ### Report online play in Fluxer
 
 This feature is in testing. On an enabled instance, open a direct message with **Pakka** using an eligible, unsupervised OpenPak account. Send each command as a new message. Keep ticket replies separate.
