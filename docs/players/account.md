@@ -74,13 +74,15 @@ Only your own records are available. These replies remain in your DM history eve
 
 Both players must be eligible friends on OpenPak and Fluxer. Blocking, limiting profile access, hiding game activity from everyone in OpenPak, or choosing Away, Do Not Disturb or Invisible hides the section on the next authorized lookup. Only players with an Online status setting in Fluxer can share recent games. Recent games alone don't mean someone is online. Where live games are enabled, **Playing now** shows the current title and console separately.
 
-**Game sharing.** On the hosted alpha, send Pakka a direct message with `!visibility` to check your setting. Send a new message rather than replying to a previous one.
+**Game sharing.** Send **Hi** to Pakka in a private message and tap 🔒 **Game sharing**. Your current audience is marked **Current**. Tap the reaction for a different audience to see who would gain or lose access. Tap ✅ **Confirm** within five minutes to save, or ↩️ **Cancel** to keep your setting. If the reply is interrupted, reopen Game sharing to check what was saved.
+
+You can also send `!visibility` as a new message to check your setting. The following commands still work.
 
 - `!visibility nobody` hides your live game in OpenPak and the entire games section on your Fluxer profile.
 - `!visibility friends` shares with eligible friends.
 - `!visibility community` also allows eligible non-friends to see your live game in the OpenPak roster. The Fluxer profile section stays friends-only.
 
-To share more widely, send Pakka the exact confirmation command it gives you within five minutes. Narrowing the audience takes effect immediately on the server. These controls leave your online status and the app's separate play history unchanged.
+If a command widens your audience, Pakka asks you to send a confirmation command within five minutes. A command that narrows the audience takes effect immediately. The menu asks for confirmation in both directions. These controls leave your online status and the app's separate play history unchanged.
 
 The stock client can reuse a previously viewed card for about a minute. An open card may stay visible longer. Close it and reload Fluxer to request a fresh copy. A privacy change cannot retract information someone has already seen.
 
@@ -118,7 +120,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-search-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-sharing-468-1.tar.gz) is available under the AGPL.
 
 ### Find teammates in Fluxer
 
