@@ -51,6 +51,21 @@ card. It contains the patcher version and check results. It excludes addresses, 
 details and packet contents. Nothing is uploaded automatically. Share just that file,
 the error code, game version and whether another network helped.
 
+### Among Us signs in but cannot open a room
+
+On Harbor, check that the Among Us update matches the OpenPak Switch
+Patcher files installed for that game. The tested version is **2026.18.0**
+(build **7239**). Restart the game after updating. Complete the first-run
+prompts, then use **Play** to create a private game on **The Skeld**.
+Seeing your character in the lobby with **1/10** players confirms that
+you reached the game server. **Find Game** can be empty if no one is
+hosting a public room in your region.
+
+The December 16, 2026 Harbor test verified sign-in and private hosting
+with one player. Joining from another account and completing a match
+still need verification. **Beans and Stars do not display OpenPak Rewards
+points.** Opening the shop does not transfer your balance.
+
 ### Mario Kart 8 Deluxe stops at Friends
 
 If **Friends** opens but **Create Room** returns a communication error, leave Online
