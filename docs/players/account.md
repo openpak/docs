@@ -170,15 +170,15 @@ You earn **2 points** for the first of each. These rewards are automatic.
 Past activity can count when your missions next update. Already claimed rewards
 stay claimed.
 
-Spend points on the **Rewards Shop** on the OpenPak website, including
-Stumble Guys cosmetics for your linked account. Sign back in to Stumble Guys
-to pick up new items. At sign-in, the server sends your verified balance as
-**Stumble Tokens**. Opening the Shop requests an updated balance. Gems stay separate. Use the website for purchases. If your account or balance cannot
-be verified, the game receives no Rewards balance.
+Use the **Rewards Shop** on the OpenPak website to check your balance
+and buy Stumble Guys cosmetics for your linked account. Sign back in to
+Stumble Guys to pick up new items. Opening the in-game Shop requests a
+balance refresh, but the counter can show zero and the shop can appear
+empty. Gems stay separate. Use the website for purchases.
 
-In Fall Guys the game server reports the balance as
-**Kudos** when the game requests its wallet. This is display only. If the
-account is unlinked or Rewards is unavailable, the server returns zero.
+In **Fall Guys**, the server can report one **Kudo** per Rewards point.
+Sign-in can fail before the game requests the balance. In-game Rewards
+purchases are unavailable.
 
 A supported cosmetic shop can show the same points under its own currency name.
 One displayed unit equals one Rewards point. Buying a cosmetic there also reduces
