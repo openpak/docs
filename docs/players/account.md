@@ -173,6 +173,12 @@ You earn **2 points** for the first of each. These rewards are automatic.
 Past activity can count when your missions next update. Already claimed rewards
 stay claimed.
 
+In **PICO PARK**, **Mario Party Superstars** and **Pokémon Scarlet or
+Pokémon Violet**, stay in the same online session with another player for
+three continuous minutes. Each mission automatically awards **5 points**
+once per account. Both Pokémon editions share one mission, so you can earn
+up to **15 points** across these three missions.
+
 Stumble Guys and Fall Guys also have a **5-point** first-session mission
 each. Play online with another linked player for at least three minutes.
 In Stumble Guys, stay together in the same room for three uninterrupted
