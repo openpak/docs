@@ -41,7 +41,7 @@ If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked t
 
 Open **Friends → All** to see offline friends. **Pending** shows incoming and outgoing requests. Friendships and requests sync between eligible linked accounts and can trigger notifications. For two enrolled accounts, Fluxer checks for changes every few seconds. A new account or an interrupted connection can take a few minutes to catch up. If a friend is still missing, check that both accounts are eligible. Fluxer blocks take precedence.
 
-**Voice and video.** The hosted alpha has calls turned off. You may still see **General** under **Voice channels**. A Fluxer channel and a console voice room are separate. Joining one does not connect you to the other.
+**Voice and video.** Select **Voice channels → General** in OpenPak and allow microphone access to talk. Turn on your camera only when you want to share video. General is a shared room. If the room opens but you cannot connect, check device permissions and whether your network allows outbound UDP 7882 or TCP 7881. A Fluxer channel and a console voice room are separate. Joining one does not connect you to the other.
 
 **Family settings in testing.** The hosted alpha does not yet offer these controls. On a test instance with Fluxer supervision enabled, an active supervisor can choose **Off**, **Chat**, or **Chat with voice** under **Parental controls → Accounts you supervise**. The account must still be 18 or older. Off is the default. Chat permits public posts, friend requests and private messages. Chat with voice also permits calls, video and screen sharing. Switching to Chat ends active calls while keeping chat available. Stricter communication limits can block access entirely. Changing OpenVerse settings does not grant Fluxer access.
 
@@ -67,12 +67,12 @@ You can also send `!account` in a private DM to check your game sharing setting 
 
 - `!account play` shows session counts, playtime and last played dates for up to 20 recent games per responding network. Totals cover those results. If a network is unavailable, its games may be missing.
 - `!account trophies` shows PS3 trophy counts by grade, points, and the number earned per game. Games appear by trophy communication code because the trophy service doesn't provide names.
-- On test instances with rewards enabled, `!account rewards` shows your point balance, lifetime earnings, today's play points and mission progress. Missions ready to claim appear first. On the hosted alpha, use the OpenPak app or website to claim rewards or spend points.
+- `!account rewards` shows your point balance, lifetime earnings, today's play points and mission progress. Missions ready to claim appear first.
 - Send `!account play 2`, `!account trophies 2` or `!account rewards 2` for the second page. Each page holds up to eight games or missions. Dates use UTC.
 
-**Rewards in testing.** On test instances with the rewards menu enabled, send **Hi** to Pakka and tap 🎁 **Rewards**. Use ⬅️ and ➡️ to browse your missions. Read-only instances show progress without claim controls.
+**Rewards.** Send **Hi** to Pakka and tap 🎁 **Rewards**. Use ⬅️ and ➡️ to browse your missions.
 
-Where claims are enabled, tap a numbered mission to review the reward. Tap ✅ to claim it or ↩️ to cancel. Offers expire five minutes after the list was requested. Tap 🎁 to refresh your balance if a reply is missing or unclear. Each mission pays once per period. Badge activity follows your OpenVerse sharing setting.
+Tap a numbered mission to review the reward. Tap ✅ to claim it or ↩️ to cancel. Offers expire five minutes after the list was requested. Tap 🎁 to refresh your balance if a reply is missing or unclear. Each mission pays once per period. Badge activity follows your OpenVerse sharing setting.
 
 If you use typed commands, send the exact `!account claim` command shown beneath your completed mission as a new DM within five minutes.
 
@@ -102,7 +102,7 @@ The stock client can reuse a previously viewed card for about a minute. An open 
 - **#lobbies** lists games with occupied public rooms and shows the combined occupied seats and capacity for each game. Check how many servers answered. A game can have online players without a public room. Private rooms, player identities and join codes stay out of this view. Join matches from the game.
 - **#alerts** lists failed checks for authorized staff.
 
-**Staff roles in testing.** On instances using OpenPak role sync, eligible staff can receive **OpenPak Developer**, **OpenPak Moderator** or **OpenPak Admin** without signing in again. These roles grant no server-wide permissions. The instance owner controls which private channels each role can open. Your other roles stay separate. Synced staff roles cannot be picked from the self-assignable roles menu.
+**Staff roles.** Eligible staff can receive **OpenPak Developer**, **OpenPak Moderator** or **OpenPak Admin** without signing in again. These roles grant no server-wide permissions. Developers and Moderators can use **Staff → chat**. Developers can view **#logs** and Moderators can view **#moderation**, subject to their OpenPak permissions. Ticket and administrator access stay separate. Your other roles stay separate. Synced staff roles cannot be picked from the self-assignable roles menu.
 
 If you lose staff access, the role service is unavailable or a verified role is renamed, the synced roles can disappear at the next check. They return automatically when your eligibility is confirmed. Checks usually run every 30 seconds.
 
@@ -130,7 +130,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-afk-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-members-468-1.tar.gz) is available under the AGPL.
 
 ### Find public game rooms in Fluxer
 
