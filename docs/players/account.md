@@ -39,7 +39,7 @@ If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked t
 
 **Friends and requests.** OpenPak automatically enrolls eligible existing and new accounts in its Fluxer community. Your handle can be visible to members before your first sign-in. Enrollment requires an active OpenPak account, a handle, Community access, age 18 or older and no supervision. Supervised accounts remain excluded even with OpenVerse posting permission.
 
-Open **Friends → All** to see offline friends. **Pending** shows incoming and outgoing requests. Friendships and requests sync between eligible linked accounts and can trigger notifications. If a friend is missing, allow a few minutes for synchronization and check whether both accounts are eligible. Fluxer blocks take precedence.
+Open **Friends → All** to see offline friends. **Pending** shows incoming and outgoing requests. Friendships and requests sync between eligible linked accounts and can trigger notifications. For two enrolled accounts, Fluxer checks for changes every few seconds. A new account or an interrupted connection can take a few minutes to catch up. If a friend is still missing, check that both accounts are eligible. Fluxer blocks take precedence.
 
 **Voice and video.** The hosted alpha has calls turned off. You may still see **General** under **Voice channels**. A Fluxer channel and a console voice room are separate. Joining one does not connect you to the other.
 
@@ -128,7 +128,7 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-helpdesk-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-friend-events-468-1.tar.gz) is available under the AGPL.
 
 ### Find public game rooms in Fluxer
 
