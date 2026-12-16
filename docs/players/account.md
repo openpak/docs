@@ -46,8 +46,10 @@ Open **Friends → All** to see offline friends. **Pending** shows incoming and 
 
 - `!account play` shows session counts, playtime and last played dates for up to 20 recent games per responding network. Totals cover those results. If a network is unavailable, its games may be missing.
 - `!account trophies` shows PS3 trophy counts by grade, points, and the number earned per game. Games appear by trophy communication code because the trophy service doesn't provide names.
-- Where enabled, `!account rewards` shows your point balance, lifetime earnings, today's play points and mission progress. Missions ready to claim appear first. Use the OpenPak app or website to claim rewards or spend points.
+- Where enabled, `!account rewards` shows your point balance, lifetime earnings, today's play points and mission progress. Missions ready to claim appear first. On the hosted alpha, use the OpenPak app or website to claim rewards or spend points.
 - Send `!account play 2`, `!account trophies 2` or `!account rewards 2` for the second page. Each page holds up to eight games or missions. Dates use UTC.
+
+**Mission claims in testing.** On instances with claims enabled, send the exact `!account claim` command shown beneath a completed mission as a new DM within five minutes. Confirm only your own mission. If the reply is missing or unclear, check `!account rewards` again. The same mission pays once per period. Badge activity follows your OpenVerse sharing setting.
 
 Only your own records are available. These replies remain in your DM history even if you later hide game sharing. Never send Pakka a password or verification code.
 
