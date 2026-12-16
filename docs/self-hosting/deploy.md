@@ -310,9 +310,8 @@ Hydro content storage for Pokémon Legends: Arceus. Configure
 `NPLN_DATABASE_URL` for persistence across restarts. A registered RPC
 does not confirm that players can complete a session.
 
-The Switch upload proxy in nx-baas v0.62.19 prefers HTTP/1.1 on the
-dedicated component upload host when the client offers it. It stops waiting
-after 25 seconds without input. Check the proxy byte count when diagnosing
+The Switch upload proxy in nx-baas v0.62.20 keeps normal protocol
+negotiation and stops waiting after 25 seconds without input. Check the proxy byte count when diagnosing
 a partial transfer. Keep signed URLs out of reports.
 
 The optional website listener `RETIRED_COMMUNITY_ADDR` redirects the root
@@ -322,6 +321,16 @@ return HTTP 410. Use a separate listener from the main site.
 Super Mario Maker 2 stores maker follow relationships in `smm2.follows`
 when PostgreSQL is configured. The service creates the table at startup.
 Erasing either maker removes the relationship.
+
+For core-backed Switch DataStore blob replacements, keep preparation
+and completion on the same process. A replacement must have the same
+owner and title. Prepare a new version after a server restart or after
+15 minutes.
+
+Deployment drift reports flag local builds separately from registry
+updates. An update job marked in progress has started but has not yet
+recorded an exit time. Compare the effective image with the release before
+replacing a local build.
 
 For Wonder and Super Mario Party Jamboree, pair NPLN v0.18.14 or later
 with nx-share v0.1.5 or later. Give the share service private access to
