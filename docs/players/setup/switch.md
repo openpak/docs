@@ -217,7 +217,7 @@ Selecting OpenPak:
 - installs the OpenPak certificate authority so the console trusts OpenPak's servers;
 - builds `/atmosphere/package3-openpak` (Atmosphère with OpenPak's changes) and points your
   hekate entries at it; the original package is left untouched;
-- turns on the console's device certificate for the emuMMC (`blank_prodinfo_emummc=0` in `/exosphere.ini`, needed to sign in — see [Exosphère & serial number blanking](#exosphere-serial-number-blanking));
+- generates a unique per-console fallback client certificate under `/switch/openpak/system/` (copied to `/atmosphere/config/openpak/` while OpenPak is active) so consoles with Exosphère blanking (`blank_prodinfo_emummc=1`), Incognito, or a rebuilt PRODINFO can sign in without editing `/exosphere.ini` (see [Exosphère & serial number blanking](#exosphere-serial-number-blanking));
 - installs OpenPak's News channels and the patches that let the console's News read them;
 - on [supported cloud save firmware](#cloud-saves), lets Save Data Cloud accept OpenPak's save keys when your console's 256-byte FS KSP modulus is on the SD card (see [Cloud saves](#cloud-saves));
 - installs one small data-only patch for **Crash Team Racing Nitro-Fueled**, which checks a
@@ -233,13 +233,12 @@ Selecting OpenPak:
 
 ### Exosphère & serial number blanking
 
-You cannot currently play online on OpenPak while Exosphère PRODINFO blanking (`blank_prodinfo_emummc=1` in `/exosphere.ini`) is active. Blanking `PRODINFO` hides the console's device certificate, which Switch authentication requires even when connecting to OpenPak's own servers (causing error **`2123-0011`**).
+Starting with **OpenPak Switch Patcher v0.4.0**, you can leave Exosphère PRODINFO blanking (`blank_prodinfo_emummc=1` in `/exosphere.ini`), Incognito, or a rebuilt/stripped `PRODINFO` active on emuMMC — you no longer need to expose your real serial number or edit `/exosphere.ini` to sign in on OpenPak.
 
-Because of this, **OpenPak Switch Patcher** manages `/exosphere.ini` automatically:
-
-- **OpenPak mode:** sets `blank_prodinfo_emummc=0` on emuMMC and redirects Nintendo's services to OpenPak via `/atmosphere/hosts/emummc.txt`.
-- **Nintendo mode:** restores your previous `blank_prodinfo_emummc` setting on emuMMC when you switch back.
-- **sysMMC is never modified** (`blank_prodinfo_sysmmc` is left untouched).
+- **OpenPak mode:** Switch Patcher generates a unique RSA-2048 fallback client certificate for your console and saves it in `/switch/openpak/system/` (with an active copy in `/atmosphere/config/openpak/`). OpenPak's boot package (`package3-openpak`) includes `ssl_mitm`, which uses that fallback certificate **only** when the console's own device certificate is unavailable (`2123-0011`) and **only** for hosts redirected to OpenPak by `dns_mitm` (any non-OpenPak host still fails closed with `2123-0011`).
+- **Unblanked consoles:** If your emuMMC has a normal `PRODINFO`, the console keeps using its hardware device certificate unchanged.
+- **Nintendo mode:** Removes the active copy from `/atmosphere/config/openpak/` while keeping your console's saved fallback certificate in `/switch/openpak/system/` so switching back to OpenPak preserves the same console identity.
+- **`/exosphere.ini` is never modified** by v0.4.0+ (`blank_prodinfo_emummc` and `blank_prodinfo_sysmmc` are left untouched; consoles upgrading from v0.3.x still have `blank_prodinfo_emummc=1` restored when switching back to Nintendo if an earlier backup exists).
 
 ## Switch back to Nintendo
 
