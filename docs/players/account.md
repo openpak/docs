@@ -42,7 +42,15 @@ If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked t
 
 **Friend profiles in testing.** Where enabled, click a friend's avatar in Fluxer to see **Recently played · OpenPak** below their bio. The card can show up to five recent games, the console network and total playtime for each. A long bio can leave less space. This section does not change anyone's saved bio.
 
-Both players must be eligible friends on OpenPak and Fluxer. Blocking, limiting profile access, hiding game activity from everyone in OpenPak, or choosing Away, Do Not Disturb or Invisible hides the section on the next authorized lookup. Only players with an Online status setting in Fluxer can share recent games. This is play history and does not indicate who is currently online.
+Both players must be eligible friends on OpenPak and Fluxer. Blocking, limiting profile access, hiding game activity from everyone in OpenPak, or choosing Away, Do Not Disturb or Invisible hides the section on the next authorized lookup. Only players with an Online status setting in Fluxer can share recent games. Recent games alone don't mean someone is online. Where live games are enabled, **Playing now** shows the current title and console separately.
+
+**Game sharing in testing.** Where enabled, send Pakka a direct message with `!visibility` to check your setting. Send a new message rather than replying to a previous one.
+
+- `!visibility nobody` hides your live game in OpenPak and the entire games section on your Fluxer profile.
+- `!visibility friends` shares with eligible friends.
+- `!visibility community` also allows eligible non-friends to see your live game in the OpenPak roster. The Fluxer profile section stays friends-only.
+
+To share more widely, send Pakka the exact confirmation command it gives you within five minutes. Narrowing the audience takes effect immediately on the server. These controls leave your online status and the app's separate play history unchanged.
 
 The stock client can reuse a previously viewed card for about a minute. An open card may stay visible longer. Close it and reload Fluxer to request a fresh copy. A privacy change cannot retract information someone has already seen.
 
