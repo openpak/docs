@@ -40,6 +40,14 @@ If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked t
 
 **Updates.** Pakka mirrors the text of new public announcements in the read-only **#updates** channel. Earlier posts, attachments and subsequent edits are not mirrored.
 
+**My account in testing.** Where enabled, send Pakka a new one-to-one DM with `!account` to see your game sharing setting and these options.
+
+- `!account play` shows session counts, playtime and last played dates for up to 20 recent games per responding network. Totals cover those results. If a network is unavailable, its games may be missing.
+- `!account trophies` shows PS3 trophy counts by grade, points, and the number earned per game. Games appear by trophy communication code because the trophy service doesn't provide names.
+- Send `!account play 2` or `!account trophies 2` for the second page. Each page holds up to eight games. Dates use UTC.
+
+Only your own records are available. These replies remain in your DM history even if you later hide game sharing. Never send Pakka a password or verification code.
+
 **Friend profiles in testing.** Where enabled, click a friend's avatar in Fluxer to see **Recently played · OpenPak** below their bio. The card can show up to five recent games, the console network and total playtime for each. A long bio can leave less space. This section does not change anyone's saved bio.
 
 Both players must be eligible friends on OpenPak and Fluxer. Blocking, limiting profile access, hiding game activity from everyone in OpenPak, or choosing Away, Do Not Disturb or Invisible hides the section on the next authorized lookup. Only players with an Online status setting in Fluxer can share recent games. Recent games alone don't mean someone is online. Where live games are enabled, **Playing now** shows the current title and console separately.
