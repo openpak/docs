@@ -9,7 +9,7 @@ both directions. If a console does not show the request, refresh its friend list
 or use the app. A notification depends on the device and its connection.
 
 Wii and DS games keep separate in-game lists. Some consoles only show requests
-or require mutual registration. Signing into the Fluxer pilot does not yet sync
+or require mutual registration. Signing into the Sharkord pilot does not yet sync
 friends or requests.
 
 ## Friend codes
