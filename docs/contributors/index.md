@@ -5,6 +5,8 @@ bug reports and test results from real consoles and games. Code is welcome too.
 
 ## Where to start
 
+- [Developer API](developer-api.md) for the API client, sign-in and Open site coverage.
+
 - [Architecture](architecture.md): how the pieces fit, and why the account core knows nothing
   about consoles.
 - [Design](design.md) and [linking a Switch](console-link-flow.md): the shared look, and how a console is linked.

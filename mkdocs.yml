@@ -85,6 +85,7 @@ nav:
       - Privacy, usage and support: players/privacy.md
   - Contributors:
       - contributors/index.md
+      - Developer API: contributors/developer-api.md
       - Architecture: contributors/architecture.md
       - Design: contributors/design.md
       - Linking a Switch: contributors/console-link-flow.md
