@@ -166,6 +166,9 @@ find your account id on your account page, put it in
   `SAVES_INTERNAL_KEY` and `SAVES_CREDENTIAL_KEY` (plus `SAVES_ALLOWANCE_BYTES`, default 25 MiB).
   Nextcloud Login Flow v2 works out of the box; enable Google Drive, Dropbox, OneDrive, or pCloud
   by setting their OAuth client ID/secret env vars from `saves`'s `example.env`.
+  Saves v0.9.3 buffers Google Drive multipart components up to 4 MiB after
+  encryption to check their length before sending. Allow memory for concurrent
+  uploads. Larger components use resumable transfers.
 - **A console family:** clone its adapter (for example `nx-baas`, `nn-account`), copy its
   `example.env`, give it the core's internal key, and add it to the compose file with the ports
   from the [port plan](../contributors/ports.md).
@@ -291,6 +294,18 @@ paths are needed, specify loopback and the private address reached by your
 bridge, each with its port. Restrict ingress before enabling the second
 listener. Both listeners serve the same internal routes. Avoid wildcard
 bindings and keep the port off public networks.
+
+Judd returns `500 error` for invalid BOSS reports, including empty requests.
+A synthetic invalid report tests the rejection path only. Verify a real
+match report separately before concluding that storage works.
+
+For console-only Chat, leave Community disabled. Reminder cleanup needs
+the Community schema and runs only with both Pakka settings configured.
+
+NPLN v0.18.13 enables the Messaging stream for Monster Hunter Rise and
+Hydro content storage for Pokémon Legends: Arceus. Configure
+`NPLN_DATABASE_URL` for persistence across restarts. A registered RPC
+does not confirm that players can complete a session.
 
 For Splatoon 3 on NPLN v0.18.9 or later, a rejected `CommitDocuments` log
 entry identifies the operation number, type, redacted path and reason.
