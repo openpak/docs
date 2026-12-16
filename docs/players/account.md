@@ -40,6 +40,12 @@ If your Fluxer profile has no picture, leave **Use my OpenPak avatar** checked t
 
 **Updates.** Pakka mirrors the text of new public announcements in the read-only **#updates** channel. Earlier posts, attachments and subsequent edits are not mirrored.
 
+**Network and game dashboards.** Where enabled, Pakka edits one post in each channel about once a minute. Check the UTC time at the bottom before relying on an old result.
+
+- **#status** shows how many checks passed on each network. If the checker is unavailable, the network's health is unknown.
+- **#lobbies** lists games with occupied public rooms and shows the combined occupied seats and capacity for each game. Check how many servers answered. A game can have online players without a public room. Private rooms, player identities and join codes stay out of this view. Join matches from the game.
+- **#alerts** lists failed checks for authorized staff.
+
 Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-openpak-avatar-1.tar.gz) is available under the AGPL.
 
 ### Report a bug in Fluxer
