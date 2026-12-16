@@ -102,9 +102,9 @@ The stock client can reuse a previously viewed card for about a minute. An open 
 - **#lobbies** lists games with occupied public rooms and shows the combined occupied seats and capacity for each game. Check how many servers answered. A game can have online players without a public room. Private rooms, player identities and join codes stay out of this view. Join matches from the game.
 - **#alerts** lists failed checks for authorized staff.
 
-**Staff roles in testing.** On instances using OpenPak role sync, eligible staff can receive **OpenPak Developer**, **OpenPak Moderator** or **OpenPak Admin** without signing in again. These roles grant no server-wide permissions. The instance owner controls which private channels each role can open. Your other roles stay separate.
+**Staff roles in testing.** On instances using OpenPak role sync, eligible staff can receive **OpenPak Developer**, **OpenPak Moderator** or **OpenPak Admin** without signing in again. These roles grant no server-wide permissions. The instance owner controls which private channels each role can open. Your other roles stay separate. Synced staff roles cannot be picked from the self-assignable roles menu.
 
-If you lose staff access or the role service is unavailable, the synced roles can disappear at the next check. They return automatically when your eligibility is confirmed. Checks usually run every 30 seconds.
+If you lose staff access, the role service is unavailable or a verified role is renamed, the synced roles can disappear at the next check. They return automatically when your eligibility is confirmed. Checks usually run every 30 seconds.
 
 **Calendar.** In the OpenPak category, open **#calendar** to browse event discussions. Choose **Upcoming** or **Live** to narrow the list, or search for a game or event. Titles use UTC. Open a post to see the schedule in your local time. Choose **Follow** for start and schedule updates, subject to your Fluxer notification settings. Reply in the thread to find teammates. Pakka locks ended and cancelled events. Only events from enabled game feeds appear.
 
