@@ -61,6 +61,10 @@ Open **Friends → All** to see offline friends. **Pending** shows incoming and 
 
 Opening a section does not publish anything or change your settings. You can still send commands as new messages. Use Fluxer’s built-in **Reply** on a Pakka message only when answering a specific support ticket. For OpenVerse, tap the 📝 reaction below the discussion and send your text as a new DM. Never send passwords or verification codes.
 
+**Rankings.** In Pakka’s private chat, send **Hi** and tap 📊 **Rankings**. Tap 🔎 to search by title or console, or browse the list. Choose a numbered game, then a board. Use ⬅️ and ➡️ to turn pages, ↩️ to return to the last list or 🏠 to go home. Only games with ranking support appear. A board can be empty until someone submits a score.
+
+Pakka shows ranks and scores without player names. **You** marks your result when the game links it to your account. If your result falls outside the current page, a game may also show **Your rank** below the scores. These replies stay in your DM history.
+
 **My account.** Send **Hi** to Pakka and tap 🕒 **Play history** or 🏆 **PS3 trophies**. Use ⬅️ and ➡️ to move between pages. Tap a numbered game in your history to open its OpenVerse feed, then tap 🎮 for game reports. Opening reports does not vote. Games without a unique catalogue match have no number.
 
 You can also send `!account` in a private DM to check your game sharing setting and see the available commands.
@@ -130,7 +134,32 @@ Following a forum thread controls Fluxer notifications separately. Muting the ev
 
 Reload to refresh the snapshot. If you see only “Staff activity requires OpenPak access.”, check that you signed in with the right OpenPak account and reload. The saved message contains only that notice. Previously loaded entries can stay on screen until you reload. Keep these details in staff channels.
 
-Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-members-468-1.tar.gz) is available under the AGPL.
+Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-rankings-468-1.tar.gz) is available under the AGPL.
+
+### Test OpenPak in Fluxer
+
+Use the OpenPak instance. In a private message to Pakka, send **Hi**. Use
+the reactions on the newest menu. Send **Hi** again if it has expired.
+
+| Try this | What to expect |
+| --- | --- |
+| Open **Friends → All**, then **Pending** | Eligible offline friends and outstanding requests appear in separate lists. |
+| Open **#updates**, **#status** and **#lobbies** | Announcements are read-only. Check the dashboards for service health and public rooms. Players can be online without hosting a room. |
+| Open **#calendar** and **#games** | Open a forum post to see the event or game. A forum reply stays in Fluxer. |
+| Choose 📊 **Rankings** and search for a game | Select a game and board to see scores or an empty board. Use ↩️ to return to the game list. |
+| Choose 🎮 **Game reports** or 🌐 **OpenVerse** | Browse a game without voting or publishing. Cancel any draft. |
+| Choose 🎁 **Rewards** | Check your balance. If a mission is ready, review it and tap ↩️ to cancel. Your balance should stay the same. |
+| Choose 🎫 **My tickets** | Existing Fluxer reports or an empty list appear. Only create a ticket for a real issue. |
+
+With a friend on a different network, join **Voice channels → General**.
+Check audio in both directions. Mute one microphone, verify silence on
+the other device, then unmute. Turn on video and confirm the other person
+can see it. Leave and rejoin. A connected indicator alone does not confirm
+that media is reaching the other device.
+
+If a check fails, note the time and time zone, device, Fluxer version,
+steps, expected result and what appeared. Use a private bug ticket.
+Remove account details, pairing codes and private messages from screenshots.
 
 ### Find public game rooms in Fluxer
 
