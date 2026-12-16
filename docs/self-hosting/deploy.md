@@ -348,6 +348,18 @@ batch applies none of its writes. A missing document on a read alone does
 not establish that a write failed. Keep player identifiers and payloads
 out of support reports.
 
+## Minecraft Bedrock on Switch
+
+Deploy playfab v0.4.3 or later before nx-baas v0.62.21 or later.
+Set `NX_PLAYFAB_URL` to the internal PlayFab listener on port 22650.
+The proxy routes `20ca2.playfabapi.com` to the same service as Core Keeper.
+Minecraft logins require a Nintendo service-account token for Switch application
+`0100D71004694000`. Player records and tickets are scoped to PlayFab title `20CA2`.
+
+This covers Nintendo service-account login and entity token exchange. The Switch
+client login flow still needs confirmation. Xbox sign-in, Realms, Marketplace
+and featured server discovery remain outside this integration.
+
 ## Switch title updates
 
 If you use the Switch NEX drain timer, put per-title image pins in the base
