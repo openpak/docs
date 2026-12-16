@@ -58,6 +58,16 @@ Reload to refresh the snapshot. If you see only the access notice, check that yo
 
 Sign out of Fluxer separately when you finish on a shared device. The [modified Fluxer server source](https://openpak.org/static/fluxer-openpak-avatar-1.tar.gz) is available under the AGPL.
 
+### Report online play in Fluxer
+
+This feature is in testing. On an enabled instance, open a direct message with **Pakka** using an eligible, unsupervised OpenPak account. Send each command as a new message. Keep ticket replies separate.
+
+1. Send `!games mario kart` to search by title, or `!games` to browse. Add a console name to narrow the results. Follow the next-page command if shown.
+2. Send the command beside the game, for example `!game 42`. Use the number from your own results. Pakka lists supported setups and their worked and failed counts.
+3. Send a result using that number and the setup you tested, for example `!result 42 switch worked` or `!result 42 harbor-linux failed`. Check for **Saved** in the reply.
+
+A new result replaces your previous vote for that game and setup across OpenPak and Fluxer. Editing or deleting a DM does not change a vote. The conversation stays in your DM history. Other players see aggregate counts. Reports cover live and beta games and are separate from official verification.
+
 ### Report a bug in Fluxer
 
 Open **Development → #bugs**, choose **Create thread**, and use a **private** thread. Give it a short title, turn off invitations and send a brief description. Wait for Pakka to ask each question before answering. It checks for new replies about every ten seconds.
