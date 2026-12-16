@@ -196,11 +196,17 @@ Sign back in after a website purchase, then open **Customize** and choose
 **Use** on the item. If the shop was already open and a purchase fails,
 check the website balance and inventory before trying again.
 
-In **Fall Guys** on Switch, the lobby and shop tab show your linked Rewards
-balance in the upper-right corner. One **Kudo** equals one point. If you
-earned or spent points elsewhere, restart the game and sign in again to
-refresh the balance. The shop tab can show `[coming_soon]` while the counter
-works. In-game Rewards purchases are unavailable.
+In **Fall Guys** on Switch, the lobby and shop show your linked balance
+as **Kudos**. One Kudo equals one Rewards point. Open the **Shop** tab
+and choose **OpenPak Rewards** to preview the **Caramel** colour for
+**30 Kudos**. Check the price, then hold **A** to buy. The preview
+changes to **Owned** after checkout.
+
+To wear Caramel, open **Outfits → Colour**, select Caramel, press **B**
+and choose **Save**. If the shop says **No offers available**, check
+your outfits first. Owned offers disappear from the shop. Restart the
+game and sign in again to refresh purchases or points from the website
+or another game.
 
 A supported cosmetic shop can show the same points under its own currency name.
 One displayed unit equals one Rewards point. Buying a cosmetic there also reduces
