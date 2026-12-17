@@ -224,9 +224,11 @@ the post is removed. Everyone in the destination can read your note.
 Public Community lobbies show membership, host and player counts to eligible
 readers of the source channel. Joining exposes your membership to those readers.
 
-Staff can ask Pakka for a draft or confirm escalation to T3 Code. These actions
-use the ticket subject and player-visible discussion, excluding internal notes
-and attachment files.
+Staff can ask Pakka for a draft or confirm escalation to T3 Code. Drafts use
+the ticket subject, player-visible discussion, and attachment filenames only.
+Staff-confirmed escalation to T3 Code also includes fresh image attachment links
+from the player-visible ticket discussion, while excluding internal staff notes
+and non-image attachment files.
 
 ### Community pilot preferences
 
