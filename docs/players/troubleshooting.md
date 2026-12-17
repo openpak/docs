@@ -95,39 +95,29 @@ open-NAT room or starts a separate room, and direct friend or code joins to an
 incompatible room are refused. Consoles on the same home LAN can still join each other
 directly.
 
-### Optional emuMMC NAT test
+### NAT checks and Switch Patcher v0.4.1+
 
-This [experimental emummc.txt](../assets/switch-nat-trial-1/emummc.txt) sends the
-two NAT checks to separate OpenPak responders, including when a game requests a
-literal percent sign. It may make matchmaking worse. Use it only on an isolated
-test emuMMC already set up for OpenPak live. Skip it on sysMMC, custom networks
-or if you rely on additional hosts rules. This static file replaces your active
-emuMMC rules for the test.
+Starting with **OpenPak Switch Patcher v0.4.1**, OpenPak's boot package (`package3-openpak`)
+fixes Atmosphère's `dns_mitm` UDP protocol handling and `%` environment-placeholder matching,
+and routes both NAT-check servers (`nncs1-lp1` and `nncs2-lp1`) directly to OpenPak's two
+`nn-nncs` responders (`145.241.199.19` and `145.241.228.207`). Update Switch Patcher from the
+OpenPak eShop, reapply **OpenPak** and reboot — even if your Switch Wi-Fi settings still use
+90DNS or a router/Pi-hole blocklist for Nintendo domains, NAT checks no longer fall through
+to blocked resolvers.
 
-1. Record your NAT type, the game and version, and how far you get with your
-   current settings. Keep the same network and account for both runs.
-2. Power off. Back up the entire SD card folder `/atmosphere/hosts/` to a PC.
-   Confirm that `emummc.txt` is the active file in
-   `/atmosphere/logs/dns_mitm_startup.log`. If another file is active, stop.
-3. Replace only `/atmosphere/hosts/emummc.txt` with the download. Leave
-   `default.txt`, sysMMC files and backups alone. Boot the same emuMMC.
-   Skip hosts repair and reapplying OpenPak during the test.
-4. Repeat the connection test and try the same game with another player. Record
-   the UTC time, NAT type, exact error and whether you finished a match.
-   Reaching a lobby alone does not confirm multiplayer works.
-5. Power off, restore the original `emummc.txt` from your PC and reboot.
-   If your original file was absent, remove only the test file instead.
+*(The older [experimental emummc.txt](../assets/switch-nat-trial-1/emummc.txt) test file is
+superseded by Switch Patcher v0.4.1+.)*
 
 ## Switch error codes
 
 | Code | What it means | What to do |
 | --- | --- | --- |
 | **2124-3001** | "A software update is required." OpenPak only accepts the latest version of each game. | Update the game to its latest version. OpenPak never forces a download; it only refuses old versions. |
-| **2123-0011** | The console could not register a device certificate, so sign-in failed. This happens on a blanked (`blank_prodinfo_emummc=1` / Incognito) or rebuilt `PRODINFO` when running an older Switch Patcher (before v0.4.0), when booting stock `/atmosphere/package3` instead of `/atmosphere/package3-openpak`, or when an app tries to connect to a host that is not redirected to OpenPak. | Update to **OpenPak Switch Patcher v0.4.0+**, select **OpenPak** again, and reboot through your OpenPak hekate entry (`atmosphere/package3-openpak`). You can keep `blank_prodinfo_emummc=1` enabled; v0.4.0+ generates a per-console fallback client certificate automatically. |
+| **2123-0011** | The console could not register a device certificate, so sign-in failed. This happens on a blanked (`blank_prodinfo_emummc=1` / `blank_prodinfo_sysmmc=1` / Incognito) or rebuilt `PRODINFO` when running an older Switch Patcher (before v0.4.0), when booting stock `/atmosphere/package3` instead of `/atmosphere/package3-openpak`, or when an app tries to connect to a host that is not redirected to OpenPak. | Update to **OpenPak Switch Patcher v0.4.1+**, select **OpenPak** again, and reboot through your OpenPak hekate entry (`atmosphere/package3-openpak`). You can keep PRODINFO blanking enabled; v0.4.0+ generates a per-console fallback client certificate automatically. |
 | **2122-2404** | Splatoon 2 could not fetch background data (BCAT). | Reconnect to OpenPak and reopen the game. If the error persists or the stage rotation is missing, report the game region, time and time zone. The regional editions with title IDs `01003BC0000A0000` and `0100F8F0000A2000` share a rotation. |
 | **2801-9996** | Upload failed after pressing **Post** in Splatoon 2. Older network rules can send the sharing page to the wrong service. | Connect to the internet, open Switch Patcher, select **OpenPak** again and reboot. If posting still fails, report whether you saw the OpenVerse page and include the time and time zone. |
 | **2618-0201** | The game could not connect to another player. | Follow the [Switch NAT checks](#switch-nat-type-f) on both consoles. |
-| **2618-0006** | A game's NAT check failed, usually at once. The NAT-check names were answered by the console's own host rules instead of a real resolver, often because of a broad wildcard rule (such as `*.nintendo.net`) added by hand or by another tool. | Reapply OpenPak with Switch Patcher v0.3.41 or newer and reboot. It sets competing rules aside automatically. Keep the `.bak` files. If it persists, check the status page: the NAT-check servers may be down. |
+| **2618-0006** | A game's NAT check failed, usually because the console's DNS blocked or misrouted the NAT-check servers, or because an older boot package/hosts file failed UDP NAT-check resolution. | Update to **OpenPak Switch Patcher v0.4.1+**, reapply **OpenPak** and reboot through `atmosphere/package3-openpak` (which fixes `dns_mitm` UDP/`%` lookups and routes `nncs1`/`nncs2` directly to OpenPak's two NAT-check servers). If it persists, run **X Network Diagnostics** and check [status.openpak.org](https://status.openpak.org). |
 | **2124-5110** | The OpenPak account is suspended or has been deleted. | If you think this is a mistake, write to [contact@openpak.org](mailto:contact@openpak.org). |
 | **2321-2304** | In Pokémon Scarlet or Violet, the online service could not complete sign-in. | Check that the game is up to date and your OpenPak account is linked. From the main menu, press **L** to retry. If it persists, report the edition, version, time and time zone, and whether the game closed or returned to Offline Mode. |
 | **Splatoon 3 Side Order save error** | The game can clear an optional attachment even when no previous stats exist. | Keep your local save. If the error repeats, report the time, time zone and what you were doing in Side Order. |

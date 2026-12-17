@@ -4,9 +4,12 @@ On a Switch running Atmosphère, **OpenPak Switch Patcher** switches the console
 Nintendo's servers and OpenPak's, and back. It is a HOME menu title: you install it once as an
 NSP, and after that it is updated from the OpenPak eShop like any other software.
 
-!!! danger "Ban risk"
-    Run OpenPak from an **emuMMC**, not from sysMMC, and never let a system that is set to
-    OpenPak talk to Nintendo. See [before you start](../before-you-start.md).
+!!! warning "emuMMC vs sysMMC (sysNAND)"
+    OpenPak supports both **emuMMC** and **sysMMC (sysNAND)**, including OpenPak + HOC,
+    Save Data Cloud and blanked `PRODINFO` fallback. An **emuMMC** is still strongly
+    recommended if you ever plan to take your sysMMC back online on Nintendo's servers —
+    never let a system configured for OpenPak talk to Nintendo. See
+    [before you start](../before-you-start.md).
 
 ## What you need
 
@@ -16,7 +19,7 @@ NSP, and after that it is updated from the OpenPak eShop like any other software
 - An NSP installer such as DBI, Goldleaf or Tinfoil.
 - System firmware **22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0**. OpenPak Switch Patcher refuses to install on any other
   version and tells you which version the console runs.
-- An emuMMC (strongly recommended).
+- An emuMMC (strongly recommended) or sysMMC (sysNAND) with full NAND and PRODINFO backups.
 - Your OpenPak account ([create one](../account.md)).
 - Your own games, updated to their **latest version**. OpenPak refuses outdated game versions
   (error 2124-3001, see [troubleshooting](../troubleshooting.md)).
@@ -34,7 +37,7 @@ software, then OpenPak Switch Patcher itself. Both are on the
 2. Extract the zip onto the root of your SD card. It adds `atmosphere/package3-openpak` (Atmosphère
    with OpenPak's changes), `bootloader/ini/openpak.ini` (two hekate entries) and a source notice
    in `switch/openpak/boot-package/`. Your `hekate_ipl.ini` is not changed.
-3. Boot hekate, open **More configs** and choose **OpenPak (emuMMC)**.
+3. Boot hekate, open **More configs** and choose **OpenPak (emuMMC)** (or **OpenPak (sysMMC)** if running on sysNAND).
 4. Install `OpenPak-Switch-Patcher-<version>.nsp` with your NSP installer.
 5. Start **OpenPak Switch Patcher** from the HOME menu. Version 0.3.43 adds a third choice.
 
@@ -115,17 +118,17 @@ written: *"OpenPak requires firmware 22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0 �
 
 ### Optional Horizon-OC mode
 
-!!! warning "Experimental overclocking"
-    Physical console testing is pending. HOC can change clocks even without a profile.
-    Overclocking RAM can corrupt NAND or SD data. Use a separate emuMMC card and
-    keep full backups of NAND, PRODINFO, emuMMC and the SD card.
+!!! warning "Overclocking safety"
+    HOC can change clocks even without a profile, and overclocking RAM can corrupt NAND or
+    SD data. Make full backups of NAND, PRODINFO and your SD card before enabling HOC.
 
-For normal play, select **OpenPak**. To try overclocking on emuMMC, select
+For normal play, select **OpenPak**. To enable overclocking on emuMMC or sysMMC, select
 **OpenPak + HOC** with **A**. Read the first-use warning and press **B** to cancel
 or **Y** to accept. Switch Patcher installs the combined Horizon-OC 2.6.2 Loader and sys-clk-hoc
-2.6.1.3 from the app. No separate HOC download is needed.
+2.6.1.3 from the app (verified on firmware 23.0.1, 23.5.0 and 23.6.0 with Atmosphère 1.12.3).
+No separate HOC download is needed.
 
-After reboot, use your regular hekate emuMMC launch entry. The **More configs**
+After reboot, use your regular hekate CFW launch entry (emuMMC or sysMMC). The **More configs**
 entries are for first installation. Other boot entries can also load external
 modules on the same SD card. Disable HOC before changing firmware or booting
 another system.
@@ -233,10 +236,10 @@ Selecting OpenPak:
 
 ### Exosphère & serial number blanking
 
-Starting with **OpenPak Switch Patcher v0.4.0**, you can leave Exosphère PRODINFO blanking (`blank_prodinfo_emummc=1` in `/exosphere.ini`), Incognito, or a rebuilt/stripped `PRODINFO` active on emuMMC — you no longer need to expose your real serial number or edit `/exosphere.ini` to sign in on OpenPak.
+Starting with **OpenPak Switch Patcher v0.4.0**, you can leave Exosphère PRODINFO blanking (`blank_prodinfo_emummc=1` or `blank_prodinfo_sysmmc=1` in `/exosphere.ini`), Incognito, or a rebuilt/stripped `PRODINFO` active on either emuMMC or sysMMC — you no longer need to expose your real serial number or edit `/exosphere.ini` to sign in on OpenPak.
 
 - **OpenPak mode:** Switch Patcher generates a unique RSA-2048 fallback client certificate for your console and saves it in `/switch/openpak/system/` (with an active copy in `/atmosphere/config/openpak/`). OpenPak's boot package (`package3-openpak`) includes `ssl_mitm`, which uses that fallback certificate **only** when the console's own device certificate is unavailable (`2123-0011`) and **only** for hosts redirected to OpenPak by `dns_mitm` (any non-OpenPak host still fails closed with `2123-0011`).
-- **Unblanked consoles:** If your emuMMC has a normal `PRODINFO`, the console keeps using its hardware device certificate unchanged.
+- **Unblanked consoles:** If your emuMMC or sysMMC has a normal `PRODINFO`, the console keeps using its hardware device certificate unchanged.
 - **Nintendo mode:** Removes the active copy from `/atmosphere/config/openpak/` while keeping your console's saved fallback certificate in `/switch/openpak/system/` so switching back to OpenPak preserves the same console identity.
 - **`/exosphere.ini` is never modified** by v0.4.0+ (`blank_prodinfo_emummc` and `blank_prodinfo_sysmmc` are left untouched; consoles upgrading from v0.3.x still have `blank_prodinfo_emummc=1` restored when switching back to Nintendo if an earlier backup exists).
 
