@@ -26,7 +26,7 @@ Key features in v0.39 include:
 
 - **Members & Activity:** Role-grouped online and offline members (`Admin`, `Developer`, `Moderator`, `Online`, `Offline`), an `Activity` section for active players, interactive profile popovers, and live console/emulator presence across Nintendo, PlayStation, and Xbox platforms.
 - **Lobbies & Games:** Game-themed lobby cards with seat-occupancy bars and emulator labels, detailed game progress cards with completion rings and feature checklists, collapsible sidebar sections, and duplicate-free game/channel pickers.
-- **Rewards & Customization:** A multi-column visual Rewards shop, live app themes from purchased shop themes, immediate badge equip sync, and a combined avatar picker for standard avatars and purchased shop profile icons.
+- **Rewards & Customization:** A categorized visual Rewards shop with top-level categories (including each supported game as its own category) and subcategories inside (packs, theme collections, game item types, and themed sets), live app themes from purchased shop themes, immediate badge equip sync, and a combined avatar picker for standard avatars and purchased shop profile icons.
 - **Cloud Saves & Support:** Streamlined provider controls including pCloud and Nextcloud, masked Google Drive connection status (hiding the connected account email), Support Tickets naming, and expanded multilingual OpenVerse/help channels.
 
 Desktop builds check GitHub Releases automatically and verify SHA-256 digests before staging updates under **Preferences → App updates** (see [desktop release updates](friends.md#desktop-release-updates)).
