@@ -11,9 +11,9 @@ The sign-in screen uses the same OpenPak wordmark as the website. After sign-in,
 the highlighted icon in the bottom bar marks your current tab. From **Account**,
 tap **Saves** in the cloud storage prompt to check your allowance and connect a drive.
 
-## Community in v0.39
+## Community in v0.40
 
-OpenPak Community now shares one React and TypeScript application across desktop (Electron), web, Android, and iOS (Capacitor) in [OpenPak releases](https://github.com/openpak/app/releases/latest):
+OpenPak Community shares one React and TypeScript application across desktop (Electron), web, Android, and iOS (Capacitor) in [OpenPak releases](https://github.com/openpak/app/releases/latest):
 
 - **Android:** Signed universal APK (`openpak-community-<version>-android.apk`, plus `app-<abi>-release.apk` aliases so earlier signed Flutter Android installs update cleanly in place).
 - **iOS:** Unsigned arm64 `.ipa` (`openpak-community-<version>-ios-unsigned.ipa`) for developer signing or sideloading, plus Safari "Add to Home Screen" PWA support on the web bundle.
@@ -22,11 +22,12 @@ OpenPak Community now shares one React and TypeScript application across desktop
 - **macOS (Intel x64 and Apple Silicon ARM64):** `.dmg` or `.zip`
 - **Web bundle:** `openpak-community-<version>-web.tar.gz`
 
-Key features in v0.39 include:
+Key features in v0.40 include:
 
-- **Members & Presence:** Role-grouped online and offline members (`Admin`, `Developer`, `Moderator`, `Online`, `Offline`), interactive profile popovers, and live console/emulator presence with clickable game links across Nintendo, PlayStation, and Xbox platforms.
+- **Members & Presence:** Role-grouped online and offline members (`Admin`, `Developer`, `Moderator`, `Online`, `Offline`), interactive profile popovers, live console/emulator presence with icon-free clickable `Game (Console/Emulator)` links (`LemoNX` included), and a rich-presence visibility opt-out under **Preferences → Privacy & Presence**.
+- **Channels & Unreads:** Synced game and platform channels remembered across desktop, mobile, and web, subscriber-scoped member rosters on game and platform channels (subscribers plus staff), and exact unread message count badges (`1`–`99+`) with crisp white active highlights.
 - **Lobbies & Games:** Game-themed lobby cards with seat-occupancy bars and emulator labels, detailed game progress cards with completion rings and feature checklists, collapsible sidebar sections, and duplicate-free game/channel pickers.
-- **Rewards & Customization:** A categorized visual Rewards shop with top-level categories (including each supported game as its own category) and subcategories inside (packs, theme collections, game item types, and themed sets), live app themes from purchased shop themes, immediate badge equip sync, and a combined avatar picker for standard avatars and purchased shop profile icons.
+- **Rewards & Customization:** A categorized visual Rewards shop with top-level categories (including each supported game as its own category) and subcategories inside (icon packs, theme collections, game item slots, themed sets, rarity chips, and pagination), live app themes from purchased shop themes, immediate badge equip sync, and a combined avatar picker for standard avatars and purchased shop profile icons.
 - **Cloud Saves & Support:** Streamlined provider controls including pCloud and Nextcloud, masked Google Drive connection status (hiding the connected account email), Support Tickets naming, and expanded multilingual OpenVerse/help channels.
 
 Desktop builds check GitHub Releases automatically and verify SHA-256 digests before staging updates under **Preferences → App updates** (see [desktop release updates](friends.md#desktop-release-updates)).
