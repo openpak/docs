@@ -3,10 +3,11 @@
 Keep disagreements about the game. Avoid personal attacks, repeated unwanted
 messages, spam and explicit material. Never share someone else's private
 details, threaten people or post scams. Piracy is prohibited in any language:
-do not ask for, link, share, upload or explain how to obtain pirated games,
-ROMs, keys or firmware. Discussing OpenPak's own software (such as OpenPak
-Switch Patcher or OpenPak eShop homebrew) and dumping your own legally owned
-consoles or games is allowed. You can report abuse privately through
+do not ask where to get, link, share, upload or instruct how to obtain pirated
+games, ROMs, keys or firmware. Discussing OpenPak's own software (such as
+OpenPak Switch Patcher or OpenPak eShop homebrew), game mods, ROM hacks, custom
+firmware/sysmodule troubleshooting and dumping your own legally owned consoles
+or games is allowed. You can report abuse privately through
 [OpenPak Help](https://openpak.org/help).
 
 ## Asking Pakka for help
