@@ -17,7 +17,7 @@ NSP, and after that it is updated from the OpenPak eShop like any other software
   23.5.0, v6.5.6 for 23.6.0) and **Atmosphère 1.12.3** (corrected build `5a18bc2f0`) booted from hekate
   with a standard `pkg3` or `fss0` entry in `bootloader/hekate_ipl.ini`.
 - An NSP installer such as DBI, Goldleaf or Tinfoil.
-- System firmware **22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0**. OpenPak Switch Patcher refuses to install on any other
+- System firmware **23.0.0, 23.0.1, 23.5.0 or 23.6.0**. OpenPak Switch Patcher refuses to install on any other
   version and tells you which version the console runs.
 - An emuMMC (strongly recommended) or sysMMC (sysNAND) with full NAND and PRODINFO backups.
 - Your OpenPak account ([create one](../account.md)).
@@ -113,7 +113,7 @@ select **Repair network configuration** and reboot. This rule leaves other
 Pokémon HOME services unchanged.
 
 If the console runs an unsupported firmware, selecting OpenPak is refused before anything is
-written: *"OpenPak requires firmware 22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0 — this console runs
+written: *"OpenPak requires firmware 23.0.0, 23.0.1, 23.5.0 or 23.6.0 — this console runs
 &lt;version&gt;"*.
 
 ### Optional Horizon-OC mode
@@ -126,7 +126,7 @@ For normal play, select **OpenPak**. To enable overclocking on emuMMC or sysMMC,
 **OpenPak + HOC** with **A**. Read the first-use warning and press **B** to cancel
 or **Y** to accept. Switch Patcher installs the combined Horizon-OC 2.6.2 Loader and
 `hoc-clk` 2.6.2 sysmodule (read-only KIP, exposing `hoc:clk` for `horizon-oc-overlay.ovl`)
-from the app (supported on firmware 22.5.0–23.6.0 with Atmosphère 1.12.3).
+from the app (supported on firmware 23.0.0–23.6.0 with Atmosphère 1.12.3).
 No separate HOC download is needed.
 
 After reboot, use your regular hekate CFW launch entry (emuMMC or sysMMC). The **More configs**
