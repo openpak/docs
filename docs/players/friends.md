@@ -317,7 +317,7 @@ The desktop header spans the window. Select **Collapse navigation** beside OpenP
 
 Select the people icon to open or hide the right sidebar. You can also close it from the Members heading. Wide desktop windows remember your choice. In smaller windows, close the panel to return to the conversation. The list shows active Community desktop sessions grouped by role. Select an avatar to open a player card.
 
-In **Preferences → Privacy**, choose who can see your current game. **Friends only** is the default. Choose **Community members** to share with the pilot or **Nobody** to hide it. Away, automatic idle and Do not disturb hide the game. Invisible removes you from the list. Changes appear on the next refresh. Recent games on your friend card are separate.
+In **Preferences → Privacy & Presence** or under [openpak.org/account#privacy](https://openpak.org/account#privacy), choose who can see your current game and console or emulator. **Everyone on OpenPak** (`community`) is enabled by default so rich presence shows what you are playing while you are online. Choose **Friends only** to restrict it or **Nobody (Opt out)** to hide it. Automatic idle, Away and Do not disturb keep active console game rich presence visible when allowed by your visibility setting, while Invisible removes you from the list and hides activity. Changes apply on the next refresh. Recent games on your friend card are separate.
 
 ### Your sidebar and search
 
