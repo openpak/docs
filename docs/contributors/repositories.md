@@ -120,5 +120,6 @@ upstream badges, downloads or funding links are not OpenPak releases or donation
 
 Pull-request checks run with minimal read-only permissions and require no organisation secrets, so
 contributors can open PRs from forks cleanly. Release builds and container publications are
-restricted to protected release workflows triggered by maintainer version tags (`vX.Y.Z`). Run the
-repository's clean-checkout tests (`GOWORK=off go test -race ./...` for Go) before opening a PR.
+restricted to protected release workflows triggered by maintainer pushes to `main` (which publish
+`:latest` and `:sha-<short>`) or version tags (`vX.Y.Z`, which also publish versioned tags). Run
+the repository's clean-checkout tests (`GOWORK=off go test -race ./...` for Go) before opening a PR.

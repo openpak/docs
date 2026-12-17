@@ -516,7 +516,7 @@ Run `~/.local/bin/openpak-community-update status` to see the active and pending
 This optional helper downloads successful pilot builds hourly while you are signed in. It supports Windows x64, Windows ARM64 and universal macOS builds. A running app stays open. Fully quit and reopen **OpenPak Community Pilot** to use an update.
 
 1. Install Python 3.12 or later and GitHub CLI, then sign in with `gh auth login`. On Windows use the native Python installation for your processor with pythonw.exe.
-2. From [Community builds](https://github.com/openpak/app/actions/workflows/community.yml), choose a trusted push to **community-pilot-468** and extract **OpenPak-pilot-updater**. Keep both Python files together. Use this only if you trust the pilot branch. The updater checks GitHub's artifact digest. Pilot builds lack independent publisher signing and Apple notarization.
+2. From [Community builds](https://github.com/openpak/app/actions/workflows/community.yml), choose a trusted push to **main** and extract **OpenPak-pilot-updater**. Keep both Python files together. The updater checks GitHub's artifact digest. Preview builds lack independent publisher signing and Apple notarization.
 3. Open a terminal in the extracted folder. Run `py -3 pilot.py install` on Windows or `python3 pilot.py install` on macOS. This creates a personal scheduled task or LaunchAgent.
 4. Use **OpenPak Community Pilot** in the Start menu or your Mac's **~/Applications** folder. Existing shortcuts to manually downloaded copies stay unchanged.
 

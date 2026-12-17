@@ -214,7 +214,7 @@ publishing. The sample contains no playable festival content.
 
 #### Community plugin preview
 
-The [Community pilot branch](https://github.com/openpak/app/tree/community-pilot-468/electron) includes a Sharkord SDK 2 plugin. The Flutter release is unchanged. With Node 22, run the following from the app checkout.
+The [`electron/` directory on `main`](https://github.com/openpak/app/tree/main/electron) includes a Sharkord SDK 2 plugin. The Flutter release is unchanged. With Node 22, run the following from the app checkout.
 
 ```sh
 cd electron
