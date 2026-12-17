@@ -124,8 +124,9 @@ written: *"OpenPak requires firmware 22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0 �
 
 For normal play, select **OpenPak**. To enable overclocking on emuMMC or sysMMC, select
 **OpenPak + HOC** with **A**. Read the first-use warning and press **B** to cancel
-or **Y** to accept. Switch Patcher installs the combined Horizon-OC 2.6.2 Loader and sys-clk-hoc
-2.6.1.3 from the app (verified on firmware 23.0.1, 23.5.0 and 23.6.0 with Atmosphère 1.12.3).
+or **Y** to accept. Switch Patcher installs the combined Horizon-OC 2.6.2 Loader and
+`hoc-clk` 2.6.2 sysmodule (read-only KIP, exposing `hoc:clk` for `horizon-oc-overlay.ovl`)
+from the app (supported on firmware 22.5.0–23.6.0 with Atmosphère 1.12.3).
 No separate HOC download is needed.
 
 After reboot, use your regular hekate CFW launch entry (emuMMC or sysMMC). The **More configs**
