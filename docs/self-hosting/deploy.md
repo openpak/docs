@@ -360,6 +360,35 @@ This covers Nintendo service-account login and entity token exchange. The Switch
 client login flow still needs confirmation. Xbox sign-in, Realms, Marketplace
 and featured server discovery remain outside this integration.
 
+## Grounded on Switch
+
+Grounded (`01006F301AE9C000`) runs across four shared OpenPak services:
+
+- **`switch-nex` (`grounded`, port base `23240`):** serves Nintendo NEX
+  (`0x46D0AE00`, SNI `g46d0ae00-lp1.s.n.srv.nintendo.net`) for login and
+  Switch-only `MatchmakeExtension` sessions. Inject the NEX access key at
+  runtime via `NEX_ACCESS_KEY_GROUNDED` (or `NEX_ACCESS_KEYS_FILE`) and add the
+  Traefik TCP passthrough route (`deploy/nex-grounded.yml`).
+- **`nx-baas`:** forwards `db8c6.playfabapi.com` to `NX_PLAYFAB_URL` (`:22650`).
+- **`playfab` (`DB8C6`):** serves Nintendo service-account login, player
+  profiles, user data, friends, Xbox account linking, CloudScript Revision 80
+  game rooms, the Party QoS beacon (`PLAYFAB_QOS_ADDR=:3075`), and the embedded
+  PlayFab Party 1.8.5 DTLS 1.2 / XRNM 1.5 / Cofa 3.9 relay. Set
+  `PLAYFAB_PARTY_ADDR=:3076`, `PLAYFAB_PARTY_HOST=<reachable host or IPv4>`,
+  `PLAYFAB_PARTY_CERT_DIR=/app/state`, and `XBL_INTERNAL_URL=http://127.0.0.1:23513`
+  (plus `XBL_INTERNAL_KEY` if distinct from `NX_INTERNAL_KEY`), and open UDP
+  `3076` through host and cloud firewalls alongside UDP `3075`.
+- **`xbl`:** serves Cross-Platform Play XAL/SISU/XSTS (`000000004027A245` →
+  TitleId `2105342780`, retail `RETAIL` sandbox), MPSD `GameSession01`, RTA,
+  social/presence, and `POST /internal/v1/xsts/verify` on `XBL_INTERNAL_ADDR`
+  (`:23513`, loopback-published as `127.0.0.1:23513:23513` when `playfab` runs
+  on host networking).
+
+Standard Co-op Worlds work in both Switch-only and Cross-Platform Play modes.
+Shared Worlds (`as-maine-sharedsave-prod.azurewebsites.net`) and Playgrounds
+(`as-maine-playground-prod.azurewebsites.net`) are separate Azure storage
+services and are not hosted by this stack.
+
 ## Switch title updates
 
 If you use the Switch NEX drain timer, put per-title image pins in the base
