@@ -53,6 +53,7 @@ nav:
       - Your account: players/account.md
       - OpenMaker: players/openmaker.md
       - OpenSmash: players/opensmash.md
+      - OpenCrossing: players/opencrossing.md
       - Live events: players/live-events.md
       - Setup:
           - players/setup/index.md
