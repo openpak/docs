@@ -226,9 +226,10 @@ readers of the source channel. Joining exposes your membership to those readers.
 
 Staff can ask Pakka for a draft or confirm escalation to T3 Code. Drafts use
 the ticket subject, player-visible discussion, and attachment filenames only.
-Staff-confirmed escalation to T3 Code also includes fresh image attachment links
-from the player-visible ticket discussion, while excluding internal staff notes
-and non-image attachment files.
+Staff-confirmed escalation or follow-up to T3 Code includes the player-visible
+ticket discussion and player-visible ticket attachments (images, logs, and
+files) so engineering can investigate, while internal staff notes and internal
+note attachments remain excluded.
 
 ### Community pilot preferences
 
