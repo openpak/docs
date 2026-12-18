@@ -1,5 +1,5 @@
 {
-  "firmware": "23.0.0, 23.0.1, 23.5.0 or 23.6.0",
+  "firmware": "22.5.0 (deprecated — last supported in v0.4.3), 23.0.0, 23.0.1, 23.5.0 or 23.6.0",
   "choices": [
     {
       "repo": "switch-patcher",
