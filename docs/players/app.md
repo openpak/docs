@@ -11,7 +11,7 @@ The sign-in screen uses the same OpenPak wordmark as the website. After sign-in,
 the highlighted icon in the bottom bar marks your current tab. From **Account**,
 tap **Saves** in the cloud storage prompt to check your allowance and connect a drive.
 
-## Community in v0.40
+## Community in v0.41
 
 OpenPak Community shares one React and TypeScript application across desktop (Electron), web, Android, and iOS (Capacitor) in [OpenPak releases](https://github.com/openpak/app/releases/latest):
 
@@ -22,7 +22,9 @@ OpenPak Community shares one React and TypeScript application across desktop (El
 - **macOS (Intel x64 and Apple Silicon ARM64):** `.dmg` or `.zip`
 - **Web bundle:** `openpak-community-<version>-web.tar.gz`
 
-Key features in v0.40 include:
+Key features in v0.41 include:
+
+- **Video guides:** Built-in **Troubleshooting → Video guides** (`openpak://guides`) with 15 short voiced walkthroughs and burned-in captions across 10 languages, searchable by topic or Switch error code.
 
 - **Members & Presence:** Role-grouped online and offline members (`Admin`, `Developer`, `Moderator`, `Online`, `Offline`), interactive profile popovers, live console/emulator presence with icon-free clickable `Game (Console/Emulator)` links (`LemoNX` included), and a rich-presence visibility opt-out under **Preferences → Privacy & Presence**.
 - **Channels & Unreads:** Synced game and platform channels remembered across desktop, mobile, and web, subscriber-scoped member rosters on game and platform channels (subscribers plus staff), and exact unread message count badges (`1`–`99+`) with crisp white active highlights.
