@@ -30,6 +30,14 @@ Wii and DS games show their own WFC friend codes; those are what you type to
 The other person accepts or declines, and the friendship shows up on both sides. You can
 remove a friend at any time.
 
+## Official account (`PakkaOfficial`)
+
+Every OpenPak account is automatically friends with **`PakkaOfficial`** (shown as **Pakka** with an **Official** badge). The friendship is added silently on sign-up and reflected across linked consoles (Switch, Wii U, 3DS, PS3, PS5, Xbox, and Xbox 360) as well as the website and app.
+
+- **Protected friendship:** `PakkaOfficial` cannot be removed or blocked. Direct 1:1 messages to `PakkaOfficial` are disabled — use **Ask Pakka** or the official updates channels instead.
+- **Notifications and event gifts:** On [your account page](https://openpak.org/account) (or via `GET`/`PATCH /api/v1/me/preferences`), you can independently **mute official account notifications** or **opt out of official weekend event gifts** at any time. Switch players can also toggle per-friend online notifications directly on the console.
+- **Console limits:** On Nintendo Switch, `PakkaOfficial` is pinned inside the 300-friend list cap. On Xbox 360 (native 100-friend cap), `PakkaOfficial` is omitted automatically if you already have 100 other friends so none of your human friends are displaced. Wii and DS WFC games keep separate console-local friend codes and do not sync account friends.
+
 ## Presence
 
 On versions with lobby status, Friends and the Community member list distinguish three states.
