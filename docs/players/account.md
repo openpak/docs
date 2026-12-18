@@ -173,8 +173,13 @@ Buffet**, **Astroneer**, **Bayonetta 3**, **Black Ice**, **Brawlhalla**,
 **Castle Crashers Remastered**, **Core Keeper**, **Diablo III**, **Diablo II:
 Resurrected**, **Dinkum**, **DOOM + DOOM II**, **Endless Ocean Luminous**, **Full
 Metal Furies**, **Gang Beasts**, **Go-Go Town!**, **Grounded**, **Hamster
-Playground**, **Hello Kitty Island Adventure**, **Heroes of Hammerwatch**, and
-**Lethal League Blaze**.
+Playground**, **Hello Kitty Island Adventure**, **Heroes of Hammerwatch**,
+**Lethal League Blaze**, **Monopoly**, **Moving Out**, **Moving Out 2**,
+**Nidhogg 2**, **Nobody Saves the World**, **Northgard**, **PlateUp!**,
+**Pokémon Legends: Arceus**, **Pokkén Tournament DX**, **Puyo Puyo Tetris**,
+**Risk of Rain**, **Risk of Rain 2**, **Risk of Rain Returns**, **Rivals of
+Aether**, **SpeedRunners**, **TMNT: Shredder’s Revenge**, **Unrailed!**,
+**Wavecade**, and **We Were Here**.
 
 In **PICO PARK**, **Mario Party Superstars** and **Pokémon Scarlet or
 Pokémon Violet**, stay in the same online session with another player for
