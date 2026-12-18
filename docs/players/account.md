@@ -168,8 +168,13 @@ Crossing: New Horizons**, **Minecraft**, **Minecraft Dungeons**, **Stardew
 Valley**, **Luigi’s Mansion 3**, **Among Us**, **Crash Team Racing
 Nitro-Fueled**, **Plants vs. Zombies: Battle for Neighborville**,
 **Outbound**, **Super Mario Odyssey**, **Don’t Starve Together**, **Super Animal
-Royale**, **Super Mario Party Jamboree**, **Tetris 99**, and **Kirby’s Dream
-Buffet**.
+Royale**, **Super Mario Party Jamboree**, **Tetris 99**, **Kirby’s Dream
+Buffet**, **Astroneer**, **Bayonetta 3**, **Black Ice**, **Brawlhalla**,
+**Castle Crashers Remastered**, **Core Keeper**, **Diablo III**, **Diablo II:
+Resurrected**, **Dinkum**, **DOOM + DOOM II**, **Endless Ocean Luminous**, **Full
+Metal Furies**, **Gang Beasts**, **Go-Go Town!**, **Grounded**, **Hamster
+Playground**, **Hello Kitty Island Adventure**, **Heroes of Hammerwatch**, and
+**Lethal League Blaze**.
 
 In **PICO PARK**, **Mario Party Superstars** and **Pokémon Scarlet or
 Pokémon Violet**, stay in the same online session with another player for
