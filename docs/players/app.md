@@ -34,6 +34,10 @@ Desktop builds check GitHub Releases automatically and verify SHA-256 digests be
 
 Sign in with an active, unsupervised adult OpenPak account. Add a friend, start a DM, join a voice room, open native OpenVerse communities, manage cloud saves and rewards, or check the calendar and live lobbies. The [Community guide](friends.md#community-pilot) covers permissions, reporting and ticket privacy.
 
+### Video guides
+
+Open **Troubleshooting → Video guides** (or open `openpak://guides`) to browse 15 short voiced walkthroughs with burned-in captions covering Switch Patcher setup, safe firmware updates, common error codes (`2123-0011`, `2321-4992`, `2618-0201`, `2810-1224`, `2124-3001`), OpenPak Rewards, and bug reporting. Guides are searchable by topic or error code and available in all 10 Community languages (`en`, `es`, `pt`, `de`, `fr`, `it`, `ja`, `ko`, `pl`, `nl`).
+
 ## Home and offline access in v0.36
 
 Home shows your profile, online friend count, pending invitations, recent play,
