@@ -31,6 +31,12 @@ In the [Community desktop calendar](friends.md), select a day to see scheduled e
 
 - **Maximus Cups:** event themes, schedules, and rules are delivered via Switch BCAT (`010040600c5ce000`), and round appearances during active Maximus Cups are recorded by the game server for linked OpenPak accounts.
 
+### Animal Crossing: New Horizons (Switch)
+
+- **Weekend gift drops (`PakkaOfficial`):** OpenPak staff schedule recurring weekend gift drops sent from `PakkaOfficial` straight to your in-game mailbox as a postcard with an attached present (or an official reward letter). Because `PakkaOfficial` is automatically on your Switch friend list, postcards arrive even if you have never visited Pakka's island.
+- **Hosted visits & official showcases:** Scheduled weekend island visits and active drops appear on the Community desktop calendar. You can also visit `PakkaOfficial`'s Dream Island (`DA-5628-7796-6692`), Happy Home Network showcase (`RA-4785-1353-6699`), and Custom Designs (`MA-2728-5946-8237`) at any time via [OpenCrossing](opencrossing.md).
+- **Opt-out:** If you prefer not to receive weekend event gifts, turn on **Opt out of official weekend event gifts** on [your account page](https://openpak.org/account) (see [Friends and chat](friends.md#official-account-pakkaofficial)).
+
 ## Availability and current limits
 
 - Only events scheduled by OpenPak staff appear active; outside scheduled windows, in-game event tabs show the default unscheduled state.
