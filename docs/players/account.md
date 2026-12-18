@@ -152,14 +152,24 @@ points. Check your missions in Rewards. Some missions credit points automaticall
 when the server records completion. For others, select **Claim**. Repeating a
 claim does not pay twice.
 
-Your first qualifying online session earns **5 points per game** in Splatoon,
-Splatoon 2, Mario Kart 8 Deluxe, ARMS, Terraria, Minecraft: Wii U Edition,
+Your first qualifying online session earns **5 points per game** and a
+first-session collectible badge in Splatoon, Splatoon 2, Mario Kart 8 Deluxe,
+Super Smash Bros. Ultimate, ARMS, Terraria, Minecraft: Wii U Edition,
 Clubhouse Games: 51 Worldwide Classics, Super Mario 3D World + Bowser’s Fury,
 Super Mario Bros. Wonder, Human: Fall Flat and Duck Game. In Super Mario Maker 2,
 playing different courses and uploading courses earn separate milestone rewards.
 You earn **2 points** for the first of each. These rewards are automatic.
 Past activity can count when your missions next update. Already claimed rewards
 stay claimed.
+
+Qualifying first online sessions also automatically award **5 points** and a
+dedicated collectible badge once per account in **Streets of Rage 4**, **Animal
+Crossing: New Horizons**, **Minecraft**, **Minecraft Dungeons**, **Stardew
+Valley**, **Luigi’s Mansion 3**, **Among Us**, **Crash Team Racing
+Nitro-Fueled**, **Plants vs. Zombies: Battle for Neighborville**,
+**Outbound**, **Super Mario Odyssey**, **Don’t Starve Together**, **Super Animal
+Royale**, **Super Mario Party Jamboree**, **Tetris 99**, and **Kirby’s Dream
+Buffet**.
 
 In **PICO PARK**, **Mario Party Superstars** and **Pokémon Scarlet or
 Pokémon Violet**, stay in the same online session with another player for
