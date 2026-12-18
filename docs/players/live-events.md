@@ -15,7 +15,7 @@ In the [Community desktop calendar](friends.md), select a day to see scheduled e
 
 - **Weekend Cups:** official tournaments (including team-based Weekend Cups with Red vs. Blue team scores) run in-game under **Online Play -> Tournaments** (Wii U and Switch).
 - You can browse active, scheduled, and completed official cups, community codes, and standings on [OpenKart](https://kart.openpak.org/cups).
-- Linked Wii U and Switch accounts qualify for OpenPak Rewards tournament missions (`kart-tournaments-1..100`) and seasonal cup badges.
+- Linked Wii U and Switch accounts qualify for OpenPak Rewards tournament missions (`kart-tournaments-1..100`) and staff-granted cup badges when offered. On Mario Kart 8 Deluxe, linking your Switch to an [OpenPak account](account.md) is also required for tournament scores to be saved to standings.
 
 ### ARMS (Switch)
 
