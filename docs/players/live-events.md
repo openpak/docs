@@ -33,7 +33,7 @@ In the [Community desktop calendar](friends.md), select a day to see scheduled e
 
 ### Animal Crossing: New Horizons (Switch)
 
-- **Weekend gift drops (`PakkaOfficial`):** OpenPak staff schedule recurring weekend gift drops sent from `PakkaOfficial` straight to your in-game mailbox as a postcard with an attached present (or an official reward letter). Because `PakkaOfficial` is automatically on your Switch friend list, postcards arrive even if you have never visited Pakka's island.
+- **Weekend gift drops (`PakkaOfficial`):** OpenPak staff schedule recurring weekend gift drops sent from `PakkaOfficial` straight to your in-game mailbox as an official reward letter with an attached present. No prior island visit or console friend-list entry is required.
 - **Hosted visits & official showcases:** Scheduled weekend island visits and active drops appear on the Community desktop calendar. You can also visit `PakkaOfficial`'s Dream Island (`DA-5628-7796-6692`), Happy Home Network showcase (`RA-4785-1353-6699`), and Custom Designs (`MA-2728-5946-8237`) at any time via [OpenCrossing](opencrossing.md).
 - **Opt-out:** If you prefer not to receive weekend event gifts, turn on **Opt out of official weekend event gifts** on [your account page](https://openpak.org/account) (see [Friends and chat](friends.md#official-account-pakkaofficial)).
 
