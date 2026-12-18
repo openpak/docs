@@ -18,7 +18,7 @@ NSP, and after that it is updated from the OpenPak eShop like any other software
   with a standard `pkg3` or `fss0` entry in `bootloader/hekate_ipl.ini`.
 - An NSP installer such as DBI, Goldleaf or Tinfoil.
 - System firmware **23.0.0, 23.0.1, 23.5.0 or 23.6.0** (firmware **22.5.0** remains supported with a
-  deprecation warning in **v0.4.3**, which is the last Switch Patcher release to support 22.5.0 —
+  deprecation warning in **v0.5.0**, which is the last Switch Patcher release to support 22.5.0 —
   update to 23.x). OpenPak Switch Patcher refuses to install on any other version and tells you which
   version the console runs.
 - An emuMMC (strongly recommended) or sysMMC (sysNAND) with full NAND and PRODINFO backups.
@@ -119,7 +119,7 @@ Pokémon HOME services unchanged.
 If the console runs an unsupported firmware, selecting OpenPak is refused before anything is
 written: *"OpenPak requires firmware 22.5.0 (deprecated), 23.0.0, 23.0.1, 23.5.0 or 23.6.0 — this
 console runs &lt;version&gt;"*. On firmware **22.5.0**, Switch Patcher displays a deprecation warning
-at launch and after applying, noting that **v0.4.3** is the last release to support 22.5.0.
+at launch and after applying, noting that **v0.5.0** is the last release to support 22.5.0.
 
 ### Optional Horizon-OC mode
 
