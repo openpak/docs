@@ -404,17 +404,18 @@ Select a web link to check its destination before opening it. Inline images from
 
 ### Community mentions
 
-Type `@` at the start of a message or after a space to see handle suggestions. Keep typing to filter. Tap a handle or use ↑ and ↓, then Enter or Tab to insert it. Escape dismisses the suggestions. Check your message before sending.
+Type `@` at the start of a message or after a space to see suggestions. Keep typing to filter. Tap a suggestion or use ↑ and ↓, then Enter or Tab to insert it. Escape dismisses the suggestions. Check your message before sending.
 
-In DMs and private groups the picker looks up current participants. In OpenVerse it suggests authors from the posts or replies on the page you opened. If a handle is missing, you can still type it in full.
+- **Tagging players (`@openpakid`):** Any member can tag another player by their OpenPak handle in Community channels, OpenVerse game communities, DMs, and private groups. In DMs and private groups the picker lists current participants. In public channels and OpenVerse it suggests active members, friends, and visible post authors.
+- **Broadcast and sidebar tags (`@everyone`, `@game`, `@platform`, `@channel`) — staff and Pakka only:** Only OpenPak staff and official Pakka posts trigger `@everyone` (every eligible member with access to the room), game tags such as `@mk8d` or `@ssbu` (every eligible member with that game on their sidebar), platform tags such as `@switch` or `@wii-u` (every eligible member with that platform channel on their sidebar), and community channel tags such as `@staff`, `@development`, or `@bugs`. Regular accounts still send normal text, trigger no broadcast alerts, and do not see broadcast options in the `@` picker.
 
-In a new Community post or reply, type a space followed by `@handle`. Use the player’s OpenPak handle. The first five distinct handles are checked. Mentioning someone gives them no extra access.
+The first five distinct `@openpakid` handles are checked per message (and staff/Pakka posts check up to five broadcast targets). Mentioning someone never bypasses channel access or block settings. Selecting a clickable mention pill in a message opens the player's profile card, jumps to the tagged game's OpenVerse community, or opens the tagged channel.
 
-Choose **Mentions** in the desktop sidebar or the **@** icon at the top of Community on mobile. Select **Unread** to filter. Open an entry to see the tagged post or reply first in the thread. Spoiler previews stay hidden. The single check marks one item read and the double check marks the displayed page. Read state follows your account.
+Choose **Mentions** (`@`) in the top bar (or sidebar) to open your inbox and select **Unread** to filter. New mentions arriving while you are connected trigger an in-app alert banner (and desktop notification when the window is in the background, unless Do Not Disturb or notifications are off). Each card notes why you were alerted (direct tag, `@everyone`, or a sidebar game/platform tag). Open an entry to jump directly to the tagged DM, group message, Community channel, OpenVerse post, or official announcement. Spoiler previews stay hidden. The single check marks one item read and the double check marks the displayed page. Read state follows your account.
 
-The inbox covers up to 30 days of new Community posts, replies, DMs and private group messages sent through the website service. Posts made directly on the OpenVerse website and console messages are outside this inbox. Delivery is best effort. If access changes, some pages may have fewer than ten entries. Choose **Older** to continue.
+The inbox covers up to 30 days of new Community posts, replies, DMs, private group messages, and official Pakka announcements sent through the website service. Direct posts made solely on the OpenVerse website and console messages remain outside this inbox. Delivery is best effort. If access changes, some pages may have fewer than ten entries. Choose **Load more mentions** (or **Older**) to continue.
 
-In a private conversation, type a member’s `@handle`. Only current participants can receive a mention. Open it to see the tagged message and earlier context. Choose **Latest messages** to return to the newest messages. Marking a mention read does not mark newer messages read. Editing out the handle, deleting the message or losing access hides the preview on refresh.
+In a private conversation, type a member’s `@openpakid`. Only current participants can receive a mention. Open it to see the tagged message and earlier context. Marking a mention read does not mark newer messages read. Editing out the handle, deleting the message or losing access hides the preview on refresh.
 
 ### React to an OpenVerse post
 
