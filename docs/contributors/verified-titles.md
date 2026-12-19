@@ -11,7 +11,7 @@ The record of online results observed on real hardware and OpenPak emulators, ne
 | Lethal League Blaze (`01003AB00983C000`) | Switch 1.23 (version `00030000`); Harbor desktop, two consoles, one PC | Switch NEX (`switch-lethal-league-blaze`) + Pia P2P | Online free for all: host creates, joiner auto-joins, both fighters on one stage, mirrored on both consoles | 2026-11-03 |
 | SpeedRunners (`0100C8B00C4AE000`) | Switch 1.0.0 (version `00000000`); Harbor desktop, two consoles, one PC | Switch NEX (`switch-speedrunners`) + Pia P2P | Quick Match: shared lobby and level vote, both runners spawned in one race | 2026-11-03 |
 | PAC-MAN 99 (`0100AD9012510000`) | Switch 1.1.0 (version `00020000`); Harbor desktop, two consoles, one PC | Switch NEX (`switch-pac-man-99`) | Both consoles matched into one 99-player room; the countdown ran out and the match started with both players | 2026-11-03 |
-| PlateUp! (`01003F901A83E000`) | Switch 1.5.2, content 1572864; Harbor | NPLN GameSession/Gamesync, QUIC P2P | Switch online entry and hosting; Harbor connects to the Switch-hosted session | 2026-10-12 |
+| PlateUp! (`01003F901A83E000`) | Switch 1.5.2 (content 1572864), audited against 1.6.0-A44A (content 1703936); Harbor | NPLN GameSession/Gamesync, QUIC P2P, LeaderboardService | Switch online entry and hosting; Harbor connects to the Switch-hosted session; v1.6.0-A44A transport parity & `LeaderboardService` implemented (live leaderboard playtest pending) | 2026-12-19 |
 | Monopoly for Nintendo Switch (`01007430037F6000`) | Switch 1.0.5 (version `00050000`), two consoles | Switch NEX (`g2e041d00`, `switch-monopoly` on 23090/23091/23092) + Pia P2P | Two-player online lobby: host creates, joiner browses, joins and exchanges stations; NAT probes cross in both directions | 2026-10-12 |
 | Full Metal Furies (`010079300AD54000`) | Switch + Harbor, version `00050000` | Switch NEX (`g2c82ee00`, `switch-full-metal-furies` on 23120/23121/23122) + Pia P2P | Two-player co-op works Harbor ↔ Switch: host creates, joiner browses, joins with the session key, fetches stations; NAT probes cross both ways, punch `rtt=102ms`; clean leave/idle teardown | 2026-10-13 |
 | Heroes of Hammerwatch — Ultimate Edition (`0100D2B00BC54000`) | Switch v524288 (version `00080000`), two machines | Switch NEX (`g2075e100`, `switch-heroes-of-hammerwatch` on 23110/23111/23112, websocket carriage) + Pia P2P | Invite → join into the host lobby, NAT punch at 100ms, both heroes moving in real time in one shared world; ambient time-of-day stays per-client (night host, day joiner) | 2026-10-13 |
@@ -32,9 +32,17 @@ The record of online results observed on real hardware and OpenPak emulators, ne
 - **Stack division:** this Switch build selects NPLN lobbies/Gamesync and
   QUIC peer transport. Photon is an alternative platform path, excluded by
   the Switch selection. NPLN also handles the Switch leaderboard API.
+- **Update v1.6.0-A44A & leaderboards (2026-12-19):** Static audit of Switch
+  update `1.6.0-A44A` (content `1703936`, NintendoSDK `16.2.9`) confirmed
+  unchanged NPLN transport (`t-a8f1d737-lp1`) and recovered the exact
+  `nn.npln.leaderboard.v1.LeaderboardService` wire schema (`UpdateHolder`,
+  `RegisterScore`, `BrowseLeaderboard`). Ascending weekly speedrun leaderboards
+  with Postgres/file persistence, account erasure, `GET /api/v1/leaderboards.json`,
+  and `leaderboard_new_best.plateup` Rewards reporting are now implemented in
+  `openpak/npln`.
 - **Still unverified:** sustained restaurant gameplay, Harbor hosting with
-  Switch joining, leave/rejoin and reconnect. LeaderboardService is not yet
-  implemented by the initial server profile.
+  Switch joining, leave/rejoin, reconnect, and live client verification of
+  weekly speedrun leaderboard submissions/reads on v1.6.0-A44A.
 
 Detailed [flow, capture and deployment evidence](https://github.com/openpak/npln/blob/main/titles/plateup/docs/online-flow.md).
 
