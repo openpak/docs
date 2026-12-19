@@ -51,7 +51,7 @@ A missing feature may return 404. Treat 502 and 503 as temporary service failure
 | --- | --- |
 | OpenKart | Use companion rankings for each supported game. Link to the [site](https://kart.openpak.org/) for ghosts and tournaments. |
 | OpenMaker | Discover rankings by slug, including `super-mario-maker-2`. Open the [course browser](https://maker.openpak.org/browse) for course details. |
-| OpenSplat | The [site](https://splat.openpak.org/) exposes Wii U schedules, matches and festivals. Friends and history use the site's own session. Check the companion catalogue separately for Switch titles. |
+| OpenSplat | The [site](https://splat.openpak.org/) exposes Wii U schedules, matches and festivals, plus [Splatoon 2](https://splat.openpak.org/splatoon2) rotations, Salmon Run shifts, League Battle rankings, X Power leaderboards and Splatfest results (`/api/s2/{schedules,league,xpower,splatfest}`). Friends and history use the site's own session. |
 | OpenVerse | Use `POST /api/v1/me/community/verse` with an eligible account and the game or channel selector. For example, `{"action":"fresh","channel":"english"}` requests recent posts. |
 | Community | Look under `/me/community`, `/me/friends`, `/me/invitations` and `/me/live` in Core v1. Visibility depends on membership and player settings. |
 
