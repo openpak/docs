@@ -408,6 +408,27 @@ Grounded (`01006F301AE9C000`) runs across five OpenPak services:
 Standard Co-op Worlds, Cross-Platform Play, Shared Worlds, Community
 Playgrounds, and OpenPak Rewards missions are all hosted by this stack.
 
+## Core Keeper on Switch
+
+Core Keeper (`010070201D1BA000`, PlayFab TitleId `94845`) runs across three
+OpenPak services:
+
+- **`openpak-core-keeper` (NPLN tenant `t-b0546eeb-lp1`, `24570/tcp`):** serves
+  NPLN authentication, `Friends`, and `PresenceService` attributes so friends
+  discover active hosted worlds under `Join Online Game`.
+- **`nx-baas`:** forwards `94845.playfabapi.com` to `NX_PLAYFAB_URL` (`:22650`)
+  and handles Switch `myPage` online play invitations (`Invite Players`).
+- **`playfab` (`94845`):** serves Nintendo service-account login, entity token
+  exchange, the Party QoS beacon (`PLAYFAB_QOS_ADDR=:3075`), and the embedded
+  PlayFab Party DTLS 1.2 / XRNM 1.5 / Cofa 3.10 relay (`PLAYFAB_PARTY_ADDR=:22653`,
+  `PLAYFAB_PARTY_HOST=<reachable host or IPv4>`, `PLAYFAB_PARTY_CERT_DIR=/app/state`).
+  Open UDP `3075` and UDP `22653` through host and cloud firewalls alongside
+  TCP `24570`.
+- **Rewards integration:** set `REWARDS_EVENTS_URL` and `REWARDS_EVENTS_KEY` on
+  `playfab` to report active Core Keeper Party sessions under
+  `game_sessions.core-keeper` (including the `first-session-core-keeper`
+  mission and `badge-first-core-keeper` badge).
+
 ## Switch title updates
 
 If you use the Switch NEX drain timer, put per-title image pins in the base
