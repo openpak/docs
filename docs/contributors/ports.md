@@ -110,6 +110,7 @@ Every service unit on the primary box, the ports it publishes and its health end
 | `openpak-fall-guys-round` | `fall-guys:latest` | (host network) | - | OpenPak Fall Guys round server (Hazel UDP 23533) |
 | `openpak-fall-guys` | `fall-guys:latest` | none | - | OpenPak Fall Guys backend (Catapult login, gateway, matchmaking) |
 | `openpak-go-go-town` | `npln:latest` | 24550/tcp | `:21127` | OpenPak Go-Go Town! NPLN server |
+| `openpak-grounded` | `grounded:latest` | 127.0.0.1:23581/tcp | `:23581` | OpenPak Grounded backend (Shared Worlds & Community Playgrounds, HTTP 23580, health/erasure 23581) |
 | `openpak-hamster-playground` | `npln:latest` | 24510/tcp | `:21119` | OpenPak hamster-playground NPLN server |
 | `openpak-hello-kitty-island-adventure` | `hello-kitty-island-adventure:latest` | none | - | OpenPak Hello Kitty Island Adventure backend (Sunblink REST: invite codes, cloud saves, settings) |
 | `openpak-hostnet-bridge` | `traefik:v3.3` | 127.0.0.1:5432/tcp, 127.0.0.1:9000/tcp, 127.0.0.1:20050/tcp, 127.0.0.1:20051/tcp, 127.0.0.1:20131/tcp, 127.0.0.1:20221/tcp, 127.0.0.1:20231/tcp, 127.0.0.1:20251/tcp, 127.0.0.1:22621/tcp, 127.0.0.1:23530/tcp, 127.0.0.1:26111/tcp | - | Loopback bridge for host-network console UDP services (prds#166): openpak.network TCP services on 127.0.0.1 at the same port, and the moved services' names back on openpak.network |
@@ -180,7 +181,7 @@ Every service unit on the primary box, the ports it publishes and its health end
 | `openpak-pikmin-3` | `nex:latest` | (host network) | - | OpenPak NEX title pikmin-3 (Wii U / 3DS, Pretendo-derived) |
 | `openpak-plants-vs-zombies` | `plants-vs-zombies:latest` | 42230/tcp, 44325/tcp | - | OpenPak PvZ Battle for Neighborville (EA redirector, Blaze, Nucleus) |
 | `openpak-plateup` | `npln:latest` | 24560/tcp | `:21129` | OpenPak PlateUp! NPLN server |
-| `openpak-playfab` | `playfab:latest` | (host network) | - | OpenPak PlayFab API (Core Keeper) |
+| `openpak-playfab` | `playfab:latest` | (host network) | - | OpenPak PlayFab API + Party relay (Core Keeper, Minecraft, Grounded, Super Animal Royale) |
 | `openpak-pokemon-gen6` | `nex:latest` | (host network) | - | OpenPak NEX title pokemon-gen6 (Wii U / 3DS, Pretendo-derived) |
 | `openpak-pokemon-global-link` | `pokemon-global-link:latest` | none | - | OpenPak Pokemon Global Link (GTS, battle records, Global Showcase) |
 | `openpak-pokemon-home` | `pokemon-home:latest` | 127.0.0.1:20200/tcp | - | OpenPak Pokemon HOME (account-bound boxes, Pokedex, GTS, Wonder Box, Room trade) |
@@ -225,6 +226,7 @@ Every service unit on the primary box, the ports it publishes and its health end
 | `openpak-switch-duck-game` | `switch-nex:latest` | 23100, 23101, 23102, (host network) | `:23102` | OpenPak Switch NEX title duck-game (switch-nex, ports 23100/23101/23102) |
 | `openpak-switch-full-metal-furies` | `switch-nex:latest` | 23120, 23121, 23122, (host network) | `:23122` | OpenPak Switch NEX title full-metal-furies (switch-nex, ports 23120/23121/23122) |
 | `openpak-switch-gang-beasts` | `switch-nex:latest` | 22390, 22391, 22392, (host network) | `:22392` | OpenPak Switch NEX title gang-beasts (switch-nex, ports 22390/22391/22392) |
+| `openpak-switch-grounded` | `switch-nex:latest` | 23240, 23241, 23242, (host network) | `:23242` | OpenPak Switch NEX title grounded (switch-nex, ports 23240/23241/23242) |
 | `openpak-switch-heroes-of-hammerwatch` | `switch-nex:latest` | 23110, 23111, 23112, (host network) | `:23112` | OpenPak Switch NEX title heroes-of-hammerwatch (switch-nex, ports 23110/23111/23112) |
 | `openpak-switch-honeypot` | `switch-nex:latest` | (host network) | - | OpenPak Switch NEX handshake honeypot (switch-nex, ports 23190/23191/23192) |
 | `openpak-switch-kirbys-dream-buffet` | `switch-nex:latest` | 22380, 22381, 22382, (host network) | `:22382` | OpenPak Switch NEX title kirbys-dream-buffet (switch-nex, ports 22380/22381/22382) |

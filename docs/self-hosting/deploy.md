@@ -365,32 +365,42 @@ and featured server discovery remain outside this integration.
 
 ## Grounded on Switch
 
-Grounded (`01006F301AE9C000`) runs across four shared OpenPak services:
+Grounded (`01006F301AE9C000`) runs across five OpenPak services:
 
 - **`switch-nex` (`grounded`, port base `23240`):** serves Nintendo NEX
   (`0x46D0AE00`, SNI `g46d0ae00-lp1.s.n.srv.nintendo.net`) for login and
   Switch-only `MatchmakeExtension` sessions. Inject the NEX access key at
   runtime via `NEX_ACCESS_KEY_GROUNDED` (or `NEX_ACCESS_KEYS_FILE`) and add the
   Traefik TCP passthrough route (`deploy/nex-grounded.yml`).
-- **`nx-baas`:** forwards `db8c6.playfabapi.com` to `NX_PLAYFAB_URL` (`:22650`).
+- **`nx-baas`:** forwards `db8c6.playfabapi.com` to `NX_PLAYFAB_URL` (`:22650`),
+  and streams `as-maine-sharedsave-prod.azurewebsites.net` and
+  `as-maine-playground-prod.azurewebsites.net` to `NX_GROUNDED_URL` (`:23580`).
 - **`playfab` (`DB8C6`):** serves Nintendo service-account login, player
-  profiles, user data, friends, Xbox account linking, CloudScript Revision 80
-  game rooms, the Party QoS beacon (`PLAYFAB_QOS_ADDR=:3075`), and the embedded
-  PlayFab Party 1.8.5 DTLS 1.2 / XRNM 1.5 / Cofa 3.9 relay. Set
-  `PLAYFAB_PARTY_ADDR=:22653`, `PLAYFAB_PARTY_HOST=<reachable host or IPv4>`,
+  profiles, user data, friends (including `XboxInfo.XboxUserId` for Crossplay
+  discovery), Xbox account linking, CloudScript Revision 80 game rooms, the
+  Party QoS beacon (`PLAYFAB_QOS_ADDR=:3075`), and the embedded PlayFab Party
+  1.8.5 DTLS 1.2 / XRNM 1.5 / Cofa 3.9 relay. Set `PLAYFAB_PARTY_ADDR=:22653`,
+  `PLAYFAB_PARTY_HOST=<reachable host or IPv4>`,
   `PLAYFAB_PARTY_CERT_DIR=/app/state`, and `XBL_INTERNAL_URL=http://127.0.0.1:23513`
   (plus `XBL_INTERNAL_KEY` if distinct from `NX_INTERNAL_KEY`), and open UDP
   `22653` through host and cloud firewalls alongside UDP `3075`.
 - **`xbl`:** serves Cross-Platform Play XAL/SISU/XSTS (`000000004027A245` →
-  TitleId `2105342780`, retail `RETAIL` sandbox), MPSD `GameSession01`, RTA,
-  social/presence, and `POST /internal/v1/xsts/verify` on `XBL_INTERNAL_ADDR`
-  (`:23513`, loopback-published as `127.0.0.1:23513:23513` when `playfab` runs
-  on host networking).
+  TitleId `2105342780`, retail `RETAIL` sandbox), NSAL entries for both `-prod`
+  and `-dev` SharedSave/Playgrounds relying parties, MPSD `GameSession01`
+  (including `search` and `activity` handles), RTA, social/presence, and
+  `POST /internal/v1/xsts/verify` on `XBL_INTERNAL_ADDR` (`:23513`,
+  loopback-published as `127.0.0.1:23513:23513` when `playfab` runs on host
+  networking).
+- **`grounded` (`groundedd`, ports `23580` HTTP / `23581` health + erasure):**
+  serves Shared Worlds (`as-maine-sharedsave-prod.azurewebsites.net`) and
+  Community Playgrounds (`as-maine-playground-prod.azurewebsites.net`), backed
+  by its own PostgreSQL database (`DATABASE_URL`), persistent save/map blob
+  volume (`/app/data`), and `XBL_INTERNAL_URL` for XSTS token exchange. Add both
+  Azure hostnames to the signed Switch NetProfile ceiling and
+  `netprofile-platforms.yml`.
 
-Standard Co-op Worlds work in both Switch-only and Cross-Platform Play modes.
-Shared Worlds (`as-maine-sharedsave-prod.azurewebsites.net`) and Playgrounds
-(`as-maine-playground-prod.azurewebsites.net`) are separate Azure storage
-services and are not hosted by this stack.
+Standard Co-op Worlds, Cross-Platform Play, Shared Worlds, and Community
+Playgrounds are all hosted by this stack.
 
 ## Switch title updates
 
