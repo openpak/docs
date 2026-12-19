@@ -43,12 +43,17 @@ Open **Troubleshooting → Video guides** (or open `openpak://guides`) to browse
 
 ### Using the app on a phone or tablet
 
-- **Bottom tabs:** Friends, DMs, Lobbies and Saves are one tap away. **Menu** opens every other channel and page. You can also swipe in from the left edge to open the menu, and swipe left to close it.
-- **Message options:** Tap a message to show its options (react, reply, pin, copy and more). Tap anywhere else to hide them again.
-- **Members:** Tap the people icon at the top right to see who is in the channel. Tap outside the list, or the icon again, to close it.
+- **Bottom tabs:** **Home** shows your servers and channels, **Messages** your direct messages, **Notifications** your mentions and alerts, and **You** your profile, status and Preferences.
+- **Top bar:** The menu button at the top left opens the full list of channels and pages from anywhere. The people icon at the top right shows who is in the channel. You can also swipe in from the left edge to open the menu, and swipe left to close it. On Android, the back button closes menus and returns you to Home.
+- **Message options:** Press and hold a message to react, reply, copy, pin, edit or delete it.
+- **Page tabs:** Pages without a message box, such as Friends, Lobbies, Rewards and tickets, put their sections in a bar at the bottom of the screen. Chat pages keep their tabs at the top. Searches and filters look the same on every page, and filters open as a list you can pick from.
 - **Typing:** The bottom tabs hide while the keyboard is open so you can see more of the conversation. Text fields no longer zoom the page when you tap them.
 - **Settings and dialogs:** Preferences open full screen, and smaller dialogs slide up from the bottom.
 - **Friends list:** Message, call and view profile sit beside each friend. Remove friend and Block are in the friend's profile, under **More actions**.
+
+### Events and Splatfest
+
+Open **Events** from the menu to see upcoming community events. Each event has its own page with its dates and game, and the calendar has an **Event page** button for each entry. The **Splatfest** page shows the latest Splatfest for Splatoon, Splatoon 2 and Splatoon 3, with live teams, votes, wins and top players. Shortcuts: `openpak://events` and `openpak://splatfest`.
 
 ## Home and offline access
 
