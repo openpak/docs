@@ -429,6 +429,34 @@ OpenPak services:
   `game_sessions.core-keeper` (including the `first-session-core-keeper`
   mission and `badge-first-core-keeper` badge).
 
+## ASTRONEER on Switch
+
+ASTRONEER (`0100E63013E60000`, NEX server `2EE4D000`, PlayFab TitleId `5EA1`)
+runs across three OpenPak services:
+
+- **`openpak-switch-astroneer` (`switch-nex`, port base `23180` — `23180/tcp`,
+  `23181/tcp`, `23182/tcp`):** handles `g2ee4d000-lp1.s.n.srv.nintendo.net`
+  NEX auth, secure sessions, matchmaking gatherings (`CreateMatchmakeSession`,
+  `GetPlayingSession`, `JoinMatchmakeSession`), and NAT traversal (`InitiateProbe`)
+  for up to 4-player online co-op.
+- **`nx-baas`:** verifies Nintendo service-account tokens via
+  `/internal/switch/identity` and delivers Switch `myPage` online play
+  invitations (`Invite Friend`).
+- **`openpak-astroneer` (`ghcr.io/openpak/astroneer:latest`, `:23560` HTTP /
+  `:23561` health, volume `/app/state`):** serves `5ea1.playfabapi.com`
+  (`LoginWithNintendoServiceAccount`, `GetTitleData`, `GetTitleNews`,
+  `GetCatalogItems`, `GetStoreItems`, `GetUserInventory`, `GetPlayerCombinedInfo`,
+  `PurchaseItem`, `GetUserData` / `UpdateUserData`, `ExecuteCloudScript`).
+  Configure `NX_INTERNAL_URL`, `REWARDS_EVENTS_URL`, `REWARDS_EVENTS_KEY`,
+  `ASTRONEER_REWARDS_GAME=astroneer`, and `ASTRONEER_STATE_DIR=/app/state` to
+  link EXO Outfitters QBITS (`QB`) 1:1 to OpenPak Rewards points across the
+  full 605-item `v1.47.12.0` catalog (37 base + 568 unlockables including 49
+  bundles with automatic bundle expansion; no real-money QBITS packs).
+- **Rewards integration:** set `REWARDS_EVENTS_URL` and `REWARDS_EVENTS_KEY` on
+  `openpak-switch-astroneer` to report online co-op sessions under
+  `game_sessions.astroneer` (including `first-session-astroneer` and
+  `badge-first-astroneer`).
+
 ## Switch title updates
 
 If you use the Switch NEX drain timer, put per-title image pins in the base
