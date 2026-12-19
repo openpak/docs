@@ -394,13 +394,19 @@ Grounded (`01006F301AE9C000`) runs across five OpenPak services:
 - **`grounded` (`groundedd`, ports `23580` HTTP / `23581` health + erasure):**
   serves Shared Worlds (`as-maine-sharedsave-prod.azurewebsites.net`) and
   Community Playgrounds (`as-maine-playground-prod.azurewebsites.net`), backed
-  by its own PostgreSQL database (`DATABASE_URL`), persistent save/map blob
-  volume (`/app/data`), and `XBL_INTERNAL_URL` for XSTS token exchange. Add both
-  Azure hostnames to the signed Switch NetProfile ceiling and
+  by its own PostgreSQL database (`GROUNDED_DATABASE_URL`), persistent save/map
+  blob volume (`/app/data`), and `XBL_INTERNAL_URL` for XSTS token exchange. Add
+  both Azure hostnames to the signed Switch NetProfile ceiling and
   `netprofile-platforms.yml`.
+- **Rewards integration:** set `REWARDS_EVENTS_URL` and `REWARDS_EVENTS_KEY` on
+  `switch-nex` (`grounded`), `playfab`, and `grounded` (`groundedd`).
+  Switch-only co-op sessions report `game_sessions.grounded` from `switch-nex`,
+  Crossplay PlayFab Party sessions report `game_sessions.grounded` from
+  `playfab` without double-counting NEX rooms, and `groundedd` reports Shared
+  Worlds and Community Playgrounds milestones and upvotes.
 
-Standard Co-op Worlds, Cross-Platform Play, Shared Worlds, and Community
-Playgrounds are all hosted by this stack.
+Standard Co-op Worlds, Cross-Platform Play, Shared Worlds, Community
+Playgrounds, and OpenPak Rewards missions are all hosted by this stack.
 
 ## Switch title updates
 
