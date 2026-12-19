@@ -111,6 +111,21 @@ works online. Do not round up.
 - One change per pull request. Open an issue first for anything larger than a small fix.
 - Say where any protocol fact in the change comes from.
 
+### Audience and tone
+
+Write for the reader of the surface you are updating:
+
+- **Player-facing surfaces** (announcements, community updates, Switch News, website title
+  descriptions and feature checklists, companion sites, Rewards shop listings, and the
+  `players/` guides on this site) use plain, everyday language focused on what players can do.
+  Avoid internal protocol names (`NEX`, `NPLN`, `BCAT`, `BOSS`, `DataStore`, `PlayLog`),
+  internal service or repository names, RPC codes, and raw hex title IDs unless a
+  troubleshooting table specifically needs an error code or edition lookup.
+- **Developer and self-hoster docs** (service `README.md` and `docs/` files, the
+  `contributors/` and `self-host/` sections of this site, and commit/PR descriptions) should
+  stay technical and concrete: exact endpoints, wire formats, protocol IDs, ports, title IDs,
+  configuration variables, and test evidence.
+
 ### Documentation review
 
 Review the guides that readers use for the behavior you change. Update setup, troubleshooting,
