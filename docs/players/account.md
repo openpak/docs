@@ -181,6 +181,47 @@ Playground**, **Hello Kitty Island Adventure**, **Heroes of Hammerwatch**,
 Aether**, **SpeedRunners**, **TMNT: Shredder’s Revenge**, **Unrailed!**,
 **Wavecade**, and **We Were Here**.
 
+On **Wii U** and **Nintendo 3DS**, qualifying first online sessions also
+automatically award **5 points** and a dedicated collectible badge once per
+account in **Animal Crossing: New Leaf**, **Bayonetta 2**, **Call of Duty:
+Modern Warfare 3**, **Dr. Luigi**, **F1 2011**, **Ice Station Z**, **IronFall:
+Invasion**, **Kid Icarus: Uprising**, **Luigi’s Mansion 2**, **Metal Gear Solid:
+Peace Walker**, **Metroid Prime: Federation Force**, **Pokémon X / Y / OR /
+AS**, **Puyo Puyo!! 20th Anniversary**, **Resident Evil: The Mercenaries 3D**,
+**Sonic & All-Stars Racing Transformed**, **Steel Diver: Sub Wars**, **Super
+Street Fighter IV**, **Tetris: Axis**, **The Legend of Zelda: Tri Force
+Heroes**, **Yo-kai Watch 2**, and **Yo-kai Watch Blasters**. In **Pikmin 3**,
+posting your first online Mission Mode score to the leaderboard earns the same
+**5-point** starter reward and badge.
+
+On **PlayStation 3**, posting your first online leaderboard record automatically
+awards **5 points** and a dedicated collectible badge once per account in
+**Demon’s Souls**, **LittleBigPlanet**, **LittleBigPlanet 2**,
+**LittleBigPlanet 3**, **Gran Turismo 6**, **Uncharted 2: Among Thieves**,
+**Uncharted 3: Drake’s Deception**, **Killzone 2**, **Killzone 3**,
+**Resistance 2**, **Resistance 3**, **MotorStorm**, **Warhawk**, **Starhawk**,
+**Journey**, **Battlefield 3**, **Call of Duty: Black Ops II**, **Red Dead
+Redemption**, **Tekken 6**, **Tekken Tag Tournament 2**, **Soulcalibur V**,
+**Minecraft: PlayStation 3 Edition**, **PlayStation All-Stars Battle Royale**,
+**Armored Core V**, **Blur**, **Guilty Gear Xrd -SIGN-**, **Persona 4 Arena
+Ultimax**, and **Ultimate Marvel vs. Capcom 3**.
+
+On **Xbox 360**, your first qualifying online session in **Call of Duty: Black
+Ops II (Xbox 360)** or your first online leaderboard record in **Halo 3**,
+**Halo: Reach**, **Halo 4**, **Gears of War 2**, **Gears of War 3**, or **Forza
+Motorsport 4** automatically awards **5 points** and a dedicated collectible
+badge once per account.
+
+Specialty event modes also award **5 points** and a badge once per account on
+your first qualifying shift, run, or event: **Big Run**, **Challenge**, and
+**Eggstra Work** in **Splatoon 3**; **Daily Challenge** and **Ranked** runs in
+**Spelunky 2**; **Maximus Cup** in **Tetris 99**; and **Party Crash** in
+**ARMS**. In addition, six collector and explorer meta-badges automatically
+award **30 points** each once you play an online session (or set an eligible
+leaderboard record) in five different titles from the collection: **Cozy
+Collector**, **Indie Co-op Collector**, **Party Collector**, **Wii U Explorer**,
+**3DS Explorer**, and **PS3 Classic Collector**.
+
 In **PICO PARK**, **Mario Party Superstars** and **Pokémon Scarlet or
 Pokémon Violet**, stay in the same online session with another player for
 three continuous minutes. Each mission automatically awards **5 points**
