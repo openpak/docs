@@ -41,6 +41,15 @@ Sign in with an active, unsupervised adult OpenPak account. Add a friend, start 
 
 Open **Troubleshooting → Video guides** (or open `openpak://guides`) to browse 15 short voiced walkthroughs with burned-in captions covering Switch Patcher setup, safe firmware updates, common error codes (`2123-0011`, `2321-4992`, `2618-0201`, `2810-1224`, `2124-3001`), OpenPak Rewards, and bug reporting. Guides are searchable by topic or error code and available in all 10 Community languages (`en`, `es`, `pt`, `de`, `fr`, `it`, `ja`, `ko`, `pl`, `nl`).
 
+### Using the app on a phone or tablet
+
+- **Bottom tabs:** Friends, DMs, Lobbies and Saves are one tap away. **Menu** opens every other channel and page. You can also swipe in from the left edge to open the menu, and swipe left to close it.
+- **Message options:** Tap a message to show its options (react, reply, pin, copy and more). Tap anywhere else to hide them again.
+- **Members:** Tap the people icon at the top right to see who is in the channel. Tap outside the list, or the icon again, to close it.
+- **Typing:** The bottom tabs hide while the keyboard is open so you can see more of the conversation. Text fields no longer zoom the page when you tap them.
+- **Settings and dialogs:** Preferences open full screen, and smaller dialogs slide up from the bottom.
+- **Friends list:** Message, call and view profile sit beside each friend. Remove friend and Block are in the friend's profile, under **More actions**.
+
 ## Home and offline access
 
 Home shows your profile, online friend count, pending invitations, recent play,
