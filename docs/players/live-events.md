@@ -9,7 +9,7 @@ In the [Community desktop calendar](friends.md), select a day to see scheduled e
 ### Splatoon 3 (Switch)
 
 - **Big Run, Eggstra Work & Challenges:** scheduled shifts, special weapon rotations, score brackets, and Challenge event slots appear automatically in the in-game stage schedule and Salmon Run terminal when active.
-- Linking your Switch to an [OpenPak account](account.md) records event participation for OpenPak Rewards missions and supporter items when available.
+- **OpenPak Rewards & GesoTown Gear Shop:** linking your Switch to an [OpenPak account](account.md) earns OpenPak Rewards points and missions from online battles, Salmon Run shifts, Splatfests (including 10x/100x/333x wins), Battle Replays, plaza posts, Fresh! votes, and live events. You can browse rotating GesoTown drops and redeem Rewards gear on [OpenSplat](https://splat.openpak.org/splatoon3?tab=shop), then pick up your order from Murch in Splatsville or Spyke in Inkopolis.
 
 ### Mario Kart 8 & Mario Kart 8 Deluxe
 
