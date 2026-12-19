@@ -17,8 +17,9 @@ Each JSON operation includes synthetic examples. Download the OpenAPI files for 
 
 - [Core v1](https://developer.openpak.org/openapi.yaml) covers accounts, friends, invitations,
   Community, chat, voice, mods, saves, rewards, support, console linking, rankings and more.
-- [Open sites](https://developer.openpak.org/sites.yaml) covers site-specific reads,
-  service status and emulator downloads.
+- [Open sites](https://developer.openpak.org/sites.yaml) covers site-specific public APIs
+  (OpenSplat Splatoon 1/2/3, OpenVerse, OpenCrossing), companion web pages and downloads
+  (OpenMaker, OpenKart, OpenSmash), service status, Rewards themes, Atom feeds, and emulator downloads.
 - [Network v2](https://developer.openpak.org/registry.yaml) describes the build client registry.
   This requires separate build credentials.
 
@@ -49,10 +50,12 @@ A missing feature may return 404. Treat 502 and 503 as temporary service failure
 
 | Site | Applet integration |
 | --- | --- |
-| OpenKart | Use companion rankings for each supported game. Link to the [site](https://kart.openpak.org/) for ghosts and tournaments. |
-| OpenMaker | Discover rankings by slug, including `super-mario-maker-2`. Open the [course browser](https://maker.openpak.org/browse) for course details. |
-| OpenSplat | The [site](https://splat.openpak.org/) exposes Wii U schedules, matches and festivals, [Splatoon 2](https://splat.openpak.org/splatoon2) rotations, Salmon Run shifts, League Battle rankings, X Power leaderboards, Splatfest results, Annie's Gear Shop (with OpenPak Rewards Murch gear orders) and PlayLog battle history (`/api/s2/{schedules,league,xpower,splatfest,shop,history}`), and [Splatoon 3](https://splat.openpak.org/splatoon3) stage rotations, Salmon Run / Big Run / Eggstra Work shifts, Challenges, leaderboards, Splatfest standings, and GesoTown & OpenPak Rewards Murch/Spyke gear orders (`/api/s3/{schedule,fests,leaderboards,shop}`). Friends, shop ordering, and history use the site's own session. |
-| OpenVerse | Use `POST /api/v1/me/community/verse` with an eligible account and the game or channel selector. For example, `{"action":"fresh","channel":"english"}` requests recent posts. |
+| OpenCrossing | Use the public read-only JSON API on [crossing.openpak.org](https://crossing.openpak.org/) (`GET /api/v1/items`, `/api/v1/items/{code}`, `/api/v1/items/{code}/image`, `/api/v1/counts`) for *Animal Crossing: New Horizons* Custom Designs, Dream Islands, and Happy Home Network listings. |
+| OpenKart | Use companion rankings for each supported game. Link to the [site](https://kart.openpak.org/) for Weekend Cups, ghosts, and tournaments. |
+| OpenMaker | Discover rankings by slug, including `super-mario-maker-2`. Open the [course browser](https://maker.openpak.org/browse) for course details and thumbnails. |
+| OpenSmash | Link to [smash.openpak.org](https://smash.openpak.org/) for *Super Smash Bros. Ultimate* Shared Content pages (`/item/{code}`, `/creator/{pid}`) and payload downloads (`/item/{code}/download`). |
+| OpenSplat | The [site](https://splat.openpak.org/) exposes Wii U schedules, matches, and festivals (`/api/{stages,matches,splatfest}`), [Splatoon 2](https://splat.openpak.org/splatoon2) rotations, Salmon Run shifts, League Battle rankings, X Power leaderboards, Splatfest results, Annie's Gear Shop, and PlayLog battle history (`/api/s2/{schedules,league,xpower,splatfest,shop,shop/order,history}`), and [Splatoon 3](https://splat.openpak.org/splatoon3) stage rotations, Salmon Run / Big Run / Eggstra Work shifts, Challenges, leaderboards, Splatfest standings, and GesoTown & OpenPak Rewards gear orders (`/api/s3/{schedule,fests,leaderboards,shop,shop/order}`). Friends, gear ordering, and battle history require the site's own session. |
+| OpenVerse | Use the public read-only JSON API on [verse.openpak.org](https://verse.openpak.org/) (`GET /api/v1/communities`, `/api/v1/communities/{id}`, `/api/v1/communities/{id}/posts`, `/api/v1/posts/{id}`, `/api/v1/posts/{id}/replies`, `/api/v1/users/{id}`, `/api/v1/users/{id}/posts`, plus session-authenticated `GET /api/v1/feed`). Signed-in Community clients can also publish, reply, react, and report through Core v1 `POST /api/v1/me/community/verse`. |
 | Community | Look under `/me/community`, `/me/friends`, `/me/invitations` and `/me/live` in Core v1. Visibility depends on membership and player settings. |
 
 For a native client using the account API, a successful `POST /api/v1/token` returns
