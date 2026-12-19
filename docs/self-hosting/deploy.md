@@ -408,6 +408,51 @@ Grounded (`01006F301AE9C000`) runs across five OpenPak services:
 Standard Co-op Worlds, Cross-Platform Play, Shared Worlds, Community
 Playgrounds, and OpenPak Rewards missions are all hosted by this stack.
 
+## Minecraft Bedrock on Switch
+
+Minecraft (`0100D71004694000`, `v1.26.71+`, PlayFab TitleId `20CA2`) runs
+across five OpenPak services (separate from legacy *Minecraft: Nintendo Switch
+Edition* `01006BD001E06000` on `switch-nex` port `22310`):
+
+- **`npln` (`NPLN_TITLE=minecraft-bedrock`, tenant `t-b4c1082f-lp1`, ports
+  `21132` gRPC/TLS / `21133` health / `24580` session):** serves Nintendo Switch
+  NPLN authentication, friends, presence, and local-network Switch multiplayer
+  sessions (`t-b4c1082f-lp1.lp1.t.npln.srv.nintendo.net`).
+- **`nx-baas`:** forwards both `20ca2.playfabapi.com` and
+  `b980a380.minecraft.playfabapi.com` to `NX_PLAYFAB_URL` (`:22650`), and
+  streams `*.minecraft-services.net`, `signals.minecraft.net`,
+  `launch.minecraft.net`, `marketplace.minecraft.net`, and
+  `*.realms.minecraft.net` (including WebSocket upgrades for NetherNet
+  signaling) to `NX_MINECRAFT_BEDROCK_URL` (`:23590`).
+- **`playfab` (`20CA2`):** serves both `20ca2.playfabapi.com` and custom host
+  `b980a380.minecraft.playfabapi.com`, `master_player_account` EntityTokens,
+  `LoginWithCustomID`, `LoginWithXbox`, `LoginWithNintendoServiceAccount`,
+  `GetTitlePublicKey`, publisher data, Catalog v2, Lobby/Match/PubSub stubs, and
+  `POST /internal/v1/entity/verify` for `bedrockd`.
+- **`xbl`:** serves MSA device-code sign-in (`00000000441CC96B` → Xbox TitleId
+  `2047319603` / `0x7A079E33`, SCID `00000000-0000-0000-0000-00007a079e33`,
+  displayed as `Minecraft` on `/link`), NSAL relying parties for
+  `*.minecraft-services.net` / `*.minecraft.net`, 40-member MPSD sessions,
+  Xbox social/clubs/presence, and `POST /internal/v1/xsts/verify`.
+- **`minecraft-bedrock` (`bedrockd`, ports `23590` HTTP+WS / `23591` health +
+  erasure):** serves Discovery (`client.discovery.minecraft-services.net`),
+  ES384 `MCToken` & 2-link multiplayer certificate chain signing
+  (`authorization.franchise.minecraft-services.net`), NetherNet WebRTC
+  Signaling + coturn TURN REST credentials
+  (`signaling-*.franchise.minecraft-services.net`), Parties & Invites,
+  PostgreSQL-backed Screenshot Gallery & Realms Stories, Featured Community
+  Servers (`gatherings*.franchise.minecraft-services.net`), and OpenPak
+  Rewards-backed Dressing Room cosmetics (original OpenPak Capes and Explorers
+  Skin Pack served over `/public/openpak/`). Add `.minecraft-services.net` and
+  `.minecraft.net` to the signed Switch NetProfile ceiling (`openpak-policy
+  ceiling add`) and `platforms.yml`.
+- **Rewards integration:** set `REWARDS_EVENTS_URL` and `REWARDS_EVENTS_KEY` on
+  `npln` (`minecraft-bedrock`) and `bedrockd`, plus `REWARDS_WALLET_URL` /
+  `REWARDS_WALLET_KEY` on `bedrockd`. Co-op play, world hosting, 4-player
+  worlds, gallery uploads, and featured server joins emit Rewards milestones,
+  and original OpenPak Capes + Explorers Skin Pack redeem directly from the
+  player's OpenPak Rewards wallet (`migrations/0041_minecraft_bedrock_rewards.sql`).
+
 ## Core Keeper on Switch
 
 Core Keeper (`010070201D1BA000`, PlayFab TitleId `94845`) runs across three
