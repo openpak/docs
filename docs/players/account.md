@@ -276,12 +276,16 @@ Ordinary coins, crafting materials and experience stay in their game.
 
 In **Don’t Starve Together** on Switch, open **Shop** from the main menu.
 The counter under **Bolts of Cloth** shows your Rewards balance. Each Bolt
-represents one point. If you earned or spent points elsewhere, select
+represents one point. Buying a chest in the Shop spends those points and delivers
+its items right away. If you earned or spent points elsewhere, select
 **Log Out** in the game and then **Play!** to refresh the balance and prices.
 Without the optional refresh, reopening the Shop alone can leave the old
-amount on screen.
+amount on screen. Your Cookbook, Plant Registry, Skill Trees and Scrapbook also
+sync with your account, and playing online together progresses Don’t Starve
+Together missions for hosting worlds, co-op sessions, larger groups, Caves and
+playing across the seasons.
 
-For **Harbor** with Switch version **1.29.0** of the game, an optional
+For **Harbor** with Switch versions **1.29.0** and **1.31.0** of the game, an optional
 shop refresh helper using your own game files lets opening the Shop request your
 balance again automatically. The Shop checks about every 30 seconds while it is active.
 Sign in again for updated prices or if the game clears its update cache.
