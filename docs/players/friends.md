@@ -36,7 +36,7 @@ Every OpenPak account is linked to **`PakkaOfficial`** (display name **Pakka**) 
 
 - **Hidden from your friend lists:** `PakkaOfficial` does not appear in your visible friend list on the website, the OpenPak app, or your linked consoles (Switch, Wii U, 3DS, PS3, PS5, Xbox, Xbox 360), so it never clutters your friends list or consumes a console friend slot.
 - **Direct messages disabled:** 1:1 DMs to `PakkaOfficial` are disabled — use **Ask Pakka** or the official updates channels instead.
-- **Notifications and event gifts:** On [your account page](https://openpak.org/account) (or via `GET`/`PATCH /api/v1/me/preferences`), you can independently **mute official account notifications** or **opt out of official weekend event gifts** at any time.
+- **Notifications and event gifts:** On [your account page](https://openpak.org/account), you can independently **mute official account notifications** or **opt out of official weekend event gifts** at any time.
 
 ## Presence
 
@@ -178,7 +178,7 @@ Reading them there does not use them up, so the console still receives them.
 
 Sign in with your OpenPak account. No invitation is needed. Community chat requires an active, unsupervised adult account with a recorded birthday. Opening the channel list creates ordinary membership without staff permissions. Pilot builds place
 **Community** beside Chat on the account website and behind the forum icon on
-the app’s Friends tab. The desktop app has its own Flutter sign-in screen and uses the same OpenPak account and [two-factor check](account.md). Sign in again when moving from the old preview.
+the app’s Friends tab. The desktop app has its own sign-in screen and uses the same OpenPak account and [two-factor check](account.md). Sign in again when moving from the old preview.
 
 New members see a private welcome from Pakka in **Updates**. Open the [setup guides](setup/index.md), read the rules or get help. Choose **Got it** to dismiss the welcome across your devices. You can still open Rules and Help afterward.
 
@@ -207,9 +207,7 @@ On desktop, open **Friends** and switch between **All friends** and **Online**. 
 
 On desktop, select **+** beside **Games** to search OpenVerse by game or console. Check the communities you want and select **Save**. Use **+** beside **Platforms** to choose your console channels. These choices are saved for your account on this device. Unchecking a shortcut leaves posts intact.
 
-**Platforms** includes ps3, ps4, xbox and xbox-360. The private **Staff** group includes staff-chat, tickets, alerts, logs and moderation. The ticket queue requires site administrator and private ticket channel permissions. Authorized staff can read threads, reply, add internal notes and close or reopen tickets. **Draft with Pakka** prepares an editable suggestion. **Send reply** publishes the reviewed message. Confirm **Open T3 Code thread** only when escalation is needed. Ticket attachments open in the browser and may require an administrator sign-in. Internal notes stay private. Alerts shows failed checks and community reports. For passing checks, open Status.
-
-**Logs** combines recent activity in time order. Developers with Development access see service changes and error counts. Moderators see actions for channels they manage. Community admins who also administer the site can see the latest avatar update per account, identified by handle, and service activity. The feed excludes raw server output and private messages. Moderation opens the review queue for each affected channel.
+**Platforms** includes ps3, ps4, xbox and xbox-360. For service health checks, open [Status](https://status.openpak.org).
 
 Use the paperclip in a writable Community channel to share one PNG, JPEG, TXT or LOG file per regular message. Use a short filename with letters, numbers, spaces or simple punctuation. The limit is 1 MiB per file and 25 uploads per account in 24 hours. Images are re-encoded and may exceed the limit after processing. Check screenshots and logs for personal information before sending. Members who can read the message can save a copy. Removing a post removes its attachment from chat. Saved copies remain on recipients’ devices.
 
@@ -254,7 +252,7 @@ On desktop, select **Open mic** at the top of Voice rooms and choose **Push to t
 
 During a connected call, reopen **Voice input mode** and choose **Use during games for this call** to talk while another window has focus. Press the shortcut after switching windows. A single background press stops transmitting after 60 seconds. Release and press again to continue. **Use only in OpenPak**, changing the key, or leaving the call turns off the system shortcut. Mute and deafen still take priority.
 
-Linux uses the Global Shortcuts portal. Approve or assign the shortcut if prompted. The call strip shows the assigned key when available. On Hyprland, run `hyprctl globalshortcuts` while enabled and bind the entry ending in `openpak-push-to-talk` with the compositor’s global dispatcher. OpenPak leaves your compositor settings untouched. On macOS, Input Monitoring permission and standard function keys may be required. On Windows and macOS, avoid choosing a key used by the game. If setup fails, use the key with OpenPak focused.
+Linux uses your desktop's Global Shortcuts prompt — approve or assign the shortcut if asked, and the call strip shows the assigned key when available. OpenPak leaves your desktop settings untouched. On macOS, Input Monitoring permission and standard function keys may be required. On Windows and macOS, avoid choosing a key used by the game. If setup fails, use the key with OpenPak focused.
 
 Mute and deafen take priority. Unmute before pressing the key. Switching back to **Open microphone** during a call leaves you muted until you unmute.
 
@@ -325,7 +323,7 @@ The desktop header spans the window. Select **Collapse navigation** beside OpenP
 
 Select the people icon to open or hide the right sidebar. You can also close it from the Members heading. Wide desktop windows remember your choice. In smaller windows, close the panel to return to the conversation. The list shows active Community desktop sessions grouped by role. Select an avatar to open a player card.
 
-In **Preferences → Privacy & Presence** or under [openpak.org/account#privacy](https://openpak.org/account#privacy), choose who can see your current game and console or emulator. **Everyone on OpenPak** (`community`) is enabled by default so rich presence shows what you are playing while you are online. Choose **Friends only** to restrict it or **Nobody (Opt out)** to hide it. Automatic idle, Away and Do not disturb keep active console game rich presence visible when allowed by your visibility setting, while Invisible removes you from the list and hides activity. Changes apply on the next refresh. Recent games on your friend card are separate. When an online member is playing a game that has an OpenVerse game channel, the game label (`Game (Console/Emulator)`) links straight to that game's channel.
+In **Preferences → Privacy & Presence** or under [openpak.org/account#privacy](https://openpak.org/account#privacy), choose who can see your current game and console or emulator. **Everyone on OpenPak** is enabled by default so rich presence shows what you are playing while you are online. Choose **Friends only** to restrict it or **Nobody (Opt out)** to hide it. Automatic idle, Away and Do not disturb keep active console game rich presence visible when allowed by your visibility setting, while Invisible removes you from the list and hides activity. Changes apply on the next refresh. Recent games on your friend card are separate. When an online member is playing a game that has an OpenVerse game channel, the game label (`Game (Console/Emulator)`) links straight to that game's channel.
 
 ### Your sidebar and search
 
@@ -471,11 +469,9 @@ A moderator can see how many posts still await screening.
 
 The pilot builds are for testing. Android test APKs use a temporary key.
 Keep your existing signed installation if you rely on updates. The unsigned
-iOS bundle requires developer signing. Desktop packages for Linux, Windows and macOS contain the Flutter app.
-Extract the complete archive. On Linux launch `openpak-community` alongside
-the included `lib` and `data` directories. You need GTK 3, libsecret and
-Ayatana AppIndicator. The Linux tray uses a StatusNotifier host. On Windows,
-run `openpak-community.exe`. The macOS preview targets Apple silicon and Intel.
+iOS bundle requires developer signing. Desktop packages are available for Linux, Windows and macOS.
+Extract the complete archive before launching. On Linux, run `openpak-community` from the extracted folder (system tray support requires a desktop tray). On Windows,
+run `openpak-community.exe`. The macOS package supports Apple silicon and Intel.
 Use the channel list on the left, or the menu button in a narrow window.
 Game sites open in your default browser. Sign-in, channels, messages and
 game reports run in the app.
@@ -502,31 +498,10 @@ a new one. Losing channel access clears the draft.
 
 ### Desktop release updates
 
-Download the matching OpenPak Community package for your operating system and processor from [OpenPak releases](https://github.com/openpak/app/releases/latest): `.AppImage`, `.deb`, or `.tar.gz` on Linux (x64/ARM64), `.exe` installer or `.zip` on Windows (x64/ARM64), and `.dmg` or `.zip` on macOS (Intel x64 or Apple Silicon ARM64). Earlier v0.37 Flutter desktop ZIP installations need a one-time switch to a v0.38 desktop package.
+Download the matching OpenPak Community package for your operating system and processor from [OpenPak releases](https://github.com/openpak/app/releases/latest): `.AppImage`, `.deb`, or `.tar.gz` on Linux (x64/ARM64), `.exe` installer or `.zip` on Windows (x64/ARM64), and `.dmg` or `.zip` on macOS (Intel x64 or Apple Silicon ARM64). Earlier desktop ZIP installations need a one-time switch to the current desktop package.
 
-The desktop app checks for newer stable versions on GitHub Releases hourly while running (no GitHub account required). It downloads the matching asset for your platform and architecture and verifies its SHA-256 digest against the release metadata and `SHA256SUMS.txt` before staging the update.
+The desktop app checks for newer stable versions on GitHub Releases hourly while running (no GitHub account required). It downloads the matching package for your computer and verifies the download before preparing the update.
 
-Use **Preferences → App updates** to check manually, toggle automatic downloads, or install a staged update. Save drafts and leave any voice call before choosing **Install & restart**. Closing to the system tray keeps the current version running until you quit or restart.
+Use **Preferences → App updates** to check manually, toggle automatic downloads, or install a downloaded update. Save drafts and leave any voice call before choosing **Install & restart**. Closing to the system tray keeps the current version running until you quit or restart.
 
 Signed Android releases offer updates separately and require installation approval. Test APKs use a temporary key. An unsigned iOS package cannot be installed directly.
-
-### Automatic updates for the Linux Community pilot
-
-Open **Preferences → App updates** to see your installed build and last check, choose **Check now**, or switch **Automatic updates** on or off. This section appears when you launch a managed Linux pilot installation. A dot on the settings icon means a build is ready.
-
-Choose **Restart to update**, save any unsent work, then confirm **Restart now**. During a call, leave voice first. Choosing **Later** keeps the download for your next launch. Disabling checks also keeps a build that has already downloaded.
-
-With the pilot updater installed, an hourly check downloads successful Linux builds from GitHub Actions for your processor. It uses your existing GitHub CLI sign-in. The launcher applies a verified update the next time you fully quit and reopen Community. Closing to the tray leaves your current call running. If a download or library check fails, you keep the installed version.
-
-Run `~/.local/bin/openpak-community-update status` to see the active and pending build numbers. Zero means the original installation. Use `check` to check now or quit the app and use `rollback` to restore the previous build. To stop checks, run `systemctl --user disable --now openpak-community-update.timer`.
-
-### Automatic updates for the Windows and macOS pilot
-
-This optional helper downloads successful pilot builds hourly while you are signed in. It supports Windows x64, Windows ARM64 and universal macOS builds. A running app stays open. Fully quit and reopen **OpenPak Community Pilot** to use an update.
-
-1. Install Python 3.12 or later and GitHub CLI, then sign in with `gh auth login`. On Windows use the native Python installation for your processor with pythonw.exe.
-2. From [Community builds](https://github.com/openpak/app/actions/workflows/community.yml), choose a trusted push to **main** and extract **OpenPak-pilot-updater**. Keep both Python files together. The updater checks GitHub's artifact digest. Preview builds lack independent publisher signing and Apple notarization.
-3. Open a terminal in the extracted folder. Run `py -3 pilot.py install` on Windows or `python3 pilot.py install` on macOS. This creates a personal scheduled task or LaunchAgent.
-4. Use **OpenPak Community Pilot** in the Start menu or your Mac's **~/Applications** folder. Existing shortcuts to manually downloaded copies stay unchanged.
-
-Replace `install` with `status` to see which build opens next, `check` to download now, `disable` to pause automatic checks, `enable` to resume them or `rollback` to restore the previous build. If the operating system blocks a build, keep the previous version and report the issue. The included PILOT.md explains removal and troubleshooting.

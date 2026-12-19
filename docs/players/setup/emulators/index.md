@@ -9,16 +9,16 @@ For every emulator, **you supply everything copyrighted yourself, from your own 
 keys, firmware, system files and your own games. OpenPak provides none of it, and no OpenPak
 emulator ever downloads any.
 
-| Emulator | Console | Based on | State |
-| --- | --- | --- | --- |
-| [Harbor](harbor.md) | Switch | Eden | Alpha. Test builds published. |
-| [Quay](quay.md) | Wii U | Cemu | Early. Runs games; no online play tried. Release builds available. |
-| [Marina](marina.md) | Wii (and GameCube through the Wii) | Dolphin | Early. Release builds available. |
-| [Azahar for OpenPak](azahar.md) | 3DS | Azahar | Early (experimental). Source builds only; online play unverified. |
-| [melonDS for OpenPak](melonds.md) | DS | melonDS | Transitional. Untested; no download. |
-| [Wharf](wharf.md) | Xbox 360 | Xenia Edge | Alpha / Experimental. Dashboard sign-in works; test nightly. |
-| [Berth](berth.md) | Xbox | xemu | Experimental. Dashboard sign-in works; no download. |
-| [Pier](pier.md) | PlayStation 3 | RPCS3 | Experimental. Sign-in works; test nightly. |
+| Emulator | Console | State |
+| --- | --- | --- |
+| [Harbor](harbor.md) | Switch | Alpha. Test builds published. |
+| [Quay](quay.md) | Wii U | Early. Runs games; no online play tried. Release builds available. |
+| [Marina](marina.md) | Wii (and GameCube through the Wii) | Early. Release builds available. |
+| [Azahar for OpenPak](azahar.md) | 3DS | Early (experimental). Source builds only; online play unverified. |
+| [melonDS for OpenPak](melonds.md) | DS | Transitional. Untested; no download. |
+| [Wharf](wharf.md) | Xbox 360 | Alpha / Experimental. Dashboard sign-in works; test nightly. |
+| [Berth](berth.md) | Xbox | Experimental. Dashboard sign-in works; no download. |
+| [Pier](pier.md) | PlayStation 3 | Experimental. Sign-in works; test nightly. |
 
 Each fork keeps its upstream licence and credits, and none of them is an official release of the
 project it is based on. Report OpenPak-fork problems to the OpenPak repository, not upstream.
@@ -27,8 +27,8 @@ represent OpenPak releases or donations.
 
 !!! note "Retired emulator forks"
     **Harbor** is OpenPak's only Switch emulator (replacing earlier retired Switch emulator forks),
-    **Quay** replaces the retired OpenPak Cemu fork for Wii U, and **Marina** replaces the retired
-    OpenPak Dolphin fork for Wii. Do not install retired builds — see
+    **Quay** replaces the earlier retired OpenPak Wii U emulator fork, and **Marina** replaces the
+    earlier retired OpenPak Wii emulator fork. Do not install retired builds — see
     [retired and superseded projects](../../../contributors/repositories.md#retired-and-superseded-projects).
 
 ## Downloads: releases and nightly
@@ -57,7 +57,7 @@ Not ready yet. See [Marina](marina.md).
 
 ## Azahar for OpenPak (3DS)
 
-Early (experimental): source builds add zero-dump HLE and real-NAND OpenPak connectivity, with no download yet and live online play not verified. See [Azahar for OpenPak](azahar.md).
+Early (experimental): source builds support quick setup with no console files needed as well as optional setup using files from your own 3DS, with no download yet and live online play not verified. See [Azahar for OpenPak](azahar.md).
 
 ## melonDS for OpenPak (DS)
 

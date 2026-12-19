@@ -1,12 +1,12 @@
 # Quay (Wii U)
 
-Quay is OpenPak's Wii U emulator. It is the renamed OpenPak fork of Cemu, and it is the only
-Wii U emulator OpenPak builds. The long-term goal is to boot the console's own Wii U Menu and
-applets and send only the network side to OpenPak.
+Quay is OpenPak's Wii U emulator, and it is the only Wii U emulator OpenPak builds. The
+long-term goal is to boot the console's own Wii U Menu and applets and send only the network side
+to OpenPak.
 
 ## Status
 
-**Early.** Quay builds, starts as Quay, and runs commercial Wii U games the way Cemu does
+**Early.** Quay builds, starts, and runs commercial Wii U games
 (New Super Mario Bros. U was run to in-game on 2026-10-27). The Wii U Menu and system
 applets have not been booted yet. OpenPak sign-in and private room entry have been tested on Linux.
 
@@ -59,10 +59,10 @@ Quay can crash when leaving Mario Kart TV or quitting a replay.
 
 ## Splatoon on Wii U
 
-Use your own game and its matching regional update. The European base game (title version 16)
+Use your own game and its matching regional update. The European unpatched base game
 requests an older stage schedule that the current service does not provide. If you see a
-`schdata` error, check the installed update before troubleshooting sign-in. In a Quay test, the
-European 2.12.1 update (title version 288) downloaded the current schedule and event
+stage-schedule error, check the installed update before troubleshooting sign-in. In a Quay test, the
+European version 2.12.1 update downloaded the current schedule and event
 files. The in-game news showed the same four stages as [OpenSplat](https://splat.openpak.org/).
 The Regular Battle lobby showed Turf War and both scheduled stages, including after a
 restart. The Ranked Battle lobby requires level 10. We verified its stages through the news.
@@ -76,8 +76,7 @@ If the lobby keeps asking you to receive the latest news after you select **Rece
 the festival files on the server may have mismatched IDs. Report your region, game
 version and UTC time. You do not need to delete your save.
 
-Splatfest matchmaking and result uploads remain unverified in Quay. Local developer tests
-use synthetic players and a private test listener. They do not update your public results.
+Splatfest matchmaking and result uploads remain unverified in Quay.
 
 Issues: [github.com/openpak/quay/issues](https://github.com/openpak/quay/issues). Say which
 build you used (release or nightly) and what you saw.

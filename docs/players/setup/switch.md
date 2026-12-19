@@ -14,7 +14,7 @@ NSP, and after that it is updated from the OpenPak eShop like any other software
 ## What you need
 
 - A Switch that can run custom firmware, with **hekate** as the bootloader (v6.5.5 for
-  23.5.0, v6.5.6 for 23.6.0) and **Atmosphère 1.12.3** (corrected build `5a18bc2f0`) booted from hekate
+  23.5.0, v6.5.6 for 23.6.0) and the official **Atmosphère 1.12.3** release booted from hekate
   with a standard `pkg3` or `fss0` entry in `bootloader/hekate_ipl.ini`.
 - An NSP installer such as DBI, Goldleaf or Tinfoil.
 - System firmware **23.0.0, 23.0.1, 23.5.0 or 23.6.0** (firmware **22.5.0** remains supported with a
@@ -98,23 +98,20 @@ time."* with **A** Send, **B** Don't send, **X** Always, **Y** Never.
 Choose **Nintendo**, **OpenPak** or **OpenPak + HOC**. The selected setup shows **Active**. Under
 the list:
 
-- *"Changes apply at boot — dns_mitm reads the hosts files then."*
-- a line such as *"&lt;n&gt; host rules · openpak.org · revision &lt;n&gt; · signed ceiling
-  v&lt;n&gt;"*: where the rules came from. Without a connection it says *"Offline: using the
-  saved OpenPak network rules."*
+- A note reminding you that network changes take effect after rebooting.
+- A status line showing where the current OpenPak network rules came from (or *"Offline: using the
+  saved OpenPak network rules."* when there is no internet connection).
 
 Use **A** to select a network and **B** to exit. If the footer shows **X Network
-Diagnostics**, press **X** to check the hosts files, DNS, sign-in configuration and UDP
+Diagnostics**, press **X** to check your network rules, DNS, sign-in configuration and online
 connectivity. See [NAT Type F and connection errors](../troubleshooting.md#switch-nat-type-f)
 for repair steps and how to save a report.
 
-For **Pokémon Scarlet and Violet**, the Switch profile routes only the news host
-`news-lp1.pokemon-home.com` to OpenPak. The page shows an empty bulletin when
-there are no announcements. Close it to return to the game. If the previous
-page still opens, start Switch Patcher while connected to the internet, check
-for signed ceiling **v19** or later, then use **X** for Network Diagnostics,
-select **Repair network configuration** and reboot. This rule leaves other
-Pokémon HOME services unchanged.
+For **Pokémon Scarlet and Violet**, the Switch profile routes in-game Pokémon news bulletins to
+OpenPak while leaving other Pokémon HOME services unchanged. The bulletin appears empty when
+there are no announcements — close it to return to the game. If an older page still opens,
+start Switch Patcher while connected to the internet, use **X** for Network Diagnostics, select
+**Repair network configuration**, and reboot.
 
 If the console runs an unsupported firmware, selecting OpenPak is refused before anything is
 written: *"OpenPak requires firmware 22.5.0 (deprecated), 23.0.0, 23.0.1, 23.5.0 or 23.6.0 — this
@@ -129,10 +126,9 @@ at launch and after applying, noting that **v0.5.0** is the last release to supp
 
 For normal play, select **OpenPak**. To enable overclocking on emuMMC or sysMMC, select
 **OpenPak + HOC** with **A**. Read the first-use warning and press **B** to cancel
-or **Y** to accept. Switch Patcher installs the combined Horizon-OC 2.6.2 Loader and
-`hoc-clk` 2.6.2 sysmodule (read-only KIP, exposing `hoc:clk` for `horizon-oc-overlay.ovl`)
-from the app (supported on firmware 23.0.0–23.6.0 with Atmosphère 1.12.3).
-No separate HOC download is needed.
+or **Y** to accept. Switch Patcher installs the bundled Horizon-OC 2.6.2 Loader and clock
+support module (compatible with `horizon-oc-overlay.ovl`) directly from the app (supported on
+firmware 23.0.0–23.6.0 with Atmosphère 1.12.3). No separate HOC download is needed.
 
 After reboot, use your regular hekate CFW launch entry (emuMMC or sysMMC). The **More configs**
 entries are for first installation. Other boot entries can also load external
@@ -228,7 +224,7 @@ Selecting OpenPak:
   hekate entries at it; the original package is left untouched;
 - generates a unique per-console fallback client certificate under `/switch/openpak/system/` (copied to `/atmosphere/config/openpak/` while OpenPak is active) so consoles with Exosphère blanking (`blank_prodinfo_emummc=1`), Incognito, or a rebuilt PRODINFO can sign in without editing `/exosphere.ini` (see [Exosphère & serial number blanking](#exosphere-serial-number-blanking));
 - installs OpenPak's News channels and the patches that let the console's News read them;
-- on [supported cloud save firmware](#cloud-saves), lets Save Data Cloud accept OpenPak's save keys when your console's 256-byte FS KSP modulus is on the SD card (see [Cloud saves](#cloud-saves));
+- on [supported cloud save firmware](#cloud-saves), lets Save Data Cloud accept OpenPak's save keys once your console's save key is prepared on the SD card (see [Cloud saves](#cloud-saves));
 - installs one small data-only patch for **Crash Team Racing Nitro-Fueled**, which checks a
   key inside the game itself that no console-level change can reach. It is the only game
   patch OpenPak ships, and it is removed when you select Nintendo.
@@ -244,7 +240,7 @@ Selecting OpenPak:
 
 Starting with **OpenPak Switch Patcher v0.4.0**, you can leave Exosphère PRODINFO blanking (`blank_prodinfo_emummc=1` or `blank_prodinfo_sysmmc=1` in `/exosphere.ini`), Incognito, or a rebuilt/stripped `PRODINFO` active on either emuMMC or sysMMC — you no longer need to expose your real serial number or edit `/exosphere.ini` to sign in on OpenPak.
 
-- **OpenPak mode:** Switch Patcher generates a unique RSA-2048 fallback client certificate for your console and saves it in `/switch/openpak/system/` (with an active copy in `/atmosphere/config/openpak/`). OpenPak's boot package (`package3-openpak`) includes `ssl_mitm`, which uses that fallback certificate **only** when the console's own device certificate is unavailable (`2123-0011`) and **only** for hosts redirected to OpenPak by `dns_mitm` (any non-OpenPak host still fails closed with `2123-0011`).
+- **OpenPak mode:** Switch Patcher generates a unique fallback client certificate for your console and saves it in `/switch/openpak/system/` (with an active copy in `/atmosphere/config/openpak/`). OpenPak's boot package (`package3-openpak`) uses that fallback certificate **only** when the console's own device certificate is unavailable (`2123-0011`) and **only** for OpenPak services (any non-OpenPak service still stays blocked with `2123-0011`).
 - **Unblanked consoles:** If your emuMMC or sysMMC has a normal `PRODINFO`, the console keeps using its hardware device certificate unchanged.
 - **Nintendo mode:** Removes the active copy from `/atmosphere/config/openpak/` while keeping your console's saved fallback certificate in `/switch/openpak/system/` so switching back to OpenPak preserves the same console identity.
 - **`/exosphere.ini` is never modified** by v0.4.0+ (`blank_prodinfo_emummc` and `blank_prodinfo_sysmmc` are left untouched; consoles upgrading from v0.3.x still have `blank_prodinfo_emummc=1` restored when switching back to Nintendo if an earlier backup exists).
@@ -290,10 +286,10 @@ to OpenPak. Setting this up is **optional**: if you skip it, OpenPak still works
 reboot (online play, Friend List, News and the OpenPak eShop do not need it, and you do not need
 to downgrade).
 
-Because OpenPak does not distribute Nintendo's firmware key bytes, hekate needs the 256-byte
-retail FS KSP public modulus from **your own** console's firmware before applying the Save Data
-Cloud boot patch. **OpenPak Switch Patcher extracts and caches it automatically right on your Switch**
-when your dumped console keys are on the SD card.
+Because OpenPak does not distribute Nintendo's firmware files, hekate needs the save key from
+**your own** console's firmware before enabling Save Data Cloud. **OpenPak Switch Patcher
+extracts and caches this key automatically right on your Switch** when your dumped console keys
+are on the SD card.
 
 ### Setting up Save Data Cloud (on your console)
 
@@ -301,35 +297,13 @@ when your dumped console keys are on the SD card.
    card. *(If you see a message asking for `ksp-retail-modulus.bin`, update **OpenPak Switch Patcher**
    from the OpenPak eShop after rebooting.)*
 2. Open **OpenPak Switch Patcher**, select **OpenPak**, and reboot through the hekate entry for
-   the system OpenPak runs on. Switch Patcher reads the 256-byte modulus directly from your Switch's
-   own firmware `package2` using `prod.keys` and saves it to
-   `sdmc:/config/openpak/ksp-retail-modulus.bin` for future runs.
-
-??? note "Manual PC extraction (optional fallback)"
-    If you prefer to create `sdmc:/config/openpak/ksp-retail-modulus.bin` on a PC instead of leaving
-    `prod.keys` on the SD card:
-
-    1. Use `prod.keys` (Lockpick_RCM) and your own matching firmware NCA folder
-       (dumped with TegraExplorer's *Dump Firmware*).
-    2. Extract `nx/package2` from `0100000000000819` (FAT) or `010000000000081b` (exFAT) with
-       **hactoolnet** (or strip the first `0x4000` bytes from a `BCPKG2-1-Normal-Main` dump):
-       ```sh
-       hactoolnet -k prod.keys -t nca --romfsdir fw_out <0100000000000819_or_81b>.nca
-       hactoolnet -k prod.keys -t pk21 --ini1dir ini1 fw_out/nx/package2
-       hactool -t kip1 --uncompressed=FS_dec.kip1 ini1/FS.kip1
-       ```
-    3. Slice the 256 bytes at `.rodata + 0x5550` into `ksp-retail-modulus.bin`:
-       ```sh
-       python3 -c 'import struct; d=open("FS_dec.kip1","rb").read(); ro=0x100+struct.unpack_from("<I",d,0x28)[0]; open("ksp-retail-modulus.bin","wb").write(d[ro+0x5550:ro+0x5550+256])'
-       ```
-    4. Copy `ksp-retail-modulus.bin` (must be **256 bytes**) to
-       `sdmc:/config/openpak/ksp-retail-modulus.bin`, open **OpenPak Switch Patcher**, select
-       **OpenPak**, and reboot.
+   the system OpenPak runs on. Switch Patcher reads the save key directly from your Switch's own
+   firmware using `prod.keys` and saves it automatically for future boots.
 
 !!! note "Safety check at boot"
-    hekate checks those 256 bytes against your console's FS at every boot before applying the
-    patch. If the file does not match your firmware, hekate refuses safely rather than corrupting
-    FS.
+    hekate verifies the saved key against your console's firmware at every boot before enabling
+    Save Data Cloud. If it does not match your firmware, hekate skips it safely rather than
+    risking system files.
 
 See [cloud saves](../cloud-saves.md) for managing your uploaded saves.
 
@@ -346,9 +320,9 @@ See [cloud saves](../cloud-saves.md) for managing your uploaded saves.
 
 ## Known limits
 
-- Presence, invitations, matchmaking and NAT traversal are partial; joining a game from an
+- Presence, invitations, matchmaking and direct player connections are partial; joining a game from an
   invitation does not always work yet.
-- Switch parental controls answer **fixed-allow** for free-communication checks during public
+- Switch parental controls do not enforce chat or communication restrictions during public
   alpha and are not a parental enforcement system (see
   [privacy, usage and support](../privacy.md#parental-controls-and-moderation-limits)).
 - Only the firmware versions listed under [What you need](#what-you-need) are supported.

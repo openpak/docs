@@ -4,9 +4,9 @@
 
 ## Find Shared Content
 
-1. Open [Browse](https://smash.openpak.org/browse) and filter by category (**Replays**, **Stages**, **Mii Fighters**, **Spirit Teams** or **Videos**), fighter ID, tags, title or creator.
+1. Open [Browse](https://smash.openpak.org/browse) and filter by category (**Replays**, **Stages**, **Mii Fighters**, **Spirit Teams** or **Videos**), fighter, tags, title or creator.
 2. You can also paste an 8-character **Content ID** (with or without the hyphen, e.g. `ABCD-1234`) into the lookup box on the [home page](https://smash.openpak.org/) or into Search.
-3. Open an item to copy its Content ID, download the raw binary payload, view the creator's other uploads or jump to the *Super Smash Bros. Ultimate* community on [OpenVerse](https://verse.openpak.org/communities/16237257418722747181?game=10095281814617769592).
+3. Open an item to copy its Content ID, download the shared content file, view the creator's other uploads or jump to the *Super Smash Bros. Ultimate* community on [OpenVerse](https://verse.openpak.org/communities/16237257418722747181?game=10095281814617769592).
 
 ## Save favourites and discuss on OpenVerse
 

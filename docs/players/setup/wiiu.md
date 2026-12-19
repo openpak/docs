@@ -1,11 +1,11 @@
 # Wii U
 
-On a Wii U running the **Aroma** environment, the **OpenPak Wii U Patcher** (OpenPak's build of Pretendo's Inkay) redirects the
-console's Nintendo Network services to OpenPak. Inkay is a fork of Pretendo Network's Inkay.
+On a Wii U running the **Aroma** environment, **OpenPak Wii U Patcher** redirects the
+console's Nintendo Network services to OpenPak.
 
 !!! warning "Alpha, not yet run on hardware"
     The OpenPak Wii U servers (accounts, friends, NAT check, SpotPass, Miiverse, eShop) are
-    running, but the OpenPak build of Inkay has not been run on a real console yet. Expect
+    running, but **OpenPak Wii U Patcher** has not been run on a real console yet. Expect
     problems and please report them.
 
 ## What you need
@@ -29,7 +29,7 @@ Delete `Inkay-openpak.wms` from the modules folder and restart. The patches are 
 memory only and never modify the console.
 
 !!! note "About certificate checks"
-    Like upstream Inkay, the module trusts the OpenPak certificate authority and relaxes some
+    **OpenPak Wii U Patcher** trusts the OpenPak certificate authority and relaxes some
     certificate checks while it is active. That lowers the console's security while the patcher is
     loaded. The Internet Browser keeps checking certificates normally.
 

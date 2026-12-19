@@ -10,7 +10,7 @@ OpenPak keeps backups of your game saves under your account, whichever machine m
 
 - **Switch (firmware 23.0.0, 23.0.1, 23.5.0 or 23.6.0):** use the console's own **Save Data Cloud** screen.
   Requires your own `prod.keys` (`sdmc:/switch/prod.keys` from Lockpick_RCM) so Switch Patcher can
-  extract and cache your firmware's 256-byte FS KSP modulus on the console before you reboot
+  prepare your console's save key automatically before you reboot
   through the matching hekate entry — see [Switch setup — Cloud saves](setup/switch.md#cloud-saves).
 - **Harbor:** the same Save Data Cloud screen, in the emulated console.
 - **Other OpenPak emulators** sync saves automatically around a game session, with a conflict
@@ -45,18 +45,18 @@ Under **Your own storage** you can connect **one** cloud drive at a time. Your s
 your own drive's storage while OpenPak keeps only the index (game list, timestamps, sizes and
 checksums):
 
-- **Google Drive:** connects with Google's narrowest `drive.file` scope and stores saves in an
+- **Google Drive:** connects with Google's narrowest file-only permission and stores saves in an
   `OpenPak saves` folder. OpenPak can only see files it created itself — never the rest of your
   Google Drive.
 - **Dropbox:** connects to an isolated app folder (`/Apps/OpenPak Saves`). OpenPak cannot read or
   list any other files in your Dropbox.
 - **Nextcloud:** works with any publicly reachable **Nextcloud 16+** server over HTTPS (self-hosted
   on your own domain or hosted by a provider). Click **Use Nextcloud**, enter your server URL (for
-  example `https://cloud.example.org`), and click **Grant access** in your browser. Nextcloud's
-  Login Flow v2 mints a dedicated app password labeled `OpenPak Saves` (OpenPak never sees your
+  example `https://cloud.example.org`), and click **Grant access** in your browser. Nextcloud
+  creates a dedicated app password labeled `OpenPak Saves` (OpenPak never sees your
   main password) and stores encrypted saves under `/OpenPak`.
 - **OneDrive** and **pCloud** *(when enabled on the deployment)*: each uses an isolated app folder
-  with the same one-click OAuth flow.
+  with the same one-click sign-in.
 
 ### Automatic migration when connecting
 
@@ -66,7 +66,7 @@ The moment you connect a drive:
 2. Any saves already stored in your 25 MB OpenPak allowance are **copied to your drive
    automatically** in the background (you can watch progress on `/account/saves`, which refreshes
    automatically).
-3. Each save version is read back and checked against its stored size and SHA-256 hash, then
+3. Each save version is read back and checked for integrity, then
    **removed from OpenPak's servers** right away.
 
 ### Switching drives
@@ -95,8 +95,7 @@ transfer** on `/account/saves` to finish moving the remaining versions.
 
 ### Encryption and file integrity
 
-All save files uploaded to connected cloud storage are encrypted server-side by OpenPak
-(`AES-256-GCM`) before leaving OpenPak, and verified against stored sizes and SHA-256 hashes every
-time they are read back or moved. Do not edit, rename, truncate, or replace files directly inside
+All save files uploaded to connected cloud storage are encrypted before leaving OpenPak and
+checked for integrity whenever they are restored or moved. Do not edit, rename, truncate, or replace files directly inside
 your drive's OpenPak folder — modified files will fail integrity verification when restoring or
 downloading.

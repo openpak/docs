@@ -34,7 +34,7 @@ before making changes. Leave sysMMC settings alone.
 
 Switch Patcher checks the actual file at `/atmosphere/package3`. The version in
 System Settings describes the running software and can differ from the SD card.
-Use the official Atmosphère 1.12.3 build `5a18bc2f0` described in the
+Use the official Atmosphère 1.12.3 release described in the
 [Switch setup guide](switch.md#what-you-need). Leave the stock file in place.
 Never rename `package3-openpak` over it.
 
@@ -61,8 +61,7 @@ If unsure which entry boots your emuMMC, stop and ask for help.
 
 ## Certificate overlay
 
-If another tool changed the certificate overlay, keep a copy of the current
-`/atmosphere/contents/0100000000000800/romfs/ssl_TrustedCerts.bdf`.
-Use that tool to undo its change before retrying **Nintendo**. Keep the patcher's
-backup files intact. If the console cannot boot, follow the
-[SD card recovery guide](switch.md#recovery-using-a-pc-sd-card-reader).
+If another tool changed your Switch's certificate overlay, back up your SD card first,
+then use that tool to undo its certificate change (or restore your SD backup) before
+retrying **Nintendo**. Keep the patcher's backup files intact. If the console cannot boot,
+follow the [SD card recovery guide](switch.md#recovery-using-a-pc-sd-card-reader).

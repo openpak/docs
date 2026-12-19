@@ -29,7 +29,7 @@ and will be promoted independently after their own acceptance. The live per-feat
 
 | Platform | Track | Notes |
 | --- | --- | --- |
-| **Nintendo Switch** | **Public alpha** | Accounts, console link, friends, Nintendo Switch Online check, avatars and device authentication work. Presence, invitations, matchmaking, NAT traversal and cloud saves are partial. News is alpha. |
+| **Nintendo Switch** | **Public alpha** | Accounts, console link, friends, Nintendo Switch Online check, avatars and console sign-in work. Presence, invitations, matchmaking, direct player connections and cloud saves are partial. News is alpha. |
 | Wii U | Development track (not in alpha) | Accounts, friends and NAT check. Miiverse, SpotPass and eShop are alpha. OpenPak Wii U Patcher has not been verified on a real console yet. |
 | 3DS | Development track (not in alpha) | As for Wii U. OpenPak 3DS Patcher is alpha. |
 | Wii | Development track (not in alpha) | Nintendo Wi-Fi Connection. OpenPak Wii Patcher has not been verified on a real console yet. |
@@ -42,7 +42,7 @@ and will be promoted independently after their own acceptance. The live per-feat
 
 ## Which games work
 
-**Research and deployed backends are separate from verified online play.**
+**Research and running game servers are separate from verified online play.**
 
 Every game OpenPak tracks is listed at [openpak.org/titles](https://openpak.org/titles), and
 observed multiplayer test results (exact game versions, clients, dates and remaining limits) are
@@ -51,8 +51,8 @@ recorded in [Verified titles](../contributors/verified-titles.md).
 | State | Meaning |
 | --- | --- |
 | **Live** | Served and played online on real hardware or verified multi-machine runs (check the title's notes for exact tested modes and remaining gaps). |
-| **Beta** | Backend deployed, but full online play is not yet verified on real hardware. |
-| **Alpha / Research** | Being investigated or brought up. Not a supported alpha game, even if a backend is running. |
+| **Beta** | Server running, but full online play is not yet verified on real hardware. |
+| **Alpha / Research** | Being investigated or brought up. Not a supported alpha game, even if a server is running. |
 | **Requestable** | No server yet. You can ask for it on the titles page. |
 
 Check [openpak.org/titles](https://openpak.org/titles) and
@@ -68,8 +68,7 @@ up OpenPak for a specific game.
   [status.openpak.org](https://status.openpak.org) for outages.
 - **Partial features are partial.** A game that starts online is not proof that every mode
   works. Game invitations are delivered, but joining a game from one does not always work yet.
-- **Parental controls are not enforced.** On Switch, free-communication checks answer fixed-allow
-  during alpha. See [privacy, usage and support](privacy.md#parental-controls-and-moderation-limits).
+- **Parental controls are not enforced.** On Switch, chat and communication restrictions are not enforced during alpha. See [privacy, usage and support](privacy.md#parental-controls-and-moderation-limits).
 - **Bans by the vendor are possible.** Read [before you start](before-you-start.md).
 - **You must be at least 16** to create an account.
 

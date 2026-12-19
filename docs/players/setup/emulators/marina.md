@@ -1,6 +1,6 @@
 # Marina (Wii)
 
-Marina is OpenPak's Wii emulator, built on Dolphin. The goal is to boot the console's own
+Marina is OpenPak's Wii emulator. The goal is to boot the console's own
 System Menu and IOS from your NAND backup, and to run GameCube software through the Wii's own
 path, as on hardware.
 

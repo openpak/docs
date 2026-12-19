@@ -21,12 +21,8 @@ Use the XMB's own sign-in form, with your OpenPak email address and password.
 ## Keys and firmware
 
 Pier does **not** bundle PS3 cryptographic keys. Alongside your own PS3 firmware and games, supply
-your own console's `ps3_keys.txt` for encrypted SELF, PKG and EDAT decryption in one of these
-locations:
-
-- `~/.config/rpcs3/ps3_keys.txt` (or `$XDG_CONFIG_HOME/rpcs3/ps3_keys.txt`)
-- `ps3_keys.txt` in the working directory
-- any path set in `OPENPAK_PS3_KEYS_FILE`
+your own console's `ps3_keys.txt` to decrypt your own PS3 games and updates by placing it in
+Pier's configuration folder or in the same folder you launch Pier from.
 
 ## Known limits
 

@@ -118,9 +118,30 @@ Write for the reader of the surface you are updating:
 - **Player-facing surfaces** (announcements, community updates, Switch News, website title
   descriptions and feature checklists, companion sites, Rewards shop listings, and the
   `players/` guides on this site) use plain, everyday language focused on what players can do.
-  Avoid internal protocol names (`NEX`, `NPLN`, `BCAT`, `BOSS`, `DataStore`, `PlayLog`),
-  internal service or repository names, RPC codes, and raw hex title IDs unless a
-  troubleshooting table specifically needs an error code or edition lookup.
+  Never expose:
+  - internal protocol or transport names (`NEX`, `NPLN`, `BCAT`, `BOSS`, `Pia`, `TURN`, `STUN`,
+    `DataStore`, `PlayLog`, `webview`, `Demonware`, `PlayFab`, `EOS`, `UGS`, `GameSpy`,
+    `NATNEG`, `SAKE`, `NAS`, `NASC`, `NNCS`, `BAAS`, `Penne`, `Lhub`, `ovln`, `WebRTC`, `QUIC`,
+    `TLS`/`SSL` internals, `dns_mitm`/`ssl_mitm`, `HLE`/`LLE`);
+  - internal service, repository, or container names (`switch-nexd`, `nx-baas`, `bcatserve`,
+    `nn-account`, `nn-nncs`, `nx-pctl`, `shop-core`, `servers/...`, etc.);
+  - RPC codes, port numbers (except console DNS or manual user network settings where genuinely
+    needed), or raw hex title IDs (except troubleshooting edition lookups where genuinely needed);
+  - retired emulator names (`Ryujinx`, `Citron`, `Cemu`, `Dolphin`, `Eden`);
+  - internal staff or engineering tooling (internal escalation tools, staff-only dashboards, or
+    AI/agent tool names);
+  - build, framework, or cryptographic implementation internals (`React`, `Flutter`, `Electron`,
+    `SHA-256`, `AES-256-GCM`, `bcrypt`).
+- **Website `/titles` feature checklists (`title_features`):**
+  - Keep every row **atomic**: one distinct player-facing feature per row; never bundle multiple
+    features with `&`, `/`, `,`, or `+`.
+  - **Never include hardware or emulator verification rows** (such as `Hardware Verified`,
+    `Emulator Tested`, or `Compatibility Verification Pending`) on the feature checklist —
+    playability and verification status is tracked separately on the compatibility/playability
+    grid.
+  - Never display internal backend labels or raw hex title IDs on player-facing `/titles` cards
+    or dialogs.
+  - Never mark an unverified or unsupported feature as supported.
 - **Developer and self-hoster docs** (service `README.md` and `docs/` files, the
   `contributors/` and `self-host/` sections of this site, and commit/PR descriptions) should
   stay technical and concrete: exact endpoints, wire formats, protocol IDs, ports, title IDs,

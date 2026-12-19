@@ -1,13 +1,12 @@
 # Nintendo 3DS
 
-On a 3DS running **Luma3DS**, **OpenPak 3DS Patcher** (OpenPak's fork of Pretendo's nimbus)
-switches the console between Nintendo's servers and OpenPak's, keeping each network's account in
-its own slot.
+On a 3DS running **Luma3DS**, **OpenPak 3DS Patcher** switches the console between
+Nintendo's servers and OpenPak's, keeping each network's account in its own slot.
 
 !!! warning "Alpha, not yet verified on hardware"
-    OpenPak's 3DS servers are running and `nimbus.cia` / `nimbus.3dsx` now bundle all seven
-    sysmodule and Miiverse `.ips` patches, the OpenPak CA and `nimbus.3gx`, but full end-to-end
-    online play with OpenPak 3DS Patcher has not yet been verified on a real console.
+    OpenPak's 3DS servers are running and **OpenPak 3DS Patcher** bundles the required system
+    patches, certificate, and game plugin, but full end-to-end online play with OpenPak 3DS
+    Patcher has not yet been verified on a real console.
 
 ## What you need
 
@@ -18,8 +17,8 @@ its own slot.
 
 1. Download `nimbus.cia` (or `nimbus.3dsx`) from the
    [latest OpenPak 3DS Patcher release](https://github.com/openpak/3ds-patcher/releases/latest)
-   (release `v2.2.3` or newer). The sysmodule patches, Miiverse patches, OpenPak CA and plugin
-   (`nimbus.3gx`) are carried inside the app.
+   (release `v2.2.3` or newer). The required system patches, certificate, and game plugin are
+   bundled inside the app.
 2. Install `nimbus.cia` with FBI (or copy `nimbus.3dsx` to `/3ds/` on your SD card).
 3. Reboot while holding **SELECT**, and make sure **Enable loading external FIRMs and modules**
    and **Enable game patching** are both on.
@@ -49,7 +48,7 @@ and the error code. Do not send passwords, friend codes or console identifiers.
 
 ## 3DS eShop
 
-OpenPak has partial support for the shop’s account status and content metadata requests.
+OpenPak has partial support for the shop’s account status and basic title info.
 The full 3DS storefront is unavailable. Error **011-2421** has been reported on hardware
 after account linking. Keep your linked account intact and include the time and time zone
 of the attempt when reporting shop errors.

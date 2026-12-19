@@ -1,18 +1,17 @@
 # Azahar for OpenPak (3DS)
 
-OpenPak's fork of Azahar connects 3DS titles to OpenPak either through OpenPak's HLE 3DS
-services (no console system-file dump required) or with your own dumped 3DS system files.
+OpenPak's fork of Azahar connects 3DS titles to OpenPak either out of the box (no console
+system-file dump required) or with your own dumped 3DS system files.
 
 ## Status
 
 **Early (experimental): source builds only; live online gameplay is not verified yet.**
 
-- Desktop and Android integration fetch OpenPak's 3DS network profile (`network/profile?platform=3ds`),
-  verify and pin OpenPak's Network CA (`ca.pem`), sign in with two-factor authentication, and
-  persist your OpenPak 3DS identity (`pid`, friend code, Mii, NEX password, and password cache).
-- HLE `frd:u` / `frd:a`, `act:u` / `act:a`, `http:C`, and `soc:U` implement NASC authentication,
-  NAT-check probes, and host/DNS redirection. Live endpoint handshakes (network profile, CA
-  pinning, UDP NAT check, and NASC protocol round-trips) and local title booting have been tested.
+- Desktop and Android builds connect to OpenPak's 3DS network automatically, verify OpenPak's
+  security certificate, support two-step sign-in, and save your OpenPak 3DS profile (friend code,
+  Mii, and account sign-in).
+- Built-in 3DS network services handle sign-in, connection checks, and server routing. Account
+  sign-in, connection checks, and booting local games have been tested.
 - On desktop, Mario Kart 7 v1.1 reached Worldwide, Friends/Opponents and Communities
   with a signed-in OpenPak account. A local staff ghost also played on Toad Circuit.
   Downloaded ghosts and online races still need separate checks.
@@ -28,16 +27,16 @@ services (no console system-file dump required) or with your own dumped 3DS syst
 
 ## Setup and connecting
 
-Azahar for OpenPak builds with built-in proprietary keyblobs and default client certificates
-disabled. You can connect in two ways:
+Azahar for OpenPak does not include copyrighted console keys or certificates. You can connect in
+two ways:
 
-1. **Zero-dump HLE path (recommended):** Open the **OpenPak** menu to sign in with your OpenPak
-   account (2FA supported) and enable **Configure → General → OpenPak**. Azahar automatically
-   generates and persists a local device profile and uses your OpenPak 3DS identity without
-   requiring dumped console certificates.
-2. **Real-NAND / LLE path (optional):** Place your own dumped `ClCertA` (`sysdata` client
-   certificate/key) and `keys.txt` in Azahar's `sysdata` user directory if you are running real-NAND
-   LLE system modules. HTTP and socket DNS redirects apply in this mode as well.
+1. **Quick setup (no console files needed — recommended):** Open the **OpenPak** menu to sign in
+   with your OpenPak account (two-step sign-in supported) and enable **Configure → General → OpenPak**.
+   Azahar automatically creates and saves a local device profile and uses your OpenPak 3DS identity
+   without needing dumped console files.
+2. **Optional setup using files from your own 3DS:** If you prefer to use system files dumped from
+   your own 3DS console, place your own dumped `ClCertA` and `keys.txt` in Azahar's `sysdata`
+   user folder. OpenPak's network routing works in this mode as well.
 
 You supply your own 3DS games. Never share or redistribute dumped console keys or certificates.
 
@@ -49,7 +48,7 @@ Azahar to upload or download cloud saves manually.
 ## Known limits
 
 - Live online gameplay and matchmaking with a signed-in OpenPak account have not yet been verified end to end.
-- Friends-list lookups in HLE `frd` still return an empty friends list.
+- The in-game Friends List currently appears empty.
 - Live friend status in external clients and server-side account compatibility updates are still rolling out.
 
 Issues: [github.com/openpak/azahar/issues](https://github.com/openpak/azahar/issues). Say which

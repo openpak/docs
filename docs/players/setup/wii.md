@@ -25,9 +25,8 @@ has two ways in:
 
 ## DNS
 
-The patched game looks up OpenPak's server names through `*.openpak.org`, so the Wii needs
-no special DNS setting: the console's normal DNS (your router's) resolves them. The
-`*.openpak.org` record is live.
+The patched game looks up OpenPak's server names automatically, so the Wii needs no special
+DNS setting — your router's normal DNS works automatically.
 
 ## Link the console to your account
 

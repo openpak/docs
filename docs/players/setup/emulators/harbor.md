@@ -1,6 +1,6 @@
 # Harbor (Switch)
 
-Harbor is OpenPak's Switch emulator, built on Eden. It boots the firmware's own HOME menu,
+Harbor is OpenPak's Switch emulator. It boots the firmware's own HOME menu,
 setup and applets, and plays games online through OpenPak with your OpenPak account, friends,
 invitations, news and cloud saves.
 
@@ -8,8 +8,8 @@ invitations, news and cloud saves.
 
 **Alpha.** Online play has been verified against a real Switch in a few games:
 
-- **Full Metal Furies**: two-player co-op between Harbor and a Switch (create, join, NAT
-  punch-through and leave).
+- **Full Metal Furies**: two-player co-op between Harbor and a Switch (create, join, direct
+  connections between players and leave).
 - **PlateUp!**: a Switch hosts and Harbor joins.
 - **Go-Go Town!**: a Switch hosts, Harbor joins, both play together.
 - **Minecraft: Nintendo Switch Edition**: worked in both directions between a Switch and
@@ -43,23 +43,13 @@ you closed the window or left through HOME, and whether a race was active.
 
 In **Splatoon 2** (European version 5.5.2), two Harbor desktop players joined the
 same Regular Battle waiting room. Turf War needs eight players to start. For Private
-Battle, two players joined the same room and picked teams using Harbor's built-in
-friends service. They disconnected during stage loading on Manta Maria. A completed
-match remains unverified.
+Battle, two players joined the same room and picked teams, then disconnected during
+stage loading on Manta Maria — a completed match remains unverified.
 
-To try the same setup on Linux, close Harbor first. Start each player's copy with
-the following command, replacing the paths with your own. This selects Harbor's
-built-in friends service for this launch only.
-
-```sh
-OPENPAK_REAL_PROGRAMS=010000000000000c,0100000000000025,010000000000002e,010000000000002f,0100000000000030,0100000000000039,010000000000003a,010000000000003e,0100000000000050 \
-  /path/to/harbor -g "/path/to/Splatoon 2.nsp"
-```
-
-Have one player create a Private Battle with voice chat off. Once the host sees
-**Waiting for players**, the other player can leave and reopen the Private Battle
-list. Wait for the green **Joinable** card before selecting it. The list can take
-time to refresh. Start Harbor normally to return to its default services.
+When testing Private Battle, have one player create a room with voice chat off. Once
+the host sees **Waiting for players**, the other player can leave and reopen the
+Private Battle list and wait for the green **Joinable** card before selecting it (the
+list can take a moment to refresh).
 
 In **Splatoon 3** (11.3.0), Harbor entered Regular Battle matchmaking and
 created a Private Battle room. A completed match remains unverified. If a

@@ -1,7 +1,7 @@
 # The companion app
 
 The OpenPak app puts your account, friends, invitations and saves across desktop, web and mobile.
-From v0.39 onwards, desktop, web, **Android**, and unsigned **iOS** builds share one unified codebase.
+Desktop, web, **Android**, and unsigned **iOS** builds all share the same OpenPak Community app experience.
 
 Download: [OpenPak app releases](https://github.com/openpak/app/releases/latest) (also linked
 from [openpak.org/downloads](https://openpak.org/downloads)). New releases install over the
@@ -11,29 +11,29 @@ The sign-in screen uses the same OpenPak wordmark as the website. After sign-in,
 the highlighted icon in the bottom bar marks your current tab. From **Account**,
 tap **Saves** in the cloud storage prompt to check your allowance and connect a drive.
 
-## Community in v0.41
+## OpenPak Community
 
-OpenPak Community shares one React and TypeScript application across desktop (Electron), web, Android, and iOS (Capacitor) in [OpenPak releases](https://github.com/openpak/app/releases/latest):
+OpenPak Community is available for desktop, web, Android, and iOS in [OpenPak releases](https://github.com/openpak/app/releases/latest):
 
-- **Android:** Signed universal APK (`openpak-community-<version>-android.apk`, plus `app-<abi>-release.apk` aliases so earlier signed Flutter Android installs update cleanly in place).
-- **iOS:** Unsigned arm64 `.ipa` (`openpak-community-<version>-ios-unsigned.ipa`) for developer signing or sideloading, plus Safari "Add to Home Screen" PWA support on the web bundle.
+- **Android:** Signed APK (`openpak-community-<version>-android.apk`) that updates earlier signed Android installs cleanly in place.
+- **iOS:** Unsigned arm64 `.ipa` (`openpak-community-<version>-ios-unsigned.ipa`) for developer signing or sideloading, or use Safari's "Add to Home Screen" with the web app.
 - **Linux (x64 and ARM64):** `.AppImage`, `.deb`, or `.tar.gz`
 - **Windows (x64 and ARM64):** `.exe` installer or portable `.zip`
 - **macOS (Intel x64 and Apple Silicon ARM64):** `.dmg` or `.zip`
 - **Web bundle:** `openpak-community-<version>-web.tar.gz`
 
-Key features in v0.41 include:
+Key features include:
 
 - **Video guides:** Built-in **Troubleshooting → Video guides** (`openpak://guides`) with 15 short voiced walkthroughs and burned-in captions across 10 languages, searchable by topic or Switch error code.
 
-- **Members & Presence:** Role-grouped online and offline members (`Bot` with Pakka listed above `Admin`, `Developer`, `Moderator`, `Online`, `Offline` using plain usernames in lists and `@username` in dialogs and mentions), interactive profile popovers (where admins and moderators can inspect full player details and perform inline moderation actions including warn, mute/restore, ban/unban, and admin role management), live console/emulator presence with icon-free clickable `Game (Console/Emulator)` links (`LemoNX` included), and a rich-presence visibility opt-out under **Preferences → Privacy & Presence**.
-- **Channels & Unreads:** Synced game and platform channels remembered across desktop, mobile, and web, subscriber-scoped member rosters on game and platform channels (subscribers plus Pakka and staff), real-time chat across community, language, platform, troubleshooting, and development channels (supporting replies, attachments, animated GIFs up to 4 MiB, emojis, and stickers), live Pakka announcements in **Updates**, OpenVerse-backed **Games** channels with **inline expandable reply threads** and an inline reply composer beneath each post, real-time unread tracking across OpenVerse and chat channels plus DMs, exact unread message count badges (`1`–`99+`) with crisp white active highlights (including aggregate unread badges on collapsed sidebar section headers and live highlights/counts on Staff **#chat**, **Tickets**, **Alerts** for active down services, **Activity logs** for new entries since last viewed, and **Moderation**), an `@` autocomplete picker (tagging `@openpakid` handles for everyone, plus `@everyone`, `@game`, `@platform`, and `@channel` tags for staff), clickable mention pills, and live mention alert banners and inbox badges (see [Community mentions](friends.md#community-mentions)).
-- **Stickers, GIFs & Media Picker:** A unified **Emoji · GIFs · Stickers** picker in chat channels, DMs, private groups, and OpenVerse game channels (including inline replies). Includes the free built-in **Pakka** sticker pack (12 stickers), your owned **Rewards** collectibles and shop stickers, and privacy-preserving **KLIPY** GIF trending and search proxied server-side through OpenPak so client IP addresses and API keys are never exposed to third-party GIF hosts. Direct `.gif` uploads and clipboard pastes are supported up to 4 MiB in chat, DMs, and groups (8 MiB in OpenVerse).
-- **Lobbies & Games:** Clean, neutral lobby cards with a compact active-network filter bar, seat-occupancy bars, inline OpenVerse links, and emulator labels, detailed game progress cards with completion rings and feature checklists (game channels start with a compact, expandable/retractable details bar showing the logo, status badges, online count, and completion ring, expanding to reveal the progress bar, title ID, and feature checklist), live and upcoming game event banners inside matching game channels (with tournament room codes and reminders), collapsible sidebar sections, and duplicate-free game/channel pickers.
+- **Members & Presence:** Role-grouped online and offline members (`Bot` with Pakka listed above `Admin`, `Developer`, `Moderator`, `Online`, and `Offline`, using plain usernames in lists and `@username` in dialogs and mentions), interactive profile popovers, live console and emulator presence with clickable `Game (Console/Emulator)` links, and a rich-presence visibility opt-out under **Preferences → Privacy & Presence**.
+- **Channels & Unreads:** Synced game and platform channels remembered across desktop, mobile, and web, subscriber-scoped member rosters on game and platform channels, real-time chat across community, language, platform, troubleshooting, and development channels (supporting replies, attachments, animated GIFs up to 4 MiB, emojis, and stickers), live Pakka announcements in **Updates**, OpenVerse-backed **Games** channels with **inline expandable reply threads** and an inline reply composer beneath each post, real-time unread tracking across OpenVerse and chat channels plus DMs, exact unread message count badges (`1`–`99+`) with clear active highlights (including aggregate unread badges on collapsed sidebar section headers), an `@` autocomplete picker (tagging `@openpakid` handles for everyone, plus broadcast tags for staff), clickable mention pills, and live mention alert banners and inbox badges (see [Community mentions](friends.md#community-mentions)).
+- **Stickers, GIFs & Media Picker:** A unified **Emoji · GIFs · Stickers** picker in chat channels, DMs, private groups, and OpenVerse game channels (including inline replies). Includes the free built-in **Pakka** sticker pack (12 stickers), your owned **Rewards** collectibles and shop stickers, and privacy-preserving GIF search routed through OpenPak so third-party GIF services never see your IP address. Direct `.gif` uploads and clipboard pastes are supported up to 4 MiB in chat, DMs, and groups (8 MiB in OpenVerse).
+- **Lobbies & Games:** Clean, neutral lobby cards with a compact active-network filter bar, seat-occupancy bars, inline OpenVerse links, and emulator labels, detailed game progress cards with completion rings and feature checklists (game channels start with a compact, expandable details bar showing the logo, status badges, online count, and completion ring, expanding to reveal the progress bar and feature checklist), live and upcoming game event banners inside matching game channels (with tournament room codes and reminders), collapsible sidebar sections, and duplicate-free game/channel pickers.
 - **Rewards & Customization:** A categorized visual Rewards shop with top-level categories (including each supported game as its own category) and subcategories inside (icon packs, 4 theme collections — **OpenPak Palettes**, **Game Palettes**, **Console Eras**, and **Mood & Atmosphere** — game item slots, themed sets, rarity chips, and pagination), a unified theme dropdown in the sidebar footer and **Preferences → Appearance** combining **Default (OpenPak)** with every purchased Rewards shop theme (synced immediately upon purchase) alongside Dark/Light mode, immediate badge equip sync, and a combined avatar picker for standard avatars and purchased shop profile icons.
-- **Cloud Saves & Support:** Streamlined provider controls including pCloud and Nextcloud, masked Google Drive connection status (hiding the connected account email), Support Tickets naming (with staff actions to **Create T3 Code thread**, send optional investigation follow-up notes, and **Open in T3 Code** directly from linked threads), and expanded multilingual chat and help channels.
+- **Cloud Saves & Support:** Streamlined provider controls including pCloud and Nextcloud, masked Google Drive connection status (hiding the connected account email), private Support Tickets, and expanded multilingual chat and help channels.
 
-Desktop builds check GitHub Releases automatically and verify SHA-256 digests before staging updates under **Preferences → App updates** (see [desktop release updates](friends.md#desktop-release-updates)).
+Desktop builds check GitHub Releases automatically and verify downloads before installing updates under **Preferences → App updates** (see [desktop release updates](friends.md#desktop-release-updates)).
 
 Sign in with an active, unsupervised adult OpenPak account. Add a friend, start a DM, join a voice room, open native OpenVerse communities, manage cloud saves and rewards, or check the calendar and live lobbies. The [Community guide](friends.md#community-pilot) covers permissions, reporting and ticket privacy.
 
@@ -41,7 +41,7 @@ Sign in with an active, unsupervised adult OpenPak account. Add a friend, start 
 
 Open **Troubleshooting → Video guides** (or open `openpak://guides`) to browse 15 short voiced walkthroughs with burned-in captions covering Switch Patcher setup, safe firmware updates, common error codes (`2123-0011`, `2321-4992`, `2618-0201`, `2810-1224`, `2124-3001`), OpenPak Rewards, and bug reporting. Guides are searchable by topic or error code and available in all 10 Community languages (`en`, `es`, `pt`, `de`, `fr`, `it`, `ja`, `ko`, `pl`, `nl`).
 
-## Home and offline access in v0.36
+## Home and offline access
 
 Home shows your profile, online friend count, pending invitations, recent play,
 storage allowance and game catalog. Tap a row to open the corresponding screen.
@@ -116,20 +116,17 @@ the spot or at the next launch. Nothing is sent until you choose **Send**, or **
 ## Talking to Pakka
 
 Pakka chat is available to adults with unsupervised accounts after they
-accept the data-use notice. Google Antigravity processes messages and short
+accept the data-use notice. Our AI provider processes your message and short
 summaries of any lookups needed to answer you. Automated safety checks can
 also review recent messages and flag concerns for staff. Keep passwords,
 access tokens and personal details out of chat. Automatic filtering can
 miss sensitive information.
 
-Pakka uses a temporary workspace for each model call and removes it when
-the call finishes. Your saved chat history is separate.
-
 OpenPak normally keeps conversations for 30 days after the last message.
 Delete a conversation to remove the saved chat sooner. Withdrawing consent
 stops new chat requests and leaves existing conversations in your history.
 If deletion or withdrawal fails, retry and check that the change took effect.
-Deleting a chat cannot recall information already processed by Google.
+Deleting a chat cannot recall information already processed by the AI provider.
 
 ## Pakka on OpenVerse
 

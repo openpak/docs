@@ -28,7 +28,7 @@ emailed link.
 ## Sign in to OpenPak Community
 
 Get the current [OpenPak Community app](https://github.com/openpak/app/releases/latest)
-for your device. The old Fluxer and Sharkord connections are retired.
+for your device. Older preview chat apps are retired.
 
 1. Open the app and sign in with your OpenPak account.
 2. Enter your two-step code if prompted.
@@ -36,7 +36,7 @@ for your device. The old Fluxer and Sharkord connections are retired.
    features depends on your account and the current rollout.
 
 If Community is unavailable, check **Community API** on the
-[status page](https://status.openpak.org). This checks the chat backend.
+[status page](https://status.openpak.org). This checks whether the chat service is reachable.
 It cannot verify your sign-in or access to a particular channel.
 
 ### Find players and friends
@@ -253,9 +253,9 @@ Sign back in after a website purchase, then open **Customize** and choose
 check the website balance and inventory before trying again.
 
 **Fall Guys** was tested in Harbor with the Switch 11.6.1 update.
-For this build, follow the [OpenPak gateway setup](https://github.com/openpak/fall-guys/blob/v0.5.4/docs/deploy.md#testing-the-switch-gateway)
-using your own game files. The gateway override applies only to the
-profile where you install it.
+This build requires extra setup on your console profile using your own game files
+(see the [Harbor setup guide](setup/emulators/harbor.md) for general setup details).
+That extra setup applies only to the profile where you install it.
 
 Once connected, the lobby and shop show your linked balance
 as **Kudos**. One Kudo equals one Rewards point. Open the **Shop** tab
@@ -281,10 +281,9 @@ represents one point. If you earned or spent points elsewhere, select
 Without the optional refresh, reopening the Shop alone can leave the old
 amount on screen.
 
-For **Harbor** with Switch version **1.29.0** of the game, the optional
-[Shop refresh tool](https://github.com/openpak/klei/tree/main/tools/wallet)
-uses your own game files. With it installed, opening the Shop requests your
-balance again. The Shop checks about every 30 seconds while it is active.
+For **Harbor** with Switch version **1.29.0** of the game, an optional
+shop refresh helper using your own game files lets opening the Shop request your
+balance again automatically. The Shop checks about every 30 seconds while it is active.
 Sign in again for updated prices or if the game clears its update cache.
 On a physical Switch, use **Log Out** and **Play!**.
 

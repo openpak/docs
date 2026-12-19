@@ -65,8 +65,8 @@ error 2124-3001.
 Every OpenPak account includes a **25 MB** OpenPak-hosted allowance for cloud saves. For full space,
 connect one of your own cloud drives (**Google Drive**, **Dropbox**, or **Nextcloud**, with more
 providers supported when enabled) on [openpak.org/account/saves](https://openpak.org/account/saves)
-or in the companion app. OpenPak only accesses its own isolated folder, encrypts your saves
-(`AES-256-GCM`), and automatically migrates existing saves off OpenPak's servers (or between drives
+or in the companion app. OpenPak only accesses its own isolated folder, encrypts your saves,
+and automatically migrates existing saves off OpenPak's servers (or between drives
 when you switch). See [cloud saves](cloud-saves.md).
 
 ## Can I run my own OpenPak?

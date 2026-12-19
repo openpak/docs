@@ -15,7 +15,7 @@ In the [Community desktop calendar](friends.md), select a day to see scheduled e
 
 - **Weekend Cups:** official tournaments (including team-based Weekend Cups with Red vs. Blue team scores) run in-game under **Online Play -> Tournaments** (Wii U and Switch).
 - You can browse active, scheduled, and completed official cups, community codes, and standings on [OpenKart](https://kart.openpak.org/cups).
-- Linked Wii U and Switch accounts qualify for OpenPak Rewards tournament missions (`kart-tournaments-1..100`) and staff-granted cup badges when offered. On Mario Kart 8 Deluxe, linking your Switch to an [OpenPak account](account.md) is also required for tournament scores to be saved to standings.
+- Linked Wii U and Switch accounts qualify for OpenPak Rewards tournament missions and staff-granted cup badges when offered. On Mario Kart 8 Deluxe, linking your Switch to an [OpenPak account](account.md) is also required for tournament scores to be saved to standings.
 - On Mario Kart 8 (Wii U), creating your own tournament also requires completing first-time Miiverse/OpenVerse setup once (either from the Wii U portal or by signing into OpenVerse on the web with your linked account).
 
 ### ARMS (Switch)
@@ -24,12 +24,12 @@ In the [Community desktop calendar](friends.md), select a day to see scheduled e
 
 ### Pokémon Scarlet & Violet (Switch)
 
-- **Tera Raid Battle events:** Poké Portal News event datasets are delivered to your console over OpenPak's Switch BCAT service (`0100a3d008c5c000` / `01008f6008c5e000`). Open **Poké Portal -> Mystery Gift -> Check Poké Portal News** in-game while connected to OpenPak to receive the active Tera Raid event.
-- BCAT datasets sync offline to the save file; individual console completions are not tracked on the server for automated Rewards grants.
+- **Tera Raid Battle events:** Poké Portal News event data syncs automatically to your console when you connect to OpenPak. Open **Poké Portal -> Mystery Gift -> Check Poké Portal News** in-game while connected to OpenPak to receive the active Tera Raid event.
+- Because event data saves locally to your console, offline completions are not tracked on the server for automatic Rewards.
 
 ### Tetris 99 (Switch)
 
-- **Maximus Cups:** event themes, schedules, and rules are delivered via Switch BCAT (`010040600c5ce000`), and round appearances during active Maximus Cups are recorded by the game server for linked OpenPak accounts.
+- **Maximus Cups:** event themes, schedules, and rules sync automatically to your console, and round appearances during active Maximus Cups are recorded by the game server for linked OpenPak accounts.
 
 ### Animal Crossing: New Horizons (Switch)
 
