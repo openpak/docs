@@ -341,7 +341,10 @@ download links are not supported for these titles.
 Xbox 360 DNS owns `notice.xbox.com` and `nexus.passport.com`. These records
 are intentionally absent from the website's signed console profiles.
 
-For Splatoon 3 on NPLN v0.18.9 or later, a rejected `CommitDocuments` log
+For Splatoon 3 on NPLN v0.19.0 or later, pair with nx-share v0.1.6 or later so
+capability-scoped attachment downloads (`GET /_openpak/s3/dl/<token>`) work
+alongside uploads for plaza drawings, locker photos, and battle replays over
+`NX_SPLATOON3_URL`. On NPLN v0.18.9 or later, a rejected `CommitDocuments` log
 entry identifies the operation number, type, redacted path and reason.
 Check whether a required document or attachment was missing. A rejected
 batch applies none of its writes. A missing document on a read alone does
