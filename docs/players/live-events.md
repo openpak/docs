@@ -21,7 +21,9 @@ In the [Community desktop calendar](friends.md), select a day to see scheduled e
 
 ### ARMS (Switch)
 
-- **Party Crash:** scheduled themed fighter matchups run during the event window with live team scoreboards and match ratings tracked in-game.
+- **Online modes:** Play **Party Match**, **Ranked Match**, and **Friends** lobbies online with separate matchmaking queues for each mode.
+- **Party Crash:** Scheduled themed fighter matchups run during the event window with live team scoreboards and match ratings tracked in-game.
+- **OpenPak Rewards:** Linking your Switch to an [OpenPak account](account.md) unlocks automatic Rewards points, badges, and milestones from online sessions, Party Match, Ranked Match, Friends lobbies, and Party Crash events, plus ARMS profile titles in the Rewards Shop.
 
 ### Pokémon Scarlet & Violet (Switch)
 
