@@ -10,7 +10,7 @@ without needing server logs:
 1. **Service status:** Check [status.openpak.org](https://status.openpak.org) to rule out an outage.
 2. **Reboot:** Consoles read their network setup only at boot. After installing, re-applying or
    switching networks, reboot.
-3. **Supported client & firmware:** Verify Switch firmware (`23.0.0`, `23.0.1`, `23.5.0` or `23.6.0`; `22.5.0` is deprecated and last supported in Switch Patcher `v0.5.0`),
+3. **Supported client & firmware:** Verify Switch firmware (`23.0.0`, `23.0.1`, `23.5.0` or `23.6.0`),
    [matching hekate and Atmosphère builds](setup/switch.md#what-you-need) and the latest OpenPak Switch Patcher (or latest Harbor release).
 4. **Account link:** Confirm your console/emulator appears under **Linked platforms** at
    [openpak.org/account](https://openpak.org/account).

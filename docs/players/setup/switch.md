@@ -17,10 +17,8 @@ NSP, and after that it is updated from the OpenPak eShop like any other software
   23.5.0, v6.5.6 for 23.6.0) and the official **Atmosphère 1.12.3** release booted from hekate
   with a standard `pkg3` or `fss0` entry in `bootloader/hekate_ipl.ini`.
 - An NSP installer such as DBI, Goldleaf or Tinfoil.
-- System firmware **23.0.0, 23.0.1, 23.5.0 or 23.6.0** (firmware **22.5.0** remains supported with a
-  deprecation warning in **v0.5.0**, which is the last Switch Patcher release to support 22.5.0 —
-  update to 23.x). OpenPak Switch Patcher refuses to install on any other version and tells you which
-  version the console runs.
+- System firmware **23.0.0, 23.0.1, 23.5.0 or 23.6.0**. OpenPak Switch Patcher refuses to install on
+  any other version and tells you which version the console runs.
 - An emuMMC (strongly recommended) or sysMMC (sysNAND) with full NAND and PRODINFO backups.
 - Your OpenPak account ([create one](../account.md)).
 - Your own games, updated to their **latest version**. OpenPak refuses outdated game versions
@@ -114,9 +112,8 @@ start Switch Patcher while connected to the internet, use **X** for Network Diag
 **Repair network configuration**, and reboot.
 
 If the console runs an unsupported firmware, selecting OpenPak is refused before anything is
-written: *"OpenPak requires firmware 22.5.0 (deprecated), 23.0.0, 23.0.1, 23.5.0 or 23.6.0 — this
-console runs &lt;version&gt;"*. On firmware **22.5.0**, Switch Patcher displays a deprecation warning
-at launch and after applying, noting that **v0.5.0** is the last release to support 22.5.0.
+written: *"OpenPak requires firmware 23.0.0, 23.0.1, 23.5.0 or 23.6.0 — this console runs
+&lt;version&gt;"*.
 
 ### Optional Horizon-OC mode
 

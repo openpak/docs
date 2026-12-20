@@ -78,9 +78,9 @@ def main():
             firmware = matches[0]
             saves = api(repo + "/contents/docs/save-data-cloud.md?ref=" + tag)
             check_switch_guides(readme, base64.b64decode(saves["content"]).decode())
-    old = json.loads(OUTPUT.read_text())["firmware"] if OUTPUT.exists() else "22.5.0, 23.0.0, 23.0.1, 23.5.0 or 23.6.0"
+    old = json.loads(OUTPUT.read_text())["firmware"] if OUTPUT.exists() else "23.0.0, 23.0.1, 23.5.0 or 23.6.0"
     updates = {}
-    for file, count in [("setup/switch.md", 2), ("start-here.md", 1), ("troubleshooting.md", 2)]:
+    for file, count in [("setup/switch.md", 3), ("start-here.md", 1), ("troubleshooting.md", 2)]:
         path = PLAYERS / file
         text = path.read_text()
         if text.replace("`", "").count(old) != count:
