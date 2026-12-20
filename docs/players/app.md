@@ -25,8 +25,33 @@ expired, sign in again.
 
 If your conversation list can’t refresh, you can still see the last list the
 app loaded. You can switch chats while a message is sending and start typing the next one.
-Unsent text and attachments stay with each chat until you sign out or close
-the app. They don’t sync to other devices.
+In the current release, unsent text and attachments stay with each chat until you
+sign out or close the app. They don’t sync to other devices.
+
+## Coming in the next update
+
+- **Chat drafts** can survive a restart on the same device if local storage is available.
+  Sign out to remove saved drafts, especially on a shared device. Attachments and
+  scheduled messages only stay in memory. Keep the app open and signed in until
+  delivery. Sleep can delay a scheduled send.
+- **Sending messages** shows progress and lets you retry individual failures. Select
+  up to five files to send them separately. Swipe right on a message to reply.
+- **Inbox search** starts with messages already loaded. Choose **Load all conversations**
+  to include earlier private and group chats. This can use extra data and shows up
+  to 60 matches. You can stop loading at any time.
+- **Playing together** lets you open a friend’s game, look for open rooms and finish
+  joining on your console. Choose **Alert when friends play** on a game page to get
+  alerts while the app is running. Enable notifications in Preferences first.
+  **Plan a session** lets you save a one-hour calendar event or draft an invitation
+  where you can post. Review the invitation before posting it publicly.
+- **Calls** let you test your speakers and microphone, adjust noise reduction and
+  check connection quality. If a call reconnects, turn your camera or screen sharing
+  back on when you’re ready. Both callers need the update for video sharing.
+- **Preferences** include larger message text, compact spacing, higher contrast and
+  reduced motion. Optional diagnostics count errors locally. You choose whether
+  to copy and share the summary.
+- **Android sharing** lets you share text into a chat. Pick a recipient, then review
+  the draft before sending it.
 
 ## OpenPak Community
 
