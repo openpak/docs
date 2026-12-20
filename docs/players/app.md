@@ -163,6 +163,22 @@ browser and tap **Continue** to check again. **Cancel** stops checking.
 
 ## Notifications
 
+**Coming in the next update** — While the app is running in the background,
+alerts identify the conversation, channel or game that changed. For example,
+you might see **Message from Marta** with an unread count.
+Open the alert to go to that chat. A summary of several chats opens Messages.
+
+In **Preferences → Appearance & Notifications → Notification details**, choose
+what can appear on your lock screen.
+
+- **Activity type only** hides names and message text.
+- **Names and activity** shows names and unread counts when available. This is the default.
+- **Names and message previews** also shows a short excerpt when available.
+  Spoilers stay hidden.
+
+These choices apply to alerts from the running app. Phone push notifications
+are separate.
+
 Push notifications require a configured app build and server. When available,
 turn on **Push notifications** under **Account** and allow notifications on your
 phone. Friend requests, invitations and new messages sent from the website or app
