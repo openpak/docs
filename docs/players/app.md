@@ -11,6 +11,18 @@ The sign-in screen uses the same OpenPak wordmark as the website. After sign-in,
 the highlighted icon in the bottom bar marks your current tab. From **Account**,
 tap **Saves** in the cloud storage prompt to check your allowance and connect a drive.
 
+## Connection problems and message drafts
+
+If the app can’t connect when you open it, it keeps your saved sign-in and tries
+again automatically. Choose **Retry now** to try sooner. If your session has
+expired, sign in again.
+
+If your conversation list can’t refresh, you can still see the last list the
+app loaded. You can
+switch chats while a message is sending and start typing the next one.
+Unsent text and attachments stay with each chat until you sign out or close
+the app. They don’t sync to other devices.
+
 ## OpenPak Community
 
 OpenPak Community is available for desktop, web, Android, and iOS in [OpenPak releases](https://github.com/openpak/app/releases/latest):
