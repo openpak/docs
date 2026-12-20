@@ -13,10 +13,12 @@ or games is allowed. You can report abuse privately through
 ## Asking Pakka for help
 
 Ask in a designated help channel. There you can mention Pakka for support.
-Only authorized staff can use the moderator assistant or approve publication.
-If Pakka cannot cite a check it ran, it reports insufficient evidence for a
-diagnosis. Include the error code and what you tried, and leave out passwords,
-login codes and personal details.
+Keep help and bug-report channels for real OpenPak support questions — do not
+spam Pakka or flood those channels with off-topic messages to trigger repeated
+auto-responses. Only authorized staff can use the moderator assistant or approve
+publication. If Pakka cannot cite a check it ran, it reports insufficient
+evidence for a diagnosis. Include the error code and what you tried, and leave
+out passwords, login codes and personal details.
 
 ## How warnings work
 
@@ -41,6 +43,9 @@ count as a delivered warning.
 | Third 24-hour timeout within 90 days | The timeout starts and moderators review whether to kick or ban you. |
 | First confirmed piracy request or mention | Your message is deleted and you get a private warning (which also counts on the strike ladder) noting that another piracy violation triggers a server ban. |
 | Piracy distribution/facilitation, or repeat piracy within 90 days | Your message is deleted and Pakka automatically bans you from the Discord server (sending a private notice with an appeal link when DMs are open). |
+| Spamming Pakka or flooding support channels (1st offence) | Your message is deleted and you get a 1-day Discord timeout (with a private notice and appeal link when DMs are open). |
+| Repeat support-channel / Pakka spam within 90 days (2nd offence) | Your message is deleted and you get a 7-day Discord timeout. |
+| Third support-channel / Pakka spam offence within 90 days | Your message is deleted and Pakka automatically bans you from the Discord server. |
 
 Each window rolls forward. Three warnings used for a timeout are spent.
 The timeout itself stays on record for the next threshold. For example, after
@@ -53,8 +58,9 @@ Staff may act immediately on serious abuse.
 A timeout or server ban affects the OpenPak Discord server only (including
 voice). It does not suspend your game or OpenPak account. A kick removes you
 but allows you to rejoin. A server ban prevents rejoining. Outside confirmed
-piracy distribution and repeat piracy, Pakka never automatically kicks or
-permanently bans anyone; non-piracy permanent bans require two moderators.
+piracy distribution, repeat piracy, and third-strike support-channel spam,
+Pakka never automatically kicks or permanently bans anyone; other permanent
+bans require two moderators.
 
 ## How to appeal
 
@@ -63,6 +69,7 @@ Use [OpenPak Help](https://openpak.org/help) when signed in or email
 Discord access. Give the case number if available, your Discord user ID,
 the approximate time and the context you think we missed. Never send
 passwords or login codes. Ask for a different moderator to review the case.
-You can appeal a warning (even after a timeout expires) or an automatic piracy
-ban. A successful appeal reverses the warning or unbans your account, and staff
-check any restrictions that depended on it.
+You can appeal a warning, an automatic timeout (even after it expires), or an
+automatic ban. A successful appeal reverses the strike, lifts any matching
+timeout or unbans your account, and staff check any restrictions that depended
+on it.
