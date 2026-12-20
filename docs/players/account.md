@@ -337,6 +337,15 @@ Returner* and *Monsoon Veteran* badges, alongside *Contact Light Survivor*,
 *Petrichor V Wanderer*, and *Providence Challenger* profile titles in the
 Rewards Shop.
 
+In **Moving Out 2** on Switch, signing in unlocks online co-op room hosting and
+joining for up to 4 players, console and cross-play friend lists, cross-play
+friend requests, customizable cross-play display names, recently met players,
+player blocking, and session host controls (inviting, kicking, and transferring
+host). Playing online co-op sessions, hosting crews, and completing full
+4-player crew sessions progresses Moving Out 2 Rewards missions toward the
+*Portal Mover* badge alongside *Smooth Mover*, *Crew Captain*, and *Dimension
+Hauler* profile titles in the Rewards Shop.
+
 In **Splatoon 2** and **Splatoon 3** on Switch, gear redeemed in the
 **Rewards Shop** or on [OpenSplat](https://splat.openpak.org/) queues
 automatically for pickup in-game. Talk to **Murch** in Inkopolis Square

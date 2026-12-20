@@ -577,6 +577,29 @@ runs across three OpenPak services:
   `game_sessions.astroneer` (including `first-session-astroneer` and
   `badge-first-astroneer`).
 
+## Moving Out 2 (Switch)
+
+Moving Out 2 (`010065D018172000`, `v1.3.315`) pairs the Team17 backend
+(`openpak-t17`, `ghcr.io/openpak/t17:latest`) with Photon Fusion ClientServer
+relay (`openpak-photon`, AppId `650d98d6-15a5-4d4d-ab55-542bf261e522`):
+
+- **Routing:** terminate TLS in Traefik for `directory.t17service.com`,
+  `xplay.t17service.com`, and `game.t17service.com` and forward HTTP/WebSocket
+  traffic to `openpak-t17:22630` (health and account erasure live on `:22631`).
+- **Database (`T17_DATABASE_URL`):** persists player BAAS/T17 handle mappings
+  (`t17_accounts`), Rewards session clocks (`t17_session_clock`), player storage
+  slots such as `RecentlyMetPlayers_v1` (`t17_storage`), pending session invites
+  (`t17_invites`), and Cross-Play social state (`t17_friends`,
+  `t17_friend_invites`, `t17_blocks`).
+- **Auth verification:** set `T17_JWKS_URL` and `T17_JWKS_HOST` to your
+  `nx-baas` JWKS endpoint so `POST /prod/auth/get-token` verifies Switch BAAS
+  `id_token` signatures.
+- **Rewards integration:** set `REWARDS_EVENTS_URL`, `REWARDS_EVENTS_KEY`, and
+  `REWARDS_EMIT_DATABASE_URL` on `openpak-t17` to report
+  `game_sessions.moving-out-2`, `moving_out_2_sessions_hosted`, and
+  `moving_out_2_full_crew` (do not map Moving Out 2 in `OPENPAK_PHOTON_REWARDS`,
+  as `openpak-t17` is the authoritative session reporter).
+
 ## Switch title updates
 
 If you use the Switch NEX drain timer, put per-title image pins in the base
