@@ -390,7 +390,9 @@ Grounded (`01006F301AE9C000`) runs across five OpenPak services:
   (including `search` and `activity` handles), RTA, social/presence, and
   `POST /internal/v1/xsts/verify` on `XBL_INTERNAL_ADDR` (`:23513`,
   loopback-published as `127.0.0.1:23513:23513` when `playfab` runs on host
-  networking).
+  networking). Also set `XBL_INTERNAL_URL=http://openpak-xbl:23513` (and
+  matching `XBL_INTERNAL_KEY` / `WEBSITE_INTERNAL_KEY`) on `openpak-website` so
+  `/link` can look up and approve device codes.
 - **`grounded` (`groundedd`, ports `23580` HTTP / `23581` health + erasure):**
   serves Shared Worlds (`as-maine-sharedsave-prod.azurewebsites.net`) and
   Community Playgrounds (`as-maine-playground-prod.azurewebsites.net`), backed
