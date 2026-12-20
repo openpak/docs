@@ -35,7 +35,14 @@ Key features include:
 - **Rewards & Customization:** A categorized visual Rewards shop with top-level categories (including each supported game as its own category), subcategories inside (icon packs, 4 theme collections — **OpenPak Palettes**, **Game Palettes**, **Console Eras**, and **Mood & Atmosphere** — game item slots, themed sets, rarity chips, and pagination), and a pinned filter bar that stays visible while you scroll, search, or filter by what you can afford; a unified theme dropdown in the sidebar footer and **Preferences → Appearance** combining **Default (OpenPak)** with every purchased Rewards shop theme (synced immediately upon purchase) alongside Dark/Light mode, immediate badge equip sync, and a combined avatar picker for standard avatars and purchased shop profile icons.
 - **Cloud Saves & Support:** Streamlined provider controls including pCloud and Nextcloud, masked Google Drive connection status (hiding the connected account email), private Support Tickets, and expanded multilingual chat and help channels.
 
-Desktop builds check GitHub Releases automatically and verify downloads before installing updates under **Preferences → App updates** (see [desktop release updates](friends.md#desktop-release-updates)).
+The app checks for updates automatically on desktop, Android, iOS, and web and shows an in-app banner when a new version is ready (you can also check manually under **Preferences → App updates**):
+
+- **Linux, macOS & Windows:** downloads and verifies updates automatically in the background, then restarts to apply them (or opens the verified installer on Windows and system packages).
+- **Android:** downloads and verifies the matching release APK in the background and launches the Android installer so you can update in place without losing your sign-in.
+- **iOS:** notifies you when a new version is out and opens the `.ipa` download so you can install it via AltStore, SideStore, or Sideloadly.
+- **Web:** detects when a newer version is live and offers a one-click **Reload to update** banner.
+
+See [desktop release updates](friends.md#desktop-release-updates) for more details.
 
 Sign in with an active, unsupervised adult OpenPak account. Add a friend, start a DM, join a voice room, open native OpenVerse communities, manage cloud saves and rewards, or check the calendar and live lobbies. The [Community guide](friends.md#community-pilot) covers permissions, reporting and ticket privacy.
 
