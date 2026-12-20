@@ -47,9 +47,10 @@ See [desktop release updates](friends.md#desktop-release-updates) for more detai
 
 Sign in with an active, unsupervised adult OpenPak account. Add a friend, start a DM, join a voice room, open native OpenVerse communities, manage cloud saves and rewards, or check the calendar and live lobbies. The [Community guide](friends.md#community-pilot) covers permissions, reporting and ticket privacy.
 
-### Video guides
+### Video guides and Help forum
 
-Open **Troubleshooting → Video guides** (or open `openpak://guides`) to browse 15 short voiced walkthroughs with burned-in captions covering Switch Patcher setup, safe firmware updates, common error codes (`2123-0011`, `2321-4992`, `2618-0201`, `2810-1224`, `2124-3001`), OpenPak Rewards, and bug reporting. Guides are searchable by topic or error code and available in all 10 Community languages (`en`, `es`, `pt`, `de`, `fr`, `it`, `ja`, `ko`, `pl`, `nl`).
+- **Video guides:** Open **Troubleshooting → Video guides** (or open `openpak://guides`) to browse 15 short voiced walkthroughs with burned-in captions covering Switch Patcher setup, safe firmware updates, common error codes (`2123-0011`, `2321-4992`, `2618-0201`, `2810-1224`, `2124-3001`), OpenPak Rewards, and bug reporting. Guides are searchable by topic or error code and available in 10 languages (`en`, `es`, `pt`, `de`, `fr`, `it`, `ja`, `ko`, `pl`, `nl`).
+- **Help forum:** Open **Troubleshooting → Help forum** (or open `openpak://channel/help`) to browse pinned problem guides, solutions to newly reported issues, and community answers across all 11 Community languages (`en`, `es`, `pt`, `de`, `fr`, `it`, `ja`, `ko`, `pl`, `nl`, `ru`). Official Pakka entries link straight to the matching in-app Video guide (`openpak://guides/<slug>`), and deep links (`openpak://post/<help-channel>/<id>`) open a specific Help forum topic directly. Pakka in Discord help channels points players to these Video guides and Help forum entries first so everyone can find verified fixes in their own language.
 
 ### Using the app on a phone or tablet
 

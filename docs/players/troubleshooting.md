@@ -228,6 +228,7 @@ then report what you saw.
 
 ## Getting help (before or after login)
 
+- **Fastest first stop (OpenPak Community app):** Download the [OpenPak Community app](https://openpak.org/downloads) and check **Troubleshooting → Video guides** (`openpak://guides`) for short step-by-step walkthroughs and **Troubleshooting → Help forum** (`openpak://channel/help`) for searchable fixes across all 11 Community languages, including solutions to newly reported problems.
 - **Without signing in:**
   - Recovery & uninstall steps: [Start here — Uninstall and recovery](start-here.md#6-uninstall-and-recovery)
   - Public bug report in the matching repository (for example
@@ -235,7 +236,7 @@ then report what you saw.
     [`harbor`](https://github.com/openpak/harbor/issues) or
     [`website`](https://github.com/openpak/website/issues)) — see
     [reporting bugs](../contributors/reporting.md) for what to include.
-  - Community help: [OpenPak Discord](https://discord.gg/dmztkueT5u)
+  - Community help: [OpenPak Discord](https://discord.gg/dmztkueT5u) (Pakka will link you to the matching Community Video guide or Help forum topic first)
   - Account lockouts or privacy requests: [contact@openpak.org](mailto:contact@openpak.org)
 - **Signed in:** open a private request at [openpak.org/help](https://openpak.org/help). Say what
   happened, on which console or emulator, and what you already tried. You can attach one file
