@@ -238,6 +238,7 @@ Every service unit on the primary box, the ports it publishes and its health end
 | `openpak-switch-mario-strikers-battle-league` | `switch-nex:latest` | 22300, 22301, 22302, (host network) | `:22302` | OpenPak Switch NEX title mario-strikers-battle-league (switch-nex, ports 22300/22301/22302) |
 | `openpak-switch-mario-tennis-aces` | `switch-nex:latest` | 22170, 22171, 22172, (host network) | `:22172` | OpenPak Switch NEX title mario-tennis-aces (switch-nex, ports 22170/22171/22172) |
 | `openpak-switch-minecraft` | `switch-nex:latest` | 22310, 22311, 22312, (host network) | `:22312` | OpenPak Switch NEX title minecraft (switch-nex, ports 22310/22311/22312) |
+| `openpak-switch-minecraft-legends` | `switch-nex:latest` | 23250, 23251, 23252, (host network) | `:23252` | OpenPak Switch NEX title minecraft-legends (switch-nex, ports 23250/23251/23252) |
 | `openpak-switch-monopoly` | `switch-nex:latest` | 23090, 23091, 23092, (host network) | `:23092` | OpenPak Switch NEX title monopoly (switch-nex, ports 23090/23091/23092) |
 | `openpak-switch-nidhogg-2` | `switch-nex:latest` | 23230, 23231, 23232, (host network) | `:23232` | OpenPak Switch NEX title nidhogg-2 (switch-nex, ports 23230/23231/23232) |
 | `openpak-switch-nobody-saves-the-world` | `switch-nex:latest` | 23070, 23071, 23072, (host network) | `:23072` | OpenPak Switch NEX title nobody-saves-the-world (switch-nex, ports 23070/23071/23072) |

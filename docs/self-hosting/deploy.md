@@ -460,6 +460,46 @@ Edition* `01006BD001E06000` on `switch-nex` port `22310`):
   `migrations/0048_minecraft_bedrock_full_catalog.sql`), with recurring annual
   UTC `MM-DD` seasonal windows gating Winter, Spring, Summer, and Autumn items.
 
+## Minecraft Legends on Switch
+
+Minecraft Legends (`01007C6012CC8000`, update `v720896` / `1.18.19068.0`,
+NEX game server `21222200`, PlayFab TitleId `1401D`, Xbox TitleId
+`1639060910` / SCID `00000000-0000-0000-0000-000061b215ae`) runs across five
+OpenPak services:
+
+- **`openpak-switch-minecraft-legends` (`switch-nex`, port base `23250` —
+  `23250/tcp` auth, `23251/tcp` secure, `23252/tcp` health):** handles
+  `g21222200-lp1.s.n.srv.nintendo.net` (Traefik TCP passthrough route
+  `deploy/nex-minecraft-legends.yml`), Switch-only `MatchmakeExtension`
+  gatherings (`FindByParticipant`, `JoinEchoSession`, `JoinRecapParticipate`),
+  and `MessageDelivery` (`0x1B`). Provide the title access key in
+  `NEX_ACCESS_KEYS_FILE` under `"minecraft-legends"` and open TCP `23251`
+  externally (plus internal `23250-23252` from the container network).
+- **`nx-baas`:** forwards `1401d.playfabapi.com` to `NX_PLAYFAB_URL` (`:22650`),
+  `*.minecraft-services.net` (including WebSocket upgrades for NetherNet v1
+  signaling) to `NX_MINECRAFT_BEDROCK_URL` (`:23590`), and handles Switch
+  friend invitations (`five.nintendo.net` + `nx-penne`).
+- **`playfab` (`1401D`):** serves `1401d.playfabapi.com` for Nintendo
+  service-account login, Xbox account login/linking
+  (`/Client/LinkNintendoServiceAccount`, `/Client/UnlinkNintendoServiceAccount`,
+  `transferDeviceAccountToXBLAccount` CloudScript), 24-hour entity tokens
+  formatted with millisecond precision (`.000Z`), entity data
+  (`/Object/GetObjects`, `/Object/SetObjects`), and `POST /internal/v1/entity/verify`.
+- **`xbl`:** serves MSA device-code sign-in (`00000000445D26CC` → Xbox TitleId
+  `1639060910`, displayed as `Minecraft Legends` on `/link`), RTA presence and
+  friends, and 8-member MPSD sessions (`BadgerLobby_4p` / `BadgerLobby_8p`)
+  with exact 64-bit `WebRTCNetworkId` preservation.
+- **`minecraft-bedrock` (`bedrockd`, ports `23590` HTTP+WS / `23591` health +
+  erasure):** serves Discovery (`1.18.*` builds return `playfabTitleId: "1401D"`),
+  `authorization.franchise.minecraft-services.net` session start, and NetherNet
+  v1 flat WebRTC signaling (`/ws/v1.0/signaling/{networkId}` with `TurnAuthServers`
+  `Password` credentials and `Type: 1` peer signal relay) backed by `coturn`.
+- **Rewards integration:** set `REWARDS_EVENTS_URL` and `REWARDS_EVENTS_KEY` on
+  `bedrockd` (and `switch-nex`) so active multiplayer sessions emit
+  `game_sessions.minecraft-legends` for the Minecraft Legends missions,
+  *Overworld Banner Bearer* badge, and *Banner Hero* / *Piglin Vanquisher*
+  profile titles (`migrations/0049_minecraft_legends_rewards.sql`).
+
 ## Core Keeper on Switch
 
 Core Keeper (`010070201D1BA000`, PlayFab TitleId `94845`) runs across three

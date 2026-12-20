@@ -164,7 +164,7 @@ stay claimed.
 
 Qualifying first online sessions also automatically award **5 points** and a
 dedicated collectible badge once per account in **Streets of Rage 4**, **Animal
-Crossing: New Horizons**, **Minecraft**, **Minecraft Dungeons**, **Minecraft Dungeons II**, **Stardew
+Crossing: New Horizons**, **Minecraft**, **Minecraft Dungeons**, **Minecraft Dungeons II**, **Minecraft Legends**, **Stardew
 Valley**, **Luigi’s Mansion 3**, **Among Us**, **Crash Team Racing
 Nitro-Fueled**, **Plants vs. Zombies: Battle for Neighborville**,
 **Outbound**, **Super Mario Odyssey**, **Don’t Starve Together**, **Super Animal
@@ -311,6 +311,14 @@ syncing heroes, forming parties, and claiming reward codes also progress
 Minecraft Dungeons II Rewards missions. Online multiplayer missions require a
 connected game server when available; solo play and up to 4-player couch co-op
 run directly on your console.
+
+In **Minecraft Legends** on Switch, signing in connects your friends list and
+presence, friend invitations, online Campaign co-op, and Private / Custom
+Versus Mode matches. You can also link your Microsoft Account prompt at
+`https://openpak.org/link` for crossplay friend lobbies. Playing online
+multiplayer sessions progresses Minecraft Legends Rewards missions to unlock
+the *Overworld Banner Bearer* badge and *Banner Hero* / *Piglin Vanquisher*
+profile titles.
 
 Support varies by title. A game can earn points without showing a balance or
 offering checkout. If your balance looks old, check the linked account, reopen
