@@ -320,6 +320,20 @@ multiplayer sessions progresses Minecraft Legends Rewards missions to unlock
 the *Overworld Banner Bearer* badge and *Banner Hero* / *Piglin Vanquisher*
 profile titles.
 
+In **Splatoon 2** and **Splatoon 3** on Switch, gear redeemed in the
+**Rewards Shop** or on [OpenSplat](https://splat.openpak.org/) queues
+automatically for pickup in-game. Talk to **Murch** in Inkopolis Square
+(Splatoon 2, 0 cash) or **Murch** in Splatsville / **Spyke** in Inkopolis
+(Splatoon 3, 1 cash) and select **SplatNet Gear Order** — as soon as you pick
+up one item, the next queued item is ready right away. You can also view or
+manage your delivery queue and re-send owned Rewards gear anytime on
+[OpenSplat](https://splat.openpak.org/).
+
+In **Hello Kitty Island Adventure** on Switch, open **My items** in Rewards on
+the OpenPak website and select **Get code** on an item — or **Get 1 code for
+all** to bundle all your owned items (up to 20 at once) into a single one-time
+code — then enter it under **Settings → Support** in the game within 24 hours.
+
 Support varies by title. A game can earn points without showing a balance or
 offering checkout. If your balance looks old, check the linked account, reopen
 the shop or reconnect. If a purchase was interrupted, check Rewards and your
