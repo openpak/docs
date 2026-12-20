@@ -35,7 +35,7 @@ In Super Mario Maker 2, open **Play → Course World → Courses → New Courses
 
 Course lookup, thumbnails and play have been tested in Harbor with game version 3.0.3. If you still see a gray thumbnail, leave the course list and reopen **New Courses** to refresh the preview links. You can play a course even if its image is missing.
 
-When you play another maker’s course, the server records the attempts reported by the game. Exiting early counts as a play without a clear. Finishing can earn a first clear or a world record. Earlier plays have no saved times. Some lists, including Hot Courses and Popular Courses, can be empty. Ratings and comments are unavailable.
+When you play another maker’s course, the server records the attempts reported by the game. Exiting early counts as a play without a clear. Finishing can earn a first clear or a world record. You can rate another maker’s course with **Like it!** or **Boo!** from the pause menu or after finishing; likes are counted publicly and boos stay private. Earlier plays have no saved times. Some lists, including Hot Courses and Popular Courses, can be empty. Comments are unavailable.
 
 ## Endless Challenge on Switch
 
