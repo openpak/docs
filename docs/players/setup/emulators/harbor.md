@@ -56,6 +56,10 @@ created a Private Battle room. A completed match remains unverified. If a
 rotation interrupts your search, acknowledge the map update and open the
 battle menu again. You can do this without restarting Harbor.
 
+Harbor runs **Splatoon 2** and **Splatoon 3** at native 1x resolution
+automatically (without changing your global resolution setting) so painted ink
+coverage, turf points, and special gauges stay accurate.
+
 If the search stalls, report your game version, region and time in UTC.
 Keep your save. OpenPak hides Splatfest announcements when the required
 event files cannot be opened.
