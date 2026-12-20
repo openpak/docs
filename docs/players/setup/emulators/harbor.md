@@ -100,6 +100,18 @@ Builds are test builds signed with a test key.
 Two-factor accounts cannot finish sign-in on the wizard page yet: choose **Later**, then link
 the user from the emulated console's settings, as on a [real Switch](../../account.md#linking-a-switch).
 
+## Mouse camera and motion aiming on desktop
+
+While a game is running on desktop (Windows, macOS, or Linux including Wayland), press
+**`Ctrl+F9`** to aim with your mouse.
+
+- Mouse movement drives both the **right stick** and **motion aiming** automatically without
+  needing to unbind your keyboard or controller, so camera look works out of the box in both
+  stick-aim and motion-aim games (such as Splatoon 2 and Splatoon 3).
+- Press **`Esc`**, press **`Ctrl+F9`** again, or switch to another window at any time to
+  release the cursor immediately.
+- Adjust speed under **Configure → Controls → Advanced → Mouse Panning**.
+
 ## Known limits
 
 - On Android, GPU drivers matter. If a game crashes, try another driver before reporting a
