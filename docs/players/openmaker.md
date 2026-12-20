@@ -27,24 +27,31 @@ Sign in, open **Report course** on a course page, select a reason and submit the
 - Clear the filters, check the game and retry with the full course ID. New uploads can take a few minutes to appear.
 - A deleted or hidden course can disappear from search and favourites. [History](https://maker.openpak.org/history) contains credited archive entries for browsing only.
 - An empty Trending list means there are no recorded increases for the selected courses. Try **Newest**. In-game play and rating data can be incomplete.
-- A listing confirms that OpenMaker received the course details. A listing alone cannot tell you whether the game can load the course. Multiplayer, challenges, events and Super Worlds are not ready for general use.
+- A listing confirms that OpenMaker received the course details. A listing alone cannot tell you whether the game can load the course. On Wii U, bookmark delivery is still in progress.
 
 ## Play a Switch course
 
-In Super Mario Maker 2, open **Play → Course World → Courses → New Courses**. Select a course and choose **Play**. You can also use **Detailed Search** or choose **ID** in Course World and enter the nine characters from OpenMaker without the dashes.
+In Super Mario Maker 2, open **Play → Course World → Courses**. You can browse **Hot Courses**, **Popular Courses**, **New Courses**, **Followed Makers**, and **Detailed Search** (by difficulty, game style, theme, region, and course tags), or choose **ID** and enter the nine characters from OpenMaker without the dashes.
 
-Course lookup, thumbnails and play have been tested in Harbor with game version 3.0.3. If you still see a gray thumbnail, leave the course list and reopen **New Courses** to refresh the preview links. You can play a course even if its image is missing.
+Course lookup, thumbnails and play have been tested in Harbor with game version 3.0.3. If you still see a gray thumbnail, leave the course list and reopen the list to refresh the preview links. You can play a course even if its image is missing.
 
-When you play another maker’s course, the server records the attempts reported by the game. Exiting early counts as a play without a clear. Finishing can earn a first clear or a world record. You can rate another maker’s course with **Like it!** or **Boo!** from the pause menu or after finishing; likes are counted publicly and boos stay private. You can also post text, stamp, or hand-drawn comments on published courses, and delete your own comments or comments left on your courses. Earlier plays have no saved times. Some lists, including Hot Courses and Popular Courses, can be empty.
+When you play another maker’s course, the server records your attempts, clear times, and death markers. Exiting early counts as a play without a clear. Finishing can earn a **First Clear** or a **World Record** and sends a notification to the course creator. You can rate another maker’s course with **Like it!** or **Boo!** from the pause menu or after finishing; likes are counted publicly and boos stay private. Makers can update course tags, toggle comments and tag editing in their profile settings, follow other makers, browse global **Leaderboards**, report inappropriate courses or makers, and post or delete text, stamp, and hand-drawn comments.
 
 ## Endless Challenge on Switch
 
-Open **Course World → Endless Challenge → Easy → New Game**. On the map, press **A** to play. Hold **−** during a course to skip it. Select **Next** after a clear to move on.
+Open **Course World → Endless Challenge**, choose a difficulty (**Easy**, **Normal**, **Expert**, or **Super Expert**), and select **New Game**. On the map, press **A** to play. Hold **−** during a course to skip it. Select **Next** after a clear to move on.
 
-**Runs are unranked.** Quitting or disconnecting ends the run, even if the game says your progress will be saved. Individual course times are recorded separately. Each difficulty needs published courses by other makers. If there are none, try **Easy** or choose a course directly from **New Courses**.
+Endless Challenge runs are **saved and ranked**. You can suspend a run and resume where you left off later, and your best streak for each difficulty is tracked on the Endless Challenge leaderboards. Individual course times and records are recorded separately. Each difficulty needs published courses by other makers; if a difficulty has no eligible courses yet, try another difficulty or pick a course directly from **New Courses**.
+
+## Multiplayer, Super Worlds, and Ninji Speedruns on Switch
+
+- **Multiplayer Versus & Co-op**: Matchmaking tracks your persistent **Versus Rating** and rank (**D** through **S+**), along with win streaks and separate **Multiplayer Co-op** clear totals that do not affect your Versus Rating.
+- **Super Worlds**: Makers can publish a Super World from World Bot, share it on their maker profile, and let other players discover, play, and save their progress across sessions.
+- **Ninji Speedruns**: Event courses support clear times, completion stamps, ghost replays, and time distribution histograms when an event is active.
+- **OpenPak Rewards**: Playing, clearing, and uploading courses, earning First Clears and World Records, receiving Likes, clearing Endless Challenge courses, winning Multiplayer Versus matches, clearing Co-op courses, publishing or completing Super Worlds, posting comments, and clearing Ninji Speedruns count toward [OpenPak Rewards](account.md) milestones, badges, and profile titles.
 
 ## Connection errors in Super Mario Maker 2
 
 If Course World opens but search or play fails, record the error code, the time and time zone, and the last menu you selected. Include whether you saw course thumbnails and whether you used a Switch or Harbor. These details help distinguish a sign-in failure from a problem loading a course.
 
-Course World currently has no new in-game notifications to show. If **New Game** reports that the service is inactive, close the game and sign in again to refresh the service settings. You can still browse Switch listings on OpenMaker.
+Course World delivers in-game notifications for likes, comments, new followers, First Clears, and World Records. If **New Game** reports that the service is inactive, close the game and sign in again to refresh the service settings. You can still browse Switch listings on OpenMaker.
