@@ -125,7 +125,7 @@ OpenPak describes what the running code actually enforces — never more:
   **but chat and communication restrictions are not enforced** during public alpha, and there is no
   enforced play-timer protection yet. **Do not rely on OpenPak as a parental-control or
   child-safety tool.** Minimum account age is **16**.
-- **Discord chat:** See [warnings, timeouts and appeals](chat-rules.md). Pakka screens message text, edits and attachment filenames in covered Discord channels in any language, may automatically delete confirmed piracy or high-severity posts, and may issue automatic warnings, timeouts or piracy server bans (affecting Discord only).
+- **Discord chat:** See [warnings, timeouts and appeals](chat-rules.md). Pakka screens message text, edits and attachment filenames in covered Discord channels in any language, may automatically delete confirmed piracy or high-severity posts, and may issue automatic warnings, timeouts or piracy server bans (affecting Discord only). In support and bug-report channels where Pakka replies (and when you mention Pakka for help), Pakka also downloads and views screenshots or photos you attach so she can read error codes and screens; temporary image copies are discarded as soon as the reply finishes. Leave passwords, login codes, and personal details out of screenshots.
 - **Reporting players and appealing bans:** There is no separate in-game report button and no
   separate appeal form. Use [openpak.org/help](https://openpak.org/help) (signed in) or
   [contact@openpak.org](mailto:contact@openpak.org) to report abuse or appeal a suspension. Every
@@ -223,8 +223,8 @@ the post is removed. Everyone in the destination can read your note.
 Public Community lobbies show membership, host and player counts to eligible
 readers of the source channel. Joining exposes your membership to those readers.
 
-Staff can ask Pakka for a suggested reply or escalate a ticket to the engineering team. Suggested replies use
-the ticket subject, player-visible discussion, and attachment filenames only.
+Staff can ask Pakka for a suggested reply or escalate a ticket to the engineering team. Suggested replies and initial ticket triage use
+the ticket subject, player-visible discussion, attachment filenames, and player-visible image attachments (never internal staff notes or internal attachments).
 Staff-confirmed escalation or follow-up to the engineering team includes the player-visible
 ticket discussion and player-visible ticket attachments (images, logs, and
 files) so engineering can investigate, while internal staff notes and internal

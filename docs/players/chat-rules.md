@@ -12,13 +12,15 @@ or games is allowed. You can report abuse privately through
 
 ## Asking Pakka for help
 
-Ask in a designated help channel. There you can mention Pakka for support.
-Keep help and bug-report channels for real OpenPak support questions — do not
-spam Pakka or flood those channels with off-topic messages to trigger repeated
+Ask in a designated help channel. There you can mention Pakka for support and
+share screenshots or photos of error screens — Pakka can view the images you
+send in channels where she replies to help diagnose your issue. Keep help and
+bug-report channels for real OpenPak support questions — do not spam Pakka or
+flood those channels with off-topic messages to trigger repeated
 auto-responses. Only authorized staff can use the moderator assistant or approve
 publication. If Pakka cannot cite a check it ran, it reports insufficient
 evidence for a diagnosis. Include the error code and what you tried, and leave
-out passwords, login codes and personal details.
+out passwords, login codes and personal details (including in screenshots).
 
 ## How warnings work
 
