@@ -13,13 +13,18 @@ tap **Saves** in the cloud storage prompt to check your allowance and connect a 
 
 ## Connection problems and message drafts
 
+After sign-in, the icon at the top of each screen shows your connection.
+
+- **Connected** (radio waves) means live updates are working.
+- **Reconnecting** (circular arrows) means the app is trying to restore live updates. New messages may be delayed.
+- **Offline** (crossed-out cloud) means your device reports no network connection.
+
 If the app can’t connect when you open it, it keeps your saved sign-in and tries
 again automatically. Choose **Retry now** to try sooner. If your session has
 expired, sign in again.
 
 If your conversation list can’t refresh, you can still see the last list the
-app loaded. You can
-switch chats while a message is sending and start typing the next one.
+app loaded. You can switch chats while a message is sending and start typing the next one.
 Unsent text and attachments stay with each chat until you sign out or close
 the app. They don’t sync to other devices.
 
