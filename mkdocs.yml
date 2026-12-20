@@ -54,6 +54,7 @@ nav:
       - OpenMaker: players/openmaker.md
       - OpenSmash: players/opensmash.md
       - OpenCrossing: players/opencrossing.md
+      - OpenDoom: players/opendoom.md
       - Live events: players/live-events.md
       - Setup:
           - players/setup/index.md

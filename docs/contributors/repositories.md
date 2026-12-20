@@ -77,6 +77,7 @@ See [Repository quickstarts](quickstarts.md) for exact build and test commands, 
 | [`nex`](https://github.com/openpak/nex) | The Wii U and 3DS NEX/PRUDP game-server host (development track). |
 | [`open-smash`](https://github.com/openpak/open-smash) | OpenSmash (`smash.openpak.org`), the Shared Content catalogue for *Super Smash Bros. Ultimate*. |
 | [`open-crossing`](https://github.com/openpak/open-crossing) | OpenCrossing (`crossing.openpak.org`), the Custom Designs, Dream Islands and Happy Home Network catalogue for *Animal Crossing: New Horizons*. |
+| [`open-doom`](https://github.com/openpak/open-doom) | OpenDoom (`doom.openpak.org`), the community WAD mod portal and in-game Mods backend for *DOOM + DOOM II*. |
 | [`app`](https://github.com/openpak/app) | The companion app (Android published; iOS not yet). |
 | [`switch-patcher`](https://github.com/openpak/switch-patcher) | OpenPak Switch Patcher (NSP). |
 | [`harbor`](https://github.com/openpak/harbor) | OpenPak's Switch emulator (built on Eden). |
