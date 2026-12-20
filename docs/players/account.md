@@ -291,6 +291,17 @@ balance again automatically. The Shop checks about every 30 seconds while it is 
 Sign in again for updated prices or if the game clears its update cache.
 On a physical Switch, use **Log Out** and **Play!**.
 
+In **Minecraft Dungeons** on Switch, signing in with your OpenPak account
+unlocks online co-op with friends, cross-platform cloud hero uploads and
+downloads, Daily Trials, Seasonal Adventures (Cloudy Climb, Luminous Night, and
+Fauna Faire), Weekly Challenges, the Tower, and automatic delivery for
+cosmetics redeemed in the **Rewards Shop** on the OpenPak website. You can
+redeem capes, pets, hero skins, emotes, and flairs with your Rewards points —
+once redeemed, sign in and claim them right inside the game. Playing online
+sessions, connecting to online co-op, uploading cloud heroes, completing Daily
+Trials, and earning Adventure Points also progress Minecraft Dungeons Rewards
+missions.
+
 In **Minecraft Dungeons II** on Switch, signing in with your OpenPak account
 unlocks cloud hero saves, online parties, and automatic wardrobe delivery for
 items redeemed in the **Rewards Shop** on the OpenPak website. You can redeem
