@@ -164,7 +164,7 @@ stay claimed.
 
 Qualifying first online sessions also automatically award **5 points** and a
 dedicated collectible badge once per account in **Streets of Rage 4**, **Animal
-Crossing: New Horizons**, **Minecraft**, **Minecraft Dungeons**, **Stardew
+Crossing: New Horizons**, **Minecraft**, **Minecraft Dungeons**, **Minecraft Dungeons II**, **Stardew
 Valley**, **Luigi’s Mansion 3**, **Among Us**, **Crash Team Racing
 Nitro-Fueled**, **Plants vs. Zombies: Battle for Neighborville**,
 **Outbound**, **Super Mario Odyssey**, **Don’t Starve Together**, **Super Animal
@@ -290,6 +290,16 @@ shop refresh helper using your own game files lets opening the Shop request your
 balance again automatically. The Shop checks about every 30 seconds while it is active.
 Sign in again for updated prices or if the game clears its update cache.
 On a physical Switch, use **Log Out** and **Play!**.
+
+In **Minecraft Dungeons II** on Switch, signing in with your OpenPak account
+unlocks cloud hero saves, online parties, and automatic wardrobe delivery for
+items redeemed in the **Rewards Shop** on the OpenPak website. You can redeem
+capes, pets, and hero skins with your Rewards points — once redeemed, sign back
+in to see them in your hero wardrobe automatically. Playing online, creating and
+syncing heroes, forming parties, and claiming reward codes also progress
+Minecraft Dungeons II Rewards missions. Online multiplayer missions require a
+connected game server when available; solo play and up to 4-player couch co-op
+run directly on your console.
 
 Support varies by title. A game can earn points without showing a balance or
 offering checkout. If your balance looks old, check the linked account, reopen
