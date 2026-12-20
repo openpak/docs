@@ -34,6 +34,13 @@ In the [Community desktop calendar](friends.md), select a day to see scheduled e
 
 - **Maximus Cups:** event themes, schedules, and rules sync automatically to your console, and round appearances during active Maximus Cups are recorded by the game server for linked OpenPak accounts.
 
+### Super Mario Bros. 35 (Switch)
+
+- **Online modes:** Play **35-Player Battle**, **Password Matches** (with private passcodes), and **Special Battles** online with separate matchmaking pools for each mode.
+- **Special Battles:** Rotating weekly themed Special Battles sync automatically to your console with unique course lists, starting timers, coin counts, and starting power-ups.
+- **Coin Rankings:** Browse this week's Coin Ranking, past weekly Coin Rankings, and Special Battle Coin Rankings in-game and on [openpak.org/rankings](https://openpak.org/rankings).
+- **OpenPak Rewards:** Linking your Switch to an [OpenPak account](account.md) unlocks automatic Rewards points, badges, and milestones for completing battles, finishing in the top 5, winning battles, earning 1,000+ coins in a match, and joining Special Battles, plus Super Mario Bros. 35 profile titles in the Rewards Shop.
+
 ### Animal Crossing: New Horizons (Switch)
 
 - **Weekend gift drops (`PakkaOfficial`):** OpenPak staff schedule recurring weekend gift drops sent from `PakkaOfficial` straight to your in-game mailbox as an official reward letter with an attached present. No prior island visit or console friend-list entry is required.

@@ -215,8 +215,10 @@ badge once per account.
 Specialty event modes also award **5 points** and a badge once per account on
 your first qualifying shift, run, or event: **Big Run**, **Challenge**, and
 **Eggstra Work** in **Splatoon 3**; **Daily Challenge** and **Ranked** runs in
-**Spelunky 2**; **Maximus Cup** in **Tetris 99**; and **Party Crash** in
-**ARMS**. In addition, six collector and explorer meta-badges automatically
+**Spelunky 2**; **Maximus Cup** in **Tetris 99**; **Party Crash** in **ARMS**;
+and **Special Battle** in **Super Mario Bros. 35** (which also tracks match
+milestones, top-5 finishes, battle wins, and 1,000+ coin runs). In addition, six
+collector and explorer meta-badges automatically
 award **30 points** each once you play an online session (or set an eligible
 leaderboard record) in five different titles from the collection: **Cozy
 Collector**, **Indie Co-op Collector**, **Party Collector**, **Wii U Explorer**,
