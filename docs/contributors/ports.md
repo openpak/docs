@@ -181,7 +181,7 @@ Every service unit on the primary box, the ports it publishes and its health end
 | `openpak-pikmin-3` | `nex:latest` | (host network) | - | OpenPak NEX title pikmin-3 (Wii U / 3DS, Pretendo-derived) |
 | `openpak-plants-vs-zombies` | `plants-vs-zombies:latest` | 42230/tcp, 44325/tcp | - | OpenPak PvZ Battle for Neighborville (EA redirector, Blaze, Nucleus) |
 | `openpak-plateup` | `npln:latest` | 24560/tcp | `:21129` | OpenPak PlateUp! NPLN server |
-| `openpak-playfab` | `playfab:latest` | (host network) | - | OpenPak PlayFab API + Party relay (Core Keeper, Minecraft, Grounded, Super Animal Royale) |
+| `openpak-playfab` | `playfab:latest` | (host network) | - | OpenPak PlayFab API + PubSub SignalR + Party relay (Core Keeper, Minecraft, Minecraft Dungeons, Minecraft Dungeons II, Minecraft Legends, Grounded, Super Animal Royale, DOOM + DOOM II) |
 | `openpak-pokemon-gen6` | `nex:latest` | (host network) | - | OpenPak NEX title pokemon-gen6 (Wii U / 3DS, Pretendo-derived) |
 | `openpak-pokemon-global-link` | `pokemon-global-link:latest` | none | - | OpenPak Pokemon Global Link (GTS, battle records, Global Showcase) |
 | `openpak-pokemon-home` | `pokemon-home:latest` | 127.0.0.1:20200/tcp | - | OpenPak Pokemon HOME (account-bound boxes, Pokedex, GTS, Wonder Box, Room trade) |

@@ -320,6 +320,12 @@ multiplayer sessions progresses Minecraft Legends Rewards missions to unlock
 the *Overworld Banner Bearer* badge and *Banner Hero* / *Piglin Vanquisher*
 profile titles.
 
+In **DOOM + DOOM II** on Switch, signing in unlocks online Co-op and Deathmatch
+matches through both the Match Browser and 4-character Room Codes — no separate
+Bethesda.net account is required to play online multiplayer. Playing online
+multiplayer sessions progresses DOOM + DOOM II Rewards missions and unlocks your
+first-session badge.
+
 In **Splatoon 2** and **Splatoon 3** on Switch, gear redeemed in the
 **Rewards Shop** or on [OpenSplat](https://splat.openpak.org/) queues
 automatically for pickup in-game. Talk to **Murch** in Inkopolis Square

@@ -521,6 +521,34 @@ OpenPak services:
   `game_sessions.core-keeper` (including the `first-session-core-keeper`
   mission and `badge-first-core-keeper` badge).
 
+## DOOM + DOOM II on Switch
+
+DOOM + DOOM II (`01008CB01E52E000`, update `v1.0.6` / `393216`, PlayFab TitleId
+`A0C71`) runs across two OpenPak services with zero Bethesda.net account
+requirement for online multiplayer:
+
+- **`nx-baas`:** forwards `a0c71.playfabapi.com` (including WebSocket upgrades
+  for PlayFab PubSub SignalR) to `NX_PLAYFAB_URL` (`:22650`), and serves the
+  Switch NSO membership check bridge at
+  `POST https://nso-bridge.game.idtech.services/api/token` (verifying the Switch
+  NSA JWT and returning `{"claims":{"nintendo":{"hm":true}}}`). Ensure
+  `nso-bridge.game.idtech.services` is listed under `switch.exact` in
+  `netprofile-platforms.yml` and `.nso-bridge.game.idtech.services` is in the
+  signed Switch redirect ceiling (v25+).
+- **`playfab` (`A0C71`):** serves `a0c71.playfabapi.com` for Nintendo
+  service-account login, title/user data, friends, friend tags, player reports,
+  `/CloudScript/ExecuteFunction` room codes (`PushRoomcodeItem`, `GetRoomcode`,
+  `DeleteRoomcodeItem`), PlayFab Multiplayer Lobbies (`/Lobby/*`), the PlayFab
+  PubSub SignalR hub (`POST /pubsub/negotiate` + WebSocket `GET /pubsub`
+  supporting both JSON and MessagePack Hub Protocols for real-time `lobbyChanges`
+  and subscription notifications), the Party QoS beacon (`PLAYFAB_QOS_ADDR=:3075`),
+  and the embedded PlayFab Party DTLS 1.2 / XRNM 1.5 / Cofa 3.10 relay
+  (`PLAYFAB_PARTY_ADDR=:22653`, `PLAYFAB_PARTY_HOST=<reachable host or IPv4>`).
+- **Rewards integration:** set `REWARDS_EVENTS_URL` and `REWARDS_EVENTS_KEY` on
+  `playfab` so active multi-player DOOM + DOOM II Party sessions emit
+  `game_sessions.doom-plus-doom-ii` (daily online session points and the
+  first-session badge).
+
 ## ASTRONEER on Switch
 
 ASTRONEER (`0100E63013E60000`, NEX server `2EE4D000`, PlayFab TitleId `5EA1`)
