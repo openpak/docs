@@ -326,6 +326,15 @@ Bethesda.net account is required to play online multiplayer. Playing online
 multiplayer sessions progresses DOOM + DOOM II Rewards missions and unlocks your
 first-session badge.
 
+In **Risk of Rain Returns** on Switch, signing in unlocks Quickplay matchmaking,
+Public and Friends' Lobbies, password-protected rooms, and up to 4-player online
+co-op runs (Providence Trials high scores are saved locally on your console).
+Playing online co-op, Quickplay, Friends' Lobbies, and full 4-player squad
+sessions progresses Risk of Rain Returns Rewards missions toward the *Storm
+Returner* and *Monsoon Veteran* badges, alongside *Contact Light Survivor*,
+*Petrichor V Wanderer*, and *Providence Challenger* profile titles in the
+Rewards Shop.
+
 In **Splatoon 2** and **Splatoon 3** on Switch, gear redeemed in the
 **Rewards Shop** or on [OpenSplat](https://splat.openpak.org/) queues
 automatically for pickup in-game. Talk to **Murch** in Inkopolis Square
