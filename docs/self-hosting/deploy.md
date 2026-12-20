@@ -450,8 +450,13 @@ Edition* `01006BD001E06000` on `switch-nex` port `22310`):
   `npln` (`minecraft-bedrock`) and `bedrockd`, plus `REWARDS_WALLET_URL` /
   `REWARDS_WALLET_KEY` on `bedrockd`. Co-op play, world hosting, 4-player
   worlds, gallery uploads, and featured server joins emit Rewards milestones,
-  and original OpenPak Capes + Explorers Skin Pack redeem directly from the
-  player's OpenPak Rewards wallet (`migrations/0041_minecraft_bedrock_rewards.sql`).
+  and all 47 original OpenPak Bedrock items across all 7 content types (Capes,
+  Skin Packs, Character Creator Persona pieces, Custom Emotes, Resource Packs,
+  Playable World Templates, and Behavior Add-Ons) plus 4 mission-linked profile
+  badges and 2 profile titles redeem from the player's OpenPak Rewards wallet
+  (`migrations/0041_minecraft_bedrock_rewards.sql`,
+  `migrations/0048_minecraft_bedrock_full_catalog.sql`), with recurring annual
+  UTC `MM-DD` seasonal windows gating Winter, Spring, Summer, and Autumn items.
 
 ## Core Keeper on Switch
 
