@@ -80,6 +80,7 @@ See [Repository quickstarts](quickstarts.md) for exact build and test commands, 
 | [`open-doom`](https://github.com/openpak/open-doom) | OpenDoom (`doom.openpak.org`), the community WAD mod portal and in-game Mods backend for *DOOM + DOOM II*. |
 | [`app`](https://github.com/openpak/app) | The companion app (Android published; iOS not yet). |
 | [`switch-patcher`](https://github.com/openpak/switch-patcher) | OpenPak Switch Patcher (NSP). |
+| [`switch-stream`](https://github.com/openpak/switch-stream) | Switch live streaming sysmodule (`openpak-streamd`) and Tesla/Ultrahand overlay (`openpak-stream.ovl`). |
 | [`harbor`](https://github.com/openpak/harbor) | OpenPak's Switch emulator (built on Eden). |
 | [`wiiu-patcher`](https://github.com/openpak/wiiu-patcher), [`3ds-patcher`](https://github.com/openpak/3ds-patcher), [`wii-patcher`](https://github.com/openpak/wii-patcher), [`ds-patcher`](https://github.com/openpak/ds-patcher) | Console patchers for Wii U, 3DS, Wii and DS (development track). |
 | [`ps3-patcher`](https://github.com/openpak/ps3-patcher), [`x360-patcher`](https://github.com/openpak/x360-patcher) | Console patchers for PlayStation 3 and Xbox 360 (development track; not in public alpha). |

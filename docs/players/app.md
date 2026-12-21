@@ -104,6 +104,22 @@ Sign in with an active, unsupervised adult OpenPak account. Add a friend, start 
 - **Settings and dialogs:** Preferences open full screen, and smaller dialogs slide up from the bottom.
 - **Friends list:** Message, call and view profile sit beside each friend. Remove friend and Block are in the friend's profile, under **More actions**.
 
+### Streaming from Switch or Harbor
+
+You can stream live gameplay from a Nintendo Switch or **Harbor** on your home Wi-Fi into a voice room so up to 4 friends can watch together — with game audio and no external streaming account required.
+
+1. Make sure your Nintendo Switch or Harbor and the OpenPak Community app (desktop, Android, or iOS) are on the **same Wi-Fi network**.
+2. Turn on streaming on your Switch (from the OpenPak streaming overlay) or in Harbor (**Emulation → Stream to Community App…**) and note the **6-digit pairing PIN**.
+3. Join a **Voice** room in the OpenPak Community app and choose **Stream console**.
+4. Pick your Switch or Harbor from the discovered list (or enter its local IP address if your router blocks automatic discovery) and type the 6-digit PIN.
+5. Check your private preview, adjust the **Game audio for viewers** slider, and choose **Go live to room**.
+
+Notes:
+
+- Streams run at **720p at 30 fps** and go directly from your app to up to 4 friends in the room.
+- Muting your microphone keeps game audio playing for viewers.
+- On a physical Nintendo Switch, live streaming works while playing games that support the Switch’s Capture button and does not capture the HOME Menu.
+
 ### Events and Splatfest
 
 Open **Events** from the menu to see upcoming community events. Each event has its own page with its dates and game, and the calendar has an **Event page** button for each entry. The **Splatfest** page shows the latest Splatfest for Splatoon, Splatoon 2 and Splatoon 3, with live teams, votes, wins and top players. Shortcuts: `openpak://events` and `openpak://splatfest`.
