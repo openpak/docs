@@ -57,7 +57,7 @@ sign out or close the app. They don’t sync to other devices.
 
 OpenPak Community is available for desktop, web, Android, and iOS in [OpenPak releases](https://github.com/openpak/app/releases/latest):
 
-- **Android:** Signed APK (`openpak-community-<version>-android.apk`) that updates earlier signed Android installs cleanly in place.
+- **Android:** The Google Play build requires Android 7.0 or later. The direct download supports Android 6.0 or later. Signed APK (`openpak-community-<version>-android.apk`) that updates earlier signed Android installs cleanly in place.
 - **iOS:** Unsigned arm64 `.ipa` (`openpak-community-<version>-ios-unsigned.ipa`) for developer signing or sideloading, or use Safari's "Add to Home Screen" with the web app.
 - **Linux (x64 and ARM64):** `.AppImage`, `.deb`, or `.tar.gz`
 - **Windows (x64 and ARM64):** `.exe` installer or portable `.zip`
@@ -81,7 +81,7 @@ Key features include:
 The app checks for updates automatically on desktop, Android, iOS, and web and shows an in-app banner when a new version is ready (you can also check manually under **Preferences → App updates**):
 
 - **Linux, macOS & Windows:** downloads and verifies updates automatically in the background, then restarts to apply them (or opens the verified installer on Windows and system packages).
-- **Android:** downloads and verifies the matching release APK in the background and launches the Android installer so you can update in place without losing your sign-in.
+- **Android:** Google Play handles updates for store installs. The direct download verifies the matching release APK in the background and launches the Android installer so you can update in place without losing your sign-in.
 - **iOS:** notifies you when a new version is out and opens the `.ipa` download so you can install it via AltStore, SideStore, or Sideloadly.
 - **Web:** detects when a newer version is live and offers a one-click **Reload to update** banner.
 
