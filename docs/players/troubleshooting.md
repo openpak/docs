@@ -231,6 +231,13 @@ Try another GPU driver first. Several crashes have been traced to particular dri
 A game that launches is not proof that it works online. Check its notes on the titles page,
 then report what you saw.
 
+**Unexpected software downloads after rebooting or updating Switch Patcher.**
+Older downloads from the OpenPak eShop now clear automatically once finished (or after 24 hours),
+and the console no longer shares device identity when using a blanked serial or a third-party SD
+pack. If you still see an unwanted download start after rebooting, cancel it on the HOME Menu,
+update **OpenPak Switch Patcher**, select **OpenPak** again (which refreshes your console's unique
+fallback sign-in certificate if it came from a shared SD pack), and reboot.
+
 ## Getting help (before or after login)
 
 - **Fastest first stop (OpenPak Community app):** Download the [OpenPak Community app](https://openpak.org/downloads) and check **Troubleshooting → Video guides** (`openpak://guides`) for short step-by-step walkthroughs and **Troubleshooting → Help forum** (`openpak://channel/help`) for searchable fixes across all 11 Community languages, including solutions to newly reported problems.
