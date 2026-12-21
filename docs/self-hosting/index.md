@@ -81,6 +81,16 @@ repository's `Dockerfile`. [Deploying](deploy.md) shows how.
   you list in `WEBSITE_ADMIN_ACCOUNT_IDS`.
 - Keep the redirect-ceiling signing key off every server.
 
+## Running Pakka on core
+
+Deploy one Pakka instance on the core server. Bind its host port to
+`127.0.0.1:24800`. Collect remote capacity and service failure alerts over
+SSH through NetBird. Use a dedicated key with a forced read-only command,
+pin the remote host key and disable forwarding. Keep the private key on the
+core host outside the container. Remote servers need no Pakka credentials
+or HTTP listener. Verify that core accepts a fresh capacity report before
+retiring any old remote instance.
+
 ## Upgrading Pakka storage
 
 Back up PostgreSQL before upgrading and stop old writers before starting the new service.
