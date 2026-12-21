@@ -2,6 +2,11 @@
 
 Start with the basics, then look up your error code below.
 
+If you use support chat on the website or in the Community app, include the exact error
+and what you’ve already tried. In longer chats, older messages may be shortened for the
+next reply. If a guide doesn’t help, reply to your ticket so staff can review it.
+Never share passwords or sign-in codes.
+
 ## First checks (diagnose the failing stage)
 
 Walk through these stages in order before filing a report — they tell you which layer failed
