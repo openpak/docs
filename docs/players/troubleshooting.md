@@ -243,5 +243,12 @@ then report what you saw.
   (up to 10 MB): a screenshot, a redacted log or a crash report. Answers appear there and in the
   app.
 
+Pakka can answer a simple setup question, explain a game update prompt or
+point you to a matching video and close the request. If that did not solve
+it, reply in the same ticket to reopen it for the support team. On Discord,
+start your message with the ticket number, for example `#123 I tried the
+guide and still get the same error`. Include your game version and what
+happened after you tried the steps.
+
 Never attach passwords, session tokens, game files, firmware, keys, `prod.keys`, PRODINFO,
 console dumps or raw unredacted captures.
