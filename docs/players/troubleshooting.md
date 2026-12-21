@@ -241,12 +241,15 @@ then report what you saw.
     [`harbor`](https://github.com/openpak/harbor/issues) or
     [`website`](https://github.com/openpak/website/issues)) — see
     [reporting bugs](../contributors/reporting.md) for what to include.
-  - Community help: [OpenPak Discord](https://discord.gg/dmztkueT5u) (Pakka will link you to the matching Community Video guide or Help forum topic first)
   - Account lockouts or privacy requests: [contact@openpak.org](mailto:contact@openpak.org)
-- **Signed in:** open a private request at [openpak.org/help](https://openpak.org/help). Say what
+- **Signed in:** choose **Help → New request** in the [Community app](https://openpak.org/downloads) or open a private request at [openpak.org/help](https://openpak.org/help). Say what
   happened, on which console or emulator, and what you already tried. You can attach one file
   (up to 10 MB): a screenshot, a redacted log or a crash report. Answers appear there and in the
   app.
+
+Discord no longer opens new tickets. If you have an active ticket you originally
+opened on Discord, start your private reply with its number, for example
+`#123 I tried the guide and still see the same error`.
 
 The Community app and [website](https://openpak.org/help) show the same
 support tickets. Choose **Check for a guide before sending** to look for an
