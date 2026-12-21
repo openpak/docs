@@ -243,11 +243,12 @@ then report what you saw.
   (up to 10 MB): a screenshot, a redacted log or a crash report. Answers appear there and in the
   app.
 
-Pakka can answer a simple setup question, explain a game update prompt or
-point you to a matching video and close the request. If that did not solve
-it, reply in the same ticket to reopen it for the support team. On Discord,
-start your message with the ticket number, for example `#123 I tried the
-guide and still get the same error`. Include your game version and what
+The Community app and [website](https://openpak.org/help) show the same
+support tickets. Pakka can answer a simple question about setup, game
+updates or supported features and close the request. If you still need help,
+reply in that ticket on either device. It reopens for the support team with
+your earlier messages intact. If your app has no reply box on a closed ticket,
+open the same request on the website. Include your game version and what
 happened after you tried the steps.
 
 Never attach passwords, session tokens, game files, firmware, keys, `prod.keys`, PRODINFO,
