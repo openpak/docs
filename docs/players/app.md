@@ -95,6 +95,7 @@ Sign in with an active, unsupervised adult OpenPak account. Add a friend, start 
 - **Development:** Everyone in Community can join the discussion in **#development**. Members with the developer role who can read the channel’s history also get a **Logs** shortcut for service summaries. The shortcut does not reveal private conversations.
 - **Staff notices** — In **Staff → Logs**, moderators and administrators can filter notices by service, error or moderation. They only see notices for private channels they manage. The developer shortcut keeps these notices private.
 - **Help forum:** Open **Troubleshooting → Help forum** (or open `openpak://channel/help`) to browse pinned problem guides, solutions to newly reported issues, and community answers across all 11 Community languages (`en`, `es`, `pt`, `de`, `fr`, `it`, `ja`, `ko`, `pl`, `nl`, `ru`). Official Pakka entries link straight to the matching in-app Video guide (`openpak://guides/<slug>`), and deep links (`openpak://post/<help-channel>/<id>`) open a specific Help forum topic directly. For private help, choose **Help → New request** in the Community app. Discord directs you here for new requests.
+- **Waiting for your reply** — If the support team is waiting for you and you haven’t replied within 48 hours of their last message, Pakka will leave a note and close the request. Reply in the app or on the website anytime to reopen it. Requests waiting for the team stay open.
 
 ### Using the app on a phone or tablet
 
