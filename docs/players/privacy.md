@@ -224,7 +224,9 @@ the post is removed. Everyone in the destination can read your note.
 Public Community lobbies show membership, host and player counts to eligible
 readers of the source channel. Joining exposes your membership to those readers.
 
-Staff can ask Pakka for a suggested reply or escalate a ticket to the engineering team. Suggested replies and initial ticket triage use
+Staff can ask Pakka for a suggested reply or escalate a ticket to the engineering team.
+A draft stays private until a staff member sends it. Generating one leaves your ticket open or closed as it was.
+Suggested replies and initial ticket triage use
 the ticket subject, player-visible discussion, attachment filenames, and player-visible image attachments (never internal staff notes or internal attachments).
 Staff-confirmed escalation or follow-up to the engineering team includes the player-visible
 ticket discussion and player-visible ticket attachments (images, logs, and
