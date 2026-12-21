@@ -365,6 +365,11 @@ Diablo II: Resurrected Rewards missions toward the *Horadric Hero* badge and the
 *Rogue Wanderer*, *Horadric Scholar*, *Sanctuary Slayer*, and *Lord of
 Destruction* profile titles.
 
+Find these titles under **Rewards → Shop → Profile & App → Titles**. Look for
+the green hood for *Rogue Wanderer*, the jeweled book for *Horadric Scholar*,
+the winged sword for *Sanctuary Slayer*, and the horned crown for
+*Lord of Destruction*.
+
 In **Splatoon 2** and **Splatoon 3** on Switch, gear redeemed in the
 **Rewards Shop** or on [OpenSplat](https://splat.openpak.org/) queues
 automatically for pickup in-game. Talk to **Murch** in Inkopolis Square
