@@ -224,10 +224,13 @@ Open **Rewards → Shop** to browse items you can buy now. **Coming Soon** lists
 items that go on sale later. Items you already own appear in **My items**.
 
 Under **Games**, look for the blue kart on the beach track to open **Crash Team
-Racing Nitro-Fueled**. For profile titles such as **Turbo Booster**, **Blue Fire
-Ace** and **Time Trial Champion**, open **Titles** under **Profile & App**.
-The card shows a few examples. Open it to see every available title, including
-those without artwork.
+Racing Nitro-Fueled**. Each section has its own cover, from the red kart body
+to the rack of racing outfits for **Skins**.
+
+Open **Profile & App → Titles** to browse the illustrated profile titles.
+Look for a castle for **Overworld Architect**, a lantern in a crystal cave for
+**Deep Dark Explorer** or a blue flame for **Blue Fire Ace**. The pictures help
+you find titles in the shop. Equipping one displays its name on your profile.
 
 If you only see upcoming items, clear the search and turn off **Affordable only**
 if it’s selected. Use **Refresh rewards** beside your points balance to reload
