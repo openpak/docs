@@ -337,6 +337,15 @@ Returner* and *Monsoon Veteran* badges, alongside *Contact Light Survivor*,
 *Petrichor V Wanderer*, and *Providence Challenger* profile titles in the
 Rewards Shop.
 
+In **Dinkum** on Switch, signing in unlocks online island hosting and visits for
+up to 4 players using 6-character Room Codes, Friend List discovery under
+**Open Games → Friends Only**, and native Friend Invites from the in-game
+Multiplayer menu. Playing online co-op, hosting islands, visiting other players’
+islands, and sharing a full 4-player island session progress Dinkum Rewards
+missions toward the *Outback Settler* and *Outback Pioneer* badges, alongside
+*Bush Ranger*, *Island Mayor*, and *Outback Legend* profile titles in the
+Rewards Shop.
+
 In **Moving Out 2** on Switch, signing in unlocks online co-op room hosting and
 joining for up to 4 players, console and cross-play friend lists, cross-play
 friend requests, customizable cross-play display names, recently met players,
