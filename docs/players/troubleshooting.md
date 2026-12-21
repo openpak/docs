@@ -244,7 +244,14 @@ then report what you saw.
   app.
 
 The Community app and [website](https://openpak.org/help) show the same
-support tickets. Pakka can answer a simple question about setup, game
+support tickets. Choose **Check for a guide before sending** to look for an
+answer using your subject, category and description. This leaves your draft
+open and sends no file. If the guide helps, you can leave without creating a
+ticket. Otherwise, choose **Still need help?** and describe what you tried
+and what happened. Review the text before sending. You can also submit
+directly or use the website if your app lacks this option.
+
+Pakka can answer a simple question about setup, game
 updates or supported features and close the request. If you still need help,
 reply in that ticket on either device. It reopens for the support team with
 your earlier messages intact. If your app has no reply box on a closed ticket,
