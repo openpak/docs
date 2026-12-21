@@ -81,6 +81,20 @@ repository's `Dockerfile`. [Deploying](deploy.md) shows how.
   you list in `WEBSITE_ADMIN_ACCOUNT_IDS`.
 - Keep the redirect-ceiling signing key off every server.
 
+## Upgrading Pakka storage
+
+Back up PostgreSQL before upgrading and stop old writers before starting the new service.
+Pakka creates `pakka_chat_messages` at startup. The next message in each older
+conversation moves its history into this table in one transaction. Conversation
+deletion removes those messages too. Updated publisher drafts use individual
+records in `pakka_docs` that take precedence over the original queue snapshot.
+Older binaries cannot read these updates. For rollback, stop writes and reconcile
+new activity with the backup before restoring.
+
+Use one publisher instance. Check drafts with status `uncertain` against the
+destination and audit history before resolving them. An interrupted approval
+may already have reached players.
+
 ## Community test environments
 
 Community is an optional pilot across the account website, chat service and
