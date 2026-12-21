@@ -76,8 +76,12 @@ After OpenPak is active:
 
 ## What you'll see
 
-A walkthrough from the first launch of OpenPak Switch Patcher to playing online. The wording
-below is what the tool shows on screen.
+A walkthrough from the first launch of OpenPak Switch Patcher to playing online. Switch Patcher
+automatically detects your Switch's system language and displays its screens in that language
+across all Switch system languages (English, Japanese, French, German, Italian, Spanish,
+Simplified Chinese, Traditional Chinese, Korean, Dutch, Portuguese, and Russian), falling back to
+English if needed. Saved diagnostics reports stay in English so they are easy to share when asking
+for help. The English wording below shows what appears on screen.
 
 ### 1. OpenPak Switch Patcher starts
 
