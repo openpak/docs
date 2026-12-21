@@ -45,7 +45,7 @@ Endless Challenge runs are **saved and ranked**. You can suspend a run and resum
 
 ## Multiplayer, Super Worlds, and Ninji Speedruns on Switch
 
-- **Multiplayer Versus & Co-op**: Matchmaking tracks your persistent **Versus Rating** and rank (**D** through **S+**), along with win streaks and separate **Multiplayer Co-op** clear totals that do not affect your Versus Rating.
+- **Multiplayer Versus, Co-op & Play with Friends**: Matchmaking tracks your persistent **Versus Rating** and rank (**D** through **S+**), along with win streaks and separate **Multiplayer Co-op** clear totals that do not affect your Versus Rating. You can also create a **Play with Friends** room and let friends find and join it directly from Course World.
 - **Super Worlds**: Makers can publish a Super World from World Bot, share it on their maker profile, and let other players discover, play, and save their progress across sessions.
 - **Ninji Speedruns**: Event courses support clear times, completion stamps, ghost replays, and time distribution histograms when an event is active.
 - **OpenPak Rewards**: Playing, clearing, and uploading courses, earning First Clears and World Records, receiving Likes, clearing Endless Challenge courses, winning Multiplayer Versus matches, clearing Co-op courses, publishing or completing Super Worlds, posting comments, and clearing Ninji Speedruns count toward [OpenPak Rewards](account.md) milestones, badges, and profile titles.
