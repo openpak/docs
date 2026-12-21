@@ -222,8 +222,12 @@ The [official Pakka profile](https://verse.openpak.org/users/2000000000) uses th
 
 Open **Rewards → Shop** to browse items you can buy now. **Coming Soon** lists
 items that go on sale later. Items you already own appear in **My items**.
-A category shows a few example images. Open **Titles** to see all available
-profile titles, including those without artwork.
+
+Under **Games**, look for the blue kart on the beach track to open **Crash Team
+Racing Nitro-Fueled**. For profile titles such as **Turbo Booster**, **Blue Fire
+Ace** and **Time Trial Champion**, open **Titles** under **Profile & App**.
+The card shows a few examples. Open it to see every available title, including
+those without artwork.
 
 If you only see upcoming items, clear the search and turn off **Affordable only**
 if it’s selected. Use **Refresh rewards** beside your points balance to reload
