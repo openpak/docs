@@ -93,7 +93,7 @@ Every service unit on the primary box, the ports it publishes and its health end
 | `openpak-among-us` | `among-us:latest` | (host network) | `:22600` | OpenPak Among Us (Impostor + front in one container): http 22600 behind Traefik, game udp 22603, DTLS udp 22606 |
 | `openpak-animal-crossing-new-leaf` | `nex:latest` | (host network) | - | OpenPak NEX title animal-crossing-new-leaf (Wii U / 3DS, Pretendo-derived) |
 | `openpak-astroneer` | `astroneer:latest` | none | - | OpenPak Astroneer edge service (PlayFab API) |
-| `openpak-battlenet` | `battlenet:latest` | 127.0.0.1:21500/tcp | - | OpenPak Battle.net web tier (geo, telemetry-in, account for every Blizzard title) |
+| `openpak-battlenet` | `battlenet:latest` | 127.0.0.1:21500/tcp | - | OpenPak Battle.net server: web tier (`:21500`), BGS gateway + D2R-services (`:21501`), account erasure (`:21502`), and D2R Switch game server (`:21503`, optional clean-room 5-act `/d2engine` via `BATTLENET_D2_DATA_DIR`) |
 | `openpak-bayonetta-2` | `nex:latest` | (host network) | - | OpenPak NEX title bayonetta-2 (Wii U, Pretendo-derived) |
 | `openpak-bayonetta-3` | `npln:latest` | 22290/tcp | `:21111` | OpenPak bayonetta-3 NPLN server |
 | `openpak-bcat` | `news:latest` | 127.0.0.1:20044/tcp | - | OpenPak emulator BCAT delivery |

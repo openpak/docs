@@ -355,6 +355,16 @@ host). Playing online co-op sessions, hosting crews, and completing full
 *Portal Mover* badge alongside *Smooth Mover*, *Crew Captain*, and *Dimension
 Hauler* profile titles in the Rewards Shop.
 
+In **Diablo II: Resurrected** on Switch, signing in with your OpenPak account
+unlocks online character storage (including Classic-to-Expansion character
+conversion), creating and joining online co-op games, live game browser details,
+in-game parties, emote shouts, town services, waypoints, and multi-act online
+play. Playing online sessions together, forming parties, leveling up online
+characters, defeating Act bosses, and clearing Acts automatically progress
+Diablo II: Resurrected Rewards missions toward the *Horadric Hero* badge and the
+*Rogue Wanderer*, *Horadric Scholar*, *Sanctuary Slayer*, and *Lord of
+Destruction* profile titles.
+
 In **Splatoon 2** and **Splatoon 3** on Switch, gear redeemed in the
 **Rewards Shop** or on [OpenSplat](https://splat.openpak.org/) queues
 automatically for pickup in-game. Talk to **Murch** in Inkopolis Square
