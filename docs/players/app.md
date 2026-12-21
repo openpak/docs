@@ -218,6 +218,15 @@ be missing from the preview. The original article in News is unchanged.
 
 The [official Pakka profile](https://verse.openpak.org/users/2000000000) uses the jade mascot. Check the verified badge and profile link before trusting an announcement.
 
+## Finding items in the Rewards shop
+
+Open **Rewards → Shop** to browse items you can buy now. **Coming Soon** lists
+items that go on sale later. Items you already own appear in **My items**.
+
+If you only see upcoming items, clear the search and turn off **Affordable only**
+if it’s selected. Use **Refresh rewards** beside your points balance to reload
+the shop. You can also check the [Rewards shop on the website](https://openpak.org/account/rewards?tab=shop).
+
 ## Claiming rewards
 
 If you claim several missions quickly and see a rate limit message, wait
