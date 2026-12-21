@@ -227,6 +227,10 @@ Under **Games**, look for the blue kart on the beach track to open **Crash Team
 Racing Nitro-Fueled**. Each section has its own cover, from the red kart body
 to the rack of racing outfits for **Skins**.
 
+Select a section to see individual items. Some decals share a pattern, so
+check the kart name before buying. Pictures marked **Illustration** show
+what an item does and may look different in the game.
+
 Open **Profile & App → Titles** to browse the illustrated profile titles.
 Look for a castle for **Overworld Architect**, a lantern in a crystal cave for
 **Deep Dark Explorer** or a blue flame for **Blue Fire Ace**. The pictures help
