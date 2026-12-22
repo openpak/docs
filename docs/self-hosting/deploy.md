@@ -408,7 +408,19 @@ on 2026-12-22, a Quay guest joined a Harbor survival world, mined and
 replaced sand placed by the host, then rejoined after the host saved
 and reopened the world. Both players saw the changes. This covers one
 world and two emulator clients. Wii U hosting for Switch guests and
-automatic cross-platform discovery remain unsupported.
+general cross-platform discovery remain unsupported.
+
+For automatic discovery within the configured pair, use Minecraft service
+v0.4.11 or later on both the relay and the command line. Run one
+`minecraft pairswitch -watch` process with the same account settings
+instead of supplying a gathering ID. Start it before the host opens the
+world. It checks every five seconds and lists a single open, unrestricted
+survival world while the host is alone. When the host saves and reopens
+the world or the guest leaves, wait for a fresh listing and reopen the
+Wii U Join tab. The watcher withdraws occupied, closed and ambiguous
+listings. Interrupt it normally to remove the last listing. The host's
+other Wii U friends may see the listing, but only the configured guest
+can use the relay.
 
 ## Minecraft Bedrock on Switch
 
