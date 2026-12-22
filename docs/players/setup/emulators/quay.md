@@ -10,6 +10,13 @@ to OpenPak.
 (New Super Mario Bros. U was run to in-game on 2026-10-27). The Wii U Menu and system
 applets have not been booted yet. OpenPak sign-in and private room entry have been tested on Linux.
 
+In a private test on 2026-12-22, **Minecraft: Wii U Edition** on Quay joined
+a **Minecraft: Nintendo Switch Edition** world on Harbor. Both players saw
+each other and shared block changes. The Wii U player rejoined after the host
+saved and reopened the world. This required a manually paired test room.
+Public cross-play, Wii U hosting for Switch guests and Bedrock play are
+outside this test.
+
 ## Downloads
 
 [Download Quay](https://github.com/openpak/quay/releases/latest). The setup picker offers a ZIP for Windows x64, Linux x64 or ARM, and macOS Intel or Apple silicon. Extract the entire ZIP before opening Quay. Alternatively, use the Windows installer or the Linux AppImage. On Linux, allow the AppImage to run as a program.

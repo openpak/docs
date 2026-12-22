@@ -402,8 +402,13 @@ running while joining. Interrupt it normally to withdraw the listing.
 Before repeating a trial, check that the Wii U roster includes the host.
 Older Wii U listeners can return an empty roster after withdrawal. If that
 happens, reopen the world on Switch and use its new gathering ID.
-Use a test account whose friends are all testers. This is experimental
-and does not verify world synchronization or the reverse direction.
+Use a test account whose friends are all testers. Use Minecraft service
+v0.4.10 or later for Switch multi-block updates. In a controlled test
+on 2026-12-22, a Quay guest joined a Harbor survival world, mined and
+replaced sand placed by the host, then rejoined after the host saved
+and reopened the world. Both players saw the changes. This covers one
+world and two emulator clients. Wii U hosting for Switch guests and
+automatic cross-platform discovery remain unsupported.
 
 ## Minecraft Bedrock on Switch
 

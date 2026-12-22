@@ -13,7 +13,9 @@ invitations, news and cloud saves.
 - **PlateUp!**: a Switch hosts and Harbor joins.
 - **Go-Go Town!**: a Switch hosts, Harbor joins, both play together.
 - **Minecraft: Nintendo Switch Edition**: worked in both directions between a Switch and
-  Harbor on Android.
+  Harbor on Android. In a separate private test, Harbor hosted a survival
+  world for a [Quay player](quay.md#status) on Wii U Edition. That pairing
+  is experimental and unavailable in regular friend searches.
 
 - **Castle Crashers Remastered**, **Lethal League Blaze**, **SpeedRunners** and **PAC-MAN 99**:
   played online on Harbor desktop (2026-11-03); details in the
