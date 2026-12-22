@@ -15,6 +15,8 @@ or games is allowed. You can report abuse privately through
 Search the [Help forum](https://discord.com/channels/1563490410607677582/1584941134587625702)
 before starting a post. Choose a language and platform, then share your question
 and what you’ve tried. Reply to Pakka in the same post. Leave a tag slot free.
+If Pakka can’t finish checking your question, it leaves a reply for staff review.
+Keep any extra details in the same post. You don’t need to repost.
 
 - **Open** means the question is new or reopened.
 - **Awaiting reply** means Pakka has offered help or asked for more details.
