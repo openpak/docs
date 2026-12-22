@@ -379,7 +379,12 @@ accepted friendship. The private listener accepts PUT and DELETE at
 `MINECRAFT_INTERNAL_KEY` bearer credential. A reservation counts as a
 player and sends a probe to the IPv4 address in `MINECRAFT_SERVICE_STATION`
 on a free UDP port in 22970–22979. Allow inbound traffic to the bridge on
-those ports. A reservation expires after 45 seconds without renewal.
+those ports. On a multi-address host, set `MINECRAFT_RELAY_ADDR` to the
+local Wii U relay address and port so replies use the correct interface.
+To test, set `MINECRAFT_TEST_HOST` and `MINECRAFT_TEST_GUEST` to the two
+test account IDs. Run `minecraft joinswitch -gathering ID` with the host
+alone in a loaded online survival world and the guest signed out. A
+reservation expires after 45 seconds without renewal.
 Keep request and response bodies out of logs. This test can affect the
 host's player list and does not enable cross-platform joining.
 
