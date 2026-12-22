@@ -119,13 +119,11 @@ contractual clauses or adequacy decisions.
 
 ## Parental controls and moderation limits
 
-OpenPak describes what the running code actually enforces — never more:
-
-- **Switch parental controls are not enforced in alpha:** Pairing, PIN and settings screens exist,
-  **but chat and communication restrictions are not enforced** during public alpha, and there is no
-  enforced play-timer protection yet. **Do not rely on OpenPak as a parental-control or
-  child-safety tool.** Minimum account age is **16**.
-- **Private Pakka conversations** require your consent. Withdrawing it stops new requests and asks Pakka to cancel replies in progress. This cannot recall information already sent for processing. Delete a conversation to remove its saved history and clear its temporary screening context. Staff review records are handled separately. If Pakka is busy and asks you to retry, that attempt does not use your message allowance.
+- **Switch parental controls** let you [pair a Switch, manage its PIN and review play time](app.md#switch-parental-controls).
+  The console applies the settings it last received. An alarm lets play continue.
+  Choose **Suspend software** if you want play to pause at the limit, then confirm
+  the change on the Switch. These controls do not restrict Discord or OpenPak
+  Community chat. The minimum age for an OpenPak account is **16**.
 - **Discord chat:** See [warnings, timeouts and appeals](chat-rules.md). Pakka screens message text, edits and attachment filenames across Discord server channels and threads in any language, may automatically delete confirmed piracy or high-severity posts, and may issue automatic warnings, timeouts or piracy server bans (affecting Discord only). Staff alerts, moderation review channels and private ticket threads are screened for human review only. For support in **#help**, **#ayuda**, **#ajuda** and **#bugs**, Pakka may send your question, recent channel context and screenshots to a support model to help diagnose the problem. A matching guide can answer a known question directly. Server moderation does not screen private DMs or listen to voice calls. Open new tickets in the Community app or on the website. For an active ticket originally opened on Discord, a private reply starting with its ticket number can still include a file. Leave passwords, login codes, and personal details out of screenshots.
 - **Reporting players and appealing bans:** There is no separate in-game report button and no
   separate appeal form. Use [openpak.org/help](https://openpak.org/help) (signed in) or

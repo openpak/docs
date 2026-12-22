@@ -22,15 +22,38 @@ Under **Account**, choose **Preview profile** to check your name, avatar and
 equipped items. The preview leaves out private codes, email, birthday, devices
 and play activity. Use **Privacy & presence** to choose who can see your game.
 
-Open **Account → Parental controls** for paired Switch consoles. Verify with
-your device lock on a phone or your OpenPak password on desktop and web.
-Viewing or changing a PIN requires another check. Changes may take time to
-reach a console. Check the last sync time and confirm settings on the device.
-During the [public alpha](privacy.md), play timers and communication limits
-are not enforced. OpenPak accounts require age 16 or older.
+In preview builds, **Account → Parental controls** adds weekday schedules and
+the last reported console sync time. On mobile, use your device lock to verify
+your identity. Viewing or changing a PIN requires a fresh check.
 
 Discord is optional. [Choose game chats or find help videos](start-here.md#find-games-and-videos-on-discord)
 without changing your in-game friends or invitations.
+
+## Switch parental controls
+
+In OpenPak Community v0.49.0, open **Preferences → Parental Controls** and
+confirm your OpenPak password. You can use these controls in the regular
+Community layout.
+
+1. Choose **Mint pairing code** to generate a temporary code. Enter it in the
+   parental controls setup on your Switch. If the code expires, generate a new one.
+2. Select your paired console. Use **View PIN** or **Set PIN** to manage its PIN.
+   Keep the PIN and pairing code private.
+3. Open **Restrictions**. Turn on **Daily play limit** and choose how long
+   play can continue each day. You can also set a **Bedtime alarm**.
+4. Choose **Show alarm** for a reminder that lets play continue, or
+   **Suspend software** to pause the game when the limit is reached.
+   Select **Save restrictions**.
+5. Connect the Switch to the internet so it can receive the changes. Check
+   the settings on the console before relying on them. If a game continues
+   after a reminder, check which option you selected and let the console sync again.
+
+**Restrictions** also includes age ratings, online communication, social posting
+and VR mode. Check each restriction on the Switch after saving.
+
+Choose **7-day activity** to see recent play time reported by that Switch.
+Activity can lag while the console is offline. Switch controls do not manage
+Discord or OpenPak Community chat. See [privacy and account limits](privacy.md#parental-controls-and-moderation-limits).
 
 ## Connection problems and message drafts
 

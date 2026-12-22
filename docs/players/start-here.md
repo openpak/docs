@@ -94,9 +94,7 @@ You can inspect linked devices and revoke any link or session at any time on
 - **Partial alpha features:** Presence, game invitations, matchmaking and cloud saves are still
   partial. Joining a game directly from an invitation does not work in every title yet, and
   restoring a Harbor cloud save onto a physical Switch has not been verified yet.
-- **Parental controls are not enforced:** On Switch, chat and communication restrictions are not enforced yet
-  during alpha. Do not rely on OpenPak for parental enforcement (see
-  [privacy, usage and support](privacy.md#parental-controls-and-moderation-limits)).
+- **Switch parental controls.** [Pair your console](app.md#switch-parental-controls) to manage its PIN, review recent activity and choose a reminder or software suspension at the daily limit.
 
 ## 5. Keeping updated
 

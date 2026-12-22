@@ -58,9 +58,9 @@ By creating an account you agree to the [Terms](https://openpak.org/terms) and t
 [Privacy policy](https://openpak.org/privacy). In short: no piracy, no cheating that affects
 other players, no attacks on the network, and no harassment.
 
-- **Minimum age is 16**, and **Switch parental controls are not enforced during public alpha**
-  (chat and communication restrictions are not enforced yet). Do not rely on OpenPak for child-safety or
-  play-time enforcement.
+- **Minimum age is 16** for an OpenPak account. [Switch parental controls](app.md#switch-parental-controls)
+  apply on the paired console. Check that it has received your settings.
+  Discord and OpenPak Community chat have separate controls.
 - **Best-effort volunteer support:** there are no staffed support hours or uptime guarantees.
   See [privacy, usage and support](privacy.md) for the full disclosures.
 

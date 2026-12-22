@@ -134,7 +134,7 @@ publishing. The sample contains no playable festival content.
   [`nx-common`](https://github.com/openpak/nx-common) (shared Switch library) ·
   [`nx-baas`](https://github.com/openpak/nx-baas) (accounts, device auth, linking, friends) ·
   [`nx-penne`](https://github.com/openpak/nx-penne) (push channel & invitations) ·
-  [`nx-pctl`](https://github.com/openpak/nx-pctl) (parental controls — fixed-allow in alpha) ·
+  [`nx-pctl`](https://github.com/openpak/nx-pctl) (Switch pairing, PIN and restriction sync, play activity) ·
   [`nx-bcat`](https://github.com/openpak/nx-bcat) (News & BCAT) ·
   [`nx-shop`](https://github.com/openpak/nx-shop) (native homebrew eShop)
 - **Maturity:** Active (public alpha) · **Licence:** AGPL-3.0-only

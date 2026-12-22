@@ -68,7 +68,7 @@ up OpenPak for a specific game.
   [status.openpak.org](https://status.openpak.org) for outages.
 - **Partial features are partial.** A game that starts online is not proof that every mode
   works. Game invitations are delivered, but joining a game from one does not always work yet.
-- **Parental controls are not enforced.** On Switch, chat and communication restrictions are not enforced during alpha. See [privacy, usage and support](privacy.md#parental-controls-and-moderation-limits).
+- **Switch parental controls.** [Set a daily limit or bedtime alarm](app.md#switch-parental-controls) and check the settings on the console. These controls do not manage Discord or Community chat.
 - **Bans by the vendor are possible.** Read [before you start](before-you-start.md).
 - **You must be at least 16** to create an account.
 

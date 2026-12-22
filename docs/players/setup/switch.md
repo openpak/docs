@@ -323,9 +323,9 @@ See [cloud saves](../cloud-saves.md) for managing your uploaded saves.
 
 - Presence, invitations, matchmaking and direct player connections are partial; joining a game from an
   invitation does not always work yet.
-- Switch parental controls do not enforce chat or communication restrictions during public
-  alpha and are not a parental enforcement system (see
-  [privacy, usage and support](../privacy.md#parental-controls-and-moderation-limits)).
+- [Switch parental controls](../app.md#switch-parental-controls) apply on the console after it syncs.
+  **Show alarm** lets play continue. Choose **Suspend software** to pause the game at the limit.
+  These settings do not control Discord or OpenPak Community chat.
 - Only the firmware versions listed under [What you need](#what-you-need) are supported.
 - An unmanaged Loader can stop eShop titles from launching. Before enabling
   HOC, remove other Loader overrides and manual `kip1=atmosphere/kips/hoc.kip`
