@@ -157,3 +157,23 @@ If something fails during setup, before you can even sign in, use these public r
 
 **Redaction rule:** never attach `prod.keys`, `PRODINFO`, firmware, game files, passwords,
 session cookies, auth tokens or raw unredacted captures to any report.
+
+
+## Find games and videos on Discord
+
+For Russian-language chat, open [#русский](https://discord.com/channels/1563490410607677582/1584874204019425341) under **Community**. Use **Browse Channels** if it is hidden.
+
+On [OpenPak Discord](https://discord.gg/dmztkueT5u), open **Channels & Roles** and
+choose **Customize**. Choose a console under **game channel collections** to see
+its games forum and featured chats. For just one game, use the individual game
+questions instead. Splatoon 2 is under **additional Switch games**. You can
+change your choices later. If you follow both a game and its console, clear both
+choices to hide the game.
+
+Look under **HELP** for [🎬・help-videos](https://discord.com/channels/1563490410607677582/1584873543865466880).
+Search by topic or error code, or select a tag. Each post groups the available
+languages for one guide. Select the video link in your language to watch it.
+You can also watch in the OpenPak app under **Troubleshooting → Video guides**.
+
+Keep personal details out of Discord. For a private request, open **Help → New
+request** in the app. You can use OpenPak and get help without joining Discord.

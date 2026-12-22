@@ -11,6 +11,27 @@ The sign-in screen uses the same OpenPak wordmark as the website. After sign-in,
 the highlighted icon in the bottom bar marks your current tab. From **Account**,
 tap **Saves** in the cloud storage prompt to check your allowance and connect a drive.
 
+## Try the Companion layout in preview builds
+
+If you see **Companion** in the sidebar, select it to open Home, Friends,
+Invitations, Titles, Saves and Account. **Community** brings back the full
+sidebar. Your choice is saved for your account on this device. Opening the
+invitation list leaves your console invitations in place.
+
+Under **Account**, choose **Preview profile** to check your name, avatar and
+equipped items. The preview leaves out private codes, email, birthday, devices
+and play activity. Use **Privacy & presence** to choose who can see your game.
+
+Open **Account → Parental controls** for paired Switch consoles. Verify with
+your device lock on a phone or your OpenPak password on desktop and web.
+Viewing or changing a PIN requires another check. Changes may take time to
+reach a console. Check the last sync time and confirm settings on the device.
+During the [public alpha](privacy.md), play timers and communication limits
+are not enforced. OpenPak accounts require age 16 or older.
+
+Discord is optional. [Choose game chats or find help videos](start-here.md#find-games-and-videos-on-discord)
+without changing your in-game friends or invitations.
+
 ## Connection problems and message drafts
 
 After sign-in, the icon at the top of each screen shows your connection.

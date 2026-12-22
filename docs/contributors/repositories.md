@@ -78,7 +78,9 @@ See [Repository quickstarts](quickstarts.md) for exact build and test commands, 
 | [`open-smash`](https://github.com/openpak/open-smash) | OpenSmash (`smash.openpak.org`), the Shared Content catalogue for *Super Smash Bros. Ultimate*. |
 | [`open-crossing`](https://github.com/openpak/open-crossing) | OpenCrossing (`crossing.openpak.org`), the Custom Designs, Dream Islands and Happy Home Network catalogue for *Animal Crossing: New Horizons*. |
 | [`open-doom`](https://github.com/openpak/open-doom) | OpenDoom (`doom.openpak.org`), the community WAD mod portal and in-game Mods backend for *DOOM + DOOM II*. |
-| [`app`](https://github.com/openpak/app) | The companion app (Android published; iOS not yet). |
+| [`app`](https://github.com/openpak/app) | Companion and Community for desktop, web, Android and iOS. |
+| `staff` | Separate staff console pilot for support, moderation and operations. |
+| `discord` | Discord extension pilot for game roles, events, finding players and reports. |
 | [`switch-patcher`](https://github.com/openpak/switch-patcher) | OpenPak Switch Patcher (NSP). |
 | [`switch-stream`](https://github.com/openpak/switch-stream) | Switch live streaming sysmodule (`openpak-streamd`) and Tesla/Ultrahand overlay (`openpak-stream.ovl`). |
 | [`harbor`](https://github.com/openpak/harbor) | OpenPak's Switch emulator (built on Eden). |
