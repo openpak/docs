@@ -13,14 +13,20 @@ The sign-in screen uses the same OpenPak wordmark as the website. After sign-in,
 the highlighted icon in the bottom bar marks your current tab. From **Account**,
 tap **Saves** in the cloud storage prompt to check your allowance and connect a drive.
 
-## Choose your layout
+## Getting around the mobile preview
 
-In builds after v0.49.0, **Companion** opens by default if you haven’t chosen
-a layout. It puts Home, Friends, Invitations, Titles, Saves and Account together.
-Choose **Community** to open the full channel list. Select **Companion** in
-the sidebar to switch back. The app remembers your choice for this account
-on this device. If you have v0.49.0, you’ll still see Community. Opening the
-invitation list leaves your console invitations in place.
+On Android and iPhone, Companion opens on **Home** even if you previously
+chose Community. Public game chats are on [Discord](start-here.md#find-games-and-videos-on-discord).
+There’s no layout switcher in the mobile preview.
+
+- **Home** shows recent games and shortcuts to invitations.
+- **Friends** brings friend requests and game invitations together. Opening the list leaves your console invitations in place.
+- **Titles** lets you find a game and open its details.
+- **Saves** lets you manage cloud storage.
+- **Account** has your profile, privacy settings and parental controls.
+
+Use the speech bubbles at the top for private and group messages, the gift
+for Rewards and the bell for mentions. Use the back arrow to leave these screens.
 
 Under **Account**, choose **Preview profile** to check your name, avatar and
 equipped items. The preview leaves out private codes, email, birthday, devices
@@ -103,7 +109,7 @@ sign out or close the app. They don’t sync to other devices.
 
 ## OpenPak Community
 
-OpenPak Community is available for desktop, web, Android, and iOS in [OpenPak releases](https://github.com/openpak/app/releases/latest):
+These instructions cover [earlier releases](https://github.com/openpak/app/releases) with the Community layout. The mobile preview uses the five tabs described above.
 
 - **Android:** The Google Play build requires Android 7.0 or later. The direct download supports Android 6.0 or later. Signed APK (`openpak-community-<version>-android.apk`) that updates earlier signed Android installs cleanly in place.
 - **iOS:** Unsigned arm64 `.ipa` (`openpak-community-<version>-ios-unsigned.ipa`) for developer signing or sideloading, or use Safari's "Add to Home Screen" with the web app.
@@ -142,7 +148,7 @@ Sign in with an active, unsupervised adult OpenPak account. Add a friend, start 
 - **Video guides:** Open **Troubleshooting → Video guides** (or open `openpak://guides`) to browse 15 short voiced walkthroughs with burned-in captions covering Switch Patcher setup, safe firmware updates, common error codes (`2123-0011`, `2321-4992`, `2618-0201`, `2810-1224`, `2124-3001`), OpenPak Rewards, and bug reporting. Guides are searchable by topic or error code and available in 10 languages (`en`, `es`, `pt`, `de`, `fr`, `it`, `ja`, `ko`, `pl`, `nl`).
 - **Development:** Everyone in Community can join the discussion in **#development**. Members with the developer role who can read the channel’s history also get a **Logs** shortcut for service summaries. The shortcut does not reveal private conversations.
 - **Player support** — Keep using **Support Tickets** in the app to ask for help and read replies.
-- **Staff access** — In builds after v0.49.0, staff members can open [OpenPak Staff](https://staff.openpak.org/) from **Account** in Companion or the Community sidebar. Sign in separately with two-step verification to see your queues, staff chat and activity logs. In the Android and iPhone Staff previews, use the bottom bar to switch tools. After leaving an active session, unlock it with your fingerprint, face or device passcode. You can also sign out and sign in again. The bell enables ticket and report alerts while Staff is open and unlocked. Alerts show a count and leave out private details. Players only need the regular OpenPak app. Older builds still have the embedded tools.
+- **Staff access** — In builds after v0.49.0, staff members can open [OpenPak Staff](https://staff.openpak.org/) from **Account** in Companion. Sign in separately with two-step verification to see your queues, staff chat and activity logs. In the Android and iPhone Staff previews, use the bottom bar to switch tools. After leaving an active session, unlock it with your fingerprint, face or device passcode. You can also sign out and sign in again. The bell enables ticket and report alerts while Staff is open and unlocked. Alerts show a count and leave out private details. Players only need the regular OpenPak app. Older builds still have the embedded tools.
 - **Help forum:** Open **Troubleshooting → Help forum** (or open `openpak://channel/help`) to browse pinned problem guides, solutions to newly reported issues, and community answers across all 11 Community languages (`en`, `es`, `pt`, `de`, `fr`, `it`, `ja`, `ko`, `pl`, `nl`, `ru`). Official Pakka entries link straight to the matching in-app Video guide (`openpak://guides/<slug>`), and deep links (`openpak://post/<help-channel>/<id>`) open a specific Help forum topic directly. For private help, choose **Help → New request** in the Community app. Discord directs you here for new requests.
 - **Waiting for your reply** — If the support team is waiting for you and you haven’t replied within 48 hours of their last message, Pakka will leave a note and close the request. Reply in the app or on the website anytime to reopen it. Requests waiting for the team stay open.
 
