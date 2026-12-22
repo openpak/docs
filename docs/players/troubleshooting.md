@@ -240,6 +240,8 @@ fallback sign-in certificate if it came from a shared SD pack), and reboot.
 
 ## Getting help (before or after login)
 
+- **Discord** — Ask in **#help**, **#ayuda** or **#ajuda**. Use **#bugs** for reproducible problems. Pakka can link a relevant video or ask for more details. [How public support works](chat-rules.md#getting-help)
+
 - **Fastest first stop (OpenPak Community app):** Download the [OpenPak Community app](https://openpak.org/downloads) and check **Troubleshooting → Video guides** (`openpak://guides`) for short step-by-step walkthroughs and **Troubleshooting → Help forum** (`openpak://channel/help`) for searchable fixes across all 11 Community languages, including solutions to newly reported problems.
 - **Without signing in:**
   - Recovery & uninstall steps: [Start here — Uninstall and recovery](start-here.md#6-uninstall-and-recovery)

@@ -12,11 +12,16 @@ or games is allowed. You can report abuse privately through
 
 ## Getting help
 
-Look for Pakka’s guide in **#help** (English), **#ayuda** (Spanish) or
-**#ajuda** (Portuguese). After ten new player messages and a minute of
-quiet, Pakka moves the guide to the bottom without sending a notification.
-It moves at most once every 15 minutes. Pakka does not answer individual
-help requests or review screenshots on Discord.
+Ask in **#help** (English), **#ayuda** (Spanish) or **#ajuda** (Portuguese).
+For a bug, use **#bugs** and include your device, version, what you did and
+what happened. Pakka can answer in the channel, link a matching video and
+flag a reproducible bug for staff. Reply directly to Pakka if you already
+tried a suggestion. The guide in each help channel still moves down quietly
+after ten player messages and a minute of quiet, at most once every 15 minutes.
+
+You can also [browse the video guides on Discord](https://discord.com/channels/1563490410607677582/1584873543865466880).
+Keep private details out of public posts. Pakka can review screenshots shared
+in these support channels. Crop out names, codes and account information.
 
 In [OpenPak Community](https://openpak.org/downloads), try **Troubleshooting → Video guides**
 or the **Help forum**. For private support, choose **Help → New request**
@@ -30,8 +35,10 @@ and personal details out of messages and screenshots.
 strikes. Only messages sent from this moment count, even if an earlier
 message is reviewed later. Existing restrictions expire as scheduled.
 
-Pakka checks flagged messages, edits and attachment filenames in context and
-in any language. A second check or a moderator must confirm a warning or
+Pakka screens member messages, edits and attachment filenames across the
+server, including forum posts, threads and text chat in voice channels.
+It does not listen to voice calls. Staff alerts, moderation review channels
+and private ticket threads are screened for human review only. A second check or a moderator must confirm a warning or
 automated action. When confirmed, Pakka automatically deletes piracy posts and
 high-severity violations (such as scams, doxxing, explicit material, threats or
 hate speech). A private warning tells you what to change and gives you a case
