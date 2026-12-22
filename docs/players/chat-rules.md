@@ -29,6 +29,16 @@ or [open a request on the website](https://openpak.org/help).
 Include the error code and what you tried. Leave passwords, login codes
 and personal details out of messages and screenshots.
 
+## Optional Discord linking
+
+You can play online, ask for public help and report a safety concern without linking Discord. If you see **Link Discord** in [Account → Linked platforms](https://openpak.org/account#devices), check that you’re signed in with the right OpenPak account and authorize your own Discord account. Companion opens the same page from **Preferences → Account** when linking is enabled.
+
+In the pilot, Pakka adds a public **✅ Verified Player** role for linked players. Choose any console and game roles you want others to see, then save. Your play history doesn’t choose them for you. Changes can take a few minutes. Unlinking removes verification and roles added by Pakka. Roles you already had stay in place.
+
+Linking can earn **5 points once** per OpenPak account and Discord identity. If you already linked, or Rewards was unavailable, save your choices again. Check your points history. Unlinking and relinking won’t earn a second bonus.
+
+Where the pilot commands are enabled, linking lets you find a group, sign up for selected tournaments and privately check your profile, play stats, points and support tickets. You can still leave a group or withdraw without a link. Never post account details in a public channel.
+
 ## How warnings work
 
 **Effective 14 December 2026 at 09:11 UTC.** Everyone starts with zero

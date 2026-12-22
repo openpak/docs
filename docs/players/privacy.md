@@ -199,6 +199,12 @@ storage, toggle app notifications and delete your account directly from
 [openpak.org/account](https://openpak.org/account). For data access/export, correction, deletion
 help or privacy questions, email [contact@openpak.org](mailto:contact@openpak.org).
 
+## Optional Discord account link
+
+Linking connects your Discord user ID and username to your OpenPak account. In the pilot, other server members can see your Verified Player role and any console or game roles you choose. Pakka checks active links to keep roles up to date. It records which roles it added so it can remove them when you unlink. Authorized moderators reviewing a reported Discord message can see the linked account and recent moderation actions when the link predates the report. A report alone does not impose an account penalty.
+
+Rewards keeps a hashed Discord identifier with your account to prevent repeat link bonuses. This record survives unlinking and is erased with your Rewards account data. You can [manage the link](https://openpak.org/account#devices) without losing access to online play.
+
 ## Community pilot
 
 The optional pilot stores membership, roles, posts, room membership, reactions,
@@ -233,7 +239,13 @@ ticket discussion and player-visible ticket attachments (images, logs, and
 files) so engineering can investigate, while internal staff notes and internal
 note attachments remain excluded.
 
-### Community pilot preferences
+### Optional Discord account link
+
+Linking connects your Discord user ID and username to your OpenPak account. In the pilot, other server members can see your Verified Player role and any console or game roles you choose. Pakka checks active links to keep roles up to date. It records which roles it added so it can remove them when you unlink. Authorized moderators reviewing a reported Discord message can see the linked account and recent moderation actions when the link predates the report. A report alone does not impose an account penalty.
+
+Rewards keeps a hashed Discord identifier with your account to prevent repeat link bonuses. This record survives unlinking and is erased with your Rewards account data. You can [manage the link](https://openpak.org/account#devices) without losing access to online play.
+
+## Community pilot preferences
 
 Following a channel stores the channel and your account together. Unfollow
 to remove the preference. A game reminder stores your account, the event ID
