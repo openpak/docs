@@ -35,7 +35,7 @@ There’s no layout switcher in the mobile app.
 
 - **Home** shows recent games and shortcuts to Lobbies, Invitations and Events.
 - **Friends** brings friend requests and game invitations together. Opening the list leaves your console invitations in place.
-- **Titles** lets you find a game and open its details.
+- **Titles** shows each game’s full cover beside its name, console and status. Tap a game to open its details.
 - **Saves** lets you manage cloud storage.
 - **Account** has your profile, privacy settings and parental controls.
 
