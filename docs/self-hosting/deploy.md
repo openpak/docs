@@ -351,6 +351,18 @@ batch applies none of its writes. A missing document on a read alone does
 not establish that a write failed. Keep player identifiers and payloads
 out of support reports.
 
+## Minecraft Legacy Console Edition world inspection
+
+For Nintendo Switch Edition, point `MINECRAFT_SWITCH_NEX_URL` at the private
+`switch-nex` Minecraft HTTP listener on port 22312. Supply its `NX_INTERNAL_KEY`
+as `MINECRAFT_SWITCH_KEY` to the inspection process only. Run
+`minecraft switchworlds` to check occupancy and compare the size and version
+of each verified host's game data with Wii U Edition. The command reads
+`GET /internal/minecraft/gatherings`. Keep that endpoint off the public network.
+
+A matching size and version do not prove that the two editions can play
+together. Cross-platform joining is not available yet.
+
 ## Minecraft Bedrock on Switch
 
 Deploy playfab v0.4.3 or later before nx-baas v0.62.21 or later.
