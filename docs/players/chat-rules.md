@@ -1,5 +1,7 @@
 # Discord chat rules and appeals
 
+For a link to Community support, type `@Pakka help` in **#help**. Pakka posts the link at most once every ten minutes for the whole channel. Ordinary messages, screenshots and mentions alone get no automatic help reply.
+
 Keep disagreements about the game. Avoid personal attacks, repeated unwanted
 messages, spam and explicit material. Never share someone else's private
 details, threaten people or post scams. Piracy is prohibited in any language:
