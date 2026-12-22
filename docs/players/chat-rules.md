@@ -29,6 +29,17 @@ its suggestion. Staff can mark a report **Investigating**, **Confirmed**,
 the original reporter there. Older reports remain in **bugs-archive**.
 Use [private support](https://openpak.org/help) for sensitive issues.
 
+### Suggesting an improvement
+
+Search the [Suggestions forum](https://discord.com/channels/1563490410607677582/1582070747428430004)
+and give an existing idea a 👍 if you’d like to see it happen. For a new idea,
+pick a tag and describe one change, who it helps and how you’d use it.
+Pakka replies automatically to new posts and may suggest a similar discussion.
+Staff review popular ideas each week. Votes help set priorities but don’t
+guarantee a release. Pakka mentions the author in the post when staff update
+its status. When staff link a duplicate, both discussions stay available.
+Use [Bugs](#reporting-a-bug) for something that stopped working.
+
 ### Help guides
 
 The guide in each help channel still moves down quietly
