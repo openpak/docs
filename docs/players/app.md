@@ -11,11 +11,13 @@ The sign-in screen uses the same OpenPak wordmark as the website. After sign-in,
 the highlighted icon in the bottom bar marks your current tab. From **Account**,
 tap **Saves** in the cloud storage prompt to check your allowance and connect a drive.
 
-## Try the Companion layout in preview builds
+## Choose your layout
 
-If you see **Companion** in the sidebar, select it to open Home, Friends,
-Invitations, Titles, Saves and Account. **Community** brings back the full
-sidebar. Your choice is saved for your account on this device. Opening the
+In builds after v0.49.0, **Companion** opens by default if you haven’t chosen
+a layout. It puts Home, Friends, Invitations, Titles, Saves and Account together.
+Choose **Community** to open the full channel list. Select **Companion** in
+the sidebar to switch back. The app remembers your choice for this account
+on this device. If you have v0.49.0, you’ll still see Community. Opening the
 invitation list leaves your console invitations in place.
 
 Under **Account**, choose **Preview profile** to check your name, avatar and
