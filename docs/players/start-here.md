@@ -168,6 +168,13 @@ questions instead. Splatoon 2 is under **additional Switch games**. You can
 change your choices later. If you follow both a game and its console, clear both
 choices to hide the game.
 
+For a question, search [❓・help](https://discord.com/channels/1563490410607677582/1584941134587625702)
+first. Start one post per question. Choose your language and platform,
+include the game and exact error, and tell us what you tried. Pakka replies in
+your post. Reply to Pakka for follow-up questions. Add **Solved** when the fix
+works. The former help, ayuda and ajuda chats remain searchable as read-only
+archives.
+
 Look under **HELP** for [🎬・help-videos](https://discord.com/channels/1563490410607677582/1584873543865466880).
 Search by topic or error code, or select a tag. Each post groups the available
 languages for one guide. Select the video link in your language to watch it.

@@ -240,9 +240,9 @@ fallback sign-in certificate if it came from a shared SD pack), and reboot.
 
 ## Getting help (before or after login)
 
-- **Discord** — Ask in **#help**, **#ayuda** or **#ajuda**. Use **#bugs** for reproducible problems. Pakka can link a relevant video or ask for more details. [How public support works](chat-rules.md#getting-help)
+- **Discord** — Choose your language and platform in the [Help forum](https://discord.com/channels/1563490410607677582/1584941134587625702). Use **#bugs** for reproducible problems. Pakka can link a relevant video or ask for more details. [How public support works](chat-rules.md#getting-help)
 
-- **Fastest first stop (OpenPak Community app):** Download the [OpenPak Community app](https://openpak.org/downloads) and check **Troubleshooting → Video guides** (`openpak://guides`) for short step-by-step walkthroughs and **Troubleshooting → Help forum** (`openpak://channel/help`) for searchable fixes across all 11 Community languages, including solutions to newly reported problems.
+- Watch [help videos on Discord](https://discord.com/channels/1563490410607677582/1584873543865466880) or open **Account → Video guides** in Companion.
 - **Without signing in:**
   - Recovery & uninstall steps: [Start here — Uninstall and recovery](start-here.md#6-uninstall-and-recovery)
   - Public bug report in the matching repository (for example
@@ -251,7 +251,7 @@ fallback sign-in certificate if it came from a shared SD pack), and reboot.
     [`website`](https://github.com/openpak/website/issues)) — see
     [reporting bugs](../contributors/reporting.md) for what to include.
   - Account lockouts or privacy requests: [contact@openpak.org](mailto:contact@openpak.org)
-- **Signed in:** choose **Help → New request** in the [Community app](https://openpak.org/downloads) or open a private request at [openpak.org/help](https://openpak.org/help). Say what
+- **Signed in:** choose **Account → Help & support** in Companion or open a private request at [openpak.org/help](https://openpak.org/help). Say what
   happened, on which console or emulator, and what you already tried. You can attach one file
   (up to 10 MB): a screenshot, a redacted log or a crash report. Answers appear there and in the
   app.

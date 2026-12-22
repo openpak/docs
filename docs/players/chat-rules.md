@@ -12,7 +12,9 @@ or games is allowed. You can report abuse privately through
 
 ## Getting help
 
-Ask in **#help** (English), **#ayuda** (Spanish) or **#ajuda** (Portuguese).
+Search the [Help forum](https://discord.com/channels/1563490410607677582/1584941134587625702)
+before starting a post. Choose a language and platform, then share your question
+and what you’ve tried. Reply to Pakka in your post and add **Solved** when it works.
 
 ### Reporting a bug
 
@@ -42,15 +44,13 @@ Use [Bugs](#reporting-a-bug) for something that stopped working.
 
 ### Help guides
 
-The guide in each help channel still moves down quietly
-after ten player messages and a minute of quiet, at most once every 15 minutes.
+Pakka links to the matching video post when it recognizes a problem.
 
 You can also [browse the video guides on Discord](https://discord.com/channels/1563490410607677582/1584873543865466880).
 Keep private details out of public posts. Pakka can review screenshots shared
 in these support channels. Crop out names, codes and account information.
 
-In [OpenPak Community](https://openpak.org/downloads), try **Troubleshooting → Video guides**
-or the **Help forum**. For private support, choose **Help → New request**
+In Companion, open **Account → Video guides**. For private support, choose **Account → Help & support**
 or [open a request on the website](https://openpak.org/help).
 Include the error code and what you tried. Leave passwords, login codes
 and personal details out of messages and screenshots.
