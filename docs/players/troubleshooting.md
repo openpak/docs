@@ -56,12 +56,44 @@ card. It contains the patcher version and check results. It excludes addresses, 
 details and packet contents. Nothing is uploaded automatically. Share just that file,
 the error code, game version and whether another network helped.
 
-OpenPak is testing an automatic backup connection for **Mario Kart 8 Deluxe**,
-**Mario Party Superstars**, **Mario Golf: Super Rush**, **Mario Strikers: Battle
-League** and **Super Mario 3D World + Bowser’s Fury**. There’s nothing to turn on.
-You may still have trouble joining or finishing a match on NAT Type F. If you
-report a disconnect, include the time and time zone and whether it happened
-while joining a room or during play.
+### Automatic backup connections on Switch
+
+Games still try to connect players directly first. If two players need a
+backup connection, both games must ask for it before OpenPak can match
+them that way. There’s nothing to turn on. A game may use this option in
+some modes and skip it in others.
+
+OpenPak is testing this option for the following games. A listing here
+doesn’t guarantee that you can join or finish a match on NAT Type F.
+
+- Animal Crossing: New Horizons
+- ARMS
+- Clubhouse Games: 51 Worldwide Classics
+- Don’t Starve Together
+- Duck Game
+- Full Metal Furies
+- Gang Beasts
+- Heroes of Hammerwatch
+- Kirby’s Dream Buffet
+- Lethal League Blaze
+- Luigi’s Mansion 3
+- Mario Golf: Super Rush
+- Mario Kart 8 Deluxe
+- Mario Party Superstars
+- Mario Strikers: Battle League
+- Mario Tennis Aces
+- Monopoly for Nintendo Switch
+- Risk of Rain 2
+- SpeedRunners
+- Splatoon 2
+- Streets of Rage 4
+- Super Mario 3D World + Bowser’s Fury
+- Super Mario Maker 2
+
+If you report a disconnect, include the game, mode, version, error code,
+time and time zone. Tell us whether it happened while joining or during
+play. For Super Smash Bros. Ultimate, specify Quickplay or Battle Arena.
+Automatic backup connections haven’t been confirmed for that game.
 
 ### Among Us signs in but cannot open a room
 
