@@ -378,7 +378,7 @@ accepted friendship. The private listener accepts PUT and DELETE at
 `/internal/minecraft/peer`. Only the trusted bridge should hold the
 `MINECRAFT_INTERNAL_KEY` bearer credential. A reservation counts as a
 player and sends a probe to the IPv4 address in `MINECRAFT_SERVICE_STATION`
-on a free UDP port in 3658–3667. Allow inbound traffic to the bridge on
+on a free UDP port in 22970–22979. Allow inbound traffic to the bridge on
 those ports. A reservation expires after 45 seconds without renewal.
 Keep request and response bodies out of logs. This test can affect the
 host's player list and does not enable cross-platform joining.
