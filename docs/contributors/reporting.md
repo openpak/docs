@@ -5,6 +5,11 @@ during the alpha.
 
 ## Where to report
 
+For a public report on Discord, [search the Bugs forum](https://discord.com/channels/1563490410607677582/1584910120129794158)
+and follow the [posting guide](../players/chat-rules.md#reporting-a-bug).
+If a repository issue already exists, include its link.
+
+
 | Problem | Where |
 | --- | --- |
 | A game does not work | An issue in the repository that serves it. The game's entry on [openpak.org/titles](https://openpak.org/titles) says which service that is. |

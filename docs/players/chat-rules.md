@@ -13,10 +13,25 @@ or games is allowed. You can report abuse privately through
 ## Getting help
 
 Ask in **#help** (English), **#ayuda** (Spanish) or **#ajuda** (Portuguese).
-For a bug, use **#bugs** and include your device, version, what you did and
-what happened. Pakka can answer in the channel, link a matching video and
-flag a reproducible bug for staff. Reply directly to Pakka if you already
-tried a suggestion. The guide in each help channel still moves down quietly
+
+### Reporting a bug
+
+Search the [Bugs forum](https://discord.com/channels/1563490410607677582/1584910120129794158)
+first. If someone has the same issue, add your details to their post.
+Otherwise, create one post per issue and choose a platform and issue type.
+Include your device, version, steps to reproduce, what you expected and
+what happened. Remove private details from screenshots.
+
+Pakka acknowledges new posts automatically, suggests possible matches and
+can link a relevant video. Reply to Pakka in the same post if you’ve tried
+its suggestion. Staff can mark a report **Investigating**, **Confirmed**,
+**Duplicate** or **Fixed**. When staff mark a post **Fixed**, Pakka mentions
+the original reporter there. Older reports remain in **bugs-archive**.
+Use [private support](https://openpak.org/help) for sensitive issues.
+
+### Help guides
+
+The guide in each help channel still moves down quietly
 after ten player messages and a minute of quiet, at most once every 15 minutes.
 
 You can also [browse the video guides on Discord](https://discord.com/channels/1563490410607677582/1584873543865466880).
