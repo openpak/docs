@@ -12,9 +12,11 @@ or games is allowed. You can report abuse privately through
 
 ## Getting help
 
-Check the pinned guide in **#help** (English), **#ayuda** (Spanish) or
-**#ajuda** (Portuguese). Pakka no longer replies to public help requests
-or reviews screenshots on Discord.
+Look for Pakka’s guide in **#help** (English), **#ayuda** (Spanish) or
+**#ajuda** (Portuguese). After ten new player messages and a minute of
+quiet, Pakka moves the guide to the bottom without sending a notification.
+It moves at most once every 15 minutes. Pakka does not answer individual
+help requests or review screenshots on Discord.
 
 In [OpenPak Community](https://openpak.org/downloads), try **Troubleshooting → Video guides**
 or the **Help forum**. For private support, choose **Help → New request**
