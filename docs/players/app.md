@@ -59,7 +59,10 @@ and tap **Lobbies** to search for that game. Join from your console.
 
 Open **Account → Achievements** for your recorded unlocks and progress,
 or tap **Achievements** on a game page. Only games that report progress
-appear. A game may report an unlock before its name or description is available.
+appear (including live Switch titles such as Minecraft, Minecraft Dungeons,
+Minecraft Dungeons II, Minecraft Legends, Grounded, Crash Team Racing
+Nitro-Fueled, and ASTRONEER as you unlock milestones online). A game may report
+an unlock before its name or description is available.
 On mobile, **PS3 trophies** appears inside **Achievements** when you have synced
 trophies. Expand the summary to see grades and games. Use the menu above the
 Friends list to switch between all friends, online, pending, invitations and blocked.

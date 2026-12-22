@@ -622,7 +622,12 @@ records occupy.
 
 For Achievements and Leaderboards with rewards enabled, set
 `REWARDS_EMIT_DATABASE_URL` to the event database address reachable from
-each container. On a private container network use the database service name
+each container. To wire live game servers to the achievements service
+(`openpak-achievements:20221`), set `XBL_ACHIEVEMENTS_ADDR` on `xbl` (covering
+Minecraft, Minecraft Dungeons, Minecraft Dungeons II, Minecraft Legends, and
+Grounded), `DEMONWARE_ACHIEVEMENTS_ADDR` on `demonware` (Crash Team Racing
+Nitro-Fueled), and `ASTRONEER_ACHIEVEMENTS_ADDR` on `astroneer`, paired with
+`ACHIEVEMENTS_INTERNAL_KEY` (or the per-service `*_ACHIEVEMENTS_KEY`). On a private container network use the database service name
 and its internal port. Verify both processes report a durable queue in
 PostgreSQL. If many game servers share the emit database, a transaction pool can reduce
 idle database sessions. Route only the emit URL through it. Enable support for
