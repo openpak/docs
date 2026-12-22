@@ -371,6 +371,18 @@ can join. Never use these labels to authorize a join.
 A matching size and version do not prove that the two editions can play
 together. Cross-platform joining is not available yet.
 
+### Testing a Switch Edition guest connection
+
+Use only dedicated test accounts with linked Switch identities and an
+accepted friendship. The private listener accepts PUT and DELETE at
+`/internal/minecraft/peer`. Only the trusted bridge should hold the
+`MINECRAFT_INTERNAL_KEY` bearer credential. A reservation counts as a
+player and sends a probe to the IPv4 address in `MINECRAFT_SERVICE_STATION`
+on a free UDP port in 3658–3667. Allow inbound traffic to the bridge on
+those ports. A reservation expires after 45 seconds without renewal.
+Keep request and response bodies out of logs. This test can affect the
+host's player list and does not enable cross-platform joining.
+
 ## Minecraft Bedrock on Switch
 
 Deploy playfab v0.4.3 or later before nx-baas v0.62.21 or later.
@@ -429,6 +441,18 @@ Grounded (`01006F301AE9C000`) runs across five OpenPak services:
 
 Standard Co-op Worlds, Cross-Platform Play, Shared Worlds, Community
 Playgrounds, and OpenPak Rewards missions are all hosted by this stack.
+
+### Testing a Switch Edition guest connection
+
+Use only dedicated test accounts with linked Switch identities and an
+accepted friendship. The private listener accepts PUT and DELETE at
+`/internal/minecraft/peer`. Only the trusted bridge should hold the
+`MINECRAFT_INTERNAL_KEY` bearer credential. A reservation counts as a
+player and sends a probe to the IPv4 address in `MINECRAFT_SERVICE_STATION`
+on a free UDP port in 3658–3667. Allow inbound traffic to the bridge on
+those ports. A reservation expires after 45 seconds without renewal.
+Keep request and response bodies out of logs. This test can affect the
+host's player list and does not enable cross-platform joining.
 
 ## Minecraft Bedrock on Switch
 
