@@ -388,6 +388,20 @@ reservation expires after 45 seconds without renewal.
 Keep request and response bodies out of logs. This test can affect the
 host's player list and does not enable cross-platform joining.
 
+Use `joinswitch -gathering ID -chunks 8` to test game login, spawn and
+conversion of eight world columns. The guest appears as BridgeTest and can
+leave player data in the world. Use a disposable world.
+
+For a controlled Wii U trial, run `minecraft pairswitch -gathering ID`
+with the same accounts and both listeners configured. It also needs the
+account core and resolver settings used by the Minecraft service. The
+host must have a Wii U identity. The listing can appear to the host’s
+Wii U friends for up to 80 seconds. Only the selected guest can use the
+relay. The relay checks friendship again on Switch. Keep the process
+running while joining. Interrupt it normally to withdraw the listing.
+Use a test account whose friends are all testers. This is experimental
+and does not verify world synchronization or the reverse direction.
+
 ## Minecraft Bedrock on Switch
 
 Deploy playfab v0.4.3 or later before nx-baas v0.62.21 or later.
