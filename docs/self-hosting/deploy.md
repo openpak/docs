@@ -399,6 +399,9 @@ host must have a Wii U identity. The listing can appear to the host’s
 Wii U friends for up to 80 seconds. Only the selected guest can use the
 relay. The relay checks friendship again on Switch. Keep the process
 running while joining. Interrupt it normally to withdraw the listing.
+Before repeating a trial, check that the Wii U roster includes the host.
+Older Wii U listeners can return an empty roster after withdrawal. If that
+happens, reopen the world on Switch and use its new gathering ID.
 Use a test account whose friends are all testers. This is experimental
 and does not verify world synchronization or the reverse direction.
 
