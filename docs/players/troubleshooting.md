@@ -56,6 +56,13 @@ card. It contains the patcher version and check results. It excludes addresses, 
 details and packet contents. Nothing is uploaded automatically. Share just that file,
 the error code, game version and whether another network helped.
 
+OpenPak is testing an automatic backup connection for **Mario Kart 8 Deluxe**,
+**Mario Party Superstars**, **Mario Golf: Super Rush**, **Mario Strikers: Battle
+League** and **Super Mario 3D World + Bowser’s Fury**. There’s nothing to turn on.
+You may still have trouble joining or finishing a match on NAT Type F. If you
+report a disconnect, include the time and time zone and whether it happened
+while joining a room or during play.
+
 ### Among Us signs in but cannot open a room
 
 On Harbor, check that the Among Us update matches the OpenPak Switch
