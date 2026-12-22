@@ -171,7 +171,8 @@ choices to hide the game.
 Look under **HELP** for [🎬・help-videos](https://discord.com/channels/1563490410607677582/1584873543865466880).
 Search by topic or error code, or select a tag. Each post groups the available
 languages for one guide. Select the video link in your language to watch it.
-You can also watch in the OpenPak app under **Troubleshooting → Video guides**.
+When Pakka recognizes your question, it links to the matching Discord video
+post. For other topics, search the forum by error code or game.
+You can also watch in Companion under **Account → Video guides**.
 
-Keep personal details out of Discord. For a private request, open **Help → New
-request** in the app. You can use OpenPak and get help without joining Discord.
+Keep personal details out of Discord. For a private request, open **Account → Help & support** in Companion or use [private support](https://openpak.org/help). You can use OpenPak and get help without joining Discord.
