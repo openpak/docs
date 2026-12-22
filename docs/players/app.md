@@ -33,7 +33,7 @@ On Android and iPhone, Companion opens on **Home** even if you previously
 chose Community. Public game chats are on [Discord](start-here.md#find-games-and-videos-on-discord).
 There’s no layout switcher in the mobile app.
 
-- **Home** shows recent games and shortcuts to invitations.
+- **Home** shows recent games and shortcuts to Lobbies, Invitations and Events.
 - **Friends** brings friend requests and game invitations together. Opening the list leaves your console invitations in place.
 - **Titles** lets you find a game and open its details.
 - **Saves** lets you manage cloud storage.
@@ -45,6 +45,22 @@ for Rewards and the bell for mentions. Use the back arrow to leave these screens
 Under **Account**, choose **Preview profile** to check your name, avatar and
 equipped items. The preview leaves out private codes, email, birthday, devices
 and play activity. Use **Privacy & presence** to choose who can see your game.
+
+Open **Account → Private details** to reveal or copy one email address or
+friend code at a time. Close the section or leave the app to hide the details.
+Rewards themes personalize Companion and the OpenPak website. Staff keeps
+its own colors. On small screens, **More** opens the remaining Staff tools.
+
+### Lobbies and achievements
+
+Open **Home → Lobbies** to find active rooms. Choose **With friends** or
+**Public spots** to narrow the list. You can also open a game under **Titles**
+and tap **Lobbies** to search for that game. Join from your console.
+
+Open **Account → Achievements** for your recorded unlocks and progress,
+or tap **Achievements** on a game page. Only games that report progress
+appear. A game may report an unlock before its name or description is available.
+Use **PS3 trophies** to see your existing trophy collection.
 
 **Account → Parental controls** adds weekday schedules and
 the last reported console sync time. On mobile, use your device lock to verify
