@@ -1,7 +1,5 @@
 # Discord chat rules and appeals
 
-For a link to Community support, type `@Pakka help` in **#help**. Pakka posts the link at most once every ten minutes for the whole channel. Ordinary messages, screenshots and mentions alone get no automatic help reply.
-
 Keep disagreements about the game. Avoid personal attacks, repeated unwanted
 messages, spam and explicit material. Never share someone else's private
 details, threaten people or post scams. Piracy is prohibited in any language:
@@ -12,17 +10,17 @@ firmware/sysmodule troubleshooting and dumping your own legally owned consoles
 or games is allowed. You can report abuse privately through
 [OpenPak Help](https://openpak.org/help).
 
-## Asking Pakka for help
+## Getting help
 
-Ask in a designated help channel. There you can mention Pakka for support and
-share screenshots or photos of error screens — Pakka can view the images you
-send in channels where she replies to help diagnose your issue. Keep help and
-bug-report channels for real OpenPak support questions — do not spam Pakka or
-flood those channels with off-topic messages to trigger repeated
-auto-responses. Only authorized staff can use the moderator assistant or approve
-publication. If Pakka cannot cite a check it ran, it reports insufficient
-evidence for a diagnosis. Include the error code and what you tried, and leave
-out passwords, login codes and personal details (including in screenshots).
+Check the pinned guide in **#help** (English), **#ayuda** (Spanish) or
+**#ajuda** (Portuguese). Pakka no longer replies to public help requests
+or reviews screenshots on Discord.
+
+In [OpenPak Community](https://openpak.org/downloads), try **Troubleshooting → Video guides**
+or the **Help forum**. For private support, choose **Help → New request**
+or [open a request on the website](https://openpak.org/help).
+Include the error code and what you tried. Leave passwords, login codes
+and personal details out of messages and screenshots.
 
 ## How warnings work
 
