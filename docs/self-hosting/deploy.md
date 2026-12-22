@@ -360,6 +360,12 @@ as `MINECRAFT_SWITCH_KEY` to the inspection process only. Run
 of each verified host's game data with Wii U Edition. The command reads
 `GET /internal/minecraft/gatherings`. Keep that endpoint off the public network.
 
+To compare both services in one run, set `MINECRAFT_NEX_URL` to the Wii U
+private listener on port 22742 and supply its `MINECRAFT_INTERNAL_KEY`.
+Run `minecraft switchworlds -with-wiiu`. Each row describes a separate native
+world. The visibility label reflects the observed game setting. Unknown
+formats return `unknown`. Never use these labels to authorize a join.
+
 A matching size and version do not prove that the two editions can play
 together. Cross-platform joining is not available yet.
 
