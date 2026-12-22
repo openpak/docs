@@ -14,7 +14,17 @@ or games is allowed. You can report abuse privately through
 
 Search the [Help forum](https://discord.com/channels/1563490410607677582/1584941134587625702)
 before starting a post. Choose a language and platform, then share your question
-and what you’ve tried. Reply to Pakka in your post and add **Solved** when it works.
+and what you’ve tried. Reply to Pakka in the same post. Leave a tag slot free.
+
+- **Open** means the question is new or reopened.
+- **Awaiting reply** means Pakka has offered help or asked for more details.
+- **Solved** means the person who asked confirmed a fix. Reply with a short
+  message like “solved”, “that worked”, “ya funciona” or “funcionou”. Reply
+  “reopen” if the problem comes back.
+- **Needs staff** flags a problem for review. The author can reply “needs staff”
+  or “still not working” after trying a suggestion.
+- **Inactive** means an open or waiting post has gone seven days without a
+  message. The author can reply to reopen it. Silence never counts as success.
 
 ### Reporting a bug
 

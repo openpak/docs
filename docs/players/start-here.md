@@ -171,8 +171,8 @@ choices to hide the game.
 For a question, search [❓・help](https://discord.com/channels/1563490410607677582/1584941134587625702)
 first. Start one post per question. Choose your language and platform,
 include the game and exact error, and tell us what you tried. Pakka replies in
-your post. Reply to Pakka for follow-up questions. Add **Solved** when the fix
-works. The former help, ayuda and ajuda chats remain searchable as read-only
+your post. Reply to Pakka for follow-up questions. Reply “solved” when the fix
+works or “reopen” if it comes back. See [Help statuses](chat-rules.md#getting-help). The former help, ayuda and ajuda chats remain searchable as read-only
 archives.
 
 Look under **HELP** for [🎬・help-videos](https://discord.com/channels/1563490410607677582/1584873543865466880).

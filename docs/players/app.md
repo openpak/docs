@@ -60,7 +60,9 @@ and tap **Lobbies** to search for that game. Join from your console.
 Open **Account → Achievements** for your recorded unlocks and progress,
 or tap **Achievements** on a game page. Only games that report progress
 appear. A game may report an unlock before its name or description is available.
-Use **PS3 trophies** to see your existing trophy collection.
+On mobile, **PS3 trophies** appears inside **Achievements** when you have synced
+trophies. Expand the summary to see grades and games. Use the menu above the
+Friends list to switch between all friends, online, pending, invitations and blocked.
 
 **Account → Parental controls** adds weekday schedules and
 the last reported console sync time. On mobile, use your device lock to verify
