@@ -486,6 +486,21 @@ respawn after a fatal fall and resume mining and placing blocks without
 rejoining. The preview still describes the level as Normal. Keep this
 trial separate from general discovery and normal survival worlds.
 
+For automatic host selection in v0.4.20 or later, run one
+`minecraft pairauto` process on the trusted bridge. Stop any directional
+watchers for this pair first. Set `MINECRAFT_WIIU_ACCOUNT` and
+`MINECRAFT_SWITCH_ACCOUNT` to the two linked core account IDs, keeping
+each assigned to its console. Use the Wii U trial settings plus
+`MINECRAFT_SWITCH_KEY`, `MINECRAFT_CORE_ADDRESS` and
+`MINECRAFT_CORE_INTERNAL_KEY`. The process uses the local Switch services
+on TCP 22312 and 20070. Keep both ports private.
+
+Open one supported online world at a time. Close it before swapping
+hosts. The Wii U host still needs the tested saved Peaceful superflat
+world. The other player can select Join without restarting the bridge.
+The list may take a minute to refresh. Other Wii U friends may see
+the Switch host's listing. Admission remains limited to the paired guest.
+
 ## Minecraft Bedrock on Switch
 
 Deploy playfab v0.4.3 or later before nx-baas v0.62.21 or later.
