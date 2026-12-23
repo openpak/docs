@@ -54,7 +54,19 @@ To use the Cube, put only the ingredients for one recipe inside and choose
 potion. You can also combine gems, upgrade runes, assemble the Horadric Staff
 and Khalim's Will, and use some repair and socket recipes. Some rune upgrades
 require a Ladder character. If nothing changes, check the ingredients and remove
-extra items. Portal recipes and crafted gear recipes aren't available yet.
+extra items. You can craft gear and upgrade eligible rare and unique equipment.
+Check the new level requirement before you swap gear.
+
+To open the Secret Cow Level, finish the last act on your current difficulty.
+Collect Wirt's Leg in Tristram and combine it with a Tome of Town Portal in
+the Rogue Encampment.
+
+For the Pandemonium Event, play an expansion character on Hell difficulty.
+Hunt the Countess, the Summoner and Nihlathak for keys. In Harrogath, combine
+one of each key to open a portal. Open all three in the same game to reach
+three different bosses. Combine their organs in Harrogath to open the final
+portal. The last of the three bosses there drops one Hellfire Torch for the
+group.
 
 Keep some space in your bag when turning in quests. If a reward won't fit,
 look on the ground beside your character before leaving the game.
