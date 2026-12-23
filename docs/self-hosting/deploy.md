@@ -427,7 +427,13 @@ played for over five minutes. For the other direction, a developer test
 used a simulated Switch guest in a Wii U superflat world. It received
 400 terrain columns and block changes. The test stopped in a normal
 survival world when it encountered a block ID outside the Switch range.
-There is no Wii U host listing for Switch players yet.
+The experimental reverse relay has a private Switch reservation endpoint
+at `/internal/minecraft/host` on TCP 22312. Keep it accessible only to
+trusted bridge processes. It takes the source Wii U gathering and a pair
+of linked friends. The resulting Switch session is private to the selected
+guest. A loopback test exchanged messages over UDP. The reservation does
+not publish friend status, and a real Switch guest has yet to join a
+Wii U world in testing.
 
 ## Minecraft Bedrock on Switch
 
