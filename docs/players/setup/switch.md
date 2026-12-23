@@ -68,9 +68,10 @@ After OpenPak is active:
 
 - **The Album opens the Album again.** Hold **R** while opening the Album to get the Homebrew
   Menu.
-- **The eShop and Nintendo Switch Online HOME icons update in memory** to **OpenPak eShop** (with
-  the OpenPak eShop loading screen) and **OpenPak Community** — no NAND files are modified, and
-  custom NXThemes are left untouched. Titles from OpenPak eShop launch normally.
+- **The eShop, Rewards, and Nintendo Switch Online HOME icons update in memory** to **OpenPak
+  eShop** (with the OpenPak eShop loading screen), **OpenPak Rewards**, and **OpenPak Community**
+  — no NAND files are modified, and custom themes or custom HOME menus are left untouched. Titles
+  from OpenPak eShop launch normally.
 - **Link your user**: System Settings → Users → your user → **Link Nintendo Account**. See
   [linking a Switch](../account.md#linking-a-switch).
 
@@ -82,6 +83,28 @@ across all Switch system languages (English, Japanese, French, German, Italian, 
 Simplified Chinese, Traditional Chinese, Korean, Dutch, Portuguese, and Russian), falling back to
 English if needed. Saved diagnostics reports stay in English so they are easy to share when asking
 for help. The English wording below shows what appears on screen.
+
+### Using the setup wizard
+
+Starting with v0.6.0, OpenPak Switch Patcher opens a guided full-screen setup wizard. The top
+right shows your progress through the four OpenPak steps (network, standard or Horizon-OC setup,
+where to apply OpenPak — emuMMC only, sysMMC only, or both — and review). Highlight a choice to
+see its description below the list. Press **A** to continue, **B** to go back, or **Y** for
+Network Diagnostics and console info. On the review screen, select **Apply setup** or **Remove
+OpenPak** to confirm.
+
+- **Atmosphère check:** If your SD card has a custom, outdated, or missing Atmosphère install,
+  selecting **OpenPak** opens a help screen explaining what was found, with step-by-step **PC Fix
+  Steps** (using **OpenPak SD Tool** on PC) and a **Watch Fix Video** guide — Switch Patcher never
+  overwrites custom CFW files on the console. Selecting **Nintendo** stays available at any time.
+- **Custom HOME menu or theme check:** If a third-party HOME menu replacement (such as CardsNX or
+  uLaunch) or a custom HOME theme (such as 2on1 UI or NXThemes) is installed, Switch Patcher shows
+  a non-blocking notice listing which OpenPak HOME branding or notification features will be
+  skipped while keeping your custom files untouched, and lets you continue setup normally.
+
+Keep your console on while setup runs. The bottom bar stays visible with Back disabled. When it
+finishes, press **A** to reboot or **B** to exit and reboot later. If an error has a matching
+video, choose **Fix video** for help.
 
 ### 1. OpenPak Switch Patcher starts
 
