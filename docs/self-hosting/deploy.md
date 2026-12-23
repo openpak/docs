@@ -432,6 +432,12 @@ the relay's final session log. With `prelogin=true` and `login=false`,
 the guest received no world data. A two-player roster alone does not
 confirm a successful join. Keep the existing friend restrictions in place.
 
+With v0.4.17 a paired Wii U guest joined a friends-only Switch survival
+world, respawned after drowning and resumed mining and placing blocks.
+The session lasted more than five minutes. A separate Switch superflat
+save exposed a horse data mismatch. Use v0.4.18 or later for the horse
+field translation. Keep these tests on disposable worlds.
+
 With v0.4.12, a paired Wii U guest rejoined a saved Switch world and
 played for over five minutes. For the other direction, a developer test
 used a simulated Switch guest in a Wii U superflat world. It received
