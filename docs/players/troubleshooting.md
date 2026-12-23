@@ -103,7 +103,9 @@ whether you were alone in an online game or playing with friends. A short clip
 showing your health and the enemy helps us check what happened. If enemies
 look frozen, tell us whether they still approach, swing or make a sound. If your
 life stays at 1 and you cannot move, include whether the death screen
-appeared and whether you could return to town.
+appeared and whether you could return to town. For a regular character,
+note whether you returned on your own or the game sent you back after
+about ten seconds. Hardcore deaths are permanent.
 
 To drop an item, open your inventory, highlight the item and press **Y**
 when the **Drop** prompt appears. Empty the Horadric Cube before dropping
