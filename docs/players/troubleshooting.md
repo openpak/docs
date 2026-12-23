@@ -26,6 +26,22 @@ without needing server logs:
    two network-switching tools on one console. Strict NAT / CGNAT can block direct peer-to-peer
    connections in games without relay fallback.
 
+## Diablo II: Resurrected on Switch
+
+If enemies stand still, jump across the screen or stop making sounds, note the
+area, difficulty and time of the encounter, including your time zone. Tell support
+whether you were alone in an online game or playing with friends. A short clip
+showing your health and the enemy helps us check what happened.
+
+For a missing item or a change in gold, experience or skill points, include what
+you saw before and after **Save and Exit**. Mention whether you used a waypoint,
+a shop or your stash. Keep valuable items in your stash while testing. Other
+players can pick up items you drop.
+
+Online play is still being tested on Switch. Quest progress, shops and character
+recovery may differ from offline play. Avoid using a Hardcore character to test
+combat or recovery.
+
 ## Switch NAT Type F
 
 If you can sign in but cannot join a race or room, check
