@@ -508,6 +508,18 @@ port in `MC_WIIU_BIND`, and the private `MC_SWITCH_BRIDGE_KEY` and
 and serves one guest for up to five minutes including discovery. Reopen
 Play Game and select Join. Run the command again for each rejoin.
 
+Use a saved Peaceful superflat world with blocks supported by both
+editions. The bridge checks terrain as it arrives. It cannot inspect
+unloaded areas before the guest joins. If a column or block update
+cannot be translated exactly, the session ends without sending that
+update. From v0.4.24, both `pairwiiu -watch` and `pairauto` skip that
+Wii U gathering for the rest of the process. Open a compatible world
+to get a new gathering. A new ID does not guarantee compatibility.
+
+Pairing limits admission through the bridge. Native friends can still
+join a world through its own console network. For private testing, use
+isolated accounts with only the intended participants as friends.
+
 For repeated joins, run one `minecraft pairwiiu -watch` process on the
 trusted bridge instead. Use the same two linked accounts and settings.
 Enable Online Game on Wii U. The watch looks for one eligible saved
