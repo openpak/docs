@@ -47,7 +47,14 @@ If you die, recover your gear to use the extra rows again.
 In Act II, leave a two-by-two space in your bag before opening the Horadric
 Cube chest in the Halls of the Dead. If your bag was full, make room and open
 the chest again. The Cube has a three-by-four storage grid. Empty it before
-dropping it. You can store items in it, but crafting recipes aren't available yet.
+dropping it.
+
+To use the Cube, put only the ingredients for one recipe inside and choose
+**Transmute**. Try three small rejuvenation potions to make a full rejuvenation
+potion. You can also combine gems, upgrade runes, assemble the Horadric Staff
+and Khalim's Will, and use some repair and socket recipes. Some rune upgrades
+require a Ladder character. If nothing changes, check the ingredients and remove
+extra items. Portal recipes and crafted gear recipes aren't available yet.
 
 Keep some space in your bag when turning in quests. If a reward won't fit,
 look on the ground beside your character before leaving the game.
