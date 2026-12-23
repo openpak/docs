@@ -462,9 +462,10 @@ If the Switch Join tab is empty, reopen Play Game. Watch mode keeps
 the connection open past five minutes while the guest remains active
 and authorized. Stop it with SIGINT or SIGTERM.
 
-The preview still describes the level as Normal. Respawning
-can disconnect the guest. Keep this trial separate from general discovery
-and normal survival worlds.
+With the saved Peaceful superflat fixture, a Switch Edition guest can
+respawn after a fatal fall and resume mining and placing blocks without
+rejoining. The preview still describes the level as Normal. Keep this
+trial separate from general discovery and normal survival worlds.
 
 ## Minecraft Bedrock on Switch
 
