@@ -36,6 +36,12 @@ When several people join at once, you may have to wait a few seconds. If
 joining times out, go back to the game list and try again. Finish leaving
 your previous game before using the same character in another game.
 
+If you can’t join a friend by name, check that you have the same game
+update and matching Classic or Expansion, Hardcore, and Ladder settings.
+Choose a difficulty both characters have unlocked. If the host set a level
+limit, check how far apart your characters were in level when the host
+started the game.
+
 If the game stops responding and disconnects you, start or join a new game
 with the same character. Check your inventory before continuing. Progress
 since the last save may be lost.
