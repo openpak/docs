@@ -452,6 +452,16 @@ port in `MC_WIIU_BIND`, and the private `MC_SWITCH_BRIDGE_KEY` and
 `NX_INTERNAL_KEY` credentials. The command resolves both Wii U identities
 and serves one guest for up to five minutes including discovery. Reopen
 Play Game and select Join. Run the command again for each rejoin.
+
+For repeated joins, run one `minecraft pairwiiu -watch` process on the
+trusted bridge instead. Use the same two linked accounts and settings.
+Enable Online Game on Wii U. The watch looks for one eligible saved
+Peaceful superflat world every five seconds between sessions. It skips
+ambiguous or occupied worlds and follows a new gathering after a reload.
+If the Switch Join tab is empty, reopen Play Game. Watch mode keeps
+the connection open past five minutes while the guest remains active
+and authorized. Stop it with SIGINT or SIGTERM.
+
 The preview still describes the level as Normal. Respawning
 can disconnect the guest. Keep this trial separate from general discovery
 and normal survival worlds.
