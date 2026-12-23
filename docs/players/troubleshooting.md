@@ -100,7 +100,8 @@ again in Nightmare or Hell.
 If enemies stand still, jump across the screen or stop making sounds, note the
 area, difficulty and time of the encounter, including your time zone. Tell support
 whether you were alone in an online game or playing with friends. A short clip
-showing your health and the enemy helps us check what happened. If your
+showing your health and the enemy helps us check what happened. If enemies
+look frozen, tell us whether they still approach, swing or make a sound. If your
 life stays at 1 and you cannot move, include whether the death screen
 appeared and whether you could return to town.
 
