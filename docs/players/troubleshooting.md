@@ -40,7 +40,9 @@ If the game stops responding and disconnects you, start or join a new game
 with the same character. Check your inventory before continuing. Progress
 since the last save may be lost.
 
-In a regular game, return to town after death. Your equipped gear stays with
+In a regular game, use the prompt to return to town after death. If the
+prompt never appears, wait about ten seconds for the game to bring you back
+automatically. This does not apply to Hardcore. Your equipped gear stays with
 your body. Walk right up to it to put your gear back on automatically. If you
 can't reach it, use **Save and Exit** and rejoin with the same character. This
 only recovers equipped gear. Items you dropped on the ground stay in that game.
