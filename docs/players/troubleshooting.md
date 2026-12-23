@@ -42,6 +42,10 @@ Choose a difficulty both characters have unlocked. If the host set a level
 limit, check how far apart your characters were in level when the host
 started the game.
 
+If an enemy stops behind a wall or a crowded doorway, move into open
+ground. If it still won’t approach or jumps across the screen, include the
+area name and a short clip showing the ground between you in your report.
+
 If the game stops responding and disconnects you, start or join a new game
 with the same character. Check your inventory before continuing. Progress
 since the last save may be lost.
