@@ -40,6 +40,13 @@ only recovers equipped gear. Items you dropped on the ground stay in that game.
 If a spell stops working, check your mana and wait for the casting delay to
 end. Mana recovers over time. Healing wells take about 30 seconds to refill.
 
+You have four belt slots without an equipped belt. A larger belt unlocks more
+rows. When you use or remove a potion, the next one in that column moves down.
+If you die, recover your gear to use the extra rows again.
+
+Keep some space in your bag when turning in quests. If a reward won't fit,
+look on the ground beside your character before leaving the game.
+
 Normal, Nightmare and Hell track quests and waypoints separately. Older saves
 keep their previous shared unlocks in Normal. You may need to find waypoints
 again in Nightmare or Hell.
