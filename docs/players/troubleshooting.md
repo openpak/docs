@@ -100,6 +100,10 @@ area, difficulty and time of the encounter, including your time zone. Tell suppo
 whether you were alone in an online game or playing with friends. A short clip
 showing your health and the enemy helps us check what happened.
 
+To drop an item, open your inventory, highlight the item and press **Y**
+when the **Drop** prompt appears. Empty the Horadric Cube before dropping
+it. Pick the item back up before leaving if you want to keep it.
+
 For a missing item or a change in gold, experience or skill points, include what
 you saw before and after **Save and Exit**. Mention whether you used a waypoint,
 a shop or your stash. Keep valuable items in your stash while testing. Other
