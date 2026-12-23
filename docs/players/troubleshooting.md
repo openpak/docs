@@ -98,7 +98,9 @@ again in Nightmare or Hell.
 If enemies stand still, jump across the screen or stop making sounds, note the
 area, difficulty and time of the encounter, including your time zone. Tell support
 whether you were alone in an online game or playing with friends. A short clip
-showing your health and the enemy helps us check what happened.
+showing your health and the enemy helps us check what happened. If your
+life stays at 1 and you cannot move, include whether the death screen
+appeared and whether you could return to town.
 
 To drop an item, open your inventory, highlight the item and press **Y**
 when the **Drop** prompt appears. Empty the Horadric Cube before dropping
