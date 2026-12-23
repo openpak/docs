@@ -422,6 +422,11 @@ listings. Interrupt it normally to remove the last listing. The host's
 other Wii U friends may see the listing, but only the configured guest
 can use the relay.
 
+If Wii U reports a friends-only error, check the linked accounts and
+the relay's final session log. With `prelogin=true` and `login=false`,
+the guest received no world data. A two-player roster alone does not
+confirm a successful join. Keep the existing friend restrictions in place.
+
 With v0.4.12, a paired Wii U guest rejoined a saved Switch world and
 played for over five minutes. For the other direction, a developer test
 used a simulated Switch guest in a Wii U superflat world. It received
