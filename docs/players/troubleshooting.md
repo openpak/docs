@@ -66,6 +66,14 @@ gambling and mercenary fees. Gold in shared tabs is unavailable. You can
 carry 10,000 gold per character level and store 2,500,000 in your personal
 stash. Stand close to the stash when moving gold.
 
+For Charsi, Larzuk or Anya's item reward, put the weapon or armor in your
+bag and stand close to the character. Each reward works once per difficulty.
+Charsi can turn a nonmagical item without sockets into a rare item starting
+at character level 8. Larzuk needs an item that can have sockets and has
+none yet. Anya can add your character's name to an item after you defeat
+Nihlathak. If the menu stays open, check the item in your bag before
+trying again.
+
 You have four belt slots without an equipped belt. A larger belt unlocks more
 rows. When you use or remove a potion, the next one in that column moves down.
 If you die, recover your gear to use the extra rows again.
