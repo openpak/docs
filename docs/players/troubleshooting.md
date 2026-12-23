@@ -106,7 +106,8 @@ life stays at 1 and you cannot move, include whether the death screen
 appeared and whether you could return to town. For a regular character,
 note whether you returned on your own or the game sent you back after
 about ten seconds. If your life refills but you stay where you died,
-include the area name shown on the map.
+include the area name shown on the map. Tell us if taking a step
+puts you back in combat.
 
 To drop an item, open your inventory, highlight the item and press **Y**
 when the **Drop** prompt appears. Empty the Horadric Cube before dropping
