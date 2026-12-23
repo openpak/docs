@@ -60,6 +60,12 @@ only recovers equipped gear. Items you dropped on the ground stay in that game.
 If a spell stops working, check your mana and wait for the casting delay to
 end. Mana recovers over time. Healing wells take about 30 seconds to refill.
 
+When you buy or repair items, the merchant uses the gold you carry first,
+then draws any shortfall from your personal stash. The same applies to
+gambling and mercenary fees. Gold in shared tabs is unavailable. You can
+carry 10,000 gold per character level and store 2,500,000 in your personal
+stash. Stand close to the stash when moving gold.
+
 You have four belt slots without an equipped belt. A larger belt unlocks more
 rows. When you use or remove a potion, the next one in that column moves down.
 If you die, recover your gear to use the extra rows again.
