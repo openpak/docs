@@ -502,6 +502,11 @@ respawn after a fatal fall and resume mining and placing blocks without
 rejoining. The preview still describes the level as Normal. Keep this
 trial separate from general discovery and normal survival worlds.
 
+Use v0.4.21 or later for Switch guests moving items in their inventory.
+Earlier bridges can disconnect on Quick Move. In paired tests, both
+editions moved a stack between slots and placed the block. The Wii U
+guest remained connected for over ten minutes on a normal Switch save.
+
 For automatic host selection in v0.4.20 or later, run one
 `minecraft pairauto` process on the trusted bridge. Stop any directional
 watchers for this pair first. Set `MINECRAFT_WIIU_ACCOUNT` and
