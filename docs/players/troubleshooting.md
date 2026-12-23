@@ -32,9 +32,13 @@ without needing server logs:
 character list and can no longer join games. Use a regular character to test
 combat or report a problem.
 
-If joining takes longer than 30 seconds and the connection closes, return
-to the game list and join again with the same character. This refreshes
-your place in the game.
+When several people join at once, you may have to wait a few seconds. If
+joining times out, go back to the game list and try again. Finish leaving
+your previous game before using the same character in another game.
+
+If the game stops responding and disconnects you, start or join a new game
+with the same character. Check your inventory before continuing. Progress
+since the last save may be lost.
 
 In a regular game, return to town after death. Your equipped gear stays with
 your body. Walk right up to it to put your gear back on automatically. If you
