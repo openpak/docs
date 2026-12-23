@@ -44,6 +44,11 @@ You have four belt slots without an equipped belt. A larger belt unlocks more
 rows. When you use or remove a potion, the next one in that column moves down.
 If you die, recover your gear to use the extra rows again.
 
+In Act II, leave a two-by-two space in your bag before opening the Horadric
+Cube chest in the Halls of the Dead. If your bag was full, make room and open
+the chest again. The Cube has a three-by-four storage grid. Empty it before
+dropping it. You can store items in it, but crafting recipes aren't available yet.
+
 Keep some space in your bag when turning in quests. If a reward won't fit,
 look on the ground beside your character before leaving the game.
 
