@@ -422,6 +422,13 @@ listings. Interrupt it normally to remove the last listing. The host's
 other Wii U friends may see the listing, but only the configured guest
 can use the relay.
 
+With v0.4.12, a paired Wii U guest rejoined a saved Switch world and
+played for over five minutes. For the other direction, a developer test
+used a simulated Switch guest in a Wii U superflat world. It received
+400 terrain columns and block changes. The test stopped in a normal
+survival world when it encountered a block ID outside the Switch range.
+There is no Wii U host listing for Switch players yet.
+
 ## Minecraft Bedrock on Switch
 
 Deploy playfab v0.4.3 or later before nx-baas v0.62.21 or later.
@@ -480,6 +487,13 @@ Grounded (`01006F301AE9C000`) runs across five OpenPak services:
 
 Standard Co-op Worlds, Cross-Platform Play, Shared Worlds, Community
 Playgrounds, and OpenPak Rewards missions are all hosted by this stack.
+
+With v0.4.12, a paired Wii U guest rejoined a saved Switch world and
+played for over five minutes. For the other direction, a developer test
+used a simulated Switch guest in a Wii U superflat world. It received
+400 terrain columns and block changes. The test stopped in a normal
+survival world when it encountered a block ID outside the Switch range.
+There is no Wii U host listing for Switch players yet.
 
 ## Minecraft Bedrock on Switch
 
