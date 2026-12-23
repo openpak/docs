@@ -442,8 +442,17 @@ joined a saved Peaceful superflat world hosted by Wii U Edition in Quay.
 Both players saw each other mine blocks. The guest collected and placed
 dirt, left and rejoined, then joined again after the host saved and
 reopened the world. The trial received all 400 terrain columns.
-This direction requires the internal test harness and a specific relay
-interface. The preview still describes the level as Normal. Respawning
+To repeat this limited trial, connect both games online first. Run
+`minecraft pairwiiu -gathering ID` with the current Wii U gathering ID
+on the trusted bridge. Configure the linked Wii U host and Switch guest
+as `MINECRAFT_TEST_HOST` and `MINECRAFT_TEST_GUEST`. The bridge requires
+the Wii U listener and account resolver settings, private templates,
+`MINECRAFT_SERVICE_STATION`, a specific local IPv4 address and free UDP
+port in `MC_WIIU_BIND`, and the private `MC_SWITCH_BRIDGE_KEY` and
+`NX_INTERNAL_KEY` credentials. The command resolves both Wii U identities
+and serves one guest for up to five minutes including discovery. Reopen
+Play Game and select Join. Run the command again for each rejoin.
+The preview still describes the level as Normal. Respawning
 can disconnect the guest. Keep this trial separate from general discovery
 and normal survival worlds.
 
