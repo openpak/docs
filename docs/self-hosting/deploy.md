@@ -387,6 +387,23 @@ can join. Never use these labels to authorize a join.
 A matching size and version do not prove that the two editions can play
 together. Cross-platform joins require the controlled pairing described below.
 
+### Isolating a Switch host for a paired test
+
+On the Minecraft instance of `switch-nex`, set `MINECRAFT_BRIDGE_PAIR`
+before starting the service. Use two 16-digit hexadecimal Switch NSA IDs
+separated by a colon, with the Switch host first and the Wii U guest's
+linked Switch identity second. Keep identity enforcement and ticket
+verification enabled. Invalid settings prevent startup. Check the IDs
+against the linked accounts before opening a test world.
+
+Use `pairswitch` or `pairauto` with the same accounts. Verify
+`bridge_only: true` for this host in the private gatherings response.
+Close the test world if the flag is missing. This limits the host's
+worlds to the designated guest through the bridge, including between
+guest visits. Friends may still see activity. Close the world and
+remove the setting before restarting the idle service to resume native
+hosting. Hosts on Wii U need separate native access controls.
+
 ### Testing a Switch Edition guest connection
 
 Use only dedicated test accounts with linked Switch identities and an
@@ -516,7 +533,7 @@ update. From v0.4.24, both `pairwiiu -watch` and `pairauto` skip that
 Wii U gathering for the rest of the process. Open a compatible world
 to get a new gathering. A new ID does not guarantee compatibility.
 
-Pairing limits admission through the bridge. Native friends can still
+Pairing alone limits admission through the bridge. Native friends can still
 join a world through its own console network. For private testing, use
 isolated accounts with only the intended participants as friends.
 
