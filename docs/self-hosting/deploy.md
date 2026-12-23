@@ -407,7 +407,7 @@ v0.4.10 or later for Switch multi-block updates. In a controlled test
 on 2026-12-22, a Quay guest joined a Harbor survival world, mined and
 replaced sand placed by the host, then rejoined after the host saved
 and reopened the world. Both players saw the changes. This covers one
-world and two emulator clients. Wii U hosting for Switch guests and
+world and two emulator clients. General Wii U hosting for Switch guests and
 general cross-platform discovery remain unsupported.
 
 For automatic discovery within the configured pair, use Minecraft service
@@ -437,10 +437,15 @@ separate listing to `/internal/minecraft/listing` on the private
 Switch account listener (TCP 20070). The live client test renews both
 every ten seconds and deletes them on exit. Only the paired guest gets
 a refresh when the listing changes or expires.
-Privacy settings and native Switch activity take precedence. On 2026-12-23, Nintendo Switch Edition
-1.0.17 in Harbor displayed the Quay host after reopening Play Game and
-selecting Join. Matchmaking accepted the guest, but error 2618-0521
-appeared before world entry. Treat reverse play as experimental.
+Privacy settings and native Switch activity take precedence. On 2026-12-23, a paired Nintendo Switch Edition 1.0.17 guest in Harbor
+joined a saved Peaceful superflat world hosted by Wii U Edition in Quay.
+Both players saw each other mine blocks. The guest collected and placed
+dirt, left and rejoined, then joined again after the host saved and
+reopened the world. The trial received all 400 terrain columns.
+This direction requires the internal test harness and a specific relay
+interface. The preview still describes the level as Normal. Respawning
+can disconnect the guest. Keep this trial separate from general discovery
+and normal survival worlds.
 
 ## Minecraft Bedrock on Switch
 
