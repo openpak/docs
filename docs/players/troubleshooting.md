@@ -66,6 +66,11 @@ gambling and mercenary fees. Gold in shared tabs is unavailable. You can
 carry 10,000 gold per character level and store 2,500,000 in your personal
 stash. Stand close to the stash when moving gold.
 
+To travel east with Warriv, defeat Andariel first. To sail with Meshif,
+defeat Duriel. In Expansion, Tyrael can take you to Act V after you defeat
+Diablo. Stand near the character and put down anything you are holding in
+your inventory before choosing the travel option.
+
 For Charsi, Larzuk or Anya's item reward, put the weapon or armor in your
 bag and stand close to the character. Each reward works once per difficulty.
 Charsi can turn a nonmagical item without sockets into a rare item starting
