@@ -73,6 +73,10 @@ the Cube. **This destroys every rune, gem and jewel inside the item.**
 A tome holds up to 20 matching scrolls. Using the last charge leaves the empty
 tome in your inventory. You can refill it by picking up matching scrolls.
 
+Move a stack of keys onto another stack to combine them. Each stack holds
+up to 12 keys. Any extras stay in the original stack. You can also move an
+item directly onto the Horadric Cube if there is enough room inside.
+
 To open the Secret Cow Level, finish the last act on your current difficulty.
 Collect Wirt's Leg in Tristram and combine it with a Tome of Town Portal in
 the Rogue Encampment.
