@@ -351,6 +351,22 @@ batch applies none of its writes. A missing document on a read alone does
 not establish that a write failed. Keep player identifiers and payloads
 out of support reports.
 
+## Minecraft Legacy Console Edition updates
+
+With v0.4.21 or later, use the [Minecraft idle update timer](https://github.com/openpak/minecraft#updating-an-idle-relay)
+on rootless Podman hosts. During an idle period remove
+`AutoUpdate=registry` from the Minecraft relay Quadlet only, recreate the
+container with the new release and install the updater and its user units.
+Other services can keep their existing update policies.
+
+The timer checks the latest image every five minutes and defers restarts
+during active games and recent joins. Keep the authenticated
+`POST /internal/drain` endpoint private on TCP 20270. It pauses new
+connections for up to 45 seconds when idle. Use `/health` for monitoring.
+Run pairing processes separately from the service container. Check
+`openpak-minecraft-drain-update.service` in the user journal if a rollout
+is delayed.
+
 ## Minecraft Legacy Console Edition world inspection
 
 For Nintendo Switch Edition, point `MINECRAFT_SWITCH_NEX_URL` at the private
@@ -369,7 +385,7 @@ matches a known layout and player count. It does not mean a Wii U player
 can join. Never use these labels to authorize a join.
 
 A matching size and version do not prove that the two editions can play
-together. Cross-platform joining is not available yet.
+together. Cross-platform joins require the controlled pairing described below.
 
 ### Testing a Switch Edition guest connection
 
