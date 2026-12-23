@@ -28,6 +28,14 @@ without needing server logs:
 
 ## Diablo II: Resurrected on Switch
 
+**Hardcore deaths are permanent.** A fallen Hardcore character stays on the
+character list and can no longer join games. Use a regular character to test
+combat or report a problem. In a regular game you can return to town after death.
+
+Normal, Nightmare and Hell track quests and waypoints separately. Older saves
+keep their previous shared unlocks in Normal. You may need to find waypoints
+again in Nightmare or Hell.
+
 If enemies stand still, jump across the screen or stop making sounds, note the
 area, difficulty and time of the encounter, including your time zone. Tell support
 whether you were alone in an online game or playing with friends. A short clip
