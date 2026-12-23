@@ -436,8 +436,10 @@ PUT a separate listing to `/internal/minecraft/listing` on the private
 Switch account listener (TCP 20070). Renew both reservations every
 15 seconds, then DELETE the listing and the reservation on exit.
 Only the invited friend's list can show it, subject to presence privacy
-and native Switch activity. A real Switch guest has yet to join a Wii U
-world in testing.
+and native Switch activity. On 2026-12-23, Nintendo Switch Edition
+1.0.17 in Harbor displayed the Quay host after reopening Play Game and
+selecting Join. Matchmaking accepted the guest, but error 2618-0521
+appeared before world entry. Treat reverse play as experimental.
 
 ## Minecraft Bedrock on Switch
 
