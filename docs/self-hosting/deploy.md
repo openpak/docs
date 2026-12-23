@@ -438,6 +438,18 @@ listings. Interrupt it normally to remove the last listing. The host's
 other Wii U friends may see the listing, but only the configured guest
 can use the relay.
 
+For a Switch host who wants to accept any eligible direct friend, use
+v0.4.22 or later on both the relay and command line. Stop the host's
+other watchers. Run one `minecraft friendswitch` process with the same
+service settings as `pairswitch -watch`. Set `MINECRAFT_SWITCH_ACCOUNT`
+to the host's core account ID. Leave `MINECRAFT_TEST_GUEST` and
+`MINECRAFT_WIIU_ACCOUNT` unset. Both players need linked accounts on
+both systems. The same solo world restrictions apply. Open the Join tab
+on Wii U after the host opens the world. The relay checks friendship
+and the current listing before reserving the guest slot. Interrupt the
+watcher normally to withdraw the listing. Use `pairswitch` to limit
+access to one specific guest. Wii U hosting still requires a pair.
+
 Starting with v0.4.17 the paired Switch host needs a linked Wii U account
 with an account name. A friend-list entry alone is insufficient. The relay
 uses the existing internal account resolver and checks that the name belongs
