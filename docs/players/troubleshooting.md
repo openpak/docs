@@ -30,7 +30,15 @@ without needing server logs:
 
 **Hardcore deaths are permanent.** A fallen Hardcore character stays on the
 character list and can no longer join games. Use a regular character to test
-combat or report a problem. In a regular game you can return to town after death.
+combat or report a problem.
+
+In a regular game, return to town after death. Your equipped gear stays with
+your body. Walk right up to it to put your gear back on automatically. If you
+can't reach it, use **Save and Exit** and rejoin with the same character. This
+only recovers equipped gear. Items you dropped on the ground stay in that game.
+
+If a spell stops working, check your mana and wait for the casting delay to
+end. Mana recovers over time. Healing wells take about 30 seconds to refill.
 
 Normal, Nightmare and Hell track quests and waypoints separately. Older saves
 keep their previous shared unlocks in Normal. You may need to find waypoints
