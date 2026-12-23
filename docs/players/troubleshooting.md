@@ -65,6 +65,14 @@ require a Ladder character. If nothing changes, check the ingredients and remove
 extra items. You can craft gear and upgrade eligible rare and unique equipment.
 Check the new level requirement before you swap gear.
 
+Choose the order of your runes carefully. A rune word needs the right base
+item, the exact number of sockets and the runes in the right order. To clear
+all sockets, combine the item with a Hel rune and a Scroll of Town Portal in
+the Cube. **This destroys every rune, gem and jewel inside the item.**
+
+A tome holds up to 20 matching scrolls. Using the last charge leaves the empty
+tome in your inventory. You can refill it by picking up matching scrolls.
+
 To open the Secret Cow Level, finish the last act on your current difficulty.
 Collect Wirt's Leg in Tristram and combine it with a Tome of Town Portal in
 the Rogue Encampment.
