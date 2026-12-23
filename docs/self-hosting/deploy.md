@@ -431,9 +431,13 @@ The experimental reverse relay has a private Switch reservation endpoint
 at `/internal/minecraft/host` on TCP 22312. Keep it accessible only to
 trusted bridge processes. It takes the source Wii U gathering and a pair
 of linked friends. The resulting Switch session is private to the selected
-guest. A loopback test exchanged messages over UDP. The reservation does
-not publish friend status, and a real Switch guest has yet to join a
-Wii U world in testing.
+guest. A loopback test exchanged messages over UDP. For a paired trial, a trusted bridge can
+PUT a separate listing to `/internal/minecraft/listing` on the private
+Switch account listener (TCP 20070). Renew both reservations every
+15 seconds, then DELETE the listing and the reservation on exit.
+Only the invited friend's list can show it, subject to presence privacy
+and native Switch activity. A real Switch guest has yet to join a Wii U
+world in testing.
 
 ## Minecraft Bedrock on Switch
 
