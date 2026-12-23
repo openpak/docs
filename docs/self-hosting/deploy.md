@@ -431,12 +431,13 @@ The experimental reverse relay has a private Switch reservation endpoint
 at `/internal/minecraft/host` on TCP 22312. Keep it accessible only to
 trusted bridge processes. It takes the source Wii U gathering and a pair
 of linked friends. The resulting Switch session is private to the selected
-guest. A loopback test exchanged messages over UDP. For a paired trial, a trusted bridge can
-PUT a separate listing to `/internal/minecraft/listing` on the private
-Switch account listener (TCP 20070). Renew both reservations every
-15 seconds, then DELETE the listing and the reservation on exit.
-Only the invited friend's list can show it, subject to presence privacy
-and native Switch activity. On 2026-12-23, Nintendo Switch Edition
+guest. A loopback test exchanged messages over UDP with both active
+and passive guests. For a paired trial, a trusted bridge can PUT a
+separate listing to `/internal/minecraft/listing` on the private
+Switch account listener (TCP 20070). The live client test renews both
+every ten seconds and deletes them on exit. Only the paired guest gets
+a refresh when the listing changes or expires.
+Privacy settings and native Switch activity take precedence. On 2026-12-23, Nintendo Switch Edition
 1.0.17 in Harbor displayed the Quay host after reopening Play Game and
 selecting Join. Matchmaking accepted the guest, but error 2618-0521
 appeared before world entry. Treat reverse play as experimental.
