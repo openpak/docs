@@ -436,7 +436,10 @@ With v0.4.17 a paired Wii U guest joined a friends-only Switch survival
 world, respawned after drowning and resumed mining and placing blocks.
 The session lasted more than five minutes. A separate Switch superflat
 save exposed a horse data mismatch. Use v0.4.18 or later for the horse
-field translation. Keep these tests on disposable worlds.
+field translation. With that fix, a Wii U guest respawned twice and
+continued mining and placing blocks on the same save for over five
+minutes. Use v0.4.19 or later for Set Day and Set Night notifications.
+The superflat preview can still say Normal. Keep these tests on disposable worlds.
 
 With v0.4.12, a paired Wii U guest rejoined a saved Switch world and
 played for over five minutes. For the other direction, a developer test
