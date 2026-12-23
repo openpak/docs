@@ -422,6 +422,11 @@ listings. Interrupt it normally to remove the last listing. The host's
 other Wii U friends may see the listing, but only the configured guest
 can use the relay.
 
+Starting with v0.4.17 the paired Switch host needs a linked Wii U account
+with an account name. A friend-list entry alone is insufficient. The relay
+uses the existing internal account resolver and checks that the name belongs
+to the host's Wii U player ID. Keep the resolver private.
+
 If Wii U reports a friends-only error, check the linked accounts and
 the relay's final session log. With `prelogin=true` and `login=false`,
 the guest received no world data. A two-player roster alone does not
