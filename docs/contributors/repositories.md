@@ -82,6 +82,7 @@ See [Repository quickstarts](quickstarts.md) for exact build and test commands, 
 | `staff` | Separate staff console pilot for support, moderation and operations. |
 | `discord` | Discord extension pilot for game roles, events, finding players and reports. |
 | [`switch-patcher`](https://github.com/openpak/switch-patcher) | OpenPak Switch Patcher (NSP). |
+| [`sd-tool`](https://github.com/openpak/sd-tool) | OpenPak SD Tool — standalone native Rust SD card analyzer, stager, and offline PC recovery utility. |
 | [`switch-stream`](https://github.com/openpak/switch-stream) | Switch live streaming sysmodule (`openpak-streamd`) and Tesla/Ultrahand overlay (`openpak-stream.ovl`). |
 | [`harbor`](https://github.com/openpak/harbor) | OpenPak's Switch emulator (built on Eden). |
 | [`wiiu-patcher`](https://github.com/openpak/wiiu-patcher), [`3ds-patcher`](https://github.com/openpak/3ds-patcher), [`wii-patcher`](https://github.com/openpak/wii-patcher), [`ds-patcher`](https://github.com/openpak/ds-patcher) | Console patchers for Wii U, 3DS, Wii and DS (development track). |
