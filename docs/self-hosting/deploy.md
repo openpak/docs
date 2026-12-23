@@ -408,6 +408,14 @@ Use `joinswitch -gathering ID -chunks 8` to test game login, spawn and
 conversion of eight world columns. The guest appears as BridgeTest and can
 leave player data in the world. Use a disposable world.
 
+For a Switch guest in a paired Wii U world, use Minecraft v0.4.23 or
+later on the trusted bridge to display both names in the Switch player
+list. Earlier versions could leave the guest row blank even during play.
+The optional `TestSwitchLiveRelay` integration test for the opposite
+direction also needs `MINECRAFT_RESOLVE_URL` and
+`MINECRAFT_RESOLVE_KEY` to verify both linked Wii U identities.
+Keep the real guest offline during the simulated join.
+
 For a controlled Wii U trial, run `minecraft pairswitch -gathering ID`
 with the same accounts and both listeners configured. It also needs the
 account core and resolver settings used by the Minecraft service. The
