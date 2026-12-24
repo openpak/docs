@@ -118,6 +118,11 @@ socketed items. If **Repair All** fails, check whether you can afford
 to refill your throwing weapons as well as repair your gear. You can
 select a single item for repair instead.
 
+When you gamble, you’ll see 14 unidentified items, including a ring and
+an amulet. Equipment prices rise as you level up. Rings and amulets keep
+their base prices. Buying an item reveals its properties and gives you
+another chance to buy the same type.
+
 Telekinesis can pick up gold, loose scrolls and potions from a distance.
 Walk over to weapons and armor to pick them up.
 
