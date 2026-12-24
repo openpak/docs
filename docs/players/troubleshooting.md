@@ -66,6 +66,18 @@ For Double Swing and Frenzy, equip a weapon in each hand. Double Throw
 needs two throwing weapons and Dragon Claw needs two claws. If an attack
 misses a nearby enemy, move closer and clear any obstacles between you.
 
+Zeal and Fury can continue against nearby enemies when your first target
+dies. Fend attacks each enemy once. You only spend mana once per sequence.
+Switching weapons or moving to a different area ends the attack.
+
+As an Assassin, you can build up to three charges of each martial arts
+skill that grants them. Land a normal attack or a Dragon finishing move
+before the charges expire. Each successful hit spends one charge from
+each skill you’ve built up.
+
+Find Potion can give you stronger healing and mana potions as you advance
+through the acts and into Nightmare and Hell.
+
 Life and mana steal depend on physical damage. Berserk converts that damage
 to magic, so it won’t refill your life or mana. Some monsters give nothing
 back from ordinary life steal. Life Tap can still heal you when you deal
