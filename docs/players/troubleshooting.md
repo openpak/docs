@@ -62,6 +62,16 @@ weapon matches the mastery you learned. A Barbarian with Sword Mastery, for
 example, loses that bonus when switching to an axe. For an Assassin’s Weapon
 Block to work, equip a claw in each hand and stand still.
 
+For Double Swing and Frenzy, equip a weapon in each hand. Double Throw
+needs two throwing weapons and Dragon Claw needs two claws. If an attack
+misses a nearby enemy, move closer and clear any obstacles between you.
+
+Life and mana steal depend on physical damage. Berserk converts that damage
+to magic, so it won’t refill your life or mana. Some monsters give nothing
+back from ordinary life steal. Life Tap can still heal you when you deal
+physical damage to them. **Sacrifice costs life when you hit**, so watch
+your health closely, especially on Hardcore.
+
 If a spell stops working, check your mana and wait for the casting delay to
 end. Mana recovers over time. Healing wells take about 30 seconds to refill.
 
