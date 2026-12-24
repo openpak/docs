@@ -132,6 +132,14 @@ none yet. Anya can add your character's name to an item after you defeat
 Nihlathak. If the menu stays open, check the item in your bag before
 trying again.
 
+Put down anything you’re holding before sorting your bag or refilling
+your belt. If an item moved while you were sorting, try again. To sort
+your personal stash, stand beside it.
+
+When equipping a two-handed weapon, leave room for both items you’re
+taking off. If either won’t fit, your gear stays in place. Use arrows
+with a bow and bolts with a crossbow.
+
 You have four belt slots without an equipped belt. A larger belt unlocks more
 rows. When you use or remove a potion, the next one in that column moves down.
 Before you remove a belt or switch to a smaller one, leave room in your
