@@ -118,6 +118,8 @@ trying again.
 
 You have four belt slots without an equipped belt. A larger belt unlocks more
 rows. When you use or remove a potion, the next one in that column moves down.
+Before you remove a belt or switch to a smaller one, leave room in your
+bag for potions in the extra rows. If they won’t fit, your belt stays on.
 If you die, recover your gear to use the extra rows again.
 
 In Act II, leave a two-by-two space in your bag before opening the Horadric
@@ -179,9 +181,13 @@ about ten seconds. If your life refills but you stay where you died,
 include the area name shown on the map. Tell us if taking a step
 puts you back in combat.
 
-If an item won’t equip, check its character class and equipment slot. If you
-already moved the item, select it again in its current location. Stand near
-your personal stash to pick up items from it. If you disconnect while
+If an item won’t equip, check its class, slot, level, Strength and Dexterity
+requirements. Bonuses from the item you’re replacing and weapons in your
+inactive set don’t count toward the new item’s requirements.
+
+You can equip gear and put potions on your belt from the Cube or your
+personal stash. Stay near the stash while using it, including when you’ve
+stored your Cube there. If you disconnect while
 holding an item from your bag, Cube or personal stash, look in its original
 slot after you rejoin.
 
