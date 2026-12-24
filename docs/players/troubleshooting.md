@@ -209,6 +209,12 @@ about ten seconds. If your life refills but you stay where you died,
 include the area name shown on the map. Tell us if taking a step
 puts you back in combat.
 
+If your bow won’t fire, equip arrows. Crossbows need bolts instead.
+Magic Arrow works with an empty quiver. Multiple Shot and Strafe use
+one arrow or bolt for the whole volley. If shots keep missing, step
+clear of walls and doorways. Enemies can move out of the way while
+a shot is in flight.
+
 If your mercenary won’t take an item, check that they’re alive and
 can wear it. Leave room in your backpack for the item they’re taking
 off. When hiring a replacement, you’ll need space for all of your
