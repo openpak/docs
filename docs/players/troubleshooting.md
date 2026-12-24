@@ -138,6 +138,12 @@ about ten seconds. If your life refills but you stay where you died,
 include the area name shown on the map. Tell us if taking a step
 puts you back in combat.
 
+If an item won’t equip, check its character class and equipment slot. If you
+already moved the item, select it again in its current location. Stand near
+your personal stash to pick up items from it. If you disconnect while
+holding an item from your bag, Cube or personal stash, look in its original
+slot after you rejoin.
+
 To drop an item, open your inventory, highlight the item and press **Y**
 when the **Drop** prompt appears. Empty the Horadric Cube before dropping
 it. Pick the item back up before leaving if you want to keep it.
