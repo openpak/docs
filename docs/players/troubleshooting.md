@@ -187,7 +187,11 @@ inactive set don’t count toward the new item’s requirements.
 
 You can equip gear and put potions on your belt from the Cube or your
 personal stash. Stay near the stash while using it, including when you’ve
-stored your Cube there. If you disconnect while
+stored your Cube there. When you take off gear, check the selected
+destination for enough space. If you’ve moved the item since selecting
+it, select it again in its new slot.
+
+If you disconnect while
 holding an item from your bag, Cube or personal stash, look in its original
 slot after you rejoin.
 
