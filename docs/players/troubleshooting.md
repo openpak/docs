@@ -112,6 +112,12 @@ and bolts. Visit Akara for potions, scrolls, tomes and keys. Buying a key
 adds it to a stack in your backpack if there’s room. If you’re holding
 the stack, put it down first.
 
+Quiver prices depend on how many arrows or bolts are left. Tome prices
+include the scrolls inside. Merchants also factor in armor defense and
+socketed items. If **Repair All** fails, check whether you can afford
+to refill your throwing weapons as well as repair your gear. You can
+select a single item for repair instead.
+
 Telekinesis can pick up gold, loose scrolls and potions from a distance.
 Walk over to weapons and armor to pick them up.
 
