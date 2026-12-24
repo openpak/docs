@@ -197,6 +197,16 @@ Normal, Nightmare and Hell track quests and waypoints separately. Older saves
 keep their previous shared unlocks in Normal. You may need to find waypoints
 again in Nightmare or Hell.
 
+If poison leaves you at 1 life, another hit can still kill you. Drink
+an Antidote Potion to clear the poison. A Thawing Potion clears chill
+and freeze. Both give 30 seconds of resistance to the matching damage
+type. Drinking another of the same kind extends the time. A Stamina
+Potion refills stamina and keeps it full for 30 seconds.
+
+Your mercenary and mobile summons follow you between areas. Place
+fresh traps in the new area. If a companion goes missing, tell us
+which areas you traveled between and whether you used a portal.
+
 Zombies walk slowly and can pause between swings. If you see a hit
 from a distance, check for nearby archers or quill rats. A clip that
 shows the approach and your life orb helps us check the timing.
