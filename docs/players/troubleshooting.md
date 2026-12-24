@@ -197,6 +197,15 @@ Normal, Nightmare and Hell track quests and waypoints separately. Older saves
 keep their previous shared unlocks in Normal. You may need to find waypoints
 again in Nightmare or Hell.
 
+Blinded enemies can stand still until someone comes close enough to
+hit. This can happen after Dim Vision, a Raven attack or Cloak of
+Shadows. If enemies stay frozen after the effect wears off, include
+your skills and the area name in your report.
+
+Fade and Burst of Speed replace each other. Fade shortens new curses.
+If casting spells starts costing life, stop casting until Blood Mana
+wears off or visit a healer in town.
+
 Poison from an emerald in your weapon takes time to deal its full
 damage. Switching weapons after firing keeps the bonuses on the
 arrow you already fired. Poison Dagger requires a dagger or throwing
