@@ -215,6 +215,11 @@ one arrow or bolt for the whole volley. If shots keep missing, step
 clear of walls and doorways. Enemies can move out of the way while
 a shot is in flight.
 
+Some traps can attack without moving. Step behind a wall to break
+their line of sight. In Nightmare and Hell, some quill rats can hurt
+you when you hit them up close. Attacking from a distance avoids
+that reflected damage.
+
 If your mercenary won’t take an item, check that they’re alive and
 can wear it. Leave room in your backpack for the item they’re taking
 off. When hiring a replacement, you’ll need space for all of your
