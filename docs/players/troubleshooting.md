@@ -197,6 +197,11 @@ Normal, Nightmare and Hell track quests and waypoints separately. Older saves
 keep their previous shared unlocks in Normal. You may need to find waypoints
 again in Nightmare or Hell.
 
+Nova, Frost Nova, Poison Nova and Howl spread outward from your
+character. Distant enemies react later than nearby ones. Walls can
+block the wave. Fire Ball and Glacial Spike hit nearby enemies when
+they land, while Bone Spear can pass through several enemies.
+
 Confuse and Attract can make monsters fight each other. Taunt draws
 an enemy toward you, while Terror makes it run away. Conversion
 and Mind Blast can temporarily turn a monster into an ally. It
