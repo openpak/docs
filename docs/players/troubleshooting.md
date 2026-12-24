@@ -197,6 +197,12 @@ Normal, Nightmare and Hell track quests and waypoints separately. Older saves
 keep their previous shared unlocks in Normal. You may need to find waypoints
 again in Nightmare or Hell.
 
+Confuse and Attract can make monsters fight each other. Taunt draws
+an enemy toward you, while Terror makes it run away. Conversion
+and Mind Blast can temporarily turn a monster into an ally. It
+stays behind when you change areas. Once the effect ends, it can
+attack you again.
+
 Blinded enemies can stand still until someone comes close enough to
 hit. This can happen after Dim Vision, a Raven attack or Cloak of
 Shadows. If enemies stay frozen after the effect wears off, include
