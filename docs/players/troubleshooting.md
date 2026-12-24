@@ -44,6 +44,10 @@ Choose a difficulty both characters have unlocked. If the host set a level
 limit, check how far apart your characters were in level when the host
 started the game.
 
+While Blizzard is cooling down, you can still cast Frozen Orb. Trying
+Blizzard again too early won’t spend mana or restart its timer. You can
+summon up to six Hydras. Summoning another replaces the oldest one.
+
 If an enemy stops behind a wall or a crowded doorway, move into open
 ground. If it still won’t approach or jumps across the screen, include the
 area name and a short clip showing the ground between you in your report.
