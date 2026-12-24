@@ -101,6 +101,12 @@ your health closely, especially on Hardcore.
 If a spell stops working, check your mana and wait for the casting delay to
 end. Mana recovers over time. Healing wells take about 30 seconds to refill.
 
+If a skill disappears after you switch weapons, check which item granted
+it. For example, Enigma lets any class use Teleport while wearing the
+armor. A bonus to all skills or a skill tree can boost a skill you have,
+but it won’t unlock a new one by itself. You still need to spend points
+in the required skills to learn the next one.
+
 If a skill comes from an item with limited charges, equip that item
 in your active weapon set or wear it. Select the skill again after you
 rejoin. Each cast spends a charge instead of mana. A smith can refill
