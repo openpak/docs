@@ -75,6 +75,10 @@ skill that grants them. Land a normal attack or a Dragon finishing move
 before the charges expire. Each successful hit spends one charge from
 each skill you’ve built up.
 
+With two Phoenix Strike charges, your finishing hit releases lightning.
+Like the Sorceress’s Chain Lightning, it jumps from enemy to enemy.
+A wall or a gap in the pack can stop the chain.
+
 Find Potion can give you stronger healing and mana potions as you advance
 through the acts and into Nightmare and Hell.
 
