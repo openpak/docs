@@ -286,7 +286,8 @@ current mercenary’s gear. Reviving them keeps their gear equipped.
 Check the mercenary’s skills and price before hiring. Rogues can fire
 elemental arrows, Desert Guards share an aura, Iron Wolves cast spells
 and Barbarians can stun enemies. Stay near your Desert Guard to benefit
-from their aura. Your mercenary keeps their specialty when you change
+from their aura. Nearby party members, their mercenaries and their
+summons can benefit too. Your mercenary keeps their specialty when you change
 difficulty or revive them.
 
 If your mercenary stops gaining experience, check their level. They
