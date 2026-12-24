@@ -326,6 +326,12 @@ without bonuses from the first. Each set remembers its selected skills.
 When replacing a two-handed weapon with a shield, leave room for the
 weapon and check whether you’re holding it before closing your inventory.
 
+If a set bonus is missing, count the different pieces you’re wearing.
+Two copies of the same ring count as one piece. Your mercenary’s gear
+and weapons in your inactive set don’t count toward your total. Some
+bonuses need a specific pairing. Civerb’s Ward gains mana with the
+Icon and poison resistance with the Cudgel.
+
 If an item won’t equip, check its class, slot, level, Strength and Dexterity
 requirements. Bonuses from the item you’re replacing and weapons in your
 inactive set don’t count toward the new item’s requirements.
