@@ -87,6 +87,12 @@ your health closely, especially on Hardcore.
 If a spell stops working, check your mana and wait for the casting delay to
 end. Mana recovers over time. Healing wells take about 30 seconds to refill.
 
+Stay near the merchant while shopping, repairing gear or hiring a
+mercenary. If you walked away and a purchase failed, speak to the
+merchant again. **Repair All** covers equipped gear. Select a damaged
+item in your backpack to repair it separately. Smiths can’t repair
+ethereal gear. In Act IV, visit Halbu for repairs.
+
 When you buy or repair items, the merchant uses the gold you carry first,
 then draws any shortfall from your personal stash. The same applies to
 gambling and mercenary fees. Gold in shared tabs is unavailable. You can
