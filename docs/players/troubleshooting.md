@@ -209,6 +209,11 @@ about ten seconds. If your life refills but you stay where you died,
 include the area name shown on the map. Tell us if taking a step
 puts you back in combat.
 
+If your mercenary won’t take an item, check that they’re alive and
+can wear it. Leave room in your backpack for the item they’re taking
+off. When hiring a replacement, you’ll need space for all of your
+current mercenary’s gear. Reviving them keeps their gear equipped.
+
 If your weapon set won’t switch, put down anything you’re holding and
 recover your gear if you’ve died. Check that you can use the second set
 without bonuses from the first. Each set remembers its selected skills.
