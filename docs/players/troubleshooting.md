@@ -283,6 +283,12 @@ can wear it. Leave room in your backpack for the item they’re taking
 off. When hiring a replacement, you’ll need space for all of your
 current mercenary’s gear. Reviving them keeps their gear equipped.
 
+Check the mercenary’s skills and price before hiring. Rogues can fire
+elemental arrows, Desert Guards share an aura, Iron Wolves cast spells
+and Barbarians can stun enemies. Stay near your Desert Guard to benefit
+from their aura. Your mercenary keeps their specialty when you change
+difficulty or revive them.
+
 If your mercenary stops gaining experience, check their level. They
 can catch up to yours, then they’ll need you to level up first. Keep
 them alive and fight together. Kills by other party members don’t count.
