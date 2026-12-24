@@ -34,8 +34,11 @@ combat or report a problem.
 
 When several people join at once, you may have to wait a few seconds.
 Stay connected until your character enters the game. If you cancel or
-disconnect while waiting, you lose your place. Return to the game list
-and join again. Finish leaving your previous game before using the same
+disconnect while waiting, you lose your place. If joining fails after
+someone cancels or disconnects, wait 30 seconds and try again. This gives
+the earlier connection time to close, even if it was for a different game.
+
+Finish leaving your previous game before using the same
 character in another game. If two people are joining from the same network,
 let the first player enter the game before the second player joins.
 
