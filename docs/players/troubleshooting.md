@@ -197,6 +197,11 @@ Normal, Nightmare and Hell track quests and waypoints separately. Older saves
 keep their previous shared unlocks in Normal. You may need to find waypoints
 again in Nightmare or Hell.
 
+Poison from an emerald in your weapon takes time to deal its full
+damage. Switching weapons after firing keeps the bonuses on the
+arrow you already fired. Poison Dagger requires a dagger or throwing
+knife. The stab can miss or be blocked.
+
 If poison leaves you at 1 life, another hit can still kill you. Drink
 an Antidote Potion to clear the poison. A Thawing Potion clears chill
 and freeze. Both give 30 seconds of resistance to the matching damage
