@@ -101,6 +101,12 @@ your health closely, especially on Hardcore.
 If a spell stops working, check your mana and wait for the casting delay to
 end. Mana recovers over time. Healing wells take about 30 seconds to refill.
 
+If a skill comes from an item with limited charges, equip that item
+in your active weapon set or wear it. Select the skill again after you
+rejoin. Each cast spends a charge instead of mana. A smith can refill
+skill charges even when the item has full durability. **Repair All**
+includes the cost of those refills.
+
 Stay near the merchant while shopping, repairing gear or hiring a
 mercenary. If you walked away and a purchase failed, speak to the
 merchant again. **Repair All** covers equipped gear. Select a damaged
