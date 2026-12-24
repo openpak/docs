@@ -209,6 +209,12 @@ about ten seconds. If your life refills but you stay where you died,
 include the area name shown on the map. Tell us if taking a step
 puts you back in combat.
 
+If your weapon set won’t switch, put down anything you’re holding and
+recover your gear if you’ve died. Check that you can use the second set
+without bonuses from the first. Each set remembers its selected skills.
+When replacing a two-handed weapon with a shield, leave room for the
+weapon and check whether you’re holding it before closing your inventory.
+
 If an item won’t equip, check its class, slot, level, Strength and Dexterity
 requirements. Bonuses from the item you’re replacing and weapons in your
 inactive set don’t count toward the new item’s requirements.
