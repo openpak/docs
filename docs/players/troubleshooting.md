@@ -108,6 +108,20 @@ defeat Duriel. In Expansion, Tyrael can take you to Act V after you defeat
 Diablo. Stand near the character and put down anything you are holding in
 your inventory before choosing the travel option.
 
+After defeating Blood Raven, talk to Kashya for a free Rogue if you have
+no mercenary. If your mercenary died, you can still revive them. You can
+also hire a Rogue for gold starting at level 9 or after defeating Blood Raven.
+
+After rescuing Anya, talk to her in Harrogath for a rare item for your
+class. If your bag is full, check the ground at your feet. This reward
+is separate from adding your name to an item.
+
+At the Arreat Summit, use the altar to challenge the Ancients. Opening
+a Town Portal during the fight resets it. Stay close to your party and
+survive the last kill to earn credit. You need level 20 on Normal, 40
+on Nightmare or 60 on Hell. If the way to Worldstone Keep stays closed,
+check your level and try the altar in a new game.
+
 For Charsi, Larzuk or Anya's item reward, put the weapon or armor in your
 bag and stand close to the character. Each reward works once per difficulty.
 Charsi can turn a nonmagical item without sockets into a rare item starting
