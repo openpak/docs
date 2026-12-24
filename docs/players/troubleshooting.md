@@ -36,7 +36,8 @@ When several people join at once, you may have to wait a few seconds.
 Stay connected until your character enters the game. If you cancel or
 disconnect while waiting, you lose your place. Return to the game list
 and join again. Finish leaving your previous game before using the same
-character in another game.
+character in another game. If two people are joining from the same network,
+let the first player enter the game before the second player joins.
 
 If you can’t join a friend by name, check that you have the same game
 update and matching Classic or Expansion, Hardcore, and Ladder settings.
