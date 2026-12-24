@@ -197,6 +197,11 @@ Normal, Nightmare and Hell track quests and waypoints separately. Older saves
 keep their previous shared unlocks in Normal. You may need to find waypoints
 again in Nightmare or Hell.
 
+Meteor lands where you aimed, even if the enemy moves. The fire
+continues to burn after impact. Blizzard hits where individual ice
+shards land, so an enemy inside the storm can escape damage. Frozen
+Orb bursts early if it strikes a wall.
+
 Nova, Frost Nova, Poison Nova and Howl spread outward from your
 character. Distant enemies react later than nearby ones. Walls can
 block the wave. Fire Ball and Glacial Spike hit nearby enemies when
