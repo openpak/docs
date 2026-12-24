@@ -214,6 +214,10 @@ can wear it. Leave room in your backpack for the item they’re taking
 off. When hiring a replacement, you’ll need space for all of your
 current mercenary’s gear. Reviving them keeps their gear equipped.
 
+If your mercenary stops gaining experience, check their level. They
+can catch up to yours, then they’ll need you to level up first. Keep
+them alive and fight together. Kills by other party members don’t count.
+
 If your weapon set won’t switch, put down anything you’re holding and
 recover your gear if you’ve died. Check that you can use the second set
 without bonuses from the first. Each set remembers its selected skills.
