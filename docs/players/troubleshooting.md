@@ -197,10 +197,13 @@ Normal, Nightmare and Hell track quests and waypoints separately. Older saves
 keep their previous shared unlocks in Normal. You may need to find waypoints
 again in Nightmare or Hell.
 
+Zombies walk slowly and can pause between swings. If you see a hit
+from a distance, check for nearby archers or quill rats. A clip that
+shows the approach and your life orb helps us check the timing.
+
 If enemies stand still, jump across the screen or stop making sounds, note the
 area, difficulty and time of the encounter, including your time zone. Tell support
-whether you were alone in an online game or playing with friends. A short clip
-showing your health and the enemy helps us check what happened. If enemies
+whether you were alone in an online game or playing with friends. If enemies
 look frozen, tell us whether they still approach, swing or make a sound. If your
 life stays at 1 and you cannot move, include whether the death screen
 appeared and whether you could return to town. For a regular character,
