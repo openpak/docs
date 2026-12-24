@@ -88,6 +88,10 @@ Cube chest in the Halls of the Dead. If your bag was full, make room and open
 the chest again. The Cube has a three-by-four storage grid. Empty it before
 dropping it.
 
+You can leave the Cube in your personal stash and use it while standing
+beside the stash. To use it away from town, move the Cube into your bag
+before you leave.
+
 To use the Cube, put only the ingredients for one recipe inside and choose
 **Transmute**. Try three small rejuvenation potions to make a full rejuvenation
 potion. You can also combine gems, upgrade runes, assemble the Horadric Staff
