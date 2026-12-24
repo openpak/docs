@@ -104,6 +104,14 @@ merchant again. **Repair All** covers equipped gear. Select a damaged
 item in your backpack to repair it separately. Smiths can’t repair
 ethereal gear. In Act IV, visit Halbu for repairs.
 
+Shops carry different supplies. In Act I, Charsi and Gheed sell arrows
+and bolts. Visit Akara for potions, scrolls, tomes and keys. Buying a key
+adds it to a stack in your backpack if there’s room. If you’re holding
+the stack, put it down first.
+
+Telekinesis can pick up gold, loose scrolls and potions from a distance.
+Walk over to weapons and armor to pick them up.
+
 When you buy or repair items, the merchant uses the gold you carry first,
 then draws any shortfall from your personal stash. The same applies to
 gambling and mercenary fees. Gold in shared tabs is unavailable. You can
