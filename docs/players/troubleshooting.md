@@ -215,6 +215,12 @@ one arrow or bolt for the whole volley. If shots keep missing, step
 clear of walls and doorways. Enemies can move out of the way while
 a shot is in flight.
 
+If you can’t throw a weapon, check its remaining quantity. Double
+Throw needs a throwing weapon in each hand with at least one left
+in each stack. A blacksmith can refill a non-ethereal stack. If the
+weapon replenishes itself, leave it equipped while you play. It can
+recover even when the count reaches zero.
+
 Some traps can attack without moving. Step behind a wall to break
 their line of sight. In Nightmare and Hell, some quill rats can hurt
 you when you hit them up close. Attacking from a distance avoids
