@@ -123,6 +123,12 @@ rejoin. Each cast spends a charge instead of mana. A smith can refill
 skill charges even when the item has full durability. **Repair All**
 includes the cost of those refills.
 
+Two items of the same type can sell for different amounts. For example,
+a ring that reduces damage by two can fetch more than one that reduces
+it by one. A merchant’s payout limit can hide that difference. For items
+with charges, the skill level affects the price and the number of missing
+charges affects the refill cost.
+
 Stay near the merchant while shopping, repairing gear or hiring a
 mercenary. If you walked away and a purchase failed, speak to the
 merchant again. **Repair All** covers equipped gear. Select a damaged
