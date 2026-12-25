@@ -71,6 +71,12 @@ Thunder Storm takes a moment to strike. It hits one nearby enemy at a
 time and cycles through the available targets. Recasting it too often
 can delay the first strike.
 
+Open Wounds makes a monster bleed for eight seconds. Another successful
+hit with Open Wounds refreshes the timer. Poison can hurt the same monster
+while it bleeds. If you rely on Prevent Monster Heal, land a damaging hit
+yourself. Your hireling can cause bleeding but can’t apply Prevent Monster
+Heal.
+
 Moving the stick cancels an earlier walk or a trip to pick up loot.
 If you change direction before reaching an item, select it again to pick
 it up. Teleporting also cancels the old route.
