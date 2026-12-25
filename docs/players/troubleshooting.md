@@ -218,6 +218,18 @@ require a Ladder character. If nothing changes, check the ingredients and remove
 extra items. You can craft gear and upgrade eligible rare and unique equipment.
 Check the new level requirement before you swap gear.
 
+If a quest object does nothing, check which item you're carrying.
+
+- **Tal Rasha's Tomb** — Take the finished Horadric Staff out of the Cube
+  and put it in your backpack before using the holder in the correct tomb.
+- **Travincal** — Equip Khalim's Will on your active weapon set and strike
+  the Compelling Orb. If you defeated the Council with a full backpack,
+  make room and use the Orb to recover the missing flail.
+- **Hellforge** — Use the forge once to place Mephisto's Soulstone, then
+  equip the Hellforge Hammer and strike the forge. If you already defeated
+  Mephisto or Hephasto on an older save, make room in your backpack and
+  use the forge to recover missing items. Check your stash and Cube first.
+
 Choose the order of your runes carefully. A rune word needs the right base
 item, the exact number of sockets and the runes in the right order. To clear
 all sockets, combine the item with a Hel rune and a Scroll of Town Portal in
