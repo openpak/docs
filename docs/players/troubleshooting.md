@@ -52,6 +52,10 @@ While Blizzard is cooling down, you can still cast Frozen Orb. Trying
 Blizzard again too early won’t spend mana or restart its timer. You can
 summon up to six Hydras. Summoning another replaces the oldest one.
 
+Moving the stick cancels an earlier walk or a trip to pick up loot.
+If you change direction before reaching an item, select it again to pick
+it up. Teleporting also cancels the old route.
+
 If an enemy stops behind a wall or a crowded doorway, move into open
 ground. If it still won’t approach or jumps across the screen, include the
 area name and a short clip showing the ground between you in your report.
