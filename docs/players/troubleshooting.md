@@ -62,6 +62,15 @@ While Blizzard is cooling down, you can still cast Frozen Orb. Trying
 Blizzard again too early won’t spend mana or restart its timer. You can
 summon up to six Hydras. Summoning another replaces the oldest one.
 
+Hurricane and Armageddon follow you. You can keep both active at once.
+Hurricane chills nearby enemies in pulses. Armageddon drops rocks near
+you, but once a rock starts falling it lands at that spot about a second
+later. Recasting either spell restarts its timer.
+
+Thunder Storm takes a moment to strike. It hits one nearby enemy at a
+time and cycles through the available targets. Recasting it too often
+can delay the first strike.
+
 Moving the stick cancels an earlier walk or a trip to pick up loot.
 If you change direction before reaching an item, select it again to pick
 it up. Teleporting also cancels the old route.
