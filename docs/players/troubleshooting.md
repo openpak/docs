@@ -112,6 +112,11 @@ level if a bonus seems to be missing. A charm stops working while you
 hold it on the cursor or store it in the Horadric Cube or personal stash.
 If you can’t pick up a unique charm, check those places for another copy.
 
+**Chance to Cast** skills fire automatically and cost no mana. Check the
+wording on the item. “On Attack” can trigger on a melee swing that misses.
+“On Striking” needs a hit that gets past the enemy’s block. When you
+wield two weapons, use the weapon that grants the effect.
+
 For a skill with limited charges, wear the item, equip it in your active
 weapon set or keep the charm in your backpack. Select the skill again after you
 rejoin. Each cast spends a charge instead of mana. A smith can refill
