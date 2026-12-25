@@ -107,8 +107,13 @@ armor. A bonus to all skills or a skill tree can boost a skill you have,
 but it won’t unlock a new one by itself. You still need to spend points
 in the required skills to learn the next one.
 
-If a skill comes from an item with limited charges, equip that item
-in your active weapon set or wear it. Select the skill again after you
+Keep charms in your backpack to get their bonuses. Check the required
+level if a bonus seems to be missing. A charm stops working while you
+hold it on the cursor or store it in the Horadric Cube or personal stash.
+If you can’t pick up a unique charm, check those places for another copy.
+
+For a skill with limited charges, wear the item, equip it in your active
+weapon set or keep the charm in your backpack. Select the skill again after you
 rejoin. Each cast spends a charge instead of mana. A smith can refill
 skill charges even when the item has full durability. **Repair All**
 includes the cost of those refills.
