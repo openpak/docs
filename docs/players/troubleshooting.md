@@ -48,6 +48,15 @@ Choose a difficulty both characters have unlocked. If the host set a level
 limit, check how far apart your characters were in level when the host
 started the game.
 
+When a Ladder season ends, you can keep playing your character in
+non-Ladder games. Your gear and Hardcore status stay the same. Create
+a new Ladder character to join friends in the current season or use
+Ladder-only recipes.
+
+Club rankings only show up for registered members. If your club list
+is empty, check that your club has registered your account and that
+someone in the club has a character on the selected Ladder board.
+
 While Blizzard is cooling down, you can still cast Frozen Orb. Trying
 Blizzard again too early won’t spend mana or restart its timer. You can
 summon up to six Hydras. Summoning another replaces the oldest one.
