@@ -56,6 +56,11 @@ Moving the stick cancels an earlier walk or a trip to pick up loot.
 If you change direction before reaching an item, select it again to pick
 it up. Teleporting also cancels the old route.
 
+When you select loot from a distance, wait for your character to reach it.
+The game saves the pickup when the item enters your backpack. If your
+backpack is full, make space and select the item again. Check your gold
+total or tome count for pickups that don’t use a separate slot.
+
 If an enemy stops behind a wall or a crowded doorway, move into open
 ground. If it still won’t approach or jumps across the screen, include the
 area name and a short clip showing the ground between you in your report.
