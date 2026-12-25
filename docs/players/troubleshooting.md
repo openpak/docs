@@ -33,10 +33,11 @@ character list and can no longer join games. Use a regular character to test
 combat or report a problem.
 
 When several people join at once, you may have to wait a few seconds.
-Stay connected until your character enters the game. If you cancel or
-disconnect while waiting, you lose your place. If joining fails after
-someone cancels or disconnects, wait 30 seconds and try again. This gives
-the earlier connection time to close, even if it was for a different game.
+Stay connected while your character loads. The next player may need to
+wait until your game responds. If you cancel or disconnect while waiting,
+you lose your place. If joining fails after someone cancels, disconnects
+or gets stuck on the loading screen, wait 30 seconds and try again. This
+can happen even if the other player was joining a different game.
 
 Finish leaving your previous game before using the same
 character in another game. If two people are joining from the same network,
