@@ -39,6 +39,11 @@ you lose your place. If joining fails after someone cancels, disconnects
 or gets stuck on the loading screen, wait 30 seconds and try again. This
 can happen even if the other player was joining a different game.
 
+Your character and equipment load together when you join a game in
+progress. Your friends can keep moving between areas while you load.
+If items or nearby enemies still appear to be missing, include the area
+name and whether someone was joining or travelling when you report it.
+
 Finish leaving your previous game before using the same
 character in another game. If two people are joining from the same network,
 let the first player enter the game before the second player joins.
