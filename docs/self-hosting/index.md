@@ -121,7 +121,11 @@ Use PostgreSQL 15 or newer and a separate database for the pilot. On the
 website set `COMMUNITY_CHAT_URL` and `COMMUNITY_CHAT_KEY` to the isolated
 instance and its internal credential. Keep the existing friend chat settings.
 Set `COMMUNITY_ACCOUNT_IDS` on the website and OpenVerse to the invited
-account UUIDs separated by commas. Enrol those accounts in the pilot database
+account UUIDs separated by commas for an invitation-only pilot, or set
+`COMMUNITY_OPEN_ENROLLMENT=1` (on the website, which forwards open-enrollment
+headers to chat and OpenVerse's native bridge, and optionally on OpenVerse to
+enable the web Community shortcut for all signed-in writable accounts). Enrol
+pilot accounts in the pilot database
 and remove them from both access lists when access ends. The website still
 checks age, status and supervision. Check `/healthz/community` on the website
 for pilot service health. Keep the pilot connection and key configured while
