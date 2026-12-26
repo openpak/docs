@@ -240,7 +240,12 @@ taking off. If either won’t fit, your gear stays in place. Use arrows
 with a bow and bolts with a crossbow.
 
 You have four belt slots without an equipped belt. A larger belt unlocks more
-rows. When you use or remove a potion, the next one in that column moves down.
+rows. To drop a potion from your belt, highlight it and press **Y** when
+you see **Drop**. The remaining potions in that column slide down to fill
+empty slots. You can also move a potion to your bag, the Horadric Cube or
+your personal stash. If the destination changed, select an empty space and
+try again. Stay near your stash to move items into it.
+
 Before you remove a belt or switch to a smaller one, leave room in your
 bag for potions in the extra rows. If they won’t fit, your belt stays on.
 If you die, recover your gear to use the extra rows again.
