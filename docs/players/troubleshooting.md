@@ -235,6 +235,12 @@ Put down anything you’re holding before sorting your bag or refilling
 your belt. If an item moved while you were sorting, try again. To sort
 your personal stash, stand beside it.
 
+Shared stash tabs are experimental and off by default. Keep valuables in
+your personal stash. If you’re testing shared tabs, use one expansion
+character at a time and leave the game before switching characters.
+Hardcore characters and current Ladder characters have separate tabs.
+Shared gold and withdrawals from earlier seasons aren’t available.
+
 When equipping a two-handed weapon, leave room for both items you’re
 taking off. If either won’t fit, your gear stays in place. Use arrows
 with a bow and bolts with a crossbow.
