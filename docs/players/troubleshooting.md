@@ -99,6 +99,11 @@ If the game stops responding and disconnects you, start or join a new game
 with the same character. Check your inventory before continuing. Progress
 since the last save may be lost.
 
+If only one character fails to enter a game, keep that character and
+report its name and the last time you played successfully. If two saved
+items occupy the same equipment slot or a saved item won’t fit anywhere
+on its page, the game stops loading to protect your original save.
+
 In a regular game, use the prompt to return to town after death. If the
 prompt never appears, wait about ten seconds for the game to bring you back
 automatically. This does not apply to Hardcore. Your equipped gear stays with
