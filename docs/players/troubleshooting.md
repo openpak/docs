@@ -421,6 +421,8 @@ slot after you rejoin.
 To drop an item, open your inventory, highlight the item and press **Y**
 when the **Drop** prompt appears. Empty the Horadric Cube before dropping
 it. Pick the item back up before leaving if you want to keep it.
+If another player picks up an item while you’re walking toward it and
+drops it again, press **A** at its new location to pick it up.
 
 For a missing item or a change in gold, experience or skill points, include what
 you saw before and after **Save and Exit**. Mention whether you used a waypoint,
