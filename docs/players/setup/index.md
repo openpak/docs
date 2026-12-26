@@ -41,3 +41,14 @@ go online through OpenPak the way a real console would.
 
 Downloads for everything that has a public release are collected at
 [openpak.org/downloads](https://openpak.org/downloads).
+
+## Community-built apps
+
+Independent emulators and homebrew apps built by community members for OpenPak. They are
+maintained separately from OpenPak — check each project's own page for setup and support.
+
+| App | Console / platforms | What it does | Links |
+| --- | --- | --- | --- |
+| **LemoNX** | Switch (iPhone, iPad, Mac) | Community Switch emulator with online play (by ltchipotle) | [Releases](https://codeberg.org/ltchipotle/LemoNX.Binaries/releases) · [Website](https://ltchipotle.codeberg.page/LemoNX.Binaries/) |
+| **Ryujinx-OpenPak** | Switch (Windows, Linux, macOS) | Community Switch emulator with built-in OpenPak online support (by KKiiya) | [Releases](https://github.com/KKiiya/Ryujinx-OpenPak/releases/latest) · [Project page](https://github.com/KKiiya/Ryujinx-OpenPak) |
+| **OpenPak HOME** | Switch (homebrew) | Switch 2 style HOME menu theme installer with OpenPak eShop, Community and Rewards icons (by tiderunner) | [Releases](https://github.com/tiderunner/OpenPak-Home/releases/latest) · [Project page](https://github.com/tiderunner/OpenPak-Home) |

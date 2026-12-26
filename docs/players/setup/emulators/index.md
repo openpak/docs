@@ -74,3 +74,17 @@ Experimental: the dashboard signs in to OpenPak. No game has been played online.
 ## Pier (PlayStation 3)
 
 Experimental: sign-in and friends' presence work, online games do not yet. See [Pier](pier.md).
+
+## Community-built emulators
+
+Community members also maintain independent emulators with OpenPak support. These projects are
+maintained separately from OpenPak — follow each project's own page for installation, setup and
+bug reports. You still supply your own legally dumped firmware, keys and games.
+
+| Emulator | Platforms | Author | Links |
+| --- | --- | --- | --- |
+| **LemoNX** | Switch (iPhone, iPad and Mac) | ltchipotle | [Releases](https://codeberg.org/ltchipotle/LemoNX.Binaries/releases) · [Website](https://ltchipotle.codeberg.page/LemoNX.Binaries/) |
+| **Ryujinx-OpenPak** | Switch (Windows, Linux and macOS) | KKiiya | [Releases](https://github.com/KKiiya/Ryujinx-OpenPak/releases/latest) · [Project page](https://github.com/KKiiya/Ryujinx-OpenPak) |
+
+Community-built apps and emulators are also listed at
+[openpak.org/downloads](https://openpak.org/downloads#fam-community).
