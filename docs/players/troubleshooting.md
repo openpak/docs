@@ -241,8 +241,13 @@ character at a time and leave the game before switching characters.
 Hardcore characters and current Ladder characters have separate tabs.
 If you’re testing gold transfers, stand beside the stash and check both
 balances before trying again. Each shared tab holds up to 2,500,000 gold.
-Shops use the gold you carry and your personal stash. Withdrawals from
-earlier seasons aren’t available yet.
+Shops use the gold you carry and your personal stash.
+
+When testing after a Ladder season ends, use a non-Ladder character of
+the same type. If the **Past** tabs appear, take out any items and gold
+you want to keep before the next season starts. You can’t put anything
+back into those tabs. If your previous game is still closing, wait for
+it to finish and rejoin. The Past tab display is still being tested.
 
 When equipping a two-handed weapon, leave room for both items you’re
 taking off. If either won’t fit, your gear stays in place. Use arrows
