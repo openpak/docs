@@ -388,6 +388,11 @@ from their aura. Nearby party members, their mercenaries and their
 summons can benefit too. Your mercenary keeps their specialty when you change
 difficulty or revive them.
 
+Increased Attack Speed helps mercenaries fire arrows or swing their
+weapons more often. Faster Cast Rate helps Iron Wolves cast more often.
+A lightning Iron Wolf fires a fan of Charged Bolts. A Desert Guard’s Jab
+can hit twice, but the enemy can move out of reach between hits.
+
 If your mercenary stops gaining experience, check their level. They
 can catch up to yours, then they’ll need you to level up first. Keep
 them alive and fight together. Kills by other party members don’t count.
