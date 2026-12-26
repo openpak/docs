@@ -11,6 +11,12 @@ or use the app. A notification depends on the device and its connection.
 Wii and DS games keep separate in-game lists. Some consoles only show requests
 or require mutual registration.
 
+## Discord on Switch
+
+The experimental Discord app for Switch is still in development. It is separate from OpenPak Community. Its planned view includes the OpenPak server and your recent private and group conversations, including chats with people outside OpenPak. Linking Discord to OpenPak does not sign you in to the Switch app.
+
+There is no supported installation yet. The unofficial client carries a risk of account restrictions. Anyone with access to the saved sign-in data on your SD card could use your account.
+
 ## Friend codes
 
 Each linked console gets a friend code. Switch codes look like `SW-1234-5678-9012` (twelve hex
