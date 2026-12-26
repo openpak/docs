@@ -239,7 +239,10 @@ Shared stash tabs are experimental and off by default. Keep valuables in
 your personal stash. If you’re testing shared tabs, use one expansion
 character at a time and leave the game before switching characters.
 Hardcore characters and current Ladder characters have separate tabs.
-Shared gold and withdrawals from earlier seasons aren’t available.
+If you’re testing gold transfers, stand beside the stash and check both
+balances before trying again. Each shared tab holds up to 2,500,000 gold.
+Shops use the gold you carry and your personal stash. Withdrawals from
+earlier seasons aren’t available yet.
 
 When equipping a two-handed weapon, leave room for both items you’re
 taking off. If either won’t fit, your gear stays in place. Use arrows
