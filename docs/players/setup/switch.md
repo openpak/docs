@@ -227,6 +227,9 @@ Success: the user page shows the account as linked, and the link appears in your
 - Your **Friend List** (from your user icon on the HOME menu) loads instead of an error, and
   friends on OpenPak show up with their online status.
 - **News** shows OpenPak's channels.
+- **OpenPak eShop** lets you install free homebrew apps either onto your **HOME menu** or
+  directly into your **Homebrew Menu** (for apps that support both), as well as update or remove
+  Homebrew Menu installs right from the eShop.
 - A game that OpenPak serves goes online with its normal menus. Games OpenPak does not serve
   yet fail to connect, as they would with no internet.
 
@@ -330,6 +333,29 @@ are on the SD card.
     risking system files.
 
 See [cloud saves](../cloud-saves.md) for managing your uploaded saves.
+
+## OpenPak eShop: HOME Menu (NSP) vs Homebrew Menu (NRO)
+
+Starting with **OpenPak Switch Patcher v0.6.1**, you can choose how to install supported homebrew
+apps right from the **OpenPak eShop**:
+
+- **HOME Menu (NSP):** Installs the app as a regular tile on your Switch HOME menu. It launches
+  directly with full console memory (best for emulators and larger games), receives regular
+  software update prompts, and can be deleted from the HOME menu like any other title.
+- **Homebrew Menu (NRO):** Installs the app directly onto your SD card (`/switch/...`) so it
+  appears inside the **Homebrew Menu** without adding a tile to your HOME menu. You can also
+  update or remove Homebrew Menu installs directly from the OpenPak eShop (your saved settings
+  and config files stay intact when updating or removing).
+
+!!! tip "Memory tip for Homebrew Menu apps"
+    Apps launched from the Album open in applet mode with less memory. For emulators or
+    memory-heavy homebrew installed to the Homebrew Menu, hold **R** while launching any game to
+    open the Homebrew Menu with full memory—or choose **Install to HOME Menu (NSP)** instead.
+
+To enable Homebrew Menu installs on an existing setup, update **OpenPak Switch Patcher** to
+**v0.6.1** (or newer) from the OpenPak eShop, open it, re-apply **OpenPak**, and reboot. Older
+setups automatically keep the Homebrew Menu button disabled while HOME Menu installs continue
+working normally.
 
 ## Updates and failure reports
 
