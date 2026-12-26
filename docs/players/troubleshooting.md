@@ -235,7 +235,9 @@ Put down anything you’re holding before sorting your bag or refilling
 your belt. If an item moved while you were sorting, try again. To sort
 your personal stash, stand beside it.
 
-Shared stash tabs are experimental and off by default. Keep valuables in
+Shared stash tabs are experimental and off by default. An operator can enable
+them temporarily for a test character. Access is checked when you join a
+game. Move items and gold back before the trial ends. Keep valuables in
 your personal stash. If you’re testing shared tabs, use one expansion
 character at a time and leave the game before switching characters.
 Hardcore characters and current Ladder characters have separate tabs.
