@@ -242,6 +242,13 @@ The feed shows up to 50 groups with urgent cases first. Check the full
 queue if the feed is unavailable or the snapshot is over two minutes old.
 Keep database credentials with the exporter.
 
+Enable the Staff pilot and sign in to OpenPak Staff with two-step
+verification. Choose **Community reports** to see pending groups.
+A reviewer who has no other Staff role can only view this queue,
+check their session and sign out. A regular player session cannot open
+the queue. If Pakka is unavailable, the view clears previous results.
+A successful refresh with no pending groups displays an empty queue.
+
 Use the dedicated `POST /api/v1/me/community/staff/reports` route for
 reviewers. Configure the Fluxer adapter's `reviewers` object with the
 approved human role IDs in `roles` and distinct channel IDs in `logs`
