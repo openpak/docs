@@ -202,6 +202,13 @@ share a code, session token or approval screenshot. Test cancellation,
 expiry and account revocation before enabling player access. Console
 sign-in and in-game notifications remain unverified.
 
+In the Switch test build, press X twice from Updates to reach Friends.
+Press Y for Requests. Check that your own tag appears at the top. Press
+Y again to send a request using the other player's full tag. On the other
+account, select the incoming request with A, verify the tag and press A
+to accept or B to cancel. A sent request should never offer acceptance.
+Check that the new friends can open a direct conversation.
+
 Test one returning player and one new player. Confirm neither can open
 someone else's direct messages or staff channels. Check that removing
 eligibility ends access and restoring it preserves the original account.
