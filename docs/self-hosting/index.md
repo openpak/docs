@@ -162,6 +162,15 @@ Check that a player with access sees Updates and a player without access
 lands on Friends. If the app is still syncing permissions, tap Home again
 after sync. Verify that tapping a message notification opens its conversation.
 
+The experimental Switch build opens a read-only text feed after pairing.
+Match its Updates channel and Pakka bot IDs to your deployment. A matching
+display name alone will not make a message appear. Verify that only the bot
+has an explicit posting exception. Check administrator privileges separately.
+On a disposable copy, test posting and editing an announcement, then check
+that an ordinary member can read it but cannot post, edit or delete it.
+The applet uses A to read a post, X to open the inbox and Y in the inbox
+to return to Updates. Artwork is available in the web client.
+
 The experimental Switch client uses Fluxer device pairing. Both the
 console and the approving browser need HTTPS access to Community.
 Forward WebSocket upgrades at `/gateway` on the same host. After
