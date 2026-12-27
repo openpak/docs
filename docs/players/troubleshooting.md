@@ -194,6 +194,12 @@ Wraiths, maggot larvae and Frozen Horrors can chase you. A nest
 stays in place and can release more enemies while you fight nearby.
 Destroy maggot eggs before they hatch to prevent more larvae.
 
+Blood Raven can call up zombies in the Burial Grounds even when
+there are no bodies nearby. Watch for more undead while dodging
+her arrows. Greater Mummies can heal wounded undead and raise the
+dead. Fetish Shamans can bring back their fighters and blowgun
+allies. Take out the caster first if the group keeps returning.
+
 In the Cold Plains, check the camps for Fallen and their shamans.
 If a camp looks empty or the monsters stay still as you approach,
 include the difficulty and a screenshot of the map in your report.
