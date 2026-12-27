@@ -157,10 +157,14 @@ to match the Android client. Verify channel permissions separately.
 
 The Android test client opens Updates on a normal launch and when the
 player taps Home. Configure the official server and channel IDs in
-`lib/core/router/community_home.dart` before building for another instance.
+`lib/core/community_ids.dart` before building for another instance.
 Check that a player with access sees Updates and a player without access
 lands on Friends. If the app is still syncing permissions, tap Home again
 after sync. Verify that tapping a message notification opens its conversation.
+Set the Pakka bot ID in the same file. Check for the OpenPak badge on each
+original Pakka post in Updates, including consecutive posts. Confirm that
+webhooks, forwarded copies and direct messages do not receive it. Compact
+mode can hide avatars while retaining the badge.
 
 The experimental Switch build opens a read-only text feed after pairing.
 Match its Updates channel and Pakka bot IDs to your deployment. A matching
