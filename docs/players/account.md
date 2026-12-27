@@ -81,6 +81,19 @@ Tap **Updates** above the calendar to return to announcements. If you
 don't see the calendar button, wait for the channel list to load. The
 button only appears when you have access to the calendar and its history.
 
+### Friend requests in the private Switch test
+
+In builds that show **Decline** and **Withdraw**, press **X** from
+**Updates** to open your inbox. Press **X** again for **Friends**, then
+**Y** for **Requests**.
+
+- Press **Y** to add someone by their full player tag.
+- For a request you received, press **A** to accept or **X** to decline.
+- For a request you sent, press **X** to withdraw it.
+
+Check the name and action, then press **A** to confirm or **B** to cancel.
+If the request changes while you're deciding, check the list again.
+
 ### Events in the private Switch test
 
 From **Updates**, press **Y** to open **Calendar**. Select an event and
