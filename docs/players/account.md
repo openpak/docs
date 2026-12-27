@@ -92,6 +92,8 @@ In builds that show **Decline** and **Withdraw**, press **X** from
 - For a request you sent, press **X** to withdraw it.
 
 Check the name and action, then press **A** to confirm or **B** to cancel.
+Withdrawing a request removes it from both lists. Declining a request
+removes it from your list. The sender still sees it as pending.
 If the request changes while you're deciding, check the list again.
 
 ### Events in the private Switch test
