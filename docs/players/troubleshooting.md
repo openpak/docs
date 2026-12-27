@@ -119,6 +119,11 @@ have two to four Champions. Expect more experience for defeating
 these monsters. In the Throne of Destruction, clear the followers
 as well as the leader to advance to the next wave.
 
+In the Forgotten Tower, look for the Countess on the fifth floor.
+Defeating another Unique rogue won’t finish the quest. In Travincal,
+defeat Ismail Vilehand, Geleb Flamefinger and Toorc Icefist. Ismail
+and Toorc can look alike, so check both names.
+
 In the Chaos Sanctuary, open all five seals and defeat Infector of
 Souls, Lord De Seis and the Grand Vizier of Chaos. You can do this
 in any order. When the remaining monsters fall, head back to the
