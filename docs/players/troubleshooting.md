@@ -462,6 +462,9 @@ If you disconnect while
 holding an item from your bag, Cube or personal stash, look in its original
 slot after you rejoin.
 
+Check the name on your scroll or tome before using it. Identify reveals
+an item’s properties. Town Portal opens a way back to town.
+
 To drop an item, open your inventory, highlight the item and press **Y**
 when the **Drop** prompt appears. Empty the Horadric Cube before dropping
 it. Look for the item on the ground near your feet. Press **A** to pick it
