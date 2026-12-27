@@ -687,7 +687,10 @@ If your bow won’t fire, equip arrows. Crossbows need bolts instead.
 Magic Arrow works with an empty quiver. Multiple Shot and Strafe use
 one arrow or bolt for the whole volley. If shots keep missing, step
 clear of walls and doorways. Enemies can move out of the way while
-a shot is in flight.
+a shot is in flight. You can also miss an attack even when the
+arrow reaches its target. If shots repeatedly miss a stationary enemy
+in open ground, try firing from a different angle. Include the skill,
+distance and direction in your report.
 
 If you can’t throw a weapon, check its remaining quantity. Double
 Throw needs a throwing weapon in each hand with at least one left
