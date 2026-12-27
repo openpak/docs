@@ -111,6 +111,11 @@ your body. Walk right up to it to put your gear back on automatically. If you
 can't reach it, use **Save and Exit** and rejoin with the same character. This
 only recovers equipped gear. Items you dropped on the ground stay in that game.
 
+If the death prompt appears again while you still have life, check
+whether it happened as you approached your body. Include the area name
+and your life total in your report. Monsters can still hit you while
+the prompt is open.
+
 In a regular online game, dying to a monster costs a percentage of the
 gold you carry and keep in your personal stash. The percentage equals
 your level, up to 20%. You pay from your pockets first. Any gold still
