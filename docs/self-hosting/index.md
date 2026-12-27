@@ -148,6 +148,13 @@ builds use the same address as stock Fluxer and need an update. Check
 that Community opens after sign-in with both apps installed, and that
 ordinary browser sign-in stays in the browser.
 
+The installed Community web app starts at `/app`. Both `/` and `/app`
+open Updates on an ordinary visit. The sign-in flow carries the intended
+destination through OpenPak. Check that opening a direct conversation
+link still leads to that conversation. Before building the web app for
+another instance, set the Updates path in `scripts/fluxer-native/mobile-web.mjs`
+to match the Android client. Verify channel permissions separately.
+
 The Android test client opens Updates on a normal launch and when the
 player taps Home. Configure the official server and channel IDs in
 `lib/core/router/community_home.dart` before building for another instance.
