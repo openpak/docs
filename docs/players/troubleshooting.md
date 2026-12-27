@@ -255,7 +255,9 @@ For manual transfers, stand beside the stash, pick up a spare item with
 **A**, select an empty space on the destination page and press **A** again.
 If you disconnect while holding an item, check its original space after
 rejoining. Finish placing it before switching characters.
-If an extra icon follows your cursor, leave and rejoin before moving it again.
+If an extra icon follows your cursor or the **Place** prompt is missing,
+leave and rejoin before trying again. Check the original shared page first.
+You can also hold **Y** to move an item directly to your backpack.
 If you’re testing shared tabs, use one expansion
 character at a time and leave the game before switching characters.
 Hardcore characters and current Ladder characters have separate tabs.
