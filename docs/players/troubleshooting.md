@@ -193,6 +193,11 @@ At zero durability, a piece stops providing defense and bonuses.
 A broken shield also stops blocking. Visit a smith to repair it.
 You can still use the potions in a broken belt while you wear it.
 
+If Smite or Holy Shield won’t work, check that your Paladin has an
+unbroken shield equipped on the weapon set you’re using. Smite uses
+the shield’s damage. Holy Shield improves your defense and chance
+to block, and adds damage to Smite while it’s active.
+
 If melee attacks suddenly feel weak, check the weapon in each hand.
 A broken weapon stays in its slot and loses its damage and bonuses.
 Two-weapon attacks need both weapons in working order. Switch to a
