@@ -48,6 +48,16 @@ The Community web app remembers you on the same browser while your session
 is valid. If you open a conversation link after your session expires,
 sign in again with the same account to return to the conversation.
 
+### Report a message on Android
+
+In the Community test app, press and hold a message, choose **Report message**
+and select a reason. Check the message and reason before sending.
+
+In a direct conversation, the report includes only the selected message
+and its attachments from that conversation. In a community channel, the
+report may also include nearby messages to help reviewers understand what
+happened.
+
 ### Find players and friends
 
 - **Find players** shows connected players by network. Select a console
