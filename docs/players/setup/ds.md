@@ -6,6 +6,8 @@ same server.
 !!! warning "Development track"
     DS play is outside the public alpha. The patched game uses unencrypted HTTP. Use a trusted network.
 
+You can use the [OpenPak SD Tool preview](sd-tool.md) to copy the patcher to a FAT32 card and check for a compatible menu. The manual steps below also work.
+
 ## Install the DS patcher
 
 1. Download [OpenPak-DS-Patcher.nds](https://github.com/openpak/ds-patcher/releases/latest/download/OpenPak-DS-Patcher.nds).

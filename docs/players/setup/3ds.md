@@ -8,6 +8,8 @@ Nintendo's servers and OpenPak's, keeping each network's account in its own slot
     patches, certificate, and game plugin, but full end-to-end online play with OpenPak 3DS
     Patcher has not yet been verified on a real console.
 
+You can use the [OpenPak SD Tool preview](sd-tool.md) to copy the CIA and optional Homebrew Launcher app to a FAT32 card and check your Luma3DS settings. The manual steps below also work.
+
 ## What you need
 
 - A 3DS with **Luma3DS 13.0 or newer** and **FBI** (or FBI Reloaded) to install CIA files.

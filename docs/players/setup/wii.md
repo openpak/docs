@@ -7,6 +7,8 @@ each game to it.
 !!! warning "Alpha, not yet run on hardware"
     The OpenPak Wii Patcher has not been run on a real console yet.
 
+You can use the [OpenPak SD Tool preview](sd-tool.md) to install both Homebrew Channel apps on a FAT32 card and check their files. The manual steps below also work.
+
 ## What you need
 
 - A Wii that can run homebrew.

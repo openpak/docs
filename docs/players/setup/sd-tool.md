@@ -1,6 +1,6 @@
 # OpenPak SD Tool
 
-Use [OpenPak SD Tool](https://openpak.org/downloads#fam-openpak) on Windows, macOS or Linux to check a card, prepare files or recover an earlier setup. Choose the download for your computer. Each archive contains the desktop app and a command-line tool. Version 1.0 is unsigned. Your computer may ask for confirmation before opening it.
+Use [OpenPak SD Tool](https://openpak.org/downloads#fam-openpak) on Windows, macOS or Linux to check a card, prepare files or recover an earlier setup. Choose the download for your computer. Each archive contains the desktop app and a command-line tool. The downloads are unsigned. Your computer may ask for confirmation before opening it.
 
 Switch and Wii U have the most checks. The Nintendo 3DS, Wii and DS options are previews. Testing so far used folders on a computer. Keep a separate backup before writing to a real card. You still need to complete the setup steps on your console.
 
@@ -25,6 +25,16 @@ This copies files and folders on the mounted card. It cannot copy hidden partiti
 Choose **Prepare a new card** or **Update components**. Select optional downloads for your setup, then choose **Preview Changes**. Review each addition and replacement. If you have customized files, make a computer backup before choosing **Apply Setup**. The app also keeps replaced files and a receipt on the card.
 
 If you change cards or edit files, rescan and preview again. Safely eject the card through your operating system before removing it.
+
+## Prepare a 3DS, Wii or DS card
+
+Use a FAT32 card. These profiles are previews pending tests on real consoles. On a shared 3DS and DS card, choose **Nintendo DS** explicitly to prepare DS games. Run setup separately for each console.
+
+- **[Nintendo 3DS](3ds.md)**. Install the CIA from `/cias/` using FBI, or select the optional Homebrew Launcher version and open it from `/3ds/`. The check also recognizes the original Nimbus filenames. Hold SELECT while starting your 3DS to check the two Luma3DS options. Keep `/3ds/openpak/system/` intact when changing cards.
+- **[Wii](wii.md)**. Prepare installs the patcher and disc launcher under `/apps/`. Check verifies the program, icon and description for each. Open the Homebrew Channel on the Wii to start them. Keep the patcher’s network backup private and use it only on the same Wii.
+- **[Nintendo DS](ds.md)**. Prepare puts the patcher at the top of the card. Launch it through your flashcart menu or TWiLight Menu++. Check looks for incomplete game backups at the top level and directly inside `/roms/nds/`, `/nds/` and `/games/`. It leaves game files untouched and omits their names from the report. Check other folders yourself.
+
+**Recover SD** can undo files installed by SD Tool. To undo changes made on the console, use the console patcher before removing it. If a backup looks incomplete, copy the card to your computer first.
 
 ## Recover after an interruption
 
