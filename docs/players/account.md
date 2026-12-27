@@ -81,6 +81,16 @@ Tap **Updates** above the calendar to return to announcements. If you
 don't see the calendar button, wait for the channel list to load. The
 button only appears when you have access to the calendar and its history.
 
+### Signing out in the private Switch test
+
+If **Updates** shows **Sign out**, press **Minus**, then **A** to sign
+out on this Switch. Press **B** to cancel. Your other devices stay signed in.
+
+Closing Community clears the sign-in from the Switch, but leaves the
+session active on the server. If you see **Server sign-out unconfirmed**,
+the Switch has cleared its copy, but the session may still be active.
+You'll need to pair again next time you open Community.
+
 ### Friend requests in the private Switch test
 
 In builds that show **Decline** and **Withdraw**, press **X** from
