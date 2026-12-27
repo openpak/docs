@@ -238,7 +238,9 @@ your personal stash, stand beside it.
 Shared stash tabs are experimental and off by default. An operator can enable
 them temporarily for a test character. Access is checked when you join a
 game. Move items and gold back before the trial ends. Keep valuables in
-your personal stash. If you’re testing shared tabs, use one expansion
+your personal stash. Seeing the Shared tab does not mean you have access.
+Test with a spare item and check where it lands after you rejoin.
+If you’re testing shared tabs, use one expansion
 character at a time and leave the game before switching characters.
 Hardcore characters and current Ladder characters have separate tabs.
 If you’re testing gold transfers, stand beside the stash and check both
