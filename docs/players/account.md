@@ -48,6 +48,18 @@ The Community web app remembers you on the same browser while your session
 is valid. If you open a conversation link after your session expires,
 sign in again with the same account to return to the conversation.
 
+### Message previews in the private Android test
+
+Android message alerts hide names, text and pictures by default. Tap an
+alert to open the conversation. To see the message and reply from the
+alert, turn on **Settings → Notifications → Message previews**. This applies
+to every account in Community on this device. Check your Android lock
+screen settings before enabling previews.
+
+Turning previews off clears current Community alerts. It can't erase
+earlier alerts from Android's notification history. This setting leaves
+incoming calls and banners inside the app unchanged.
+
 ### Events in the private Android test
 
 In **Updates**, tap **Event calendar**. Open an event to see the schedule
