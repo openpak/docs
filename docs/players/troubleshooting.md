@@ -138,6 +138,12 @@ A leader with Multiple Shots can fire three projectiles at once.
 Leave room to dodge to either side. You may only see the middle
 shot on screen.
 
+Give Fire Enchanted and Cold Enchanted leaders room before the
+final blow. Fire Enchanted leaders explode at close range. Cold
+Enchanted leaders release a wider ring that can chill you and
+your companions. Lightning Enchanted leaders send bolts out when
+hit. You may take damage even if the effect is hard to see.
+
 Extra Fast packs can close the gap quickly. Extra Strong packs
 hit harder, and a Cursed leader can make you take more physical
 damage. Mana Burn can empty your mana and heal the attacker.
