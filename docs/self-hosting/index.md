@@ -170,6 +170,10 @@ player taps Home. Configure the official server and channel IDs in
 Check that a player with access sees Updates and a player without access
 lands on Friends. If the app is still syncing permissions, tap Home again
 after sync. Verify that tapping a message notification opens its conversation.
+With two saved accounts, tap an alert for the other player and then one
+for the active player while the first account is still loading. Check that
+the newer conversation opens. Repeat with an expired second session.
+A failed switch should leave no conversation queued for a later sign-in.
 Expire a session with a direct conversation open. Sign back in as the same
 player and check that the app returns to the conversation. Repeat with
 another player and check that the previous conversation stays closed.
