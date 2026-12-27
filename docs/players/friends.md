@@ -13,7 +13,9 @@ or require mutual registration.
 
 ## Discord on Switch
 
-The experimental Discord app for Switch is still in development. It is separate from OpenPak Community. Its planned view includes the OpenPak server and your recent private and group conversations, including chats with people outside OpenPak. Linking Discord to OpenPak does not sign you in to the Switch app.
+The experimental Discord app for Switch is still in development. It is separate from OpenPak Community. The GameShare test build replaces the Rewards shortcut and shows the OpenPak server and your recent private and group conversations, including chats with people outside OpenPak. Linking Discord to OpenPak does not sign you in to the Switch app.
+
+To test notifications, open Discord, sign in, close it and resume a game. Ask a friend to send a direct message. While the Switch stays online, look for a “New message” alert without the sender or message text. In-game delivery is still being tested.
 
 There is no supported installation yet. The unofficial client carries a risk of account restrictions. Anyone with access to the saved sign-in data on your SD card could use your account.
 
