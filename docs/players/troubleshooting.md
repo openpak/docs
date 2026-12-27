@@ -95,6 +95,11 @@ When you select loot from a distance, wait for your character to reach it.
 Check your belt, backpack, gold total or tome count to see where the
 pickup went. If the item stays on the ground, make space and select it again.
 
+Fallen can scatter when a nearby monster dies. Some wounded enemies
+also try to get away. Watch for them to sidestep along a wall or fight
+back when cornered. If one stands still in the open, mention any cold
+or fear effects in your report.
+
 If an enemy stops behind a wall or a crowded doorway, move into open
 ground. If it still won’t approach or jumps across the screen, include the
 area name and a short clip showing the ground between you in your report.
