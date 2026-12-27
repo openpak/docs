@@ -87,8 +87,9 @@ yourself. Your hireling can cause bleeding but can’t apply Prevent Monster
 Heal.
 
 Moving the stick cancels an earlier walk or a trip to pick up loot.
-If you change direction before reaching an item, select it again to pick
-it up. Teleporting also cancels the old route.
+If you select another item while walking toward loot, your character
+stops following the first item. Changing direction or teleporting also
+cancels the walk. Select the original item again if you still want it.
 
 When you select loot from a distance, wait for your character to reach it.
 Check your belt, backpack, gold total or tome count to see where the
