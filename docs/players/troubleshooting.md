@@ -134,6 +134,14 @@ Defeating another Unique rogue won’t finish the quest. In Travincal,
 defeat Ismail Vilehand, Geleb Flamefinger and Toorc Icefist. Ismail
 and Toorc can look alike, so check both names.
 
+Council Members can heal each other and summon three-headed Hydras.
+Move away from the heads or put a wall between you and their fire.
+Separating a wounded enemy from its healer can interrupt the next heal.
+
+In Act V, Overseers can send a healing spell toward a wounded ally.
+Watch for Minions that speed up or turn into explosive attackers
+after a whip strike.
+
 In the Chaos Sanctuary, open all five seals and defeat Infector of
 Souls, Lord De Seis and the Grand Vizier of Chaos. You can do this
 in any order. When the remaining monsters fall, head back to the
