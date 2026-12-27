@@ -48,6 +48,17 @@ The Community web app remembers you on the same browser while your session
 is valid. If you open a conversation link after your session expires,
 sign in again with the same account to return to the conversation.
 
+### Returning to Community on Android
+
+Start sign-in from **OpenPak Community**. After you approve access on
+**openpak.org**, the browser should take you back to **OpenPak Community**.
+If Android offers a different app or asks you to choose between several
+apps, cancel and report which app names you saw. Never share the return
+link or a screenshot of the browser address bar.
+
+If you closed Community during sign-in, reopen it and start again.
+Companion and Staff have their own sign-ins.
+
 ### Message previews in the private Android test
 
 Android message alerts hide names, text and pictures by default. Tap an
