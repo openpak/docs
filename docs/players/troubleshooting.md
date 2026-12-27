@@ -93,6 +93,12 @@ If you select another item while walking toward loot, your character
 stops following the first item. Changing direction or teleporting also
 cancels the walk. Select the original item again if you still want it.
 
+To drop an item from your backpack, highlight it and tap **Y** when
+you see **Drop**. Close your inventory and look near your feet. To get
+it back, select its name and press **A**. The pickup sound can be very
+brief. For a tome, check the scroll count in your backpack before you
+leave the game.
+
 When you select loot from a distance, wait for your character to reach it.
 Check your belt, backpack, gold total or tome count to see where the
 pickup went. If the item stays on the ground, make space and select it again.
