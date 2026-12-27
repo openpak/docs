@@ -249,6 +249,11 @@ If the game stops responding and disconnects you, start or join a new game
 with the same character. Check your inventory before continuing. Progress
 since the last save may be lost.
 
+A burst of movement or inventory changes can take time to catch up.
+Wait for the game to respond before repeating a drop or transfer.
+If the delay returns, include the time and time zone, what you were
+doing, and whether other players could still move in your report.
+
 If only one character fails to enter a game, keep that character and
 report its name and the last time you played successfully. If two saved
 items occupy the same equipment slot or a saved item won’t fit anywhere
