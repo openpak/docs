@@ -379,6 +379,10 @@ Your mercenary and mobile summons follow you between areas. Place
 fresh traps in the new area. If a companion goes missing, tell us
 which areas you traveled between and whether you used a portal.
 
+A defeated monster can stay on the ground until its body decays or a skill
+uses it. If a monster looks frozen but can still hurt you, include that
+detail in your report.
+
 Zombies walk slowly and can pause between swings. If you see a hit
 from a distance, check for nearby archers or quill rats. A clip that
 shows the approach and your life orb helps us check the timing.
@@ -460,7 +464,8 @@ slot after you rejoin.
 
 To drop an item, open your inventory, highlight the item and press **Y**
 when the **Drop** prompt appears. Empty the Horadric Cube before dropping
-it. Pick the item back up before leaving if you want to keep it.
+it. Look for the item on the ground near your feet. Press **A** to pick it
+back up before leaving if you want to keep it.
 If another player picks up an item while you’re walking toward it and
 drops it again, press **A** at its new location to pick it up.
 
