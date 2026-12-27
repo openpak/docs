@@ -180,6 +180,10 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+In the Cold Plains, check the camps for Fallen and their shamans.
+If a camp looks empty or the monsters stay still as you approach,
+include the difficulty and a screenshot of the map in your report.
+
 Look for a Fallen Shaman if defeated Fallen keep getting back up.
 The shaman can back away when you get close and throw firebolts from
 a distance. Take it down first. Killing a raised Fallen again gives
