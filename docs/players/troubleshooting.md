@@ -180,6 +180,10 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Wraiths, maggot larvae and Frozen Horrors can chase you. A nest
+stays in place and can release more enemies while you fight nearby.
+Destroy maggot eggs before they hatch to prevent more larvae.
+
 In the Cold Plains, check the camps for Fallen and their shamans.
 If a camp looks empty or the monsters stay still as you approach,
 include the difficulty and a screenshot of the map in your report.
