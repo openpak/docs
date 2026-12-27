@@ -22,7 +22,7 @@ This copies files and folders on the mounted card. It cannot copy hidden partiti
 
 ## Prepare or update
 
-Choose **Prepare a new card** or **Update components**. Select optional downloads for your setup, then choose **Preview Changes**. Review each addition and replacement. If you have customized files, make a computer backup before choosing **Apply Setup**. The app also keeps replaced files and a receipt on the card.
+Choose **Prepare a new card** or **Update components**. When your computer is online, **Check for Latest** and **Preview Changes** automatically fetch the latest verified OpenPak release catalog while keeping card checks and recovery offline. Select optional downloads for your setup, then choose **Preview Changes**. Custom Homebrew Menu launchers at `/hbmenu.nro` (such as Sphaira) are kept untouched when installing optional Switch custom firmware files. Review each addition, replacement, or kept file before choosing **Apply Setup**. The app also backs up replaced files and saves a receipt on the card.
 
 If you change cards or edit files, rescan and preview again. Safely eject the card through your operating system before removing it.
 
