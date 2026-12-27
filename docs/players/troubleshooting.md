@@ -108,6 +108,14 @@ When you select loot from a distance, wait for your character to reach it.
 Check your belt, backpack, gold total or tome count to see where the
 pickup went. If the item stays on the ground, make space and select it again.
 
+Look for a Fallen Shaman if defeated Fallen keep getting back up.
+The shaman can back away when you get close and throw firebolts from
+a distance. Take it down first. Killing a raised Fallen again gives
+no extra experience or loot.
+
+In Act II, take out Greater Mummies before fighting the skeletons and
+zombies nearby. Otherwise the mummies can raise them again.
+
 Fallen can scatter when a nearby monster dies. Some wounded enemies
 also try to get away. Watch for them to sidestep along a wall or fight
 back when cornered. If one stands still in the open, mention any cold
