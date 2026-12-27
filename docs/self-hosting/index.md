@@ -224,6 +224,15 @@ Verify the stored evidence contains just the chosen message and its own
 media. An account outside the conversation must be denied. A receipt
 confirms submission only. Verify staff access and follow-up separately.
 
+For a private staff queue during outages, install the website repository's
+`scripts/fluxer-native/deploy/report-queue.sql` as the database owner.
+Give a dedicated reviewer role read access to
+`public.openpak_pending_message_reports` only. Verify it cannot read
+`fluxer_kv`. Review urgent groups first. Each row shows the earliest
+pending receipt, number of submissions and priority. The receipt may
+change as staff resolve reports. Evidence access requires separate
+authorization. This queue does not send notifications or apply penalties.
+
 On Switch, press Y to read an incoming direct message and X to review
 a report. Use Up or Down to choose a reason. B cancels and A submits.
 The report includes attachments even when the console cannot display
