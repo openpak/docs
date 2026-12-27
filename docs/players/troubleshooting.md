@@ -490,6 +490,12 @@ item it was and whether you hear it when you move it inside your bag.
 An item already on the ground shouldn’t play its drop sound each time
 you walk past.
 
+If a Fallen Shaman seems to hit you from far away, watch for a fireball.
+Shamans can also raise fallen enemies. If you take damage without seeing
+the shaman move, a short clip with both the shaman and your life orb
+in view will help us check what happened. Mention whether you heard
+the spell or only the impact.
+
 If enemies stand still, jump across the screen or stop making sounds, note the
 area, difficulty and time of the encounter, including your time zone. Tell support
 whether you were alone in an online game or playing with friends. If enemies
