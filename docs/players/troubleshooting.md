@@ -134,6 +134,12 @@ Defeating another Unique rogue won’t finish the quest. In Travincal,
 defeat Ismail Vilehand, Geleb Flamefinger and Toorc Icefist. Ismail
 and Toorc can look alike, so check both names.
 
+If a corpse skill fails, select a fresh body. Raising a skeleton, exploding
+a corpse or placing a Grim Ward uses up that body. Selecting a body that
+is already gone costs no mana. Revive also skips bosses, Champions and
+Unique monsters. Revived monsters last up to three minutes. At your
+summon limit, the next successful Revive replaces the oldest one.
+
 Council Members can heal each other and summon three-headed Hydras.
 Move away from the heads or put a wall between you and their fire.
 Separating a wounded enemy from its healer can interrupt the next heal.
