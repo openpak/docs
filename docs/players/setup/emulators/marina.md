@@ -14,7 +14,9 @@ What exists so far: a **Config → Wii → Connect Nintendo WFC to OpenPak** che
 
 ## Downloads
 
-[Download Marina](https://github.com/openpak/marina/releases/latest). Choose the Android APK, Linux x86_64 tarball, macOS ARM64 ZIP or Windows x64 ZIP. Install the APK on Android or extract the desktop archive before launching Marina.
+[Download Marina](https://github.com/openpak/marina/releases/latest). Choose the Android APK, Linux x86_64 archive, macOS ARM64 ZIP or Windows x64 ZIP. Install the APK on Android or extract the desktop archive before launching Marina.
+
+On Linux, extract the archive anywhere and launch `./marina`. The Linux archive is self-contained and bundles its required libraries so it runs across modern Linux distributions without installing older system packages.
 
 These are development builds. Online play is outside the public alpha.
 
