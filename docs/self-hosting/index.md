@@ -233,6 +233,15 @@ pending receipt, number of submissions and priority. The receipt may
 change as staff resolve reports. Evidence access requires separate
 authorization. This queue does not send notifications or apply penalties.
 
+To include current incident summaries in Pakka's private staff feed,
+run Pakka's `scripts/refresh-fluxer-reports.sh` every minute as the
+restricted reader. Pass the snapshot filename and mount its dedicated
+directory read-only in Pakka. Set `PAKKA_FLUXER_REPORT_SNAPSHOT` to the
+mounted file. Check moderation permissions before enabling this option.
+The feed shows up to 50 groups with urgent cases first. Check the full
+queue if the feed is unavailable or the snapshot is over two minutes old.
+Keep database credentials with the exporter.
+
 On Switch, press Y to read an incoming direct message and X to review
 a report. Use Up or Down to choose a reason. B cancels and A submits.
 The report includes attachments even when the console cannot display
