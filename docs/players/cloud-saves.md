@@ -55,8 +55,10 @@ checksums):
   example `https://cloud.example.org`), and click **Grant access** in your browser. Nextcloud
   creates a dedicated app password labeled `OpenPak Saves` (OpenPak never sees your
   main password) and stores encrypted saves under `/OpenPak`.
-- **OneDrive** and **pCloud** *(when enabled on the deployment)*: each uses an isolated app folder
-  with the same one-click sign-in.
+- **pCloud:** connects with one-click sign-in and stores encrypted saves in a dedicated
+  `OpenPak Saves` folder.
+- **OneDrive** *(when enabled on the deployment)*: uses an isolated app folder with the same
+  one-click sign-in.
 
 ### Automatic migration when connecting
 
