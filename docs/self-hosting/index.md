@@ -217,6 +217,14 @@ other account. Each change should appear without pressing a button.
 The applet checks again every ten seconds if it misses an event. Close
 the applet and confirm the game resumes.
 
+Use two test accounts for blocking. In Inbox, Friends or Requests, select
+the other player and press ZL. Check the tag and press B to cancel.
+Repeat and press A to block. Verify the other player cannot send a new
+direct message and that earlier messages remain. Press ZR from any of
+those lists to see blocked players. Select the player with A and confirm
+with A. Check that unblocking leaves the two players off each other's
+friends list until they accept a new request.
+
 Test one returning player and one new player. Confirm neither can open
 someone else's direct messages or staff channels. Check that removing
 eligibility ends access and restoring it preserves the original account.
