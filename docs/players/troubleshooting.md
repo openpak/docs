@@ -48,6 +48,11 @@ can decay, and shamans can raise fallen allies. Starting a new game
 repopulates the area. If the entire group returns in the same game,
 include the area name and how long you were away in your report.
 
+In crowded passages, monsters can move closer while other enemies
+block the way. They may wait for an opening. If an enemy stays still
+after the way clears, include its name and location in your report.
+For newly hatched maggots, mention whether you saw the egg hatch.
+
 If monsters stop moving, check whether another player in your game
 can still move and fight. Mention whether the pause started after
 picking up loot, using a waypoint, moving items in the shared stash
