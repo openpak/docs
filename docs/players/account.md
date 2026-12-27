@@ -48,6 +48,13 @@ The Community web app remembers you on the same browser while your session
 is valid. If you open a conversation link after your session expires,
 sign in again with the same account to return to the conversation.
 
+### Sending a message while reconnecting
+
+On Android, a text message can stay pending while Community reconnects.
+Leave the chat open and wait for it to finish sending. If you see a failed
+message, check your connection and retry it. Check attachments separately
+as they may need to be sent again.
+
 ### Report a message on Android
 
 In the Community test app, press and hold a message, choose **Report message**
