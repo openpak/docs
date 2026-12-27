@@ -313,6 +313,15 @@ one event, a schedule edit and a cancellation with a private destination.
 Check that a feed outage leaves existing posts open until their scheduled
 end. The default `chat` source still uses the private Chat calendar.
 
+For an on-device test through the OpenPak Community hostname, the website
+can temporarily route requests from one public address to an isolated
+Fluxer instance. Use a dedicated test network. All devices sharing its
+public address can reach the sign-in page. OpenPak still checks each
+account. Configure the trusted proxy, private socket and expiry as described
+in the website repository's SSO guide. Check discovery from inside and
+outside the test network and again after expiry. This option is off by
+default and does not enable a public launch.
+
 ### Community pilot access rules
 
 Use PostgreSQL 15 or newer and a separate database for the pilot. On the
