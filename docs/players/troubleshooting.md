@@ -118,6 +118,13 @@ Cold Resistance reduces both the damage and the time you spend
 slowed. Half Freeze Duration shortens the chill. Cannot Be Frozen
 prevents the chill, but you still take cold damage.
 
+Some monsters can deal elemental damage with a melee hit. A
+critical hit can also double the damage before your defenses
+apply. Watch for poison after a hit, even if you have moved away.
+
+Chill slows some monsters less on higher difficulties. For example,
+a chilled zombie can close the gap faster in Hell than in Normal.
+
 Monsters can arrive in groups. A wall may protect you while a
 shaman or a fire trap still has a clear shot at a teammate. Your
 own sentries can also fire at another enemy when the closest one
