@@ -115,6 +115,26 @@ The chat repository's deployment guide covers the service settings and membershi
 setup. Check [Community data use](../players/privacy.md#community-pilot) before
 enabling model processing. The existing friend chat does not require the pilot.
 
+### Testing the standalone Community app
+
+The standalone Community app uses Fluxer and OpenPak sign-in. Keep its
+database, media and account links together in an isolated restore. Leave
+public routing closed while testing. The existing Companion chat service
+uses a separate backend.
+
+For a restricted test, set `COMMUNITY_FLUXER_AUDIENCE` on the website to
+`test:` followed by a comma-separated list of stable OpenPak account IDs.
+Use IDs from your own instance. A handle can change. Restrict network
+access to the test environment as well. Enforce single sign-on, close
+local registration and verify the private directory connection before
+testing with accounts. A player outside the test cannot sign in and keeps
+any existing membership. Existing account restrictions still apply.
+
+Test one returning player and one new player. Confirm neither can open
+someone else's direct messages or staff channels. Check that removing
+eligibility ends access and restoring it preserves the original account.
+Keep a verified backup before widening access.
+
 ### Community pilot access rules
 
 Use PostgreSQL 15 or newer and a separate database for the pilot. On the
