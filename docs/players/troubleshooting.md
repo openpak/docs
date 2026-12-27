@@ -349,6 +349,12 @@ At zero durability, a piece stops providing defense and bonuses.
 A broken shield also stops blocking. Visit a smith to repair it.
 You can still use the potions in a broken belt while you wear it.
 
+Blessed Hammer sends one hammer spiraling out from where you cast it.
+Moving your Paladin won’t move the center of the spiral. Try casting in
+open ground because walls stop the hammer. It can strike several enemies
+but only hits each one once per cast. Concentration increases its damage,
+and magic immunity still protects enemies.
+
 If Smite or Holy Shield won’t work, check that your Paladin has an
 unbroken shield equipped on the weapon set you’re using. Smite uses
 the shield’s damage. Holy Shield improves your defense and chance
