@@ -279,6 +279,23 @@ someone else's direct messages or staff channels. Check that removing
 eligibility ends access and restoring it preserves the original account.
 Keep a verified backup before widening access.
 
+### Testing the Fluxer event calendar
+
+Pakka can supply Community events directly. Set
+`PAKKA_FLUXER_CALENDAR_SOURCE=pakka` to use its event watchers without
+Discord or the older Chat calendar. The publisher must be enabled.
+For official Mario Kart 8 cups, set `PAKKA_FLUXER_MK8_ORIGIN` for Wii U and
+`PAKKA_FLUXER_MK8D_ORIGIN` for Switch. Set `PAKKA_FLUXER_S3_ORIGIN` for
+Splatoon 3 stage rotations. Use trusted HTTP or HTTPS game service origins
+without credentials. Each source is optional.
+
+Keep `PAKKA_FLUXER_CALENDAR` unset until the test forum is ready. Use a
+forum named **calendar** with Upcoming, Live, Ended and Cancelled tags.
+Only Pakka should be able to start posts. Allow players to reply. Test
+one event, a schedule edit and a cancellation with a private destination.
+Check that a feed outage leaves existing posts open until their scheduled
+end. The default `chat` source still uses the private Chat calendar.
+
 ### Community pilot access rules
 
 Use PostgreSQL 15 or newer and a separate database for the pilot. On the
