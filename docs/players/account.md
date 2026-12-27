@@ -48,6 +48,15 @@ The Community web app remembers you on the same browser while your session
 is valid. If you open a conversation link after your session expires,
 sign in again with the same account to return to the conversation.
 
+### Events in the private Switch test
+
+From **Updates**, press **Y** to open **Calendar**. Select an event and
+press **A** to open the discussion. Times are shown in UTC. Press **Y**
+to read a message in full or **A** in the discussion to write a reply.
+**Event replies are public to everyone who can see that event.** For a
+private conversation, return to Updates with **B** and press **X** for
+your inbox.
+
 ### Sending a message while reconnecting
 
 On Android, a text message can stay pending while Community reconnects.

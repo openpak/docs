@@ -195,6 +195,15 @@ avatar, UTC publication time when supplied in Z format and an edit marker
 for revised posts. Direct messages never receive this badge. Open the web
 client for announcement attachments.
 
+The Switch calendar uses the member endpoint
+`GET /api/v1/channels/{forum}/threads/search?archived=false&limit=25`
+with `X-Fluxer-Features: channel_threads`. Configure the expected guild,
+calendar forum and Pakka owner IDs together. Verify that members can reply
+to active posts but cannot start official posts. Confirm that a second
+member sees a public reply and that unrelated members cannot read a DM.
+The applet shows up to 25 active, unlocked events and the latest 25
+messages per discussion. Use the web app for older posts.
+
 The experimental Switch client uses Fluxer device pairing. Both the
 console and the approving browser need HTTPS access to Community.
 Forward WebSocket upgrades at `/gateway` on the same host. After
