@@ -217,6 +217,13 @@ other account. Each change should appear without pressing a button.
 The applet checks again every ten seconds if it misses an event. Close
 the applet and confirm the game resumes.
 
+Before enabling direct message reports, deploy the OpenPak Community
+server adapter with the selected-message check. Use a disposable instance
+and test accounts. Report one message between two unrelated messages.
+Verify the stored evidence contains just the chosen message and its own
+media. An account outside the conversation must be denied. A receipt
+confirms submission only. Verify staff access and follow-up separately.
+
 Use two test accounts for blocking. In Inbox, Friends or Requests, select
 the other player and press ZL. Check the tag and press B to cancel.
 Repeat and press A to block. Verify the other player cannot send a new
