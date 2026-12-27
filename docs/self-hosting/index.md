@@ -169,7 +169,10 @@ has an explicit posting exception. Check administrator privileges separately.
 On a disposable copy, test posting and editing an announcement, then check
 that an ordinary member can read it but cannot post, edit or delete it.
 The applet uses A to read a post, X to open the inbox and Y in the inbox
-to return to Updates. Artwork is available in the web client.
+to return to Updates. The feed and expanded posts show the bundled Pakka
+avatar, UTC publication time when supplied in Z format and an edit marker
+for revised posts. Direct messages never receive this badge. Open the web
+client for announcement attachments.
 
 The experimental Switch client uses Fluxer device pairing. Both the
 console and the approving browser need HTTPS access to Community.
