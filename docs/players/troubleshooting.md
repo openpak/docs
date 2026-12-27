@@ -231,10 +231,9 @@ none yet. Anya can add your character's name to an item after you defeat
 Nihlathak. If the menu stays open, check the item in your bag before
 trying again.
 
-New online characters in the seven original and expansion classes start
-with a class weapon, four healing potions in the belt, a Town Portal scroll
-and an Identify scroll. Most classes also get a buckler. Older characters
-keep their existing items. Rejoining a game does not refill your belt.
+New online characters start with a Tome of Town Portal. Class-specific
+starting equipment is still being tested. Rejoining a game does not refill
+your inventory.
 
 Put down anything you’re holding before sorting your bag or refilling
 your belt. If an item moved while you were sorting, try again. To sort
