@@ -293,6 +293,19 @@ balance again automatically. The Shop checks about every 30 seconds while it is 
 Sign in again for updated prices or if the game clears its update cache.
 On a physical Switch, use **Log Out** and **Play!**.
 
+In **Minecraft** on Switch, signing in unlocks online friends, joining and hosting
+online worlds, parties and invites, featured community servers, the in-game
+screenshot gallery, and Rewards items in the Dressing Room (capes, skin packs,
+Character Creator pieces, custom emotes, resource packs, world templates, and
+add-ons, including rotating seasonal items). When Minecraft asks you to sign in,
+**ignore the Microsoft web address and QR code shown on screen** — the game
+always displays Microsoft’s own link even on OpenPak. Keep the **8-character code**
+shown on your console, open [openpak.org/link](https://openpak.org/link) on your
+phone or computer, sign in with your OpenPak account, and enter that code to
+finish signing in on the console. Playing online worlds, hosting worlds, playing
+4-player sessions, uploading screenshots to the gallery, and joining featured
+servers also progress Minecraft Rewards missions.
+
 In **Minecraft Dungeons** on Switch, signing in with your OpenPak account
 unlocks online co-op with friends, cross-platform cloud hero uploads and
 downloads, Daily Trials, Seasonal Adventures (Cloudy Climb, Luminous Night, and

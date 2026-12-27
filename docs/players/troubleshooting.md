@@ -884,6 +884,18 @@ Try another GPU driver first. Several crashes have been traced to particular dri
 A game that launches is not proof that it works online. Check its notes on the titles page,
 then report what you saw.
 
+**Minecraft on Switch shows a Microsoft link and QR code that rejects my code.**
+Minecraft always shows Microsoft’s own link (`microsoft.com/link`) and QR code
+on screen, even while connected to OpenPak, so entering the code on Microsoft’s
+page fails and the console stays stuck waiting. Ignore the Microsoft link and QR
+code, take the **8-character code** shown on your Switch, open
+[openpak.org/link](https://openpak.org/link) on your phone or computer, sign in
+with your OpenPak account, and enter the code there. Your Switch will finish
+signing in automatically a few seconds later. If it still does not connect after
+approving the code, open **OpenPak Switch Patcher** while connected to the
+internet, re-apply **OpenPak**, reboot the console, and confirm Minecraft is
+updated to the latest version.
+
 **Unexpected software downloads after rebooting or updating Switch Patcher.**
 Older downloads from the OpenPak eShop now clear automatically once finished (or after 24 hours),
 and the console no longer shares device identity when using a blanked serial or a third-party SD
