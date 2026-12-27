@@ -79,7 +79,7 @@ See [Repository quickstarts](quickstarts.md) for exact build and test commands, 
 | [`open-crossing`](https://github.com/openpak/open-crossing) | OpenCrossing (`crossing.openpak.org`), the Custom Designs, Dream Islands and Happy Home Network catalogue for *Animal Crossing: New Horizons*. |
 | [`open-doom`](https://github.com/openpak/open-doom) | OpenDoom (`doom.openpak.org`), the community WAD mod portal and in-game Mods backend for *DOOM + DOOM II*. |
 | [`app`](https://github.com/openpak/app) | OpenPak Companion for accounts and game features. Android package `org.openpak.openpak`. This repo also contains earlier Community work. |
-| `staff` | OpenPak Staff for support, moderation and operations. Android package `org.openpak.staff`. |
+| `staff` | OpenPak Staff for support tickets, bug reports, Pakka administration and moderation. Android package `org.openpak.staff`. |
 | `community` | Standalone OpenPak Community client for Fluxer messages, channels and announcements. Android package `org.openpak.community`. In private testing. |
 | `discord` | Discord extension pilot for game roles, events, finding players and reports. |
 | [`switch-patcher`](https://github.com/openpak/switch-patcher) | OpenPak Switch Patcher (NSP). |
