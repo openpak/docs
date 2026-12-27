@@ -245,6 +245,9 @@ them temporarily for a test character. Access is checked when you join a
 game. Move items and gold back before the trial ends. Keep valuables in
 your personal stash. Seeing the Shared tab does not mean you have access.
 Test with a spare item and check where it lands after you rejoin.
+Check the prompt before holding **Y**. It should say **Move to Shared**.
+If it says **Move to Private**, the item will go to your personal stash.
+If an extra icon follows your cursor, leave and rejoin before moving it again.
 If you’re testing shared tabs, use one expansion
 character at a time and leave the game before switching characters.
 Hardcore characters and current Ladder characters have separate tabs.
