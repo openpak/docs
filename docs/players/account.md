@@ -125,6 +125,24 @@ session active on the server. If you see **Server sign-out unconfirmed**,
 the Switch has cleared its copy, but the session may still be active.
 You'll need to pair again next time you open Community.
 
+### Reading messages in the private Switch test
+
+Press **X** from **Updates** to open your inbox. Choose a conversation
+with **A**. Press **Up** or **Down** to select a message, **Y** to
+read it in full and **B** to return. Press **A** in the conversation
+to write a reply.
+
+In builds with **Older** and **Newer**, the conversation opens on the
+latest 25 messages. Press **L** for older messages and **R** for newer
+ones when those options appear. Press **ZR** to jump back to the latest
+messages, including when a page is empty. Sending a reply also takes
+you back to the latest messages.
+
+To report an incoming message, open it with **Y**, press **X**, choose
+a reason and press **A** to submit or **B** to cancel. A report includes
+the selected message and any attachments, even if the Switch can’t
+display them. Open Community in a browser to check attachments first.
+
 ### Friend requests in the private Switch test
 
 In builds that show **Decline** and **Withdraw**, press **X** from
