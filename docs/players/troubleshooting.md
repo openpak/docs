@@ -125,6 +125,11 @@ it back, select its name and press **A**. The pickup sound can be very
 brief. For a tome, check the scroll count in your backpack before you
 leave the game.
 
+If you’re already holding an item from your backpack, personal stash
+or Horadric Cube, tap **Y** when **Drop** appears. If the item stays
+on the cursor, put it back in its original space and try again.
+Empty the Cube before dropping the Cube itself.
+
 When you select loot from a distance, wait for your character to reach it.
 Check your belt, backpack, gold total or tome count to see where the
 pickup went. If the item stays on the ground, make space and select it again.
