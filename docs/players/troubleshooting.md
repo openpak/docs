@@ -111,6 +111,17 @@ your body. Walk right up to it to put your gear back on automatically. If you
 can't reach it, use **Save and Exit** and rejoin with the same character. This
 only recovers equipped gear. Items you dropped on the ground stay in that game.
 
+In a regular online game, dying to a monster costs a percentage of the
+gold you carry and keep in your personal stash. The percentage equals
+your level, up to 20%. You pay from your pockets first. Any gold still
+in your pockets falls where you died. Shared gold is unaffected.
+
+In Nightmare you also lose 5% of the experience needed to go from your
+current level to the next. In Hell you lose 10%. You can’t lose a level.
+With an expansion character, recover your body in the same game to get
+back 75% of the experience you lost. **Save and Exit** gives up that
+chance.
+
 If attacks feel weak after you die, recover your gear first. Check that your
 weapon matches the mastery you learned. A Barbarian with Sword Mastery, for
 example, loses that bonus when switching to an axe. For an Assassin’s Weapon
