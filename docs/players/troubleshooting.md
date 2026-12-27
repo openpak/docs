@@ -148,8 +148,12 @@ Extra Fast packs can close the gap quickly. Extra Strong packs
 hit harder, and a Cursed leader can make you take more physical
 damage. Mana Burn can empty your mana and heal the attacker.
 In Nightmare and Hell, even followers can drain mana or deal
-bonus elemental damage. Some bonuses may be missing from the
-monster’s name on screen.
+bonus elemental damage.
+
+Check the name above a monster’s health bar for warnings about
+Champion and Unique monsters. Some names or bonuses may still
+be missing. If you see the same leader again after moving away,
+its bonuses should stay the same.
 
 Ghostly Champions can chill you with melee attacks and projectiles.
 Cold Resistance reduces both the damage and the time you spend
