@@ -208,6 +208,10 @@ Y again to send a request using the other player's full tag. On the other
 account, select the incoming request with A, verify the tag and press A
 to accept or B to cancel. A sent request should never offer acceptance.
 Check that the new friends can open a direct conversation.
+With that conversation open, send, edit and delete a message from the
+other account. Each change should appear without pressing a button.
+The applet checks again every ten seconds if it misses an event. Close
+the applet and confirm the game resumes.
 
 Test one returning player and one new player. Confirm neither can open
 someone else's direct messages or staff channels. Check that removing
