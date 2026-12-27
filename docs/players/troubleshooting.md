@@ -42,6 +42,10 @@ If your character snaps back near a wall or doorway, move onto open
 ground and try again. If it keeps happening, include the area name,
 a map screenshot and the direction you were moving in your report.
 
+Leaving an area and returning in the same game should no longer
+bring back the entire group of monsters you defeated. Shamans can
+still raise fallen allies. Starting a new game repopulates the area.
+
 If monsters stop moving, check whether another player in your game
 can still move and fight. Mention whether the pause started after
 picking up loot, using a waypoint, moving items in the shared stash
