@@ -379,9 +379,10 @@ Your mercenary and mobile summons follow you between areas. Place
 fresh traps in the new area. If a companion goes missing, tell us
 which areas you traveled between and whether you used a portal.
 
-If your online characters are missing after a disconnect, close the game
-completely and start it again. Check the Online list before making a new
-character. An empty list can mean the game hasn’t loaded your characters yet.
+If your online characters are missing after a disconnect, select **Offline**
+and then **Online** on the character screen. If the list is still empty,
+close the game completely and start it again. Check the list before making
+a new character. An empty list can mean the game hasn’t loaded your characters yet.
 
 Psychic Hammer deals physical and magic damage to one enemy. Aim at the
 enemy or near its feet. If there’s a wall between you, move into view and
