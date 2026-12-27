@@ -27,17 +27,17 @@ emailed link.
 
 ## Sign in to OpenPak Community
 
-Get the current [OpenPak Community app](https://github.com/openpak/app/releases/latest)
-for your device. Older preview chat apps are retired.
+OpenPak Community is a separate app for messages, channels and announcements.
+The current [Companion downloads](https://github.com/openpak/app/releases/latest)
+are for account and game features. Installing Companion does not install Community.
 
-1. Open the app and sign in with your OpenPak account.
-2. Enter your two-step code if prompted.
-3. Open **Friends** to see your account's friend list. Access to Community
-   features depends on your account and the current rollout.
+Discord remains the main place for community discussions and announcements
+while we prepare the Android release. The new Community app is not yet available
+on Google Play. We plan to offer browser access on iPhone first.
 
-If Community is unavailable, check **Community API** on the
-[status page](https://status.openpak.org). This checks whether the chat service is reachable.
-It cannot verify your sign-in or access to a particular channel.
+If you have a test build, sign in with your OpenPak account at **openpak.org**.
+If sign-in is unavailable, try again later. You don't need a separate Fluxer
+account or a Discord password.
 
 ### Find players and friends
 
