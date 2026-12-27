@@ -270,6 +270,12 @@ If you disconnect while dropping an item or gold, rejoin with the same
 character and check your inventory and belt before trying again. Other
 players can pick up the drop once your character has been saved.
 
+If you can’t rejoin right after picking up loot and leaving a game,
+wait a minute and try again. A delayed save can temporarily keep your
+character and shared tabs busy. If this continues, report the character
+name and the time you left the game. A server restart can interrupt
+recovery before the save finishes.
+
 If you still see the item on your cursor after a drop, close the stash
 and look for its name on the ground near your feet. Pick it up before
 leaving the game. For shared items, keep an empty space in your backpack
