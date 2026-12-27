@@ -279,8 +279,10 @@ Block to work, equip a claw in each hand and stand still.
 
 If you can select a monster but your melee attack won’t start, move
 closer. A long sword can reach a Fallen from farther away than a dirk.
-Larger enemies are easier to reach. When you carry two weapons, the
-weapon above your gloves determines how far both hands can strike.
+Larger enemies are easier to reach. An enemy moving toward you can
+also come within reach a little sooner. If it turns away, step closer
+before swinging again. When you carry two weapons, the weapon above
+your gloves determines how far both hands can strike.
 
 For Double Swing and Frenzy, equip a weapon in each hand. Double Throw
 needs two throwing weapons and Dragon Claw needs two claws. If an attack
