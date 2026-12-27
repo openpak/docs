@@ -379,6 +379,11 @@ Your mercenary and mobile summons follow you between areas. Place
 fresh traps in the new area. If a companion goes missing, tell us
 which areas you traveled between and whether you used a portal.
 
+Psychic Hammer deals physical and magic damage to one enemy. Aim at the
+enemy or near its feet. If there’s a wall between you, move into view and
+try again. A wall behind the enemy can block the push without blocking
+the damage.
+
 A defeated monster can stay on the ground until its body decays or a skill
 uses it. If a monster looks frozen but can still hurt you, include that
 detail in your report.
