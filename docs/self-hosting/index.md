@@ -170,6 +170,10 @@ player taps Home. Configure the official server and channel IDs in
 Check that a player with access sees Updates and a player without access
 lands on Friends. If the app is still syncing permissions, tap Home again
 after sync. Verify that tapping a message notification opens its conversation.
+Expire a session with a direct conversation open. Sign back in as the same
+player and check that the app returns to the conversation. Repeat with
+another player and check that the previous conversation stays closed.
+A fresh launch should still open Updates.
 Set the Pakka bot ID in the same file. Check for the OpenPak badge on each
 original Pakka post in Updates, including consecutive posts. Confirm that
 webhooks, forwarded copies and direct messages do not receive it. Compact
