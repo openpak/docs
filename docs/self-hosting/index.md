@@ -130,6 +130,12 @@ and clear old sessions and push subscriptions on the restored copy.
 Match accounts by issuer and subject. Verify the enrolled directory
 against a fresh eligibility check before opening network access.
 
+Update the website before the Community server. Share only the private
+directory socket with the server. It handles the token exchange, signing
+keys and profile lookup for the OpenPak provider. Keep the socket off
+public routes. The browser still needs HTTPS access to OpenPak for
+sign-in and consent and to Community for the return page.
+
 For a smaller test directory, use `test:` followed by a comma-separated
 list of stable OpenPak account IDs. Players outside this group keep
 existing memberships but cannot sign in. Both settings enforce the same
