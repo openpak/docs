@@ -48,6 +48,14 @@ The Community web app remembers you on the same browser while your session
 is valid. If you open a conversation link after your session expires,
 sign in again with the same account to return to the conversation.
 
+### Opening Community in a phone browser
+
+During a private test, connect your phone to the test network and open
+`https://community.openpak.org/app`. A normal launch
+takes you to OpenPak sign-in if you need to sign in again. If you see
+**410 Gone**, check that the test window is still open and that your
+phone is using the test network. Reinstalling the app won’t change access.
+
 ### Returning to Community on Android
 
 Start sign-in from **OpenPak Community**. After you approve access on
@@ -91,6 +99,21 @@ replies. To message just one player, open a direct message instead.
 Tap **Updates** above the calendar to return to announcements. If you
 don't see the calendar button, wait for the channel list to load. The
 button only appears when you have access to the calendar and its history.
+
+### Pairing a Switch in the private test
+
+1. Open Community on your Switch and leave the pairing screen open.
+2. Scan its QR code with your phone. The page should open at
+   `community.openpak.org`. Tap **Sign in with OpenPak** if prompted.
+3. Sign in at **openpak.org**, then choose your account when you return
+   to Community. Tap the account even if only one is listed.
+4. Enter the code shown on your own Switch. Never share the code or a
+   photo of that screen.
+5. Check the device details and tap **Sign in** only if you just started
+   this pairing. Otherwise, tap **Cancel**.
+
+If the five-minute code expires, start again with a fresh code.
+Closing the applet clears the sign-in on the Switch.
 
 ### Signing out in the private Switch test
 
