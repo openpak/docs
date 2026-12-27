@@ -113,6 +113,11 @@ have two to four Champions. Expect more experience for defeating
 these monsters. In the Throne of Destruction, clear the followers
 as well as the leader to advance to the next wave.
 
+Ghostly Champions can chill you with melee attacks and projectiles.
+Cold Resistance reduces both the damage and the time you spend
+slowed. Half Freeze Duration shortens the chill. Cannot Be Frozen
+prevents the chill, but you still take cold damage.
+
 Monsters can arrive in groups. A wall may protect you while a
 shaman or a fire trap still has a clear shot at a teammate. Your
 own sentries can also fire at another enemy when the closest one
