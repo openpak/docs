@@ -191,7 +191,13 @@ At zero durability, a piece stops providing defense and bonuses.
 A broken shield also stops blocking. Visit a smith to repair it.
 You can still use the potions in a broken belt while you wear it.
 
-A smith can’t repair ethereal armor. If it has a self-repair bonus,
+If melee attacks suddenly feel weak, check the weapon in each hand.
+A broken weapon stays in its slot and loses its damage and bonuses.
+Two-weapon attacks need both weapons in working order. Switch to a
+spare or visit a smith. Impale can wear down a spear or use up a
+whole javelin from a stack.
+
+A smith can’t repair ethereal gear. If it has a self-repair bonus,
 give it time to recover before it breaks. Self-repair stops at zero
 durability.
 
