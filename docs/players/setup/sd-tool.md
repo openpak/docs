@@ -1,10 +1,10 @@
 # OpenPak SD Tool
 
-Use [OpenPak SD Tool](https://github.com/openpak/sd-tool/releases) on Windows, macOS or Linux to check a card, prepare files or recover an earlier setup. Choose the download for your computer. Each archive contains the desktop app and a command-line tool. Alpha builds are unsigned. The Home and Backups screens require alpha 2 or later.
+Use [OpenPak SD Tool](https://openpak.org/downloads#fam-openpak) on Windows, macOS or Linux to check a card, prepare files or recover an earlier setup. Choose the download for your computer. Each archive contains the desktop app and a command-line tool. Version 1.0 is unsigned. Your computer may ask for confirmation before opening it.
 
-Switch and Wii U have the most checks. The Nintendo 3DS, Wii and DS options are previews. You still need to complete the setup steps on your console.
+Switch and Wii U have the most checks. The Nintendo 3DS, Wii and DS options are previews. Testing so far used folders on a computer. Keep a separate backup before writing to a real card. You still need to complete the setup steps on your console.
 
-From alpha 3, the desktop app follows your computer’s theme at startup. Choose **Light** or **Dark** beside the OpenPak logo to switch. Each action has an icon and a text label. Choose **Check** to see scan results and **Rescan** to refresh them.
+The desktop app follows your computer’s theme at startup. Choose **Light** or **Dark** beside the OpenPak logo to switch. Each action has an icon and a text label. Choose **Check** to see scan results and **Rescan** to refresh them.
 
 ## Check a card
 
