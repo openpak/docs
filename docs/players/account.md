@@ -67,6 +67,18 @@ link or a screenshot of the browser address bar.
 If you closed Community during sign-in, reopen it and start again.
 Companion and Staff have their own sign-ins.
 
+### Setting up alerts in the private Android test
+
+If **Settings → Notifications** shows **UnifiedPush**, the Android test
+app needs a separate delivery app called a distributor for background
+alerts. Tap **Distributor** for setup help. Once you install and set up
+a distributor, return to Community and select it if it says **Not selected**.
+You can also choose a replacement here if you removed the previous one.
+Allow Community to show notifications in Android settings.
+
+Selecting a distributor doesn't confirm delivery. Background alerts are
+still being tested. Open your inbox to check for messages.
+
 ### Message previews in the private Android test
 
 Android message alerts hide names, text and pictures by default. Tap an
