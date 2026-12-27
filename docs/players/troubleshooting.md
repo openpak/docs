@@ -38,6 +38,10 @@ time to release your character. If joining still fails, close the game
 completely and reopen it. If the connection drops again, include the
 time and whether you saw the loading screen in your report.
 
+If your character snaps back near a wall or doorway, move onto open
+ground and try again. If it keeps happening, include the area name,
+a map screenshot and the direction you were moving in your report.
+
 If monsters stop moving, check whether another player in your game
 can still move and fight. Mention whether the pause started after
 picking up loot, using a waypoint, moving items in the shared stash
