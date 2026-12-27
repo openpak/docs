@@ -71,6 +71,17 @@ Turning previews off clears current Community alerts. It can't erase
 earlier alerts from Android's notification history. This setting leaves
 incoming calls and banners inside the app unchanged.
 
+### Rules and help in the private Android test
+
+In builds with **Rules & help**, tap it above **Updates** to see posting
+guidance and the [OpenPak terms](https://openpak.org/terms). You can
+also [check service status](https://status.openpak.org/) or
+[ask the team for help](https://openpak.org/help) in a private request.
+If a page won’t open, enter the address shown in your browser.
+
+To report a message, press and hold it, then choose **Report message**.
+Check what will be included before you send it.
+
 ### Events in the private Android test
 
 In **Updates**, tap **Event calendar**. Open an event to see the schedule
