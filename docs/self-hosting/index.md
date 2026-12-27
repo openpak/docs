@@ -148,6 +148,14 @@ builds use the same address as stock Fluxer and need an update. Check
 that Community opens after sign-in with both apps installed, and that
 ordinary browser sign-in stays in the browser.
 
+The experimental Switch client uses Fluxer device pairing. Both the
+console and the approving browser need HTTPS access to Community.
+A private desktop browser tunnel alone cannot connect a Switch. The QR
+opens the sign-in page. The player enters a separate code there. Never
+share a code, session token or approval screenshot. Test cancellation,
+expiry and account revocation before enabling player access. Console
+sign-in and in-game notifications remain unverified.
+
 Test one returning player and one new player. Confirm neither can open
 someone else's direct messages or staff channels. Check that removing
 eligibility ends access and restoring it preserves the original account.
