@@ -122,13 +122,18 @@ database, media and account links together in an isolated restore. Leave
 public routing closed while testing. The existing Companion chat service
 uses a separate backend.
 
-For a restricted test, set `COMMUNITY_FLUXER_AUDIENCE` on the website to
-`test:` followed by a comma-separated list of stable OpenPak account IDs.
-Use IDs from your own instance. A handle can change. Restrict network
-access to the test environment as well. Enforce single sign-on, close
-local registration and verify the private directory connection before
-testing with accounts. A player outside the test cannot sign in and keeps
-any existing membership. Existing account restrictions still apply.
+For automatic enrollment, set `COMMUNITY_FLUXER_AUDIENCE=all` on
+the website after verifying your restored account links. Keep the
+server isolated while the private directory enrolls eligible accounts.
+OpenPak handles sign-in. Enforce single sign-on, close local registration
+and clear old sessions and push subscriptions on the restored copy.
+Match accounts by issuer and subject. Verify the enrolled directory
+against a fresh eligibility check before opening network access.
+
+For a smaller test directory, use `test:` followed by a comma-separated
+list of stable OpenPak account IDs. Players outside this group keep
+existing memberships but cannot sign in. Both settings enforce the same
+age, supervision and account restrictions.
 
 Update the Android test build and the Community server together. The
 OpenPak return address stays on the Community website. The mobile page

@@ -35,9 +35,14 @@ Discord remains the main place for community discussions and announcements
 while we prepare the Android release. The new Community app is not yet available
 on Google Play. We plan to offer browser access on iPhone first.
 
-If you have a test build, sign in with your OpenPak account at **openpak.org**.
-If sign-in is unavailable, try again later. You don't need a separate Fluxer
-account or a Discord password.
+Community prepares a profile automatically for each eligible OpenPak
+account. You don't need an invitation, a second password or a Discord
+account. During testing, access is limited to active accounts with a
+username, a recorded age of at least 18 and no parental supervision.
+
+Public sign-in is still closed. Once access opens, choose **Sign in with
+OpenPak** and sign in at **openpak.org**. If you tried Community before,
+use the same OpenPak account to keep your history.
 
 ### Find players and friends
 
