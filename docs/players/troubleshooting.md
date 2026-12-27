@@ -38,6 +38,11 @@ time to release your character. If joining still fails, close the game
 completely and reopen it. If the connection drops again, include the
 time and whether you saw the loading screen in your report.
 
+If the game disconnects during play, include the time zone, the area
+and what you were doing just before it happened. If you were moving an
+item, check your backpack and stash after you rejoin. Tell us where
+you last saw the item and whether it was still there after you returned.
+
 When several people join at once, you may have to wait a few seconds.
 Stay connected while your character loads. The next player may need to
 wait until your game responds. If you cancel or disconnect while waiting,
