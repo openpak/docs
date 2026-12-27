@@ -150,6 +150,9 @@ ordinary browser sign-in stays in the browser.
 
 The experimental Switch client uses Fluxer device pairing. Both the
 console and the approving browser need HTTPS access to Community.
+Forward WebSocket upgrades at `/gateway` on the same host. After
+approval, the console checks that the gateway and the OpenPak sign-in
+identify the same Community account before enabling direct messages.
 A private desktop browser tunnel alone cannot connect a Switch. The QR
 opens the sign-in page. The player enters a separate code there. Never
 share a code, session token or approval screenshot. Test cancellation,
