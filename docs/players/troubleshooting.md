@@ -186,6 +186,15 @@ wording on the item. “On Attack” can trigger on a melee swing that misses.
 “On Striking” needs a hit that gets past the enemy’s block. When you
 wield two weapons, use the weapon that grants the effect.
 
+If your defense drops after a fight, check your armor and shield.
+At zero durability, a piece stops providing defense and bonuses.
+A broken shield also stops blocking. Visit a smith to repair it.
+You can still use the potions in a broken belt while you wear it.
+
+A smith can’t repair ethereal armor. If it has a self-repair bonus,
+give it time to recover before it breaks. Self-repair stops at zero
+durability.
+
 For a skill with limited charges, wear the item, equip it in your active
 weapon set or keep the charm in your backpack. Select the skill again after you
 rejoin. Each cast spends a charge instead of mana. A smith can refill
