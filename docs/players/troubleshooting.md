@@ -251,6 +251,10 @@ your personal stash. Seeing the Shared tab does not mean you have access.
 Test with a spare item and check where it lands after you rejoin.
 Check the prompt before holding **Y**. It should say **Move to Shared**.
 If it says **Move to Private**, the item will go to your personal stash.
+For manual transfers, stand beside the stash, pick up a spare item with
+**A**, select an empty space on the destination page and press **A** again.
+If you disconnect while holding an item, check its original space after
+rejoining. Finish placing it before switching characters.
 If an extra icon follows your cursor, leave and rejoin before moving it again.
 If you’re testing shared tabs, use one expansion
 character at a time and leave the game before switching characters.
