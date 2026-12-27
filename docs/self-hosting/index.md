@@ -242,6 +242,17 @@ The feed shows up to 50 groups with urgent cases first. Check the full
 queue if the feed is unavailable or the snapshot is over two minutes old.
 Keep database credentials with the exporter.
 
+Use the dedicated `POST /api/v1/me/community/staff/reports` route for
+reviewers. Configure the Fluxer adapter's `reviewers` object with the
+approved human role IDs in `roles` and distinct channel IDs in `logs`
+and `moderation`. Deny everyone View Channel on both private text channels.
+Grant reviewers View Channel, Read Message History and Manage Channels
+on both. Share a dedicated owner-only directory at `/run/openpak-review`
+with the website, read-only on the website side. Set the website's
+`COMMUNITY_FLUXER_REVIEW_SOCKET` to `/run/openpak-review/review.sock`.
+Check that a removed role and an individual channel denial each block
+the next request. The general staff activity route excludes these reports.
+
 On Switch, press Y to read an incoming direct message and X to review
 a report. Use Up or Down to choose a reason. B cancels and A submits.
 The report includes attachments even when the console cannot display
