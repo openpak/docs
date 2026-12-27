@@ -130,6 +130,13 @@ local registration and verify the private directory connection before
 testing with accounts. A player outside the test cannot sign in and keeps
 any existing membership. Existing account restrictions still apply.
 
+Update the Android test build and the Community server together. The
+OpenPak return address stays on the Community website. The mobile page
+then opens `org.openpak.community://auth/sso/callback`. Older test
+builds use the same address as stock Fluxer and need an update. Check
+that Community opens after sign-in with both apps installed, and that
+ordinary browser sign-in stays in the browser.
+
 Test one returning player and one new player. Confirm neither can open
 someone else's direct messages or staff channels. Check that removing
 eligibility ends access and restoring it preserves the original account.
