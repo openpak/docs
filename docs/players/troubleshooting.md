@@ -273,8 +273,9 @@ players can pick up the drop once your character has been saved.
 If you can’t rejoin right after picking up loot and leaving a game,
 wait a minute and try again. A delayed save can temporarily keep your
 character and shared tabs busy. If this continues, report the character
-name and the time you left the game. A server restart can interrupt
-recovery before the save finishes.
+name and the time you left the game. After a restart, the server can retry
+a delayed save if it still has a recovery copy. If any items are missing,
+include their names in your report.
 
 If you still see the item on your cursor after a drop, close the stash
 and look for its name on the ground near your feet. Pick it up before
