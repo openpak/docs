@@ -235,6 +235,10 @@ New online characters start with a Tome of Town Portal. Class-specific
 starting equipment is still being tested. Rejoining a game does not refill
 your inventory.
 
+If the game closed when you filled your belt or loaded a character with
+potions, try joining a fresh private game with that character. You do not
+need to delete the character or start over.
+
 Put down anything you’re holding before sorting your bag or refilling
 your belt. If an item moved while you were sorting, try again. To sort
 your personal stash, stand beside it.
