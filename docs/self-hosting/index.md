@@ -151,7 +151,12 @@ ordinary browser sign-in stays in the browser.
 The installed Community web app starts at `/app`. Both `/` and `/app`
 open Updates on an ordinary visit. The sign-in flow carries the intended
 destination through OpenPak. Check that opening a direct conversation
-link still leads to that conversation. Before building the web app for
+link still leads to that conversation. Repeat with an expired session.
+After OpenPak approves sign-in again, the web app should reopen the
+conversation if the account still has access. An explicit logout should
+clear the destination.
+
+Before building the web app for
 another instance, set the Updates path in `scripts/fluxer-native/mobile-web.mjs`
 to match the Android client. Verify channel permissions separately.
 The web app also checks the Pakka account ID in `scripts/fluxer-native/publisher.mjs`.
