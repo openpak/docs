@@ -119,6 +119,11 @@ have two to four Champions. Expect more experience for defeating
 these monsters. In the Throne of Destruction, clear the followers
 as well as the leader to advance to the next wave.
 
+In the Chaos Sanctuary, open all five seals and defeat Infector of
+Souls, Lord De Seis and the Grand Vizier of Chaos. You can do this
+in any order. When the remaining monsters fall, head back to the
+center. Diablo takes about ten seconds to appear.
+
 An Aura Enchanted leader can strengthen nearby monsters or weaken
 your defenses. If your resistances drop or you take damage between
 attacks, back away from the leader to get out of range. Defeating
