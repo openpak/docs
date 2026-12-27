@@ -148,6 +148,13 @@ builds use the same address as stock Fluxer and need an update. Check
 that Community opens after sign-in with both apps installed, and that
 ordinary browser sign-in stays in the browser.
 
+The Android test client opens Updates on a normal launch and when the
+player taps Home. Configure the official server and channel IDs in
+`lib/core/router/community_home.dart` before building for another instance.
+Check that a player with access sees Updates and a player without access
+lands on Friends. If the app is still syncing permissions, tap Home again
+after sync. Verify that tapping a message notification opens its conversation.
+
 The experimental Switch client uses Fluxer device pairing. Both the
 console and the approving browser need HTTPS access to Community.
 Forward WebSocket upgrades at `/gateway` on the same host. After
