@@ -266,6 +266,11 @@ Check the button prompt before moving an item out of Shared. Tap **Y**
 to drop it on the ground or hold **Y** to move it to your backpack.
 Dropped items stay in that game. Pick them up before you leave.
 
+If you still see the item on your cursor after a drop, close the stash
+and look for its name on the ground near your feet. Pick it up before
+leaving the game. For shared items, keep an empty space in your backpack
+large enough for the item while testing.
+
 If you’re testing gold transfers, stand beside the stash and check both
 balances before trying again. Each shared tab holds up to 2,500,000 gold.
 Shops use the gold you carry and your personal stash.
