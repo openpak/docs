@@ -32,6 +32,10 @@ without needing server logs:
 character list and can no longer join games. Use a regular character to test
 combat or report a problem.
 
+If your character list returns after a disconnect but joining still fails,
+close the game completely and reopen it. If the connection drops again,
+include the time and whether you saw the loading screen in your report.
+
 When several people join at once, you may have to wait a few seconds.
 Stay connected while your character loads. The next player may need to
 wait until your game responds. If you cancel or disconnect while waiting,
