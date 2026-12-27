@@ -119,6 +119,13 @@ have two to four Champions. Expect more experience for defeating
 these monsters. In the Throne of Destruction, clear the followers
 as well as the leader to advance to the next wave.
 
+Extra Fast packs can close the gap quickly. Extra Strong packs
+hit harder, and a Cursed leader can make you take more physical
+damage. Mana Burn can empty your mana and heal the attacker.
+In Nightmare and Hell, even followers can drain mana or deal
+bonus elemental damage. Some bonuses may be missing from the
+monster’s name on screen.
+
 Ghostly Champions can chill you with melee attacks and projectiles.
 Cold Resistance reduces both the damage and the time you spend
 slowed. Half Freeze Duration shortens the chill. Cannot Be Frozen
