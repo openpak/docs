@@ -38,6 +38,12 @@ time to release your character. If joining still fails, close the game
 completely and reopen it. If the connection drops again, include the
 time and whether you saw the loading screen in your report.
 
+If monsters stop moving, check whether another player in your game
+can still move and fight. Mention whether the pause started after
+picking up loot, using a waypoint, moving items in the shared stash
+or completing a quest. A shared stash transfer can take a moment to
+save. Wait for the item or balance to update before trying again.
+
 If the game disconnects during play, include the time zone, the area
 and what you were doing just before it happened. If you were moving an
 item, check your backpack and stash after you rejoin. Tell us where
