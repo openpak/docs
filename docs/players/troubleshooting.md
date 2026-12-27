@@ -450,6 +450,13 @@ Zombies walk slowly and can pause between swings. If you see a hit
 from a distance, check for nearby archers or quill rats. A clip that
 shows the approach and your life orb helps us check the timing.
 
+If only some sounds are missing, open **Options** and select **Audio**.
+Check **Sound** and **Sound Effects**, then check **Monsters** for enemy
+sounds and **Items** for drops. If a drop seems silent, tell us which
+item it was and whether you hear it when you move it inside your bag.
+An item already on the ground shouldn’t play its drop sound each time
+you walk past.
+
 If enemies stand still, jump across the screen or stop making sounds, note the
 area, difficulty and time of the encounter, including your time zone. Tell support
 whether you were alone in an online game or playing with friends. If enemies
