@@ -4,6 +4,8 @@ Use [OpenPak SD Tool](https://github.com/openpak/sd-tool/releases) on Windows, m
 
 Switch and Wii U have the most checks. The Nintendo 3DS, Wii and DS options are previews. You still need to complete the setup steps on your console.
 
+From alpha 3, the desktop app follows your computer’s theme at startup. Choose **Light** or **Dark** beside the OpenPak logo to switch. Each action has an icon and a text label. Choose **Check** to see scan results and **Rescan** to refresh them.
+
 ## Check a card
 
 1. Turn off the console, connect the SD card to your computer and open the desktop app.
