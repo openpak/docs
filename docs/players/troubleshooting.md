@@ -511,6 +511,15 @@ and freeze. Both give 30 seconds of resistance to the matching damage
 type. Drinking another of the same kind extends the time. A Stamina
 Potion refills stamina and keeps it full for 30 seconds.
 
+Wraiths and Willowisps can drain mana and heal themselves when they
+hit you. Swarms and mosquitoes can drain stamina. Standing still
+restores stamina faster than walking. A Stamina Potion or an active
+Stamina Shrine protects you from that drain.
+
+Only one timed shrine bonus can be active at a time. Using a second
+timed shrine replaces the first bonus. A monster curse can also
+remove it. A Skill Shrine boosts skills you already have.
+
 Your mercenary and mobile summons follow you between areas. Place
 fresh traps in the new area. If a companion goes missing, tell us
 which areas you traveled between and whether you used a portal.
