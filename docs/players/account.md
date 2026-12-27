@@ -113,17 +113,29 @@ button only appears when you have access to the calendar and its history.
    this pairing. Otherwise, tap **Cancel**.
 
 If the five-minute code expires, start again with a fresh code.
-Closing the applet clears the sign-in on the Switch.
+By default, you’ll need to pair again after closing the applet.
+
+### Saving your sign-in in the private Switch test
+
+If **Updates** shows **Save sign-in**, press **R** to save an encrypted
+copy of your session on the SD card. Choose a unique local passphrase
+of at least 10 characters. Keep it separate from your OpenPak password.
+Wait for **Saved on Switch** before closing.
+
+Next time, press **A** to unlock it with your passphrase. You still
+need an internet connection. If you forget the passphrase, press **X**
+on the unlock screen, then **A** to remove the local copy and pair again.
+This won’t sign out the session on the server.
 
 ### Signing out in the private Switch test
 
 If **Updates** shows **Sign out**, press **Minus**, then **A** to sign
 out on this Switch. Press **B** to cancel. Your other devices stay signed in.
 
-Closing Community clears the sign-in from the Switch, but leaves the
-session active on the server. If you see **Server sign-out unconfirmed**,
-the Switch has cleared its copy, but the session may still be active.
-You'll need to pair again next time you open Community.
+Signing out also removes your saved sign-in. Closing the applet alone
+leaves the session active on the server. If you see **Server sign-out
+unconfirmed**, the Switch has cleared its copy, but the session may
+still be active.
 
 ### Reading messages in the private Switch test
 
