@@ -195,6 +195,14 @@ avatar, UTC publication time when supplied in Z format and an edit marker
 for revised posts. Direct messages never receive this badge. Open the web
 client for announcement attachments.
 
+In Android test builds, set the calendar ID alongside the Updates ID in
+`lib/core/community_ids.dart`. The shortcut from Updates requires a forum
+in the configured guild. The return shortcut accepts a text or announcement
+channel. Both require View Channel and Read Message History on the
+destination. Check that removing either permission hides the shortcut.
+Verify the reply visibility notice in public event threads and its
+absence in direct messages.
+
 The Switch calendar uses the member endpoint
 `GET /api/v1/channels/{forum}/threads/search?archived=false&limit=25`
 with `X-Fluxer-Features: channel_threads`. Configure the expected guild,

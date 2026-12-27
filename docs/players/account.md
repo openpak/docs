@@ -48,6 +48,16 @@ The Community web app remembers you on the same browser while your session
 is valid. If you open a conversation link after your session expires,
 sign in again with the same account to return to the conversation.
 
+### Events in the private Android test
+
+In **Updates**, tap **Event calendar**. Open an event to see the schedule
+and join the discussion. Anyone with access to the event can read your
+replies. To message just one player, open a direct message instead.
+
+Tap **Updates** above the calendar to return to announcements. If you
+don't see the calendar button, wait for the channel list to load. The
+button only appears when you have access to the calendar and its history.
+
 ### Events in the private Switch test
 
 From **Updates**, press **Y** to open **Calendar**. Select an event and
