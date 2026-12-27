@@ -91,9 +91,8 @@ If you change direction before reaching an item, select it again to pick
 it up. Teleporting also cancels the old route.
 
 When you select loot from a distance, wait for your character to reach it.
-The game saves the pickup when the item enters your backpack. If your
-backpack is full, make space and select the item again. Check your gold
-total or tome count for pickups that don’t use a separate slot.
+Check your belt, backpack, gold total or tome count to see where the
+pickup went. If the item stays on the ground, make space and select it again.
 
 If an enemy stops behind a wall or a crowded doorway, move into open
 ground. If it still won’t approach or jumps across the screen, include the
@@ -328,6 +327,12 @@ you see **Drop**. The remaining potions in that column slide down to fill
 empty slots. You can also move a potion to your bag, the Horadric Cube or
 your personal stash. If the destination changed, select an empty space and
 try again. Stay near your stash to move items into it.
+
+When you pick up a healing, mana or rejuvenation potion, check your
+belt first. It can go above a matching potion or into an empty bottom
+slot, even with a full backpack. A scroll fills a matching tome first.
+It can also go above a matching scroll on your belt. Look for loose
+scrolls in the bottom-right corner of your backpack.
 
 Before you remove a belt or switch to a smaller one, leave room in your
 bag for potions in the extra rows. If they won’t fit, your belt stays on.
