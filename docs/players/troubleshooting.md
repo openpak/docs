@@ -108,6 +108,14 @@ When you select loot from a distance, wait for your character to reach it.
 Check your belt, backpack, gold total or tome count to see where the
 pickup went. If the item stays on the ground, make space and select it again.
 
+Monsters can arrive in groups. A wall may protect you while a
+shaman or a fire trap still has a clear shot at a teammate. Your
+own sentries can also fire at another enemy when the closest one
+is behind cover.
+
+Red portals opened with the Horadric Cube can still lead into a
+crowd. Be ready to fight or use the return portal when you arrive.
+
 Look for a Fallen Shaman if defeated Fallen keep getting back up.
 The shaman can back away when you get close and throw firebolts from
 a distance. Take it down first. Killing a raised Fallen again gives
