@@ -706,6 +706,12 @@ If your mercenary stops gaining experience, check their level. They
 can catch up to yours, then they’ll need you to level up first. Keep
 them alive and fight together. Kills by other party members don’t count.
 
+Your mercenary earns more experience for landing the finishing blow
+than for helping with one of your kills. This includes enemies killed
+by a Desert Guard’s Holy Freeze or by damage your mercenary reflects.
+On those kills, the game adds your mercenary’s Magic Find and Gold Find
+to yours.
+
 If your weapon set won’t switch, put down anything you’re holding and
 recover your gear if you’ve died. Check that you can use the second set
 without bonuses from the first. Each set remembers its selected skills.
