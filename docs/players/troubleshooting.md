@@ -511,6 +511,12 @@ and freeze. Both give 30 seconds of resistance to the matching damage
 type. Drinking another of the same kind extends the time. A Stamina
 Potion refills stamina and keeps it full for 30 seconds.
 
+Energy Shield spends mana to protect your life. The shield takes
+its share of a hit before your resistances reduce the remaining damage.
+Poison gets through. Spending skill points on Telekinesis reduces
+the mana cost of absorbing damage. If your mana runs out, refill it
+and cast Energy Shield again.
+
 Wraiths and Willowisps can drain mana and heal themselves when they
 hit you. Swarms and mosquitoes can drain stamina. Standing still
 restores stamina faster than walking. A Stamina Potion or an active
