@@ -119,6 +119,15 @@ have two to four Champions. Expect more experience for defeating
 these monsters. In the Throne of Destruction, clear the followers
 as well as the leader to advance to the next wave.
 
+Some Unique monsters can teleport away when badly hurt. Ranged
+leaders can also escape when you get close. A wounded leader may
+recover some life when it teleports. If an entire pack keeps jumping
+or stops attacking, that still points to a problem.
+
+A leader with Multiple Shots can fire three projectiles at once.
+Leave room to dodge to either side. You may only see the middle
+shot on screen.
+
 Extra Fast packs can close the gap quickly. Extra Strong packs
 hit harder, and a Cursed leader can make you take more physical
 damage. Mana Burn can empty your mana and heal the attacker.
