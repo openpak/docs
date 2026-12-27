@@ -138,6 +138,13 @@ ones when those options appear. Press **ZR** to jump back to the latest
 messages, including when a page is empty. Sending a reply also takes
 you back to the latest messages.
 
+**New** in your inbox means a conversation has unread messages. Opening
+it leaves the marker in place. To mark it read, highlight the last
+message on the latest page and press **X**. This updates your other
+signed-in Community devices too. If you opened a message with **Y**,
+press **B** to return to the list first. Inside an expanded message,
+**X** opens the report menu.
+
 To report an incoming message, open it with **Y**, press **X**, choose
 a reason and press **A** to submit or **B** to cancel. A report includes
 the selected message and any attachments, even if the Switch can’t
