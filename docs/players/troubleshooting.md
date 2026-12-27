@@ -605,8 +605,13 @@ Only one timed shrine bonus can be active at a time. Using a second
 timed shrine replaces the first bonus. A monster curse can also
 remove it. A Skill Shrine boosts skills you already have.
 
-Your mercenary and mobile summons follow you between areas. Place
-fresh traps in the new area. If a companion goes missing, tell us
+Your mercenary and mobile summons follow you between areas. Companions now walk
+at different speeds. A chilled companion may lag behind, and a nearby
+enemy can draw it into a fight. Melee companions move closer to small
+enemies before swinging. If you get far enough ahead, your companions
+can reappear near you.
+
+Place fresh traps in the new area. If a companion goes missing, tell us
 which areas you traveled between and whether you used a portal.
 
 If your online characters are missing after a disconnect, select **Offline**
