@@ -119,6 +119,11 @@ have two to four Champions. Expect more experience for defeating
 these monsters. In the Throne of Destruction, clear the followers
 as well as the leader to advance to the next wave.
 
+An Aura Enchanted leader can strengthen nearby monsters or weaken
+your defenses. If your resistances drop or you take damage between
+attacks, back away from the leader to get out of range. Defeating
+the leader also ends its aura.
+
 Some Unique monsters can teleport away when badly hurt. Ranged
 leaders can also escape when you get close. A wounded leader may
 recover some life when it teleports. If an entire pack keeps jumping
