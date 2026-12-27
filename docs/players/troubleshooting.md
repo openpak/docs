@@ -266,6 +266,10 @@ Check the button prompt before moving an item out of Shared. Tap **Y**
 to drop it on the ground or hold **Y** to move it to your backpack.
 Dropped items stay in that game. Pick them up before you leave.
 
+If you disconnect while dropping an item or gold, rejoin with the same
+character and check your inventory and belt before trying again. Other
+players can pick up the drop once your character has been saved.
+
 If you still see the item on your cursor after a drop, close the stash
 and look for its name on the ground near your feet. Pick it up before
 leaving the game. For shared items, keep an empty space in your backpack
