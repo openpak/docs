@@ -237,7 +237,8 @@ your inventory.
 
 If the game closed when you filled your belt or loaded a character with
 potions, try joining a fresh private game with that character. You do not
-need to delete the character or start over.
+need to delete the character or start over. If a potion seems to be missing,
+check your belt as well as your backpack after you rejoin.
 
 Put down anything you’re holding before sorting your bag or refilling
 your belt. If an item moved while you were sorting, try again. To sort
