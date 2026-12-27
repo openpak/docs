@@ -272,6 +272,11 @@ weapon matches the mastery you learned. A Barbarian with Sword Mastery, for
 example, loses that bonus when switching to an axe. For an Assassin’s Weapon
 Block to work, equip a claw in each hand and stand still.
 
+If you can select a monster but your melee attack won’t start, move
+closer. A long sword can reach a Fallen from farther away than a dirk.
+Larger enemies are easier to reach. When you carry two weapons, the
+weapon above your gloves determines how far both hands can strike.
+
 For Double Swing and Frenzy, equip a weapon in each hand. Double Throw
 needs two throwing weapons and Dragon Claw needs two claws. If an attack
 misses a nearby enemy, move closer and clear any obstacles between you.
