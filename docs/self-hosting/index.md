@@ -154,6 +154,10 @@ destination through OpenPak. Check that opening a direct conversation
 link still leads to that conversation. Before building the web app for
 another instance, set the Updates path in `scripts/fluxer-native/mobile-web.mjs`
 to match the Android client. Verify channel permissions separately.
+The web app also checks the Pakka account ID in `scripts/fluxer-native/publisher.mjs`.
+After changing builds, refresh the installed app and check the avatar and
+OpenPak label on two consecutive original Updates posts. Verify that a
+forwarded copy and a sender with the same nickname have no official label.
 
 The Android test client opens Updates on a normal launch and when the
 player taps Home. Configure the official server and channel IDs in
