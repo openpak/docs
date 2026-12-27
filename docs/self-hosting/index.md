@@ -224,6 +224,12 @@ Verify the stored evidence contains just the chosen message and its own
 media. An account outside the conversation must be denied. A receipt
 confirms submission only. Verify staff access and follow-up separately.
 
+On Switch, press Y to read an incoming direct message and X to review
+a report. Use Up or Down to choose a reason. B cancels and A submits.
+The report includes attachments even when the console cannot display
+them. Use the web app to inspect media first. Reporting leaves the player
+unblocked.
+
 Use two test accounts for blocking. In Inbox, Friends or Requests, select
 the other player and press ZL. Check the tag and press B to cancel.
 Repeat and press A to block. Verify the other player cannot send a new
