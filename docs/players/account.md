@@ -124,6 +124,13 @@ English, Spanish, Portuguese, French, German, Italian or Russian.
 The **Switch**, **Wii U**, **3DS**, **Wii** and **DS** sections have
 separate game discussions. Open **Roles** above the channel list and
 choose a console to see all its discussions, or choose individual games.
+
+Under **Emulators**, choose individual projects such as Harbor or Marina.
+Under **Community projects**, choose **Community Emulators** for the
+collection, or select OpenPak Community, OpenPak Companion or OpenVerse.
+These optional roles let people mention your interests in announcements.
+Your notification settings still apply.
+
 Other members can see your roles. You can change them at any time.
 
 If a game stays visible after you remove its role, check whether you also
