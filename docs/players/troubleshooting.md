@@ -315,6 +315,12 @@ also come within reach a little sooner. If it turns away, step closer
 before swinging again. When you carry two weapons, the weapon above
 your gloves determines how far both hands can strike.
 
+A hard hit can briefly interrupt movement, attacks and spellcasting.
+While stunned, even a small hit can interrupt you again. You can still
+drop items during recovery. Faster Hit Recovery on your gear can shorten
+the pause. The amount needed to save a frame depends on your class,
+form and weapon.
+
 Blood Lords and Thorned Hulks can speed up after landing a Frenzy
 attack. Each successful Frenzy hit refreshes the timer. If you have
 room, back away and wait for them to slow down before closing in.
