@@ -37,6 +37,11 @@ respawning or rejoining, hold **ZL** and press **Minus** during play
 to switch to legacy graphics. This can restore your view in the game.
 The character selection screen may still look distorted.
 
+If you die while moving an item, check its original slot when you
+return to town. If the slot is empty, close your inventory and check
+the ground near your character before leaving the game. Press **A**
+when the item's name is highlighted to pick it up.
+
 To drop a Tome of Town Portal, highlight it in your backpack and press
 **Y**. Close the inventory and look for the tome’s name on the ground.
 Press **A** when the name is highlighted to pick it back up.
