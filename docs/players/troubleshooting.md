@@ -315,6 +315,10 @@ also come within reach a little sooner. If it turns away, step closer
 before swinging again. When you carry two weapons, the weapon above
 your gloves determines how far both hands can strike.
 
+Claw Vipers and the Reanimated Horde can rush straight at you. Step
+sideways as they approach to dodge the strike. A hit can push you
+back, so leave yourself room to move.
+
 Scarab Demons release charged bolts when you hit them. Lightning
 resistance helps against a pack. Their Jab can hit twice, so stepping
 out of reach after the first swing can save you from the second.
