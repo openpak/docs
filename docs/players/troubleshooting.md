@@ -230,6 +230,9 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Blood Hawks circle, swoop in for a hit and pull away. If more keep
+appearing, look for a nearby nest and destroy it.
+
 In Kurast, wounded Zealots may run away. Once you break the Compelling
 Orb, they try to escape from you and your companions even at full health.
 If one is cornered, stepping aside can give it room to flee.
