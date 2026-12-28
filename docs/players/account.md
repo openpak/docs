@@ -70,6 +70,9 @@ picture, including the one OpenPak assigned when you joined. Changing
 your picture in either app updates both. Choose a PNG or JPEG up to
 4 MiB. Removing your picture in Community restores your original
 OpenPak character. Changes may take time to reach every device.
+Community checks pictures in batches and picks up where it left off after
+a restart. If your picture looks out of date, check again later. You do
+not need to upload it twice.
 
 In Switch test builds with profile pictures, you can see pictures beside
 friends, requests and messages. Pictures load as you scroll. If one is
