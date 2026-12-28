@@ -194,6 +194,10 @@ New members see a private welcome from Pakka in **Updates**. Open the [setup gui
 
 **Reporting a bug in Community**
 
+Send `!help` on its own in your open private Bugs thread for setup tips,
+service status and connection help. Pakka replies in the language of your
+report. You can continue where you left off.
+
 If Pakka asks five questions in a private Bugs thread, you can start again
 in your preferred language before you finish. Send `!restart es` for Spanish,
 `!restart pt` for Portuguese or `!restart en` for English. Pakka asks the
