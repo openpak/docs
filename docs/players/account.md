@@ -306,10 +306,11 @@ The latest test build returns to HOME if it cannot read the console clock.
 If you still see **2345-0038**, check that you have the updated applet
 and report the time of the crash. Keep your pairing code private.
 
-In the latest Switch build, Community lists your players automatically
-if there is more than one profile on the console. Use **Up** or **Down**
-and press **A** to choose your player. With a single profile, Community
-checks that player automatically. Check the nickname on the sign-in screen.
+Choose your player on HOME when opening Community. If the Switch passes
+that choice to Community, sign-in starts right away. With more than one
+profile and no clear selection, use **Up** or **Down** and press **A**
+in Community to choose your player. A single profile starts automatically.
+Check the nickname on the sign-in screen.
 This feature is still in testing. If verification fails,
 press **A** to retry with the same player. Older builds may show a
 pairing code instead. Press **X** there to retry the player check.
