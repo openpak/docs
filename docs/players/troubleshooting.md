@@ -432,6 +432,18 @@ After defeating Blood Raven, talk to Kashya for a free Rogue if you have
 no mercenary. If your mercenary died, you can still revive them. You can
 also hire a Rogue for gold starting at level 9 or after defeating Blood Raven.
 
+In Act III, look for a Jade Figurine after defeating a Champion or
+Unique monster. Only one drops per game. Leave two spaces in a vertical
+line in your bag. Take the Jade Figurine to Meshif in Kurast Docks
+and give the Golden Bird to Alkor. Keep the item in your bag until
+you hand it over.
+
+Party members should meet in Kurast Docks before handing in the bird.
+Talk to Alkor again to collect your Potion of Life. Drink it on the
+difficulty where you earned it to gain 20 maximum life permanently.
+If you lose the figurine or the bird, start a new game to look for
+another figurine. If you lose the unused potion, ask Alkor for it again.
+
 After defeating Radament, use the Book of Skill in your bag to gain one
 skill point. After rescuing Anya, use Malah’s Scroll of Resistance to
 gain 10 points each of fire, cold, lightning and poison resistance.
