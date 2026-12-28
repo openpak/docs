@@ -230,6 +230,10 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+When a Death Mauler digs, move away from the spot where you were
+standing. The spikes come up after a delay and can still hurt you
+even if you kill the monster after it launches the attack.
+
 Frozen Horrors can breathe ice that slows you down. Venom Lords and
 Fetish Shamans can breathe fire. Stun the attacker or move behind a
 wall to stop the stream. Watch out for blasts already on their way.
