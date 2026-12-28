@@ -818,6 +818,9 @@ Dropped items stay in that game. Pick them up before you leave.
 If you disconnect while dropping an item or gold, rejoin with the same
 character and check your inventory and belt before trying again. Other
 players can pick up the drop once your character has been saved.
+If a drop fails to save just after you picked up loot, the server retries
+the save with the loot you had before the drop. Check your gold balance
+too. A second item you were walking toward may still be on the ground.
 
 If you can’t rejoin right after picking up loot and leaving a game,
 wait a minute and try again. A delayed save can temporarily keep your
