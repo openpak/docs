@@ -574,6 +574,9 @@ Exploding barrels can hurt you, your companions and nearby monsters.
 One blast can set off other exploding barrels. Ordinary barrels can hide
 loot or a monster, so leave yourself room to move.
 
+Once you break a barrel, you can walk through the space it occupied.
+If a monster comes out, you may need to clear it first.
+
 To open a locked chest, keep a key in your backpack. Keys in the Cube,
 in your stash or held on the cursor won’t work. Opening the chest uses
 one key for the whole party. Assassins can open it without a key.
