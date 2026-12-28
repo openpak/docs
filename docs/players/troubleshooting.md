@@ -432,6 +432,15 @@ After defeating Blood Raven, talk to Kashya for a free Rogue if you have
 no mercenary. If your mercenary died, you can still revive them. You can
 also hire a Rogue for gold starting at level 9 or after defeating Blood Raven.
 
+After defeating Radament, use the Book of Skill in your bag to gain one
+skill point. After rescuing Anya, use Malah’s Scroll of Resistance to
+gain 10 points each of fire, cold, lightning and poison resistance.
+
+Each bonus works once per difficulty. Use the item on the difficulty
+where you earned it. If your bag was full, clear a two-by-two space
+and talk to Atma for the book or Malah for the scroll. Older characters
+who already received these bonuses automatically keep them.
+
 After rescuing Anya, talk to her in Harrogath for a rare item for your
 class. If your bag is full, check the ground at your feet. This reward
 is separate from adding your name to an item.
