@@ -31,6 +31,11 @@ OpenPak Community is a separate app for messages, channels and announcements.
 The current [Companion downloads](https://github.com/openpak/app/releases/latest)
 are for account and game features. Installing Companion does not install Community.
 
+In Companion builds with **Open Community**, go to **Friends → Messages**
+and choose **Open Community** to open your Community inbox. The link opens
+in the Community app or your browser. Sign in with OpenPak if prompted.
+Companion keeps its own conversations separate.
+
 Look for two overlapping speech bubbles in newer Android and Linux test
 builds of **OpenPak Community**. If you also have the standard Fluxer app,
 open **OpenPak Community** to sign in with your OpenPak account.
