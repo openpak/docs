@@ -219,7 +219,10 @@ Check what will be included before you send it.
 
 In builds with the new **Calendar**, choose a day on the month grid to see
 scheduled events in your local time. Dots mark days with events. Choose
-**Today** to return to the current date. Pakka automatically refreshes
+**Today** to return to the current date. On Android and Linux you can
+filter by game. Look beside the month on a wide screen or below it on a
+phone for times and event details. On an empty day, **Next event** jumps
+to the next scheduled date if one is available. Pakka automatically refreshes
 the schedule. A missing event can mean its schedule isn't available yet.
 
 In **Help videos**, choose a language to see each guide in that language.
@@ -229,7 +232,10 @@ English. You can change it at any time.
 ### Games on Android and Linux
 
 In builds with the live Games list, search by title, console, **Live** or
-**Beta**. Games with the most players appear first. **Players unknown**
+**Beta**. Games with the most players appear first. Select a console or
+turn on **Playing now** to find active games. Choose a card to see
+supported features and **Open discussion** when a conversation is available.
+Some titles have a letter tile until cover art is available. **Players unknown**
 means OpenPak has no current count. Counts refresh every minute while
 the list is open. **Show discussions** opens the conversation list.
 
@@ -400,16 +406,11 @@ If the request changes while you're deciding, check the list again.
 
 ### Events in the private Switch test
 
-From **Updates**, press **Y** to open **Calendar**. The list shows up to
-25 active events per page. In builds with Calendar search, press **Y** again to
-find an event by title. Press **X** to clear the search.
-
-Select an event and press **A** to open the discussion. Press **B** to
-return to your results. Times are shown in UTC. Press **Y**
-to read a message in full or **A** in the discussion to write a reply.
-**Event replies are public to everyone who can see that event.** For a
-private conversation, return to Updates with **B** and press **X** for
-your inbox.
+From **Updates**, press **Y** to open **Calendar**. In builds with the
+month grid, use the directional buttons to select a day. Marks under dates
+show when events are scheduled. Use **L** and **R** to change months,
+**ZL** and **ZR** to see other events on that date and **X** to return to
+today. Times on Switch are in UTC. Press **B** to go back.
 
 ### Games in the private Switch test
 
@@ -422,16 +423,16 @@ Press **A** inside the discussion to write a reply. **Everyone with
 access to the discussion can read your reply.** Press **B** to return
 to your search results and **B** again to return to Updates.
 
-### Browsing more games and events on Switch
+### Browsing more games on Switch
 
-When you see a page number in **Games** or **Calendar**, press **R** for
+When you see a page number in **Games**, press **R** for
 the next page or **L** for the previous one. Searching or clearing a search
 takes you back to page one. Press **B** inside a discussion to return to
 the same page. Recent replies can move a discussion to a different page.
 
 ### Reading older Switch discussion replies
 
-In builds with discussion history, open an event or game and press **L**
+In builds with discussion history, open a game discussion and press **L**
 for older messages. Keep pressing **L** to reach the original post.
 Press **R** for newer messages or **ZR** to jump to the latest replies.
 Each page shows up to 25 messages. Sending a reply also takes you to the
