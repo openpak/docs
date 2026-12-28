@@ -495,6 +495,14 @@ Withdrawing a request removes it from both lists. Declining a request
 removes it from your list. The sender still sees it as pending.
 If the request changes while you're deciding, check the list again.
 
+### Testing the Borealis version on Switch
+
+The optional Borealis test build changes how Community draws the screen.
+Use the same player and controls as usual. Keep a backup of your working
+GameShare folder. Install the entire test folder together, including its
+graphics files. If it opens to a blank screen, restore the complete backup
+before trying again. You do not need to remove your saved sign-in.
+
 ### If Community stops opening on Switch
 
 Save your game before testing. If the screen stays blank, note the last
