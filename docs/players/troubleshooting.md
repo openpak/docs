@@ -230,6 +230,12 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Bone Armor absorbs physical damage until it breaks. Recasting it
+restores the protection. Elemental damage still gets through, so
+watch out for Doom Knights, Abyss Knights and Horror Archers.
+The extra damage on their attacks can change from hit to hit.
+Abyss Knights can also protect themselves with Bone Armor.
+
 Corrupt Rogues and spear fighters can run after you, then slow to a
 walk as they close in. Some spear fighters can jab three times in a
 row. Moving out of reach can interrupt the remaining strikes.
