@@ -230,6 +230,11 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Skeletons and zombies can vary their swings. Some skeletons deal
+lightning damage with only one of their attacks. A brief pause before
+a Wraith approaches is normal. If an enemy stays motionless even
+when you move close, include the area and difficulty in your report.
+
 Wraiths, maggot larvae and Frozen Horrors can chase you. A nest
 stays in place and can release more enemies while you fight nearby.
 Destroy maggot eggs before they hatch to prevent more larvae.
