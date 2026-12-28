@@ -239,13 +239,13 @@ Check what will be included before you send it.
 
 ### OpenPak channel views
 
-In OpenPak Community builds with custom channels, select **Calendar** or
-**Games** in the channel list. Choose **Discussions** or **Show discussions**
+In OpenPak Community builds with custom channels, select **Calendar**,
+**Games** or **Help videos** in the channel list. Choose **Discussions** or **Show discussions**
 to see the threads.
 
-If you can manage channels, choose **Create Channel**, then **Calendar** or
-**Games**. You can make the channel private. Each channel has its own
-discussions and shows the same OpenPak schedule or game library.
+If you can manage channels, choose **Create Channel**, then **Calendar**,
+**Games** or **Help videos**. You can make the channel private. Each channel has its own
+discussions and shows the same OpenPak schedule, game library or guide catalogue.
 
 Other Fluxer clients can still show the discussions. OpenPak Community
 connects only to OpenPak.
@@ -267,7 +267,10 @@ the schedule. A missing event can mean its schedule isn't available yet.
 
 In **Help videos**, choose a language to see each guide in that language.
 The first choice follows your device language when available, otherwise
-English. You can change it at any time.
+English. You can change it at any time. On the web and desktop, search
+by title in your chosen language. Switching languages clears your search.
+Choose a guide to open the video in your browser. Select **Discussions**
+to return to Pakka’s original posts.
 
 ### Games on Android and Linux
 
