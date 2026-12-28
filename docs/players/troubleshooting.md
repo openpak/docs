@@ -267,6 +267,12 @@ away from the landing spot when an Ancient leaps. The axe thrower
 can also raise the group's defense with Shout. Opening a town portal
 resets the fight.
 
+Catapults can hit you in the Bloody Foothills, Frigid Highlands,
+Arreat Plateau and Frozen Tundra. Move away from the landing spot
+as soon as you see a shell falling. Watch for lightning, fire spikes,
+ice, poison clouds and burning ground. Destroying a catapult stops
+it from firing again, but shells already in the air still land.
+
 Barbarians in the Bloody Foothills fight on your side. They stay
 on the battlefield when you leave. In the Frigid Highlands, Arreat
 Plateau and Frozen Tundra, watch for Imps breathing fire from towers.
