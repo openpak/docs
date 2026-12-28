@@ -251,7 +251,8 @@ Other Fluxer clients can still show the discussions. OpenPak Community
 connects only to OpenPak.
 
 Game cards stay the same size even when a title is long or artwork is
-missing. Select a card for its full title and available features. Close
+missing. **0 playing** means no players have been reported for that game.
+Select a card for its full title and available features. Close
 the details with **Close** or **Esc** to return to the same grid.
 
 ### Calendar and help videos
