@@ -31,6 +31,10 @@ OpenPak Community is a separate app for messages, channels and announcements.
 The current [Companion downloads](https://github.com/openpak/app/releases/latest)
 are for account and game features. Installing Companion does not install Community.
 
+Look for two overlapping speech bubbles in newer Android and Linux test
+builds of **OpenPak Community**. If you also have the standard Fluxer app,
+open **OpenPak Community** to sign in with your OpenPak account.
+
 Discord remains the main place for community discussions and announcements
 while we prepare the Android release. The new Community app is not yet available
 on Google Play. We plan to offer browser access on iPhone first.
