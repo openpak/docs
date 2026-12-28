@@ -471,6 +471,16 @@ A Druid can keep one vine and one spirit at the same time. Summoning
 another vine replaces your current vine. The same rule applies to
 spirits. An Assassin can have either Shadow Warrior or Shadow Master.
 
+Shadow Warrior follows your selected attacks. Try Fists of Fire,
+Claws of Thunder or Blades of Ice up close, then switch to Dragon Claw
+to release charges. Blade Fury works at range, and Dragon Flight can
+close the gap. Shadow Master chooses among these attacks on her own.
+
+Each shadow has her own charges and temporary gear. She can wear the
+same type of helmet and armor as you, with her own bonuses. Your items
+stay equipped. Shadow Master gains access to better gear as you raise
+the skill. Summon her again to use the new level.
+
 Poison Creeper slows an enemy and leaves poisonous trails. Carrion
 Vine uses corpses to restore your life. Solar Creeper uses them to
 restore your mana. Both need a moment to feed. If you’re already full
