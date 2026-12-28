@@ -267,6 +267,14 @@ Press **A** inside the discussion to write a reply. **Everyone with
 access to the discussion can read your reply.** Press **B** to return
 to your search results and **B** again to return to Updates.
 
+### Reading older Switch discussion replies
+
+In builds with discussion history, open an event or game and press **L**
+for older messages. Keep pressing **L** to reach the original post.
+Press **R** for newer messages or **ZR** to jump to the latest replies.
+Each page shows up to 25 messages. Sending a reply also takes you to the
+latest page.
+
 ### Sending a message while reconnecting
 
 On Android, a text message can stay pending while Community reconnects.
