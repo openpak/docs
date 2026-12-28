@@ -465,7 +465,15 @@ Withdrawing a request removes it from both lists. Declining a request
 removes it from your list. The sender still sees it as pending.
 If the request changes while you're deciding, check the list again.
 
-### Events in the private Switch test
+### Opening Community channels on Switch
+
+From **Updates**, press **ZL** to browse channels. In builds that label
+channels **Calendar** or **Games**, press **A** to open that view or **Y**
+to browse all active discussions in that channel. **B** takes you back to
+the channel list. Games on Switch shows Pakka’s active game discussions in
+the selected channel. A new Games channel can be empty until Pakka posts there.
+
+### Events on Switch
 
 From **Updates**, press **Y** to open **Calendar**. In builds with the
 month grid, use the directional buttons to select a day. Marks under dates
@@ -473,7 +481,7 @@ show when events are scheduled. Use **L** and **R** to change months,
 **ZL** and **ZR** to see other events on that date and **X** to return to
 today. Times on Switch are in UTC. Press **B** to go back.
 
-### Games in the private Switch test
+### Games on Switch
 
 In builds with **Games**, press **ZR** from **Updates**. Press **Y** to
 search by game title or console, or **X** to clear the search. The list
