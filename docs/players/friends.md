@@ -192,6 +192,18 @@ the app’s Friends tab. The desktop app has its own sign-in screen and uses the
 
 New members see a private welcome from Pakka in **Updates**. Open the [setup guides](setup/index.md), read the rules or get help. Choose **Got it** to dismiss the welcome across your devices. You can still open Rules and Help afterward.
 
+**Reporting a bug in Community**
+
+If Pakka asks five questions in a private Bugs thread, you can start again
+in your preferred language before you finish. Send `!restart es` for Spanish,
+`!restart pt` for Portuguese or `!restart en` for English. Pakka asks the
+first question again. Earlier messages stay in the thread. Staff replies
+aren’t translated automatically.
+
+Where the Bugs channel allows ticket requests, send only `!ticket`,
+`!ticket es` or `!ticket pt` there. Wait for the private thread before sharing
+details. Never include passwords, sign-in codes or keys.
+
 Updates shows published announcements. Pakka checks its public Discord updates every minute. Keep Updates open to receive new posts automatically, or reopen Community on the website. Open Calendar for scheduled events. Enrolled players can
 choose a channel and send text, reply, react or report a post. New messages
 appear by the composer. Scroll up for earlier messages. Choose **Share** on
