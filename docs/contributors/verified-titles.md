@@ -4,6 +4,7 @@ The record of online results observed on real hardware and OpenPak emulators, ne
 
 | Game | Platform / build | Backend | Verified result | Last verified |
 | --- | --- | --- | --- | --- |
+| Diablo II: Resurrected (`0100726014352000`) | Switch 1.0.35.0, firmware 23.0.1, Harbor desktop `8351d3e077` | `openpak-battlenet` v0.18.188 | Two private games. Observed Fallen movement and attacks, lethal damage, respawn, item and encounter audio, and a 20/20 tome retained after drop, pickup and rejoin. Remastered graphics distorted after respawn. | 2026-12-28 |
 | Diablo II: Resurrected (`0100726014352000`) | Switch v1.0.35.0 (`2293760`, build `721F42EA94FE5F6F1AF00BA3836032A88FB576DC`, `3.4.95035`) + v1.0.34.0; Harbor desktop (`--netns auto`, two consoles) | `openpak-battlenet` (`v0.10.35`, clean-room 5-act Zig `/d2engine` + Switch UPD wire adapter on 21500/21501/21503) + `openpak-rewards` (`v0.39.0`) | Verified live end-to-end on Harbor against prod: Battle.net sign-in, Postgres character persistence (Softcore/Hardcore/Classic/Expansion, Classic → Expansion conversion, Nightmare difficulty `Champion` title), public and passworded two-player co-op with in-game parties (`0x4F` → `0x8B`/`0x8D`) and shouts, all five Acts and all five Town Waypoints (`I–V`), indoor/outdoor zones and seamless Cathedral transition, skill casting (Fire Ball Lv20) and Sorceress Teleport, ground item drops (`0x9C` with grouped-stat encoding), pickup (`0x16` → `0x9D`), quick-equip/unequip (`0x56`/`0x58`), 10×10 Personal Stash cross-session item persistence (`C2S 0x54` → `1.14d 0x18` persisted in `d2r_characters` JSONB across Save & Exit + rejoin), Town Portals (`C2S 0x26` on Tome of Town Portal → `S2C 0x51`/`0x60`/`0x82` glowing Blue Portal labeled with owner's Nintendo display name warping Cold Plains → Rogue Encampment), Mercenaries (Kashya Hire list `0x4F`/`0x4E` with `Hireling.txt` Rogue Scout names `Aliza`–`Paige`, `C2S 0x36` hire, `S2C 0x81` `subtype=7` HUD portrait + `Mercenary` tab + Postgres persistence across restart), Ladder Seasons & Leaderboards (`SetSeasonInfo season=1`, `GetLeaderboardIds`, BGS `LeaderboardService` `0x90f1f83d` methods `11..16` resolving real Nintendo display name via BAAS/NSA ID), Catacombs Level 2 → 3 → 4 dungeon stairs (`0x40`), live Act I boss kill (Andariel `class=156`), and all 5/5 D2R Rewards metrics (`game_sessions.diablo-ii-resurrected`, `d2r_party_sessions`, `d2r_levels_gained`, `d2r_bosses_slain`, `d2r_acts_cleared`) live in prod DB. Physical Switch hardware playtest remains unverified (`openpak/prds#678`, `openpak/prds#741`). | 2026-12-22 |
 | Dinkum (`0100A5A020D5E000`) | Switch v1.0.7.13 (update `0100A5A020D5E800` v393216); Switch + Harbor desktop (`--netns auto`, two households) | NPLN `1.43.3` (`t-35b7d576-lp1`, `openpak-dinkum` on 21122/21123/22230) + `QuicConnectionP2pPlugin` (no Pia) + `nx-baas`/`nx-penne` Friend Invites | Binary-verified all online flows (`Assembly-CSharp` + `Mirror` + `npln.dinkum`, no Leaderboard/UGC/Hydro/BCAT) and verified live end-to-end on two Harbor households: hosting `Friends Only` (`publicMatchmaking`, Room Code `SSEQJV`), Friend List Discovery (`Open Games → Friends Only` showing `Bea / Bay 1/4` via `NsaFriendsPresenceClient` + `GetGameSessionShortAlias` + `BatchGetGameSessions`) joining live into co-op, and native Friend Invites (`StartFriendInvitation` → `nx-baas /v2/invitation_groups` → `nx-penne` toast → HOME `Online Play Invites` → `PushToFriendInvitationStorageChannel` → `TryPopFriendInvitationNotificationInfo` → auto-join). Server adds instant `SubscribePresences` push, stale short-alias eviction, `privateMatchmaking` / `privateMatchmakingMax2Test` privacy & capacity, and Rewards emitters (`openpak/prds#673`). | 2026-12-20 |
 | Risk of Rain Returns (`0100D1801A0F4000`) | Switch v1.0.3 (update `0100D1801A0F4800` v196608); Switch + emulator | Switch NEX (`g45559e00`, `switch-risk-of-rain-returns` on 23000/23001/23002) + Pia 5.19 P2P | Full online matchmaking surface binary-verified against `main.nso` (`0x6D/0x26`, `0x27`, `0x28`, `0x2C`, `0x34`, `0x01`/`0x02`) and console-verified hosting/joining + two-way NAT punch; Quickplay vs Custom Lobby `GameMode` isolation, Public (`policy=95`) vs Friends-Only (`policy=98`) filtering and access control, `HoldForOpening` convergence, `PublicLobbies` projection, and mode/squad Rewards emitters implemented (`openpak/prds#672`). No online leaderboards (Providence Trials scores are local save data). | 2026-12-20 |
@@ -19,6 +20,30 @@ The record of online results observed on real hardware and OpenPak emulators, ne
 | Full Metal Furies (`010079300AD54000`) | Switch + Harbor, version `00050000` | Switch NEX (`g2c82ee00`, `switch-full-metal-furies` on 23120/23121/23122) + Pia P2P | Two-player co-op works Harbor ↔ Switch: host creates, joiner browses, joins with the session key, fetches stations; NAT probes cross both ways, punch `rtt=102ms`; clean leave/idle teardown | 2026-10-13 |
 | Heroes of Hammerwatch — Ultimate Edition (`0100D2B00BC54000`) | Switch v524288 (version `00080000`), two machines | Switch NEX (`g2075e100`, `switch-heroes-of-hammerwatch` on 23110/23111/23112, websocket carriage) + Pia P2P | Invite → join into the host lobby, NAT punch at 100ms, both heroes moving in real time in one shared world; ambient time-of-day stays per-client (night host, day joiner) | 2026-10-13 |
 | PICO PARK (`01004EA00DF70000`) | Switch update v1.0.8, content 524288 (version `00080000`), two consoles | Switch NEX (`g2c3c9a00`, `switch-pico-park` on 23080/23081/23082), bare-NEX virtual sockets, device-to-device P2P | Host creates, joiner browses, joins with the session key, fetches stations, NAT probes cross both ways; two-player gameplay works | 2026-10-13 |
+
+## Diablo II: Resurrected — 2026-12-28
+
+A level 1 Softcore Barbarian entered the Blood Moor twice in a private
+online game. In remastered view, Fallen closed in and life fell from
+55 to 34 to 0. In legacy view, successive frames showed the pack moving
+and attacking as life fell through 52, 43, 31 and 16 to 0. Continue
+returned the character to the Rogue Encampment at 55/55 both times.
+
+In camp, Y dropped a full Tome of Town Portal from the backpack. Its
+ground label appeared and A recovered it. After both deaths, Save and
+Exit and a second private game, the tome still contained 20 scrolls.
+
+The isolated audio output peaked at −84.3 dBFS during an idle interval,
+−22.7 on drop, −23.8 on pickup and −19.2 during the second encounter.
+Music, interface, skills, ambience and combat were muted. Item and
+monster volume remained at 100. These readings establish sound activity
+during those events. They cannot identify every individual sound.
+
+On a Quadro P1000 with driver 580.196.11, stretched geometry obscured
+the scene after respawn and on rejoin. ZL + Minus restored a usable
+legacy view during play. The roster also showed distortion. These
+observations cover one emulator setup and one area. Intermittent
+position jumps elsewhere and physical Switch behavior remain unverified.
 
 ## Diablo II: Resurrected — 2026-12-22
 

@@ -32,6 +32,15 @@ without needing server logs:
 character list and can no longer join games. Use a regular character to test
 combat or report a problem.
 
+If you’re playing in Harbor and large shapes cover the screen after
+respawning or rejoining, hold **ZL** and press **Minus** during play
+to switch to legacy graphics. This can restore your view in the game.
+The character selection screen may still look distorted.
+
+To drop a Tome of Town Portal, highlight it in your backpack and press
+**Y**. Close the inventory and look for the tome’s name on the ground.
+Press **A** when the name is highlighted to pick it back up.
+
 If loading stops and you return to your character list, wait 30 seconds
 before trying the same character again. This gives the previous game
 time to release your character. If joining still fails, close the game
