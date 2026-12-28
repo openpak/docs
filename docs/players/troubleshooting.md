@@ -766,6 +766,9 @@ none yet. Anya can add your character's name to an item after you defeat
 Nihlathak. If the menu stays open, check the item in your bag before
 trying again.
 
+If you leave with no mana or stamina, rejoining won’t refill it.
+Give your character time to recover before casting a spell or running.
+
 New online characters start with a Tome of Town Portal. Class-specific
 starting equipment is still being tested. Rejoining a game does not refill
 your inventory.
