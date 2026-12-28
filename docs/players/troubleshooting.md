@@ -565,6 +565,11 @@ the Cube. **This destroys every rune, gem and jewel inside the item.**
 A tome holds up to 20 matching scrolls. Using the last charge leaves the empty
 tome in your inventory. You can refill it by picking up matching scrolls.
 
+You can use keys, scrolls and socket fillers directly from your personal
+stash or the Cube. To refill a stored tome, move a matching scroll onto
+it. Picking up or buying a scroll automatically refills only a tome in
+your backpack.
+
 Move a stack of keys onto another stack to combine them. Each stack holds
 up to 12 keys. Any extras stay in the original stack. You can also move an
 item directly onto the Horadric Cube if there is enough room inside.
