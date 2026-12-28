@@ -488,6 +488,13 @@ survive the last kill to earn credit. You need level 20 on Normal, 40
 on Nightmare or 60 on Hell. If the way to Worldstone Keep stays closed,
 check your level and try the altar in a new game.
 
+At level 8 or higher, look for the Horadric Malus on its stand near
+the Smith in the Barracks. You don’t have to defeat him first. Select
+the stand, then pick up the hammer. It needs one space across and two
+down in your bag. Bring it to Charsi to unlock an imbue. You can save
+the imbue for later. If the stand is empty and you lost the hammer,
+check your stash and Horadric Cube before trying a new game.
+
 For Charsi, Larzuk or Anya's item reward, put the weapon or armor in your
 bag and stand close to the character. Each reward works once per difficulty.
 Charsi can turn a nonmagical item without sockets into a rare item starting
