@@ -230,6 +230,10 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Corrupt Rogues and spear fighters can run after you, then slow to a
+walk as they close in. Some spear fighters can jab three times in a
+row. Moving out of reach can interrupt the remaining strikes.
+
 Blunderbores can stun you and knock you back with Smite. Duriel and
 Baal’s Minions of Destruction can do this too. If you see a Blunderbore
 start a swing, moving out of reach before impact can save you from
