@@ -160,6 +160,12 @@ is already gone costs no mana. Revive also skips bosses, Champions and
 Unique monsters. Revived monsters last up to three minutes. At your
 summon limit, the next successful Revive replaces the oldest one.
 
+Some members of the Reanimated Horde can rise again while you’re
+nearby. Using the corpse first prevents that. If they get back up on
+their own, defeating them again can earn experience and loot. Frozen
+monsters that shatter leave no usable body. Slain Monsters Rest in
+Peace also prevents corpse use on a killing weapon hit.
+
 Council Members can heal each other and summon three-headed Hydras.
 Move away from the heads or put a wall between you and their fire.
 Separating a wounded enemy from its healer can interrupt the next heal.
