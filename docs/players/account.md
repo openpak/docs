@@ -31,16 +31,19 @@ OpenPak Community is a separate app for messages, channels and announcements.
 The current [Companion downloads](https://github.com/openpak/app/releases/latest)
 are for account and game features. Installing Companion does not install Community.
 
-In Companion builds with **Open Community**, go to **Friends → Messages**
-and choose **Open Community** to open your Community inbox. The link opens
-in the Community app or your browser. Sign in with OpenPak if prompted.
-Companion keeps its own conversations separate.
+In the mobile Companion app, tap **Messages** and choose **Open Community
+inbox**. In older builds, look under **Friends → Messages → Open Community**.
+Sign in with OpenPak if prompted. Companion keeps its own conversations
+separate.
 
-In Companion builds with Community alerts, turning on phone notifications
-can also alert you to unread messages from Community friends. Alerts need
-phone delivery enabled on the server. They hide names and message text.
-Tap one to open the Community inbox. Muted chats and blocked players
-do not trigger these alerts.
+While Companion is open and connected, a new unread message from a
+Community friend can show a **New Community message** banner. Tap it to
+open the Community inbox or dismiss it to stay in Companion. Dismissing
+the banner leaves the message unread. Do Not Disturb silences the banner.
+
+Alerts hide names and message text. Muted chats and blocked players
+do not trigger alerts. Alerts while Companion is closed require phone
+notifications to be enabled on both your device and the service.
 
 Look for two overlapping speech bubbles in newer Android and Linux test
 builds of **OpenPak Community**. If you also have the standard Fluxer app,
