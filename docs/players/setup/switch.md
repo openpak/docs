@@ -151,8 +151,14 @@ written: *"OpenPak requires firmware 23.0.0, 23.0.1, 23.5.0 or 23.6.0 — this c
 For normal play, select **OpenPak**. To enable overclocking on emuMMC or sysMMC, select
 **OpenPak + HOC** with **A**. Read the first-use warning and press **B** to cancel
 or **Y** to accept. Switch Patcher installs the bundled Horizon-OC 2.6.2 Loader and clock
-support module (compatible with `horizon-oc-overlay.ovl`) directly from the app (supported on
-firmware 23.0.0–23.6.0 with Atmosphère 1.12.3). No separate HOC download is needed.
+support module directly from the app (supported on firmware 23.0.0–23.6.0 with Atmosphère
+1.12.3). No separate HOC download is needed.
+
+!!! note "Using the right clock overlay with OpenPak + HOC"
+    **OpenPak + HOC** uses Horizon-OC's clock module instead of standard `sys-clk`. While HOC is
+    active, `sys-clk-manager`, `sys-clk-overlay`, and `sys-clk-Editor` will not connect — use
+    `horizon-oc-overlay.ovl` instead. If you enabled HOC on Switch Patcher v0.3.43–v0.4.1, update
+    Switch Patcher and re-apply **OpenPak + HOC** so the matching clock module is installed.
 
 After reboot, use your regular hekate CFW launch entry (emuMMC or sysMMC). The **More configs**
 entries are for first installation. Other boot entries can also load external
@@ -160,8 +166,10 @@ modules on the same SD card. Disable HOC before changing firmware or booting
 another system.
 
 Select **OpenPak** or **Nintendo** and reboot to remove the managed components.
-Clock profiles stay in place. The patcher keeps previous HOC and sys-clk files
-inactive in `/switch/openpak/system/hoc/` with the suffix `.original`.
+Clock profiles stay in place. The patcher keeps previous HOC and `sys-clk` files
+inactive in `/switch/openpak/system/hoc/` with the suffix `.original` — they are
+not re-enabled automatically, so restore them or reinstall `sys-clk` from its
+official GitHub release if you want standard `sys-clk` back after leaving HOC.
 See [Loader conflicts and recovery](../troubleshooting.md#switch-loader-conflicts).
 
 **Tuning import is experimental in v0.3.44.** Version
@@ -356,6 +364,12 @@ To enable Homebrew Menu installs on an existing setup, update **OpenPak Switch P
 **v0.6.1** (or newer) from the OpenPak eShop, open it, re-apply **OpenPak**, and reboot. Older
 setups automatically keep the Homebrew Menu button disabled while HOME Menu installs continue
 working normally.
+
+!!! info "Background system modules are not distributed on the OpenPak eShop"
+    For console safety, the OpenPak eShop does not install background system modules or boot
+    files under `/atmosphere/`. Tools that depend on a background module (such as `sys-clk`,
+    `SysDVR`, `sys-con`, `ldn_mitm`, `uLaunch`, or overlay loaders) should be installed directly
+    from their official GitHub releases instead.
 
 ## Updates and failure reports
 

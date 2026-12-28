@@ -1178,6 +1178,24 @@ patcher-managed files off the SD card, keeping their folder structure in your ba
 Boot standard OpenPak and select **OpenPak** again to clear the managed state.
 Leave the backups and your clock profiles in place.
 
+**`sys-clk` says it is not running or will not connect.**
+
+Check which setup you are using:
+
+- **Using `OpenPak + HOC`:** `OpenPak + HOC` uses Horizon-OC's clock module instead of standard
+  `sys-clk`, so `sys-clk-manager`, `sys-clk-overlay`, and `sys-clk-Editor` will not connect while
+  HOC is enabled. Use `horizon-oc-overlay.ovl` instead. If you enabled HOC on Switch Patcher
+  v0.3.43–v0.4.1 and see *"hoc-clk is not running"*, update Switch Patcher to the latest version,
+  re-apply **OpenPak + HOC**, and reboot.
+- **Switched off `OpenPak + HOC`:** selecting **OpenPak** or **Nintendo** removes the managed HOC
+  clock module and leaves your earlier `sys-clk` files parked inactive in
+  `/switch/openpak/system/hoc/` (`exefs.nsp.original` and `boot2.flag.original`). Restore those
+  backups or reinstall `sys-clk` from its official GitHub release and reboot.
+- **Installed `sys-clk` from the OpenPak eShop earlier:** the OpenPak eShop does not install
+  background system modules for safety, so that download only copied the manager app without the
+  background clock module. Install `sys-clk` directly from its official GitHub release
+  (`retronx-team/sys-clk`) and reboot.
+
 **Harbor crashes in a game on Android.**
 Try another GPU driver first. Several crashes have been traced to particular driver versions.
 
