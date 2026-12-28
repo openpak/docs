@@ -117,8 +117,14 @@ Under **COMMUNITY**, choose **global** or a language chat. You can chat in
 English, Spanish, Portuguese, French, German, Italian or Russian.
 
 The **Switch**, **Wii U**, **3DS**, **Wii** and **DS** sections have
-separate game discussions. Which ones you see depends on your Community
-roles. If you don't see a console section, you can still use **Games**.
+separate game discussions. Open **Roles** above the channel list and
+choose a console to see all its discussions, or choose individual games.
+Other members can see your roles. You can change them at any time.
+
+If a game stays visible after you remove its role, check whether you also
+selected the console. Your choices apply to your Community account across
+devices. They are separate from Discord. On a Switch, use the web app to
+change roles. The applet currently shows a smaller set of conversations.
 
 ### Game discussions in the web app
 
