@@ -798,10 +798,11 @@ name and the time you left the game. After a restart, the server can retry
 a delayed save if it still has a recovery copy. If any items are missing,
 include their names in your report.
 
-If you still see the item on your cursor after a drop, close the stash
-and look for its name on the ground near your feet. Pick it up before
-leaving the game. For shared items, keep an empty space in your backpack
-large enough for the item while testing.
+When all your storage is full, an item in your personal stash may
+briefly disappear as you put down a shared item. Check that it returns
+to the same space. If the dropped item still follows your cursor, close
+the stash and look for its name on the ground near your feet. Make room
+and pick it up before leaving the game.
 
 When you pick up gold, you split it with party members in the same area.
 You keep any coins left over after the split. For example, if three of
