@@ -986,8 +986,10 @@ the mana cost of absorbing damage. If your mana runs out, refill it
 and cast Energy Shield again.
 
 Wraiths and Willowisps can drain mana and heal themselves when they
-hit you. Swarms and mosquitoes can drain stamina. Standing still
-restores stamina faster than walking. If your stamina runs out, stop
+hit you. Swarms and mosquitoes can drain stamina.
+
+Running with the stick uses stamina outside town. Walking lets you
+recover stamina, and standing still restores it faster. If your stamina runs out, stop
 moving until the bar starts to fill. A Stamina Potion or an active
 Stamina Shrine protects you from stamina drain.
 
