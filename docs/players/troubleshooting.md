@@ -230,6 +230,11 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+In the Catacombs, healthy Afflicted close in for a melee attack on Normal.
+Once wounded, they can shoot from a distance. On Nightmare and Hell,
+they can shoot even at full health. Wounded Dune Beasts can retreat
+and recover faster until you close the gap.
+
 Bone Armor absorbs physical damage until it breaks. Recasting it
 restores the protection. Elemental damage still gets through, so
 watch out for Doom Knights, Abyss Knights and Horror Archers.
