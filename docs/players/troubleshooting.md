@@ -710,8 +710,13 @@ Shadows. If enemies stay frozen after the effect wears off, include
 your skills and the area name in your report.
 
 Fade and Burst of Speed replace each other. Fade shortens new curses.
-If casting spells starts costing life, stop casting until Blood Mana
-wears off or visit a healer in town.
+
+Succubi close in for melee attacks. Stygian Furies can keep firing
+magic bolts from a distance. If your maximum mana is at least as high
+as your maximum life, either enemy can curse you with Blood Mana.
+Casting spells then costs life, even when you teleport. Stop casting
+until it wears off or visit a healer in town. Characters with more
+maximum life than mana can lose defense instead.
 
 Poison from an emerald in your weapon takes time to deal its full
 damage. Switching weapons after firing keeps the bonuses on the
