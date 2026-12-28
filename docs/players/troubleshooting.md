@@ -460,6 +460,13 @@ Zeal and Fury can continue against nearby enemies when your first target
 dies. Fend attacks each enemy once. You only spend mana once per sequence.
 Switching weapons or moving to a different area ends the attack.
 
+At skill level five or higher, a Druid can have five Spirit Wolves,
+three Dire Wolves and one Grizzly together. Summoning beyond a limit
+replaces the oldest companion of that kind. Spirit Wolves deal cold
+damage. Dire Wolves can eat corpses to boost their damage for 20 seconds,
+so a vine may have fewer corpses to use. A Grizzly can stun and knock
+back ordinary enemies.
+
 A Druid can keep one vine and one spirit at the same time. Summoning
 another vine replaces your current vine. The same rule applies to
 spirits. An Assassin can have either Shadow Warrior or Shadow Master.
