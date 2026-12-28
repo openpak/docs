@@ -48,6 +48,13 @@ If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
+For private Linux builds with **staged updates**, install once with
+`python3 install_community_linux.py` and open Community from the app menu.
+Next time, extract the new download and run
+`python3 install_community_linux.py --stage` from its folder. You can keep
+chatting. When ready, choose **Quit** from the tray and open Community
+from the app menu again. Closing the window alone keeps the app running.
+
 The private Linux test installer can keep one previous version of
 Community. To go back after an update, quit Community from the tray.
 In the newer download’s extracted folder, run
