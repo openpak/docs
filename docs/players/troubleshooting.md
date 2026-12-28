@@ -230,6 +230,10 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Frozen Horrors can breathe ice that slows you down. Venom Lords and
+Fetish Shamans can breathe fire. Stun the attacker or move behind a
+wall to stop the stream. Watch out for blasts already on their way.
+
 In the Catacombs, healthy Afflicted close in for a melee attack on Normal.
 Once wounded, they can shoot from a distance. On Nightmare and Hell,
 they can shoot even at full health. Wounded Dune Beasts can retreat
