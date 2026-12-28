@@ -37,6 +37,13 @@ open **OpenPak Community** to sign in with your OpenPak account.
 Recent Linux builds show **OpenPak** in the title bar and below the
 speech bubbles. If an older window stays open after an update, quit
 Community from the tray and launch **OpenPak Community** again.
+
+On Linux, choose **Sign in with OpenPak** and keep Community open while
+you sign in through your browser. Check that the code in your browser
+matches the one in Community before confirming. Keep the code private.
+If you see **HTTP 400** before the browser opens, install the latest
+Linux test build and quit the old app from the tray before trying again.
+
 If you see **Community unavailable**, close the sign-in window and
 choose **Continue with OpenPak** again after a short wait.
 
