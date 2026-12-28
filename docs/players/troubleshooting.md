@@ -756,6 +756,11 @@ potions, try joining a fresh private game with that character. You do not
 need to delete the character or start over. If a potion seems to be missing,
 check your belt as well as your backpack after you rejoin.
 
+If you change areas or return to town after dying while holding an item,
+look in its original space. You can select a different item and drop it
+with **Y**. If you couldn’t enter the new area, the first item stays
+selected. Put it back before trying to drop something else.
+
 Put down anything you’re holding before sorting your bag or refilling
 your belt. If an item moved while you were sorting, try again. To sort
 your personal stash, stand beside it.
