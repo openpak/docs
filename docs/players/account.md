@@ -405,6 +405,10 @@ choose an active discussion and press **A** again. Use **Y** to read a
 message and **A** in a conversation to reply where allowed. Other people
 with access to the channel can read your replies. **B** goes back.
 
+In the latest Switch build, keep a discussion open to see new replies.
+Community checks for changes when a reply arrives. If the connection
+drops, wait for the discussion to refresh before sending a reply again.
+
 From **Channels**, press **X** for **Roles**. Press **A** to add or remove
 a console or game. **Joined** marks your current choices. Other members
 can see them. Press **B** to reload your channels. If a change is
