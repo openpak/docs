@@ -230,6 +230,10 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Fetishes can strike several times, run away and come back for another
+attack. Wounded Bat Demons can pull back and rest to recover health.
+Moving close interrupts their rest. Watch for lightning when they attack.
+
 Regurgitators can eat fallen monsters to heal and spit their remains
 at you. Once a body has been eaten, you can no longer use it for
 Revive or Corpse Explosion.
