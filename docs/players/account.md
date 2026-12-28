@@ -233,6 +233,17 @@ to read a message in full or **A** in the discussion to write a reply.
 private conversation, return to Updates with **B** and press **X** for
 your inbox.
 
+### Games in the private Switch test
+
+In builds with **Games**, press **ZR** from **Updates**. Press **Y** to
+search by game title or console, or **X** to clear the search. The list
+shows up to 25 active discussions.
+
+Press **A** to open a game, then **Y** to read a message in full.
+Press **A** inside the discussion to write a reply. **Everyone with
+access to the discussion can read your reply.** Press **B** to return
+to your search results and **B** again to return to Updates.
+
 ### Sending a message while reconnecting
 
 On Android, a text message can stay pending while Community reconnects.
