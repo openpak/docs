@@ -316,7 +316,22 @@ a partial transfer. Keep signed URLs out of reports.
 
 The optional website listener `RETIRED_COMMUNITY_ADDR` redirects the root
 of the retired Community host to the current sign-in guide. Other paths
-return HTTP 410. Use a separate listener from the main site.
+return HTTP 410 by default. Use a separate listener from the main site.
+
+On builds with persistent Community routing, mount a dedicated directory
+at `/run/openpak-community` in both services. Give the Fluxer process
+exclusive write access and mount the directory read-only in the website.
+Use matching service IDs and directory mode 0700. Set `communityIngress`
+to true in the Fluxer adapter configuration. Keep OpenPak sign-in required.
+
+Restrict the listener to the trusted edge and disable shared caching.
+Clear temporary test settings before selecting a route. Start with
+`COMMUNITY_ROUTE=private` and set `COMMUNITY_ROUTE_IP` to the test
+network’s public IP. Verify discovery, sign-in, private channel access,
+session revocation and reconnection. Confirm discovery returns 410 from
+a different network. Only after launch approval, clear the address and
+set `COMMUNITY_ROUTE=public`. To roll back, clear both route settings,
+restart the website and verify discovery returns 410 again.
 
 Super Mario Maker 2 stores maker follow relationships in `smm2.follows`
 when PostgreSQL is configured. The service creates the table at startup.
