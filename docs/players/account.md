@@ -258,8 +258,12 @@ inbox. Press **L** or **R** to move between unread chats. Press **A** to
 open one and **B** to return to the same conversation in the list. The
 unread count covers only the conversations in this list.
 
-**New** in your inbox means a conversation has unread messages. Opening
-it leaves the marker in place. To mark it read, highlight the last
+**New** in your inbox means a conversation has unread messages. If you
+read a chat on your phone, give the Switch a moment to refresh. After
+reconnecting, the Switch gives priority to the read status of recent
+direct messages, even when you follow many channels.
+
+Opening a conversation on Switch leaves the marker in place. To mark it read, highlight the last
 message on the latest page and press **X**. This updates your other
 signed-in Community devices too. If you opened a message with **Y**,
 press **B** to return to the list first. Inside an expanded message,
