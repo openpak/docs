@@ -163,9 +163,10 @@ to write a reply.
 
 In builds with **Older** and **Newer**, the conversation opens on the
 latest 25 messages. Press **L** for older messages and **R** for newer
-ones when those options appear. Press **ZR** to jump back to the latest
-messages, including when a page is empty. Sending a reply also takes
-you back to the latest messages.
+ones when those options appear. In the latest test build, the option
+disappears when you reach the end of the conversation, even on a full
+page. Press **ZR** to jump back to the latest messages. Sending a reply
+also takes you back to the latest messages.
 
 **New** in your inbox means a conversation has unread messages. Opening
 it leaves the marker in place. To mark it read, highlight the last
