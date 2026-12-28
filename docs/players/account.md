@@ -36,6 +36,12 @@ and choose **Open Community** to open your Community inbox. The link opens
 in the Community app or your browser. Sign in with OpenPak if prompted.
 Companion keeps its own conversations separate.
 
+In Companion builds with Community alerts, turning on phone notifications
+can also alert you to unread messages from Community friends. Alerts need
+phone delivery enabled on the server. They hide names and message text.
+Tap one to open the Community inbox. Muted chats and blocked players
+do not trigger these alerts.
+
 Look for two overlapping speech bubbles in newer Android and Linux test
 builds of **OpenPak Community**. If you also have the standard Fluxer app,
 open **OpenPak Community** to sign in with your OpenPak account.
@@ -501,7 +507,11 @@ If the request changes while you're deciding, check the list again.
 ### Testing the Borealis version on Switch
 
 The optional Borealis test build changes how Community draws the screen.
-Use the same player and controls as usual. Keep a backup of your working
+On **Borealis 02**, press **Left** on Updates to enter the Explore menu.
+Use **Up** or **Down** to choose Channels, Inbox, Calendar or Games and
+press **A** to open it. **Right** or **B** returns to the updates list.
+
+Keep a backup of your working
 GameShare folder. Install the entire test folder together, including its
 graphics files. If it opens to a blank screen, restore the complete backup
 before trying again. You do not need to remove your saved sign-in.
