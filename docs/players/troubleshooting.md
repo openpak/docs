@@ -260,6 +260,12 @@ away from the landing spot when an Ancient leaps. The axe thrower
 can also raise the group's defense with Shout. Opening a town portal
 resets the fight.
 
+Barbarians in the Bloody Foothills fight on your side. They stay
+on the battlefield when you leave. In the Frigid Highlands, Arreat
+Plateau and Frozen Tundra, watch for Imps breathing fire from towers.
+Destroy the tower to bring the Imp down. Break barricades to get
+through and destroy Imp huts to stop reinforcements.
+
 Siege Beasts can charge in a straight line. Step sideways to dodge,
 and keep your distance when they stomp. If an Imp climbs aboard,
 attack the beast first. The Imp can breathe fire from the basket
