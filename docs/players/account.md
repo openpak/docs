@@ -226,6 +226,10 @@ their history.
 
 ### Pairing a Switch in the private test
 
+On Switch systems with the Community test installed in place of GameShare,
+look for two teal speech bubbles on the HOME Menu. After an icon update,
+restart the console to see the new artwork.
+
 1. Open Community on your Switch and leave the pairing screen open.
 2. Scan its QR code with your phone. The page should open at
    `community.openpak.org`. Tap **Sign in with OpenPak** if prompted.
