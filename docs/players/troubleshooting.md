@@ -51,6 +51,8 @@ include the area name and how long you were away in your report.
 In crowded passages, monsters can move closer while other enemies
 block the way. They may wait for an opening. If an enemy stays still
 after the way clears, include its name and location in your report.
+If a monster appears inside a wall, include a screenshot with the map
+open and tell us whether it could move or attack when you approached.
 For newly hatched maggots, mention whether you saw the egg hatch.
 
 If monsters stop moving, check whether another player in your game
