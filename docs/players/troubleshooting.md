@@ -570,6 +570,10 @@ stash or the Cube. To refill a stored tome, move a matching scroll onto
 it. Picking up or buying a scroll automatically refills only a tome in
 your backpack.
 
+To open a locked chest, keep a key in your backpack. Keys in the Cube,
+in your stash or held on the cursor won’t work. Opening the chest uses
+one key for the whole party. Assassins can open it without a key.
+
 Move a stack of keys onto another stack to combine them. Each stack holds
 up to 12 keys. Any extras stay in the original stack. You can also move an
 item directly onto the Horadric Cube if there is enough room inside.
