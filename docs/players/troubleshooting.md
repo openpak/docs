@@ -460,6 +460,16 @@ Zeal and Fury can continue against nearby enemies when your first target
 dies. Fend attacks each enemy once. You only spend mana once per sequence.
 Switching weapons or moving to a different area ends the attack.
 
+An Assassin can have five traps active at once, including Blade
+Sentinel. Placing a sixth replaces your oldest trap, even if it’s
+a different kind. Each player has their own limit.
+
+Sentries fire a limited number of times. Place them where they
+can see enemies. Death Sentry explodes a nearby corpse when enemies
+are close enough to take damage. Otherwise it fires lightning.
+Blade Sentinel travels back and forth along the path you choose
+until it expires.
+
 As an Assassin, you can build up to three charges of each martial arts
 skill that grants them. Land a normal attack or a Dragon finishing move
 before the charges expire. Each successful hit spends one charge from
