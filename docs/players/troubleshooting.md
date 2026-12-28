@@ -570,6 +570,10 @@ stash or the Cube. To refill a stored tome, move a matching scroll onto
 it. Picking up or buying a scroll automatically refills only a tome in
 your backpack.
 
+Exploding barrels can hurt you, your companions and nearby monsters.
+One blast can set off other exploding barrels. Ordinary barrels can hide
+loot or a monster, so leave yourself room to move.
+
 To open a locked chest, keep a key in your backpack. Keys in the Cube,
 in your stash or held on the cursor won’t work. Opening the chest uses
 one key for the whole party. Assassins can open it without a key.
