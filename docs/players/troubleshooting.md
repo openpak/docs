@@ -539,6 +539,11 @@ With two Phoenix Strike charges, your finishing hit releases lightning.
 Like the Sorceress’s Chain Lightning, it jumps from enemy to enemy.
 A wall or a gap in the pack can stop the chain.
 
+Stand close to a fallen enemy with a clear path to it. Find Item and
+Find Potion share one search per body, even if you find nothing.
+Each point you spend in Find Potion adds one percentage point to your
+Find Item chance. Extra Find Potion levels from gear don’t count.
+
 Find Potion can give you stronger healing and mana potions as you advance
 through the acts and into Nightmare and Hell.
 
@@ -628,7 +633,10 @@ their base prices. Buying an item reveals its properties and gives you
 another chance to buy the same type.
 
 Telekinesis can pick up gold, loose scrolls and potions from a distance.
-Walk over to weapons and armor to pick them up.
+Walk over to weapons and armor to pick them up. You can also use
+Telekinesis on nearby chests, doors, shrines and waypoints. Keep a
+clear line of sight. When used against an enemy, the spell deals
+lightning damage and can knock the enemy back.
 
 When you buy or repair items, the merchant uses the gold you carry first,
 then draws any shortfall from your personal stash. The same applies to
