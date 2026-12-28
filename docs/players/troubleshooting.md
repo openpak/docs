@@ -444,6 +444,18 @@ difficulty where you earned it to gain 20 maximum life permanently.
 If you lose the figurine or the bird, start a new game to look for
 another figurine. If you lose the unused potion, ask Alkor for it again.
 
+In the Ruined Temple, open the bookstand and pick up Lam Esen’s Tome.
+It needs a two-by-two space. Bring it to Alkor for five attribute points.
+
+In the Flayer Jungle, select the blade on the altar and defeat the Rat
+Man who appears. Pick up the Gidbinn and bring it to Ormus. Talk to
+Asheara, then return to Ormus for a ring. Asheara gives you an Iron
+Wolf if you have no mercenary. She won’t replace a fallen mercenary.
+
+Keep the quest item in your bag when you hand it in. Party members
+should meet in Kurast Docks before the hand-in. If the item was left
+behind in another game, you can look for it again in a new game.
+
 After defeating Radament, use the Book of Skill in your bag to gain one
 skill point. After rescuing Anya, use Malah’s Scroll of Resistance to
 gain 10 points each of fire, cold, lightning and poison resistance.
