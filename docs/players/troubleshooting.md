@@ -309,6 +309,10 @@ also come within reach a little sooner. If it turns away, step closer
 before swinging again. When you carry two weapons, the weapon above
 your gloves determines how far both hands can strike.
 
+Scarab Demons release charged bolts when you hit them. Lightning
+resistance helps against a pack. Their Jab can hit twice, so stepping
+out of reach after the first swing can save you from the second.
+
 For Double Swing and Frenzy, equip a weapon in each hand. Double Throw
 needs two throwing weapons and Dragon Claw needs two claws. If an attack
 misses a nearby enemy, move closer and clear any obstacles between you.
