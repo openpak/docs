@@ -271,6 +271,15 @@ Stop dependent services before Account. On startup, wait for Account's
 A normal stop exits with status zero. If a service exits with a nonzero
 status, inspect the service and container logs before retrying.
 
+### Switch account startup
+
+Back up the full Switch account database, including `nxbaas_docs` and
+`nxbaas_presence`. At startup, `nx-baas` joins current presence updates to
+the saved account directory. It ignores updates for removed players and
+older snapshots. Test a restart with pending updates, then check readiness
+and the restart counter. If a database read times out, preserve both tables
+and investigate query time before retrying.
+
 ## Staging and pinned releases
 
 For reproducible staging or contributor testing without production credentials:
