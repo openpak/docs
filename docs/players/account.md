@@ -245,8 +245,12 @@ If the request changes while you're deciding, check the list again.
 
 ### Events in the private Switch test
 
-From **Updates**, press **Y** to open **Calendar**. Select an event and
-press **A** to open the discussion. Times are shown in UTC. Press **Y**
+From **Updates**, press **Y** to open **Calendar**. The list shows up to
+25 active events. In builds with Calendar search, press **Y** again to
+find an event by title. Press **X** to clear the search.
+
+Select an event and press **A** to open the discussion. Press **B** to
+return to your results. Times are shown in UTC. Press **Y**
 to read a message in full or **A** in the discussion to write a reply.
 **Event replies are public to everyone who can see that event.** For a
 private conversation, return to Updates with **B** and press **X** for
