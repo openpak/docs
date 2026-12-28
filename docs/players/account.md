@@ -81,6 +81,14 @@ takes you to OpenPak sign-in if you need to sign in again. If you see
 **410 Gone**, check that the test window is still open and that your
 phone is using the test network. Reinstalling the app won’t change access.
 
+### Game discussions in the private web test
+
+After signing in, open [Games](https://community.openpak.org/channels/1582520607717720065/1582597187882188815).
+Use the search box above the list to find a title. Open the game card
+to read replies. Tap **Send** on a phone or press **Enter** on a computer
+to post a reply. Everyone with access to that discussion can read it.
+For a private message, switch back to your conversation first.
+
 ### Returning to Community on Android
 
 The Android test download marked **ARM64** requires a phone or tablet
