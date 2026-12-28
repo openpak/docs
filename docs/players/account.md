@@ -60,11 +60,11 @@ Open [Community](https://community.openpak.org/app) and choose **Sign in with
 OpenPak** and sign in at **openpak.org**. If you tried Community before,
 use the same OpenPak account to keep your history.
 
-Your Community profile starts without a picture. On builds with picture
-import, leave **Use my OpenPak avatar** checked when you approve sign-in
-to copy your picture into an empty profile. Uncheck it to skip the copy.
-If you already have a Community picture, it stays in place. Changing your
-OpenPak picture later won't replace the copy.
+In builds with shared profile pictures, Community uses your OpenPak
+picture, including the one OpenPak assigned when you joined. Changing
+your picture in either app updates both. Choose a PNG or JPEG up to
+4 MiB. Removing your picture in Community restores your original
+OpenPak character. Changes may take time to reach every device.
 
 In Switch test builds with profile pictures, you can see pictures beside
 friends, requests and messages. Pictures load as you scroll. If one is
