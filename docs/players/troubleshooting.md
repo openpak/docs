@@ -230,6 +230,9 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Vulture Demons fly out of reach when they circle overhead. Wait for
+them to land before attacking. A wounded bird may take off again.
+
 Blood Hawks circle, swoop in for a hit and pull away. If more keep
 appearing, look for a nearby nest and destroy it.
 
