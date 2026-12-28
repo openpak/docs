@@ -948,9 +948,12 @@ character. Distant enemies react later than nearby ones. Walls can
 block the wave. Fire Ball and Glacial Spike hit nearby enemies when
 they land, while Bone Spear can pass through several enemies.
 
-Confuse and Attract can make monsters fight each other. Taunt draws
-an enemy toward you, while Terror makes it run away. Conversion
-and Mind Blast can temporarily turn a monster into an ally. It
+Confuse and Attract can make monsters fight each other. If another
+player’s mercenary kills a monster you cursed with Attract, the kill
+counts for that player and their eligible party members.
+
+Taunt draws an enemy toward you, while Terror makes it run away.
+Conversion and Mind Blast can temporarily turn a monster into an ally. It
 stays behind when you change areas. Once the effect ends, it can
 attack you again.
 
