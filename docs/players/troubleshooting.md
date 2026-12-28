@@ -230,6 +230,9 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Sand Leapers can jump over other monsters to close the gap. A weapon
+hit can knock one back. Freezing it keeps it in place.
+
 Gloams and Burning Souls can fade from view between attacks. Area
 attacks can still hit them. Keep some distance from your party and
 companions to give their lightning fewer targets to jump to. Their
