@@ -215,6 +215,17 @@ If a page won’t open, enter the address shown in your browser.
 To report a message, press and hold it, then choose **Report message**.
 Check what will be included before you send it.
 
+### OpenPak channel views
+
+In OpenPak Community builds with custom channels, select **Calendar** or
+**Games** in the channel list. Choose **Discussions** to see the threads.
+Other Fluxer clients can still show the discussions. OpenPak Community
+connects only to OpenPak.
+
+Game cards stay the same size even when a title is long or artwork is
+missing. Select a card for its full title and available features. Close
+the details with **Close** or **Esc** to return to the same grid.
+
 ### Calendar and help videos
 
 In builds with the new **Calendar**, choose a day on the month grid to see
