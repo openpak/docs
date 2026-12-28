@@ -256,6 +256,12 @@ disappears when you reach the end of the conversation, even on a full
 page. Press **ZR** to jump back to the latest messages. Sending a reply
 also takes you back to the latest messages.
 
+In builds with **Find player**, press **−** in your inbox, Friends, Requests
+or Blocked players. Enter part of a name or player tag to find someone in
+that list, including people beyond the first 100. You’ll see up to 100
+matches. Press **B** after opening a chat to return to the results.
+Press **−** again to clear the search. Your search stays on your Switch.
+
 In builds with **Jump to unread**, the inbox shows up to 100 conversations,
 newest first. It highlights the most recent unread chat when you open the
 inbox. Press **L** or **R** to move between unread chats. Press **A** to
