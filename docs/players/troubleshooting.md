@@ -230,6 +230,10 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+In Worldstone Keep levels 1–3, Baal can strike with lightning or
+poison if you stand still for too long. Move away from the spot
+where the attack started. For a longer break, return to town.
+
 On the Arreat Summit, step out of the path of Whirlwind and move
 away from the landing spot when an Ancient leaps. The axe thrower
 can also raise the group's defense with Shout. Opening a town portal
