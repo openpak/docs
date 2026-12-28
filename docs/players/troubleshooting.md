@@ -37,6 +37,12 @@ game. Hold **ZL** and press **Minus** during play to switch to legacy
 graphics. You may need to do this again when you join another game.
 The character selection screen may still look distorted.
 
+If Harbor hangs when you quit from character selection, close the game
+first. Choose **Save and Exit** during play. Once your character list
+appears, press **HOME**, highlight Diablo II, press **X** and choose
+**Close**. Wait for **Playing** to disappear from the game tile before
+quitting Harbor.
+
 If you die or travel to another area while moving an item, check its
 original slot. If it’s missing, check the ground before leaving the game.
 Hold **L** to show nearby item names. Move until the name turns blue,
