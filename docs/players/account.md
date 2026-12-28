@@ -44,6 +44,12 @@ Public sign-in is still closed. Once access opens, choose **Sign in with
 OpenPak** and sign in at **openpak.org**. If you tried Community before,
 use the same OpenPak account to keep your history.
 
+Your Community profile starts without a picture. On builds with picture
+import, leave **Use my OpenPak avatar** checked when you approve sign-in
+to copy your picture into an empty profile. Uncheck it to skip the copy.
+If you already have a Community picture, it stays in place. Changing your
+OpenPak picture later won't replace the copy.
+
 If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
