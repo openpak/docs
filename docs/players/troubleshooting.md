@@ -801,6 +801,12 @@ rejoining. Finish placing it before switching characters.
 If an extra icon follows your cursor or the **Place** prompt is missing,
 leave and rejoin before trying again. Check the original shared page first.
 You can also hold **Y** to move an item directly to your backpack.
+
+When testing a quick move between your belt and a shared tab, stand
+beside the stash and leave an empty space for the potion. Check the
+belt and the selected tab after you rejoin. You can take potions from
+last season’s tabs, but you can’t put them back there.
+
 If you’re testing shared tabs, use one expansion
 character at a time and leave the game before switching characters.
 Hardcore characters and current Ladder characters have separate tabs.
