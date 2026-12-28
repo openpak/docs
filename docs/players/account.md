@@ -256,6 +256,18 @@ disappears when you reach the end of the conversation, even on a full
 page. Press **ZR** to jump back to the latest messages. Sending a reply
 also takes you back to the latest messages.
 
+In builds with **Review draft**, if sending fails, your Switch keeps the
+reply while Community is open. If you see **Delivery unconfirmed**, check
+the latest messages before sending again. Your reply may already be there.
+Community never resends it automatically.
+
+- Look for **Draft** in your inbox or return to the same public discussion.
+- Press **A** to review the draft. Press **A** again to edit and send,
+  **X** to discard it or **B** to go back.
+- Community keeps one draft per chat for up to eight chats. A ninth replaces
+  the oldest. Closing the applet or ending your session clears all drafts,
+  even if you saved your sign-in.
+
 In builds with **Find player**, press **−** in your inbox, Friends, Requests
 or Blocked players. Enter part of a name or player tag to find someone in
 that list, including people beyond the first 100. You’ll see up to 100
