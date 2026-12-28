@@ -498,7 +498,11 @@ check your stash and Horadric Cube before trying a new game.
 For Charsi, Larzuk or Anya's item reward, put the weapon or armor in your
 bag and stand close to the character. Each reward works once per difficulty.
 Charsi can turn a nonmagical item without sockets into a rare item starting
-at character level 8. Larzuk needs an item that can have sockets and has
+at character level 8. Imbuing a staff, wand or other eligible gear
+rerolls its individual skill bonuses. You can lose a favorite skill this
+way. Check the new bonuses and required level before equipping it.
+
+Larzuk needs an item that can have sockets and has
 none yet. Anya can add your character's name to an item after you defeat
 Nihlathak. If the menu stays open, check the item in your bag before
 trying again.
