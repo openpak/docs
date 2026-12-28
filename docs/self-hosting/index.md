@@ -148,6 +148,13 @@ builds use the same address as stock Fluxer and need an update. Check
 that Community opens after sign-in with both apps installed, and that
 ordinary browser sign-in stays in the browser.
 
+Before distributing an Android Community Play build, run
+`python3 tool/check_android_bundle.py --play "$AAB" "$BUILD_NUMBER"`
+from the Community checkout with `BUNDLETOOL_JAR` set. The check covers
+the sign-in callback, notification services and 16 KB alignment of
+64-bit native libraries. Also [test on a 16 KB Android device](https://developer.android.com/guide/practices/page-sizes)
+and verify delivery with the intended Firebase project.
+
 The installed Community web app starts at `/app`. Both `/` and `/app`
 open Updates on an ordinary visit. The sign-in flow carries the intended
 destination through OpenPak. Check that opening a direct conversation
