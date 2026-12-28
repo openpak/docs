@@ -306,11 +306,11 @@ The latest test build returns to HOME if it cannot read the console clock.
 If you still see **2345-0038**, check that you have the updated applet
 and report the time of the crash. Keep your pairing code private.
 
-In the latest Switch build, open Community and choose your linked
-Switch player if asked. To choose a different player, hold **X** as
-Community opens until the player list appears. Check the Switch nickname
-on the sign-in screen. Community checks the link for automatic
-sign-in. This feature is still in testing. If verification fails,
+In the latest Switch build, Community lists your players automatically
+if there is more than one profile on the console. Use **Up** or **Down**
+and press **A** to choose your player. With a single profile, Community
+checks that player automatically. Check the nickname on the sign-in screen.
+This feature is still in testing. If verification fails,
 press **A** to retry with the same player. Older builds may show a
 pairing code instead. Press **X** there to retry the player check.
 Anyone who can select that player can read your conversations. Only
@@ -320,8 +320,8 @@ If you see **Community sign-in was refused** or **OpenPak could not
 verify this player**, compare the Switch
 friend code on [your OpenPak account](https://openpak.org/account) with
 the one on the selected player's profile on the HOME Menu. Nicknames
-alone can match across accounts. If the codes differ, hold **X** when
-reopening Community and choose the matching player. You don't need to
+alone can match across accounts. If the codes differ, close Community with
+**B**, reopen it and choose the matching player. You don't need to
 unlink anyone. The requirements shown on the refusal screen are general
 guidance. They don't reveal which check failed for that player.
 
