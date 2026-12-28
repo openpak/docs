@@ -460,6 +460,20 @@ Zeal and Fury can continue against nearby enemies when your first target
 dies. Fend attacks each enemy once. You only spend mana once per sequence.
 Switching weapons or moving to a different area ends the attack.
 
+A Druid can keep one vine and one spirit at the same time. Summoning
+another vine replaces your current vine. The same rule applies to
+spirits. An Assassin can have either Shadow Warrior or Shadow Master.
+
+Poison Creeper slows an enemy and leaves poisonous trails. Carrion
+Vine uses corpses to restore your life. Solar Creeper uses them to
+restore your mana. Both need a moment to feed. If you’re already full
+or another skill consumes the corpse first, you won’t gain anything.
+
+Stay near your party’s spirits for their bonuses. Oak Sage raises
+maximum life, Heart of Wolverine improves attack rating and damage,
+and Spirit of Barbs returns damage to attackers. The bonus ends
+when the spirit dies or you leave its range.
+
 An Assassin can have five traps active at once, including Blade
 Sentinel. Placing a sixth replaces your oldest trap, even if it’s
 a different kind. Each player has their own limit.
