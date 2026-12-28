@@ -316,12 +316,16 @@ pairing code instead. Press **X** there to retry the player check.
 Anyone who can select that player can read your conversations. Only
 use this on a trusted console.
 
-If you see **OpenPak could not verify this player**, compare the Switch
+If you see **Community sign-in was refused** or **OpenPak could not
+verify this player**, compare the Switch
 friend code on [your OpenPak account](https://openpak.org/account) with
 the one on the selected player's profile on the HOME Menu. Nicknames
 alone can match across accounts. If the codes differ, hold **X** when
 reopening Community and choose the matching player. You don't need to
-unlink anyone. Community currently requires an active OpenPak account
+unlink anyone. The requirements shown on the refusal screen are general
+guidance. They don't reveal which check failed for that player.
+
+Community currently requires an active OpenPak account
 with a username, a recorded age of at least 18 and no parental supervision.
 
 If the player is unlinked or no player is available, use pairing.
