@@ -50,6 +50,10 @@ to copy your picture into an empty profile. Uncheck it to skip the copy.
 If you already have a Community picture, it stays in place. Changing your
 OpenPak picture later won't replace the copy.
 
+In Switch test builds with profile pictures, you can see pictures beside
+friends, requests and messages. Pictures load as you scroll. If one is
+missing, you can still read the name and open the conversation.
+
 If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
