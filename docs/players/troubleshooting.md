@@ -32,19 +32,21 @@ without needing server logs:
 character list and can no longer join games. Use a regular character to test
 combat or report a problem.
 
-If you’re playing in Harbor and large shapes cover the screen after
-respawning or rejoining, hold **ZL** and press **Minus** during play
-to switch to legacy graphics. This can restore your view in the game.
+In Harbor, large shapes can block your view as soon as you enter a
+game. Hold **ZL** and press **Minus** during play to switch to legacy
+graphics. You may need to do this again when you join another game.
 The character selection screen may still look distorted.
 
 If you die or travel to another area while moving an item, check its
-original slot. If an item is missing, look on the ground before leaving
-the game. Near a waypoint, move a few steps until the item’s name turns
-blue, then press **A** to pick it up.
+original slot. If it’s missing, check the ground before leaving the game.
+Hold **L** to show nearby item names. Move until the name turns blue,
+then press **A** to pick up the item. This also helps when a waypoint
+is selected instead.
 
-To drop a Tome of Town Portal, highlight it in your backpack and press
-**Y**. Close the inventory and look for the tome’s name on the ground.
-Press **A** when the name is highlighted to pick it back up.
+To drop a stack of arrows or a Tome of Town Portal, highlight it in
+your backpack and press **Y**. Close the inventory and hold **L** to
+find it. After picking it up, highlight it in your backpack to check
+the number of arrows or scrolls.
 
 If loading stops and you return to your character list, wait 30 seconds
 before trying the same character again. This gives the previous game
