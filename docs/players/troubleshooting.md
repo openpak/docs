@@ -742,6 +742,11 @@ by a Desert Guard’s Holy Freeze or by damage your mercenary reflects.
 On those kills, the game adds your mercenary’s Magic Find and Gold Find
 to yours.
 
+If your mercenary poisons an enemy or makes it bleed, the damage can
+continue after the mercenary dies or you hire a replacement. Stay in
+the area to receive credit for the kill. Leaving the game ends those
+effects. Another player’s poison can still damage the same enemy.
+
 If your weapon set won’t switch, put down anything you’re holding and
 recover your gear if you’ve died. Check that you can use the second set
 without bonuses from the first. Each set remembers its selected skills.
