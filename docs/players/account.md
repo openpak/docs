@@ -282,7 +282,9 @@ scheduled events in your local time. Dots mark days with events. Choose
 filter by game. Look beside the month on a wide screen or below it on a
 phone for times and event details. On an empty day, **Next event** jumps
 to the next scheduled date if one is available. Pakka automatically refreshes
-the schedule. A missing event can mean its schedule isn't available yet.
+the schedule. If the last schedule check is more than 15 minutes old or
+the schedule can't load, choose **Retry**. Previously loaded times may
+still appear while you wait for an update.
 
 In **Help videos**, choose a language to see each guide in that language.
 The first choice follows your device language when available, otherwise
