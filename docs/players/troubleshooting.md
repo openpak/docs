@@ -457,9 +457,10 @@ should meet in Kurast Docks before the hand-in. If the item was left
 behind in another game, you can look for it again in a new game.
 
 In the Frigid Highlands, break the prison door at each of the three
-pens. Protect all five prisoners in each pen. If any die, start a new
-game and rescue all fifteen again. Stay close to your party at the
-last door. Return to Qual-Kehk for Ral, Ort and Tal. Check the ground
+pens. Keep fighting until all five prisoners in each pen have reached
+their portal. You can’t use it yourself. If anyone dies along the way,
+start a new game and rescue all fifteen again. Stay close to your party
+at the last door. Return to Qual-Kehk for Ral, Ort and Tal. Check the ground
 if your bag is full. You can now hire a Barbarian from him.
 
 After defeating Radament, use the Book of Skill in your bag to gain one
