@@ -111,6 +111,15 @@ and when to send it.
 Open [Community](https://community.openpak.org/app) on Wi-Fi or mobile
 data. You can use a different network from your Switch.
 
+### Finding your channels in the web app
+
+Under **COMMUNITY**, choose **global** or a language chat. You can chat in
+English, Spanish, Portuguese, French, German, Italian or Russian.
+
+The **Switch**, **Wii U**, **3DS**, **Wii** and **DS** sections have
+separate game discussions. Which ones you see depends on your Community
+roles. If you don't see a console section, you can still use **Games**.
+
 ### Game discussions in the web app
 
 After signing in, open [Games](https://community.openpak.org/channels/1582520607717720065/1582597187882188815).
