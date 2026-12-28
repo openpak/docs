@@ -83,6 +83,10 @@ phone is using the test network. Reinstalling the app won’t change access.
 
 ### Returning to Community on Android
 
+The Android test download marked **ARM64** requires a phone or tablet
+with 64-bit ARM support. If Android says the package is incompatible,
+check your device's supported apps before removing an existing installation.
+
 Start sign-in from **OpenPak Community**. After you approve access on
 **openpak.org**, the browser should take you back to **OpenPak Community**.
 If Android offers a different app or asks you to choose between several
