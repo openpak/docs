@@ -307,7 +307,9 @@ If you still see **2345-0038**, check that you have the updated applet
 and report the time of the crash. Keep your pairing code private.
 
 In the latest Switch build, open Community and choose your linked
-Switch player if asked. Community checks the link for automatic
+Switch player if asked. To choose a different player, hold **X** as
+Community opens until the player list appears. Check the Switch nickname
+on the sign-in screen. Community checks the link for automatic
 sign-in. This feature is still in testing. If verification fails,
 press **A** to retry with the same player. Older builds may show a
 pairing code instead. Press **X** there to retry the player check.
