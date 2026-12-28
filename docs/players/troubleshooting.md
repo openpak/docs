@@ -460,6 +460,17 @@ Zeal and Fury can continue against nearby enemies when your first target
 dies. Fend attacks each enemy once. You only spend mana once per sequence.
 Switching weapons or moving to a different area ends the attack.
 
+A Necromancer can have one golem at a time. Clay Golem slows enemies
+in melee. Blood Golem shares stolen life with you and gets some of
+your potion healing. Fire Golem burns nearby enemies and can heal
+from fire damage.
+
+**Iron Golem consumes the metal weapon or armor you target.** Drop an
+item you’re willing to lose, stand nearby and cast directly on it.
+A successful cast gives the golem bonuses from the item. A surviving
+Iron Golem returns when you rejoin with that character. If you or the
+golem die, or if you dismiss or replace it, the item is gone.
+
 At skill level five or higher, a Druid can have five Spirit Wolves,
 three Dire Wolves and one Grizzly together. Summoning beyond a limit
 replaces the oldest companion of that kind. Spirit Wolves deal cold
