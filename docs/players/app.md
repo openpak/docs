@@ -4,6 +4,10 @@ New OpenPak app builds are for **Android** and **iPhone**. The app brings
 your account, friends, invitations and saves together. Existing desktop
 downloads remain on the [older releases](https://github.com/openpak/app/releases).
 
+On Android, look for the OpenPak logo to open **Companion**. If you also have
+the newer test apps, **Community** has two speech bubbles and **Staff** has
+a shield with a star. Themed icons may change their colors.
+
 ## Install and update
 
 For Android, [download the signed Companion APK](https://staff.openpak.org/api/v1/mobile/app/apk).
