@@ -463,13 +463,19 @@ start a new game and rescue all fifteen again. Stay close to your party
 at the last door. Return to Qual-Kehk for Ral, Ort and Tal. Check the ground
 if your bag is full. You can now hire a Barbarian from him.
 
-After defeating Radament, use the Book of Skill in your bag to gain one
-skill point. After rescuing Anya, use Malah’s Scroll of Resistance to
-gain 10 points each of fire, cold, lightning and poison resistance.
+Find Anya in the Frozen River near Frozenstein. Select her in the ice,
+then return to Malah in Harrogath for a potion. Keep it in your backpack
+and select Anya again to free her. Stay nearby if a party member is
+doing the rescue. Return to Malah for the Scroll of Resistance. Use it
+to gain 10 points each of fire, cold, lightning and poison resistance.
 
-Each bonus works once per difficulty. Use the item on the difficulty
-where you earned it. If your bag was full, clear a two-by-two space
-and talk to Atma for the book or Malah for the scroll. Older characters
+If your bag is full, check the ground at your feet for the potion or
+scroll. Check your stash and Horadric Cube before asking Malah for a
+replacement. Use each item on the difficulty where you received it.
+
+After defeating Radament, use the Book of Skill in your bag to gain one
+skill point. If your bag was full, clear a two-by-two space and talk to
+Atma for the book. Each bonus works once per difficulty. Older characters
 who already received these bonuses automatically keep them.
 
 After rescuing Anya, talk to her in Harrogath for a rare item for your
