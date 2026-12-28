@@ -141,6 +141,13 @@ list of stable OpenPak account IDs. Players outside this group keep
 existing memberships but cannot sign in. Both settings enforce the same
 age, supervision and account restrictions.
 
+Before packaging Community for desktop, run
+`python3 -B tool/check_community_views.py --website PATH --revision SHA --catalog FILE`
+in the Community checkout. Use the website checkout, the deployed website
+commit and Pakka’s `internal/helpforum/catalog_data.json`. This checks the
+shared Fluxer views, Pakka artwork and guide titles across all ten video
+languages. Verify the picker in **Help videos** after building.
+
 When picture sharing is enabled, Community imports each member’s OpenPak
 picture, including their assigned preset. A directory refresh checks up to
 128 pictures and gives up to eight places to new or reinstated members.
