@@ -524,6 +524,9 @@ The latest test build follows your Switch theme. Choose **Updates** in
 the sidebar for announcements or **Direct messages** for your inbox.
 When you open a conversation, the title stays above the messages as you
 scroll. Press **A** to write a reply or **B** to return to the list.
+In builds with message times, the time next to a name is in UTC.
+**Edited** means the sender changed the message. Press **Y** to read
+the full message, including line breaks.
 For the calendar and game library, open Community on the web.
 
 Keep a backup of your working
