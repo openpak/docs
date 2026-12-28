@@ -37,14 +37,14 @@ open **OpenPak Community** to sign in with your OpenPak account.
 
 Discord remains the main place for community discussions and announcements
 while we prepare the Android release. The new Community app is not yet available
-on Google Play. We plan to offer browser access on iPhone first.
+on Google Play. On iPhone, use your browser.
 
 Community prepares a profile automatically for each eligible OpenPak
 account. You don't need an invitation, a second password or a Discord
 account. During testing, access is limited to active accounts with a
 username, a recorded age of at least 18 and no parental supervision.
 
-Public sign-in is still closed. Once access opens, choose **Sign in with
+Open [Community](https://community.openpak.org/app) and choose **Sign in with
 OpenPak** and sign in at **openpak.org**. If you tried Community before,
 use the same OpenPak account to keep your history.
 
@@ -108,13 +108,10 @@ and when to send it.
 
 ### Opening Community in a phone browser
 
-During a private test, connect your phone to the test network and open
-`https://community.openpak.org/app`. A normal launch
-takes you to OpenPak sign-in if you need to sign in again. If you see
-**410 Gone**, check that the test window is still open and that your
-phone is using the test network. Reinstalling the app won’t change access.
+Open [Community](https://community.openpak.org/app) on Wi-Fi or mobile
+data. You can use a different network from your Switch.
 
-### Game discussions in the private web test
+### Game discussions in the web app
 
 After signing in, open [Games](https://community.openpak.org/channels/1582520607717720065/1582597187882188815).
 Use the search box above the list to find a title. Open the game card
@@ -224,7 +221,7 @@ Choose **Updates** above the games list to return. The **Games** button
 appears once the channel list loads if you can read game discussions and
 their history.
 
-### Pairing a Switch in the private test
+### Pairing a Switch
 
 On Switch systems with the Community test installed in place of GameShare,
 look for two teal speech bubbles on the HOME Menu. After an icon update,
@@ -233,11 +230,8 @@ the teal and white bubbles match the Android icon. Some test consoles
 also show both colors on HOME. If you installed the optional full-color
 menu file, remove it before updating your system or installing a theme.
 
-Linking a Switch
-profile alone does not sign you in to Community. The current test
-requires phone approval or a saved Community sign-in.
-
-1. Open Community on your Switch and leave the pairing screen open.
+1. Open Community. If asked, choose the Switch player linked to your
+   OpenPak account. Leave the pairing screen open.
 2. Scan its QR code with your phone. The page should open at
    `community.openpak.org`. Tap **Sign in with OpenPak** if prompted.
 3. Sign in at **openpak.org**, then choose your account when you return
@@ -250,19 +244,25 @@ requires phone approval or a saved Community sign-in.
 If the five-minute code expires, start again with a fresh code.
 By default, you’ll need to pair again after closing the applet.
 
-### Saving your sign-in in the private Switch test
+### Saving your sign-in on Switch
 
-If **Updates** shows **Save sign-in**, press **R** to save an encrypted
-copy of your session on the SD card. Choose a unique local passphrase
-of at least 10 characters. Keep it separate from your OpenPak password.
-Wait for **Saved on Switch** before closing.
+After pairing, open **Updates** and press **R** for **Save sign-in**.
+If you see your linked player's name, press **A** for automatic sign-in.
+Next time, select the same player while online. If your session expires
+or you change your linked account, you may need to pair again.
+
+**Anyone who selects that player can read your messages.** On a shared
+Switch, press **X** at the save prompt to use a passphrase instead.
+If the app asks for a passphrase directly, automatic sign-in isn't
+available. Choose at least 10 characters and keep the passphrase separate
+from your OpenPak password.
 
 Next time, press **A** to unlock it with your passphrase. You still
 need an internet connection. If you forget the passphrase, press **X**
 on the unlock screen, then **A** to remove the local copy and pair again.
 This won’t sign out the session on the server.
 
-### Signing out in the private Switch test
+### Signing out on Switch
 
 If **Updates** shows **Sign out**, press **Minus**, then **A** to sign
 out on this Switch. Press **B** to cancel. Your other devices stay signed in.
