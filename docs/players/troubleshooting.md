@@ -230,6 +230,10 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Regurgitators can eat fallen monsters to heal and spit their remains
+at you. Once a body has been eaten, you can no longer use it for
+Revive or Corpse Explosion.
+
 Skeletons and zombies can vary their swings. Some skeletons deal
 lightning damage with only one of their attacks. A brief pause before
 a Wraith approaches is normal. If an enemy stays motionless even
