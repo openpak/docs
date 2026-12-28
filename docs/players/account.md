@@ -140,6 +140,12 @@ updates together, Pakka mentions the role once for the whole list.
 New app listings and edits don't trigger an eShop alert.
 Your notification settings still apply.
 
+Pakka can tag both a game and its console in **Updates**. For example,
+an Animal Crossing: New Horizons announcement can reach players who chose
+either **Switch** or **Animal Crossing: New Horizons**. Emulator news can
+reach both the individual project and **Community Emulators**. Corrections
+do not send another role alert.
+
 Other members can see your roles. You can change them at any time.
 
 If a game stays visible after you remove its role, check whether you also
