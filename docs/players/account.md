@@ -215,7 +215,10 @@ Background alerts are unavailable during this private test, even if you
 select a distributor. Open your inbox to check for messages.
 
 The latest Android test build checks which account an alert belongs to.
-It skips delayed alerts for signed-out accounts. If Android can't open
+It skips delayed alerts for signed-out accounts. In builds with notification
+actions, **Reply** and **Mark as read** work only with a saved OpenPak
+Community account. If an action fails, open Community and check which
+account is signed in before trying again. If Android can't open
 your saved account details while the phone is locked, you may miss an
 alert. Unlock the phone and check Community for unread messages.
 
