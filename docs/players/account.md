@@ -123,8 +123,7 @@ Other members can see your roles. You can change them at any time.
 
 If a game stays visible after you remove its role, check whether you also
 selected the console. Your choices apply to your Community account across
-devices. They are separate from Discord. On a Switch, use the web app to
-change roles. The applet currently shows a smaller set of conversations.
+devices. They are separate from Discord.
 
 ### Game discussions in the web app
 
@@ -297,6 +296,23 @@ Signing out also removes your saved sign-in. Closing the applet alone
 leaves the session active on the server. If you see **Server sign-out
 unconfirmed**, the Switch has cleared its copy, but the session may
 still be active.
+
+### Channels and roles on Switch
+
+In builds with **ZL Channels**, press **ZL** from **Updates**. Press
+**Up** or **Down** to browse the text channels and forums you can see.
+**L** and **R** jump six rows. Press **A** to open a channel. In a forum,
+choose an active discussion and press **A** again. Use **Y** to read a
+message and **A** in a conversation to reply where allowed. Other people
+with access to the channel can read your replies. **B** goes back.
+
+From **Channels**, press **X** for **Roles**. Press **A** to add or remove
+a console or game. **Joined** marks your current choices. Other members
+can see them. Press **B** to reload your channels. If a change is
+unconfirmed, reopen Roles and check the selection before trying again.
+
+For voice rooms, locked or archived discussions and starting new forum
+topics, use the web app.
 
 ### Reading messages in the private Switch test
 
