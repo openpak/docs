@@ -104,6 +104,7 @@ These build with their upstream toolchains, described in each README:
 | `wiiu-patcher` | devkitPPC and wut, or the repository's container build |
 | `3ds-patcher` | `docker/build.sh` builds the toolchain image and the app |
 | `app` | Flutter: `flutter pub get`, `flutter test`, `flutter run` (add `--dart-define=OPENPAK_BASE_URL=...` for a local stack) |
+| OpenPak Community (private test client) | Linux x64 uses Flutter 3.50.2, Rust, GTK 3 and WPE WebKit 2.0. Prepare the OSS profile in a fresh checkout. Follow the Community README to build and run `tool/package_community_linux.sh` with Bash, GNU tar and zstd. The installer checks the runtime libraries and WPE helpers. |
 
 Some emulator forks depend on the shared `openpak-client` library, which is not public yet;
 their READMEs say when that blocks an outside build.
