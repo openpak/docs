@@ -308,6 +308,11 @@ On your [account page](https://openpak.org/account), turn on two-factor sign-in.
 an authenticator app, type the code it shows, and store the recovery codes somewhere safe.
 From then on, signing in asks for a code from the app, or one of the recovery codes.
 
+If your sign-in attempt expires, choose **Start again** on the code
+screen. Enter your OpenPak sign-in details again and use a current
+authenticator code or an unused recovery code. If Community also timed
+out, reopen Community to start a new sign-in request.
+
 !!! note
     The Harbor emulator's first-run account page cannot finish a two-factor sign-in yet.
     Choose **Later** there and link the user from the emulated console's settings instead,
