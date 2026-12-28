@@ -456,6 +456,12 @@ Keep the quest item in your bag when you hand it in. Party members
 should meet in Kurast Docks before the hand-in. If the item was left
 behind in another game, you can look for it again in a new game.
 
+In the Frigid Highlands, break the prison door at each of the three
+pens. Protect all five prisoners in each pen. If any die, start a new
+game and rescue all fifteen again. Stay close to your party at the
+last door. Return to Qual-Kehk for Ral, Ort and Tal. Check the ground
+if your bag is full. You can now hire a Barbarian from him.
+
 After defeating Radament, use the Book of Skill in your bag to gain one
 skill point. After rescuing Anya, use Malah’s Scroll of Resistance to
 gain 10 points each of fire, cold, lightning and poison resistance.
