@@ -39,7 +39,9 @@ separate.
 While Companion is open and connected, a new unread message from a
 Community friend can show a **New Community message** banner. Tap it to
 open the Community inbox or dismiss it to stay in Companion. Dismissing
-the banner leaves the message unread. Do Not Disturb silences the banner.
+the banner leaves the message unread. When several friends message you
+at once, one banner can cover several chats. Open the inbox to see all
+unread conversations. Do Not Disturb silences the banner.
 
 Alerts hide names and message text. Muted chats and blocked players
 do not trigger alerts. Alerts while Companion is closed require phone
