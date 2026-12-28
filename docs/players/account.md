@@ -53,7 +53,13 @@ For private Linux builds with **staged updates**, install once with
 Next time, extract the new download and run
 `python3 install_community_linux.py --stage` from its folder. You can keep
 chatting. When ready, choose **Quit** from the tray and open Community
-from the app menu again. Closing the window alone keeps the app running.
+from the app menu again.
+
+In newer Linux test builds, the first time you close the window with a
+system tray available, choose **Keep running** or **Quit now**. If you
+choose **Keep running**, future closes hide the window. Use the OpenPak
+tray icon to return or quit. Turn off **Close to tray** in Desktop settings
+to exit on close. Without a tray, closing the window exits Community.
 
 The private Linux test installer can keep one previous version of
 Community. To go back after an update, quit Community from the tray.
