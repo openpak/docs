@@ -32,10 +32,16 @@ without needing server logs:
 character list and can no longer join games. Use a regular character to test
 combat or report a problem.
 
-In Harbor, large shapes can block your view as soon as you enter a
-game. Hold **ZL** and press **Minus** during play to switch to legacy
-graphics. You may need to do this again when you join another game.
+In Harbor, large shapes can block your view when you enter or rejoin
+a game. Hold **ZL** and press **Minus** during play to switch to legacy
+graphics. You may need to repeat this after joining another game.
 The character selection screen may still look distorted.
+
+If the world stays black and only the menus and health bar are visible,
+save and exit. On desktop, close the game and check Harbor’s graphics
+settings. If you’re using OpenGL, try **Vulkan**, then reopen the game
+and switch to legacy graphics. Switching back to remastered graphics
+can bring the distortion back.
 
 If Harbor hangs when you quit from character selection, close the game
 first. Choose **Save and Exit** during play. Once your character list
