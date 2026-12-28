@@ -230,6 +230,12 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Diablo can sustain a lightning attack, send a ring of fire out in
+all directions, or leave burning ground behind a moving flame. Move
+out of the trail even after the flame passes. If Bone Prison traps
+you, attack a section to open a way out. Watch for falling rocks
+around Uber Diablo.
+
 The Summoner can cast Fire Wall across your path in the Arcane
 Sanctuary. Step out of the flames instead of running along them.
 If you close in, watch for Frost Nova. He can also weaken your attacks.
