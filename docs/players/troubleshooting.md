@@ -230,6 +230,11 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Gloams and Burning Souls can fade from view between attacks. Area
+attacks can still hit them. Keep some distance from your party and
+companions to give their lightning fewer targets to jump to. Their
+close-range attacks can drain mana.
+
 When a Death Mauler digs, move away from the spot where you were
 standing. The spikes come up after a delay and can still hurt you
 even if you kill the monster after it launches the attack.
