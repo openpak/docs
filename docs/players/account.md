@@ -230,8 +230,16 @@ the teal and white bubbles match the Android icon. Some test consoles
 also show both colors on HOME. If you installed the optional full-color
 menu file, remove it before updating your system or installing a theme.
 
-1. Open Community. If asked, choose the Switch player linked to your
-   OpenPak account. Leave the pairing screen open.
+In the latest Switch build, open Community and choose your linked
+Switch player if asked. Community checks the link and signs you in
+automatically, even on first launch. Anyone who can select that player
+can read your conversations. Only use this on a trusted console.
+
+If the player is unlinked or OpenPak needs another check, use pairing.
+If you just updated and expected automatic sign-in, restart your console
+first to refresh your account.
+
+1. Leave the pairing screen open.
 2. Scan its QR code with your phone. The page should open at
    `community.openpak.org`. Tap **Sign in with OpenPak** if prompted.
 3. Sign in at **openpak.org**, then choose your account when you return
@@ -242,11 +250,12 @@ menu file, remove it before updating your system or installing a theme.
    this pairing. Otherwise, tap **Cancel**.
 
 If the five-minute code expires, start again with a fresh code.
-By default, you’ll need to pair again after closing the applet.
+Pairing alone does not link a Switch player to your OpenPak account.
 
 ### Saving your sign-in on Switch
 
-After pairing, open **Updates** and press **R** for **Save sign-in**.
+Automatic sign-in needs no saved file. For manual pairing in builds that
+offer saving, open **Updates** and press **R** for **Save sign-in**.
 If you see your linked player's name, press **A** for automatic sign-in.
 Next time, select the same player while online. If your session expires
 or you change your linked account, you may need to pair again.
@@ -266,6 +275,8 @@ This won’t sign out the session on the server.
 
 If **Updates** shows **Sign out**, press **Minus**, then **A** to sign
 out on this Switch. Press **B** to cancel. Your other devices stay signed in.
+Signing out ends the current session. A linked player can sign in again
+when you reopen Community.
 
 Signing out also removes your saved sign-in. Closing the applet alone
 leaves the session active on the server. If you see **Server sign-out
