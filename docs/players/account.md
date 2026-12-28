@@ -161,6 +161,21 @@ It skips delayed alerts for signed-out accounts. If Android can't open
 your saved account details while the phone is locked, you may miss an
 alert. Unlock the phone and check Community for unread messages.
 
+### Google alerts in Community
+
+The planned Google Play version of Community will offer optional alerts
+through Google. The current Android test download uses UnifiedPush instead.
+
+If you opt in, OpenPak stores a delivery ID for your device and sends
+Google that ID and an encrypted alert. Google can see when an alert is
+sent. Community opens the alert on your phone and checks that the
+recipient is still signed in before showing it. The same choice applies
+to all Community accounts on that device.
+
+You can decline and still read messages in your inbox. To change your
+choice, open **Settings → Notifications** in Community. Android's own
+notification settings also control what appears on your lock screen.
+
 ### Message previews in the private Android test
 
 Android message alerts hide names, text and pictures by default. Tap an
