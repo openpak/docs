@@ -465,6 +465,14 @@ Withdrawing a request removes it from both lists. Declining a request
 removes it from your list. The sender still sees it as pending.
 If the request changes while you're deciding, check the list again.
 
+### If Community stops opening on Switch
+
+Save your game before testing. If the screen stays blank, note the last
+prompt you saw and whether HOME still responds. After restarting, check
+`/switch/openpak/community-startup.log` on the SD card before trying again.
+Diagnostic builds replace that file on each launch. Share only the last
+step with support. If the file is missing, mention that too.
+
 ### Opening Community channels on Switch
 
 From **Updates**, press **ZL** to browse channels. In builds that label
