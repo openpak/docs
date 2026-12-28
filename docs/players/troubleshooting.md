@@ -230,6 +230,13 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+The Summoner can cast Fire Wall across your path in the Arcane
+Sanctuary. Step out of the flames instead of running along them.
+If you close in, watch for Frost Nova. He can also weaken your attacks.
+
+Maggot larvae can circle before they bite. Flying scimitars can
+knock you back if you stay within reach during their swing.
+
 Andariel and Lilith spray poison in a fan. Move sideways as the
 spray starts and keep an antidote handy. Their single poison bolts
 can leave you poisoned for longer.
