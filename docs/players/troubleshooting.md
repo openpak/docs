@@ -230,6 +230,14 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Andariel and Lilith spray poison in a fan. Move sideways as the
+spray starts and keep an antidote handy. Their single poison bolts
+can leave you poisoned for longer.
+
+Izual can slow you with Frost Nova and follow up with several swings.
+Uber Izual can also teleport and return a cold bolt when a ranged
+attack damages him while Chilling Armor is active.
+
 In Worldstone Keep levels 1–3, Baal can strike with lightning or
 poison if you stand still for too long. Move away from the spot
 where the attack started. For a longer break, return to town.
