@@ -208,6 +208,10 @@ Where the Bugs channel allows ticket requests, send only `!ticket`,
 `!ticket es` or `!ticket pt` there. Wait for the private thread before sharing
 details. Never include passwords, sign-in codes or keys.
 
+If your connection drops while you open a thread, wait for Community to
+reconnect. If a reply still seems missing, reopen the same thread to check
+its history before sending your answer again. You don’t need a new ticket.
+
 Updates shows published announcements. Pakka checks its public Discord updates every minute. Keep Updates open to receive new posts automatically, or reopen Community on the website. Open Calendar for scheduled events. Enrolled players can
 choose a channel and send text, reply, react or report a post. New messages
 appear by the composer. Scroll up for earlier messages. Choose **Share** on
