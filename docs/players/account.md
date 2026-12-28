@@ -48,6 +48,19 @@ The Community web app remembers you on the same browser while your session
 is valid. If you open a conversation link after your session expires,
 sign in again with the same account to return to the conversation.
 
+### Appeal a Community restriction
+
+You can ask for a review even if you can't sign in. Email
+[contact@openpak.org](mailto:contact@openpak.org) with your OpenPak
+username, the decision ID if you have one, and what you'd like the team
+to reconsider. Follow any deadline in your notice. Never send your
+password, sign-in codes or recovery codes.
+
+In Android and Linux test builds with **How to appeal**, choose it on the
+sign-in screen to see the address. Choose **Email** to open a draft, or
+copy the address into your preferred mail app. You decide what to include
+and when to send it.
+
 ### Opening Community in a phone browser
 
 During a private test, connect your phone to the test network and open
