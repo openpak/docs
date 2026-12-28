@@ -230,6 +230,12 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Putrid Defilers can infect nearby monsters. A Pain Worm can emerge
+when you kill an infected monster, even if the Defiler is already dead.
+
+If a character has more than 32,767 life, mana or stamina, the display
+can stop at that number. The server keeps the full value.
+
 Vulture Demons fly out of reach when they circle overhead. Wait for
 them to land before attacking. A wounded bird may take off again.
 
