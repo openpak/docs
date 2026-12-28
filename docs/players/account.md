@@ -308,11 +308,13 @@ and report the time of the crash. Keep your pairing code private.
 
 In the latest Switch build, open Community and choose your linked
 Switch player if asked. Community checks the link for automatic
-sign-in. This feature is still in testing. A linked player may still
-see a pairing code. Press **X** to retry the player check. Anyone who can select that player
-can read your conversations. Only use this on a trusted console.
+sign-in. This feature is still in testing. If verification fails,
+press **A** to retry with the same player. Older builds may show a
+pairing code instead. Press **X** there to retry the player check.
+Anyone who can select that player can read your conversations. Only
+use this on a trusted console.
 
-If the player is unlinked or OpenPak needs another check, use pairing.
+If the player is unlinked or no player is available, use pairing.
 If you just updated and expected automatic sign-in, restart your console
 first to refresh your account. On the QR screen, press **X** to retry
 the selected player. If a new code appears, use only the new code.
