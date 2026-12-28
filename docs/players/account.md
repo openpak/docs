@@ -288,6 +288,11 @@ the teal and white bubbles match the Android icon. Some test consoles
 also show both colors on HOME. If you installed the optional full-color
 menu file, remove it before updating your system or installing a theme.
 
+If Community closes immediately, wait a few seconds and try again.
+The latest test build returns to HOME if it cannot read the console clock.
+If you still see **2345-0038**, check that you have the updated applet
+and report the time of the crash. Keep your pairing code private.
+
 In the latest Switch build, open Community and choose your linked
 Switch player if asked. Community checks the link for automatic
 sign-in. This feature is still in testing. A linked player may still
