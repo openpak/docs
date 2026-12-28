@@ -48,6 +48,10 @@ If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
+On Linux, unlock your desktop keyring before signing in. If Community
+returns to sign-in after you approve access, check that the keyring is
+unlocked and try again.
+
 The Community web app remembers you on the same browser while your session
 is valid. If you open a conversation link after your session expires,
 sign in again with the same account to return to the conversation.
