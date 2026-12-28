@@ -329,7 +329,7 @@ If the request changes while you're deciding, check the list again.
 ### Events in the private Switch test
 
 From **Updates**, press **Y** to open **Calendar**. The list shows up to
-25 active events. In builds with Calendar search, press **Y** again to
+25 active events per page. In builds with Calendar search, press **Y** again to
 find an event by title. Press **X** to clear the search.
 
 Select an event and press **A** to open the discussion. Press **B** to
@@ -343,12 +343,19 @@ your inbox.
 
 In builds with **Games**, press **ZR** from **Updates**. Press **Y** to
 search by game title or console, or **X** to clear the search. The list
-shows up to 25 active discussions.
+shows up to 25 active discussions per page.
 
 Press **A** to open a game, then **Y** to read a message in full.
 Press **A** inside the discussion to write a reply. **Everyone with
 access to the discussion can read your reply.** Press **B** to return
 to your search results and **B** again to return to Updates.
+
+### Browsing more games and events on Switch
+
+When you see a page number in **Games** or **Calendar**, press **R** for
+the next page or **L** for the previous one. Searching or clearing a search
+takes you back to page one. Press **B** inside a discussion to return to
+the same page. Recent replies can move a discussion to a different page.
 
 ### Reading older Switch discussion replies
 
