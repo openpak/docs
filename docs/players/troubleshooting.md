@@ -460,6 +460,15 @@ Zeal and Fury can continue against nearby enemies when your first target
 dies. Fend attacks each enemy once. You only spend mana once per sequence.
 Switching weapons or moving to a different area ends the attack.
 
+Each Skeletal Mage keeps the same element while it’s alive. It fires
+poison, cold, fire or lightning bolts. Skeleton Mastery improves the
+mages’ bolts and helps both kinds of skeletons defend themselves.
+
+Your Valkyrie gets her own equipment when you summon her. Higher skill
+levels unlock better gear, including spear upgrades at levels 8 and 17.
+She benefits from points you spend in Decoy, Dodge, Avoid, Evade and
+Critical Strike. Summoning her leaves your inventory alone.
+
 A Necromancer can have one golem at a time. Clay Golem slows enemies
 in melee. Blood Golem shares stolen life with you and gets some of
 your potion healing. Fire Golem burns nearby enemies and can heal
