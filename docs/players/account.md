@@ -252,6 +252,12 @@ disappears when you reach the end of the conversation, even on a full
 page. Press **ZR** to jump back to the latest messages. Sending a reply
 also takes you back to the latest messages.
 
+In builds with **Jump to unread**, the inbox shows up to 100 conversations,
+newest first. It highlights the most recent unread chat when you open the
+inbox. Press **L** or **R** to move between unread chats. Press **A** to
+open one and **B** to return to the same conversation in the list. The
+unread count covers only the conversations in this list.
+
 **New** in your inbox means a conversation has unread messages. Opening
 it leaves the marker in place. To mark it read, highlight the last
 message on the latest page and press **X**. This updates your other
