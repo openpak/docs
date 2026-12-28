@@ -478,8 +478,7 @@ step with support. If the file is missing, mention that too.
 From **Updates**, press **ZL** to browse channels. In builds that label
 channels **Calendar** or **Games**, press **A** to open that view or **Y**
 to browse all active discussions in that channel. **B** takes you back to
-the channel list. Games on Switch shows Pakka’s active game discussions in
-the selected channel. A new Games channel can be empty until Pakka posts there.
+the channel list. Each Games channel has its own discussions.
 
 ### Events on Switch
 
@@ -491,14 +490,18 @@ today. Times on Switch are in UTC. Press **B** to go back.
 
 ### Games on Switch
 
-In builds with **Games**, press **ZR** from **Updates**. Press **Y** to
-search by game title or console, or **X** to clear the search. The list
-shows up to 25 active discussions per page.
+Press **ZR** from **Updates** to open Games. Builds with game cards show
+the same library across channels, even when nobody has posted. Use the
+directional buttons to select a game and **A** to see its details. A missing
+player count means the count is unavailable.
 
-Press **A** to open a game, then **Y** to read a message in full.
+Press **ZR** from the cards to browse Pakka’s game discussions. Earlier builds
+open the discussions directly. Press **Y** to search by title or console and
+**X** to clear your search. A new channel may have no discussions yet.
+
+Press **A** to open a discussion, then **Y** to read a message in full.
 Press **A** inside the discussion to write a reply. **Everyone with
-access to the discussion can read your reply.** Press **B** to return
-to your search results and **B** again to return to Updates.
+access to the discussion can read your reply.** Press **B** to go back.
 
 ### Browsing more games on Switch
 
