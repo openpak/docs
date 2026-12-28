@@ -48,6 +48,10 @@ can decay, and shamans can raise fallen allies. Starting a new game
 repopulates the area. If the entire group returns in the same game,
 include the area name and how long you were away in your report.
 
+Large monsters need more room to turn and may take a longer route
+around a doorway. If your companion stops following you, move into
+open ground and check whether they catch up.
+
 In crowded passages, monsters can move closer while other enemies
 block the way. They may wait for an opening. If an enemy stays still
 after the way clears, include its name and location in your report.
