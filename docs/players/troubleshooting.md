@@ -315,6 +315,10 @@ also come within reach a little sooner. If it turns away, step closer
 before swinging again. When you carry two weapons, the weapon above
 your gloves determines how far both hands can strike.
 
+Blood Lords and Thorned Hulks can speed up after landing a Frenzy
+attack. Each successful Frenzy hit refreshes the timer. If you have
+room, back away and wait for them to slow down before closing in.
+
 Claw Vipers and the Reanimated Horde can rush straight at you. Step
 sideways as they approach to dodge the strike. A hit can push you
 back, so leave yourself room to move.
