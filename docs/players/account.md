@@ -34,6 +34,11 @@ are for account and game features. Installing Companion does not install Communi
 Look for two overlapping speech bubbles in newer Android and Linux test
 builds of **OpenPak Community**. If you also have the standard Fluxer app,
 open **OpenPak Community** to sign in with your OpenPak account.
+Recent Linux builds show **OpenPak** in the title bar and below the
+speech bubbles. If an older window stays open after an update, quit
+Community from the tray and launch **OpenPak Community** again.
+If you see **Community unavailable**, close the sign-in window and
+choose **Continue with OpenPak** again after a short wait.
 
 Discord remains the main place for community discussions and announcements
 while we prepare the Android release. The new Community app is not yet available
@@ -251,8 +256,9 @@ also show both colors on HOME. If you installed the optional full-color
 menu file, remove it before updating your system or installing a theme.
 
 In the latest Switch build, open Community and choose your linked
-Switch player if asked. Community checks the link and signs you in
-automatically, even on first launch. Anyone who can select that player
+Switch player if asked. Community checks the link for automatic
+sign-in. This feature is still in testing. A linked player may still
+see a pairing code. Press **X** to retry the player check. Anyone who can select that player
 can read your conversations. Only use this on a trusted console.
 
 If the player is unlinked or OpenPak needs another check, use pairing.
