@@ -228,7 +228,10 @@ their history.
 
 On Switch systems with the Community test installed in place of GameShare,
 look for two teal speech bubbles on the HOME Menu. After an icon update,
-restart the console to see the new artwork.
+restart the console to see the new artwork. Inside the updated applet,
+the teal and white bubbles match the Android icon. Linking a Switch
+profile alone does not sign you in to Community. The current test
+requires phone approval or a saved Community sign-in.
 
 1. Open Community on your Switch and leave the pairing screen open.
 2. Scan its QR code with your phone. The page should open at
