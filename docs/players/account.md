@@ -343,6 +343,23 @@ If you forget the passphrase, press **X**
 on the unlock screen, then **A** to remove the local copy and pair again.
 This won’t sign out the session on the server.
 
+### Testing friend alerts on Switch
+
+This test needs the updated background service and a saved sign-in.
+Automatic sign-in alone leaves alerts off. In **Updates**, press **R**
+to save your sign-in if needed. When **DM alerts off** appears, press
+**L**, then **A** to confirm. Repeat to turn alerts off.
+
+The test follows the player using the game. It skips alerts when it
+cannot tell which player is active or when several players are active.
+Anyone looking at the screen can see that a new message arrived. The
+alert hides the sender and message. Keep file sharing off while playing.
+
+After starting a game, allow time for the first check. It ignores older
+messages. Ask a friend to send a new direct message and leave it unread.
+Alerts during play are still being tested. Check Community for messages
+you might have missed.
+
 ### Signing out on Switch
 
 If **Updates** shows **Sign out**, press **Minus**, then **A** to sign
