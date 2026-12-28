@@ -76,8 +76,13 @@ a distributor, return to Community and select it if it says **Not selected**.
 You can also choose a replacement here if you removed the previous one.
 Allow Community to show notifications in Android settings.
 
-Selecting a distributor doesn't confirm delivery. Background alerts are
-still being tested. Open your inbox to check for messages.
+Background alerts are unavailable during this private test, even if you
+select a distributor. Open your inbox to check for messages.
+
+The latest Android test build checks which account an alert belongs to.
+It skips delayed alerts for signed-out accounts. If Android can't open
+your saved account details while the phone is locked, you may miss an
+alert. Unlock the phone and check Community for unread messages.
 
 ### Message previews in the private Android test
 
