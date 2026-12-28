@@ -128,7 +128,9 @@ choose a console to see all its discussions, or choose individual games.
 Under **Emulators**, choose individual projects such as Harbor or Marina.
 Under **Community projects**, choose **Community Emulators** for the
 collection, or select OpenPak Community, OpenPak Companion or OpenVerse.
-These optional roles let people mention your interests in announcements.
+Select **eShop** for app updates in **Updates**. When several apps get
+updates together, Pakka mentions the role once for the whole list.
+New app listings and edits don't trigger an eShop alert.
 Your notification settings still apply.
 
 Other members can see your roles. You can change them at any time.
