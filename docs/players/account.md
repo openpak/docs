@@ -416,8 +416,10 @@ still be active.
 
 ### Channels and roles on Switch
 
-After sign-in, Community opens **Channels**. Press
-**Up** or **Down** to browse the text channels and forums you can see.
+After sign-in, **Channels** is selected in the sidebar. Use **Up** and
+**Down** to switch sections. Press **A** or **Right** to enter the list,
+then **Up** or **Down** to browse channels and forums. Press **Left** to
+return to the sidebar. Press **B** there to close Community.
 Press **A** to open a channel. In a forum,
 choose an active discussion and press **A** again. Use **Y** to read a
 message and **A** in a conversation to reply where allowed. Other people
@@ -427,9 +429,9 @@ In the latest Switch build, keep a discussion open to see new replies.
 Community checks for changes when a reply arrives. If the connection
 drops, wait for the discussion to refresh before sending a reply again.
 
-From **Channels**, press **ZR** for **Roles**. Press **A** to add or remove
+Choose **Roles** in the sidebar. Press **A** to add or remove
 a console or game. **Joined** marks your current choices. Other members
-can see them. Press **B** to reload your channels. If a change is
+can see them. Return to **Channels** to reload the list. If a change is
 unconfirmed, reopen Roles and check the selection before trying again.
 
 For voice rooms, locked or archived discussions and starting new forum
@@ -505,9 +507,10 @@ If the request changes while you're deciding, check the list again.
 
 ### Testing the Borealis version on Switch
 
-The latest test build follows your Switch theme. Choose **Updates** from
-the channel list to read announcements. Press **X** from Channels for
-direct messages and **Y** from your inbox to return to Channels.
+The latest test build follows your Switch theme. Choose **Updates** in
+the sidebar for announcements or **Direct messages** for your inbox.
+When you open a conversation, the title stays above the messages as you
+scroll. Press **A** to write a reply or **B** to return to the list.
 For the calendar and game library, open Community on the web.
 
 Keep a backup of your working
