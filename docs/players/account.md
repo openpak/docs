@@ -146,6 +146,17 @@ Tap **Updates** above the calendar to return to announcements. If you
 don't see the calendar button, wait for the channel list to load. The
 button only appears when you have access to the calendar and its history.
 
+### Games in the private Android and Linux tests
+
+In builds with **Games**, choose it above **Updates**. Search by game title
+or console, then open a discussion to read or reply. Everyone who can see
+that discussion can read your replies. For a private conversation, send a
+direct message.
+
+Choose **Updates** above the games list to return. The **Games** button
+appears once the channel list loads if you can read game discussions and
+their history.
+
 ### Pairing a Switch in the private test
 
 1. Open Community on your Switch and leave the pairing screen open.
