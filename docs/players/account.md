@@ -52,6 +52,10 @@ On Linux, unlock your desktop keyring before signing in. If Community
 returns to sign-in after you approve access, check that the keyring is
 unlocked and try again.
 
+If your account shows **Expired** on Linux, sign in again with the same
+OpenPak account. If you lost access, wait until it's restored before
+signing in. Restoring access leaves the old session signed out.
+
 The Community web app remembers you on the same browser while your session
 is valid. If you open a conversation link after your session expires,
 sign in again with the same account to return to the conversation.
