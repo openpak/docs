@@ -141,6 +141,12 @@ list of stable OpenPak account IDs. Players outside this group keep
 existing memberships but cannot sign in. Both settings enforce the same
 age, supervision and account restrictions.
 
+When picture sharing is enabled, Community imports each member’s OpenPak
+picture, including their assigned preset. A directory refresh checks up to
+128 pictures and gives up to eight places to new or reinstated members.
+Other members keep their place in the rotation. An unsuccessful import
+can retry when the rotation reaches that member.
+
 Update the Android test build and the Community server together. The
 OpenPak return address stays on the Community website. The mobile page
 then opens `org.openpak.community://auth/sso/callback`. Older test
