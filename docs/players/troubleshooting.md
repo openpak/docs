@@ -460,6 +460,15 @@ Zeal and Fury can continue against nearby enemies when your first target
 dies. Fend attacks each enemy once. You only spend mana once per sequence.
 Switching weapons or moving to a different area ends the attack.
 
+Outside town, cast Decoy on clear ground near enemies. She stays
+where you place her and can draw attacks until she dies or fades.
+A new Decoy replaces the old one once the cast succeeds.
+
+Bone Wall grows across the direction you aim. Bone Prison surrounds
+an enemy. Both can block your own path, too. Terrain can leave gaps,
+and enemies can break individual sections. Remaining sections disappear
+after 24 seconds.
+
 Each Skeletal Mage keeps the same element while it’s alive. It fires
 poison, cold, fire or lightning bolts. Skeleton Mastery improves the
 mages’ bolts and helps both kinds of skeletons defend themselves.
