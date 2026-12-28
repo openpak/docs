@@ -230,6 +230,11 @@ is behind cover.
 Red portals opened with the Horadric Cube can still lead into a
 crowd. Be ready to fight or use the return portal when you arrive.
 
+Siege Beasts can charge in a straight line. Step sideways to dodge,
+and keep your distance when they stomp. If an Imp climbs aboard,
+attack the beast first. The Imp can breathe fire from the basket
+and becomes vulnerable again when the beast dies.
+
 Putrid Defilers can infect nearby monsters. A Pain Worm can emerge
 when you kill an infected monster, even if the Defiler is already dead.
 
