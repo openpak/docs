@@ -548,6 +548,11 @@ With two Phoenix Strike charges, your finishing hit releases lightning.
 Like the Sorceress’s Chain Lightning, it jumps from enemy to enemy.
 A wall or a gap in the pack can stop the chain.
 
+When a nearby party member uses Teleport, you should see them at
+their landing spot right away. If an enemy tries to knock you into
+a wall or through a tight corner, you should stay in place and keep
+walking toward any item you were picking up.
+
 If Bash lands but the enemy stays put, check for a wall or another
 enemy behind it. Some enemies resist knockback entirely. Knockback
 from equipment works more often against small enemies than large ones.
