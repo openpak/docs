@@ -251,7 +251,8 @@ can read your conversations. Only use this on a trusted console.
 
 If the player is unlinked or OpenPak needs another check, use pairing.
 If you just updated and expected automatic sign-in, restart your console
-first to refresh your account.
+first to refresh your account. On the QR screen, press **X** to retry
+the selected player. If a new code appears, use only the new code.
 
 1. Leave the pairing screen open.
 2. Scan its QR code with your phone. The page should open at
@@ -271,17 +272,18 @@ Pairing alone does not link a Switch player to your OpenPak account.
 Automatic sign-in needs no saved file. For manual pairing in builds that
 offer saving, open **Updates** and press **R** for **Save sign-in**.
 If you see your linked player's name, press **A** for automatic sign-in.
-Next time, select the same player while online. If your session expires
-or you change your linked account, you may need to pair again.
+Next time, select the same player while online. If an older save fails
+to open, Community checks the selected player’s current link again.
 
-**Anyone who selects that player can read your messages.** On a shared
-Switch, press **X** at the save prompt to use a passphrase instead.
-If the app asks for a passphrase directly, automatic sign-in isn't
-available. Choose at least 10 characters and keep the passphrase separate
-from your OpenPak password.
+To save a separate copy with a passphrase, press **X** at the save prompt.
+Choose at least 10 characters and keep the passphrase separate from your
+OpenPak password. **The passphrase protects only that saved copy.** Anyone
+who selects a linked player can still sign in as that player.
 
-Next time, press **A** to unlock it with your passphrase. You still
-need an internet connection. If you forget the passphrase, press **X**
+To open the saved copy, hold **Y** while launching Community and keep
+holding it while you confirm your player. Press **A** to unlock the copy
+with your passphrase. You still need an internet connection.
+If you forget the passphrase, press **X**
 on the unlock screen, then **A** to remove the local copy and pair again.
 This won’t sign out the session on the server.
 
@@ -292,8 +294,9 @@ out on this Switch. Press **B** to cancel. Your other devices stay signed in.
 Signing out ends the current session. A linked player can sign in again
 when you reopen Community.
 
-Signing out also removes your saved sign-in. Closing the applet alone
-leaves the session active on the server. If you see **Server sign-out
+Signing out removes the saved copy you opened. Closing Community keeps
+saved sessions active. If you signed in automatically without a saved
+copy, Community requests sign-out when you close it. If you see **Server sign-out
 unconfirmed**, the Switch has cleared its copy, but the session may
 still be active.
 
