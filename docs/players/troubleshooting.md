@@ -52,6 +52,10 @@ Large monsters need more room to turn and may take a longer route
 around a doorway. If your companion stops following you, move into
 open ground and check whether they catch up.
 
+If an area is too crowded for your companions to enter with you,
+wait for space to clear and try again. When pushing enemies back,
+remember that a wall or a tight corner can stop them.
+
 In crowded passages, monsters can move closer while other enemies
 block the way. They may wait for an opening. If an enemy stays still
 after the way clears, include its name and location in your report.
