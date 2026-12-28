@@ -45,19 +45,16 @@ own files are missing.
 
 ## Hekate configuration
 
-Check `/bootloader/hekate_ipl.ini` for a launch entry containing
-`pkg3=atmosphere/package3` or `fss0=atmosphere/package3`. With Switch Patcher v0.3.41, use the lower-case path shown above
-without a leading slash. The inspector and recovery test build also recognize
-mixed case and a leading slash. A payload-only entry does not qualify.
-Keep the file below 64 KiB with room for the added suffixes.
+Switch Patcher never requires modifying your existing Hekate Launch entries. You can either let
+Switch Patcher append a separate OpenPak entry to `/bootloader/hekate_ipl.ini` (with or without
+Auto Boot) or choose **More configs only**, which uses `/bootloader/ini/openpak.ini` and leaves
+`hekate_ipl.ini` completely untouched.
 
-The recovery test build preserves edits to ordinary settings in the leading `[config]`
-section when the launch entries still match the saved original or managed copy.
-On v0.3.41 even a menu edit can trigger a conflict. Back up your current file. Compare it with
-`/switch/openpak/system/boot.original` and `boot.managed`. If the managed copy
-matches your intended boot setup, restore that copy to `/bootloader/hekate_ipl.ini`
-and retry **Nintendo**. Reapply your own edits after a successful restore.
-If unsure which entry boots your emuMMC, stop and ask for help.
+The inspector checks that `/bootloader/ini/openpak.ini` or `/bootloader/hekate_ipl.ini` is
+readable, free of corrupt characters, and under 64 KiB. Custom entries (such as `fusee.bin`,
+Android, Linux, or custom CFW packs) are never flagged as conflicts. If you are recovering an
+older Switch Patcher setup that saved `/switch/openpak/system/boot.original`, **OpenPak SD
+Tool** on PC can still restore it offline.
 
 ## Certificate overlay
 

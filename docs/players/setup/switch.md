@@ -13,9 +13,9 @@ NSP, and after that it is updated from the OpenPak eShop like any other software
 
 ## What you need
 
-- A Switch that can run custom firmware, with **hekate** as the bootloader (v6.5.5 for
-  23.5.0, v6.5.6 for 23.6.0) and the official **Atmosphère 1.12.3** release booted from hekate
-  with a standard `pkg3` or `fss0` entry in `bootloader/hekate_ipl.ini`.
+- A Switch that can run custom firmware, with **Hekate** (v6.5.5 for 23.5.0, v6.5.6 for 23.6.0)
+  and the official **Atmosphère 1.12.3** release. Your existing Hekate Launch menu entries (custom
+  packs, `fusee.bin`, Android/Linux, etc.) are never modified or required.
 - An NSP installer such as DBI, Goldleaf or Tinfoil.
 - System firmware **23.0.0, 23.0.1, 23.5.0 or 23.6.0**. OpenPak Switch Patcher refuses to install on
   any other version and tells you which version the console runs.
@@ -39,20 +39,17 @@ software, then OpenPak Switch Patcher itself. Both are on the
    in `switch/openpak/boot-package/`. Your `hekate_ipl.ini` is not changed.
 3. Boot hekate, open **More configs** and choose **OpenPak (emuMMC)** (or **OpenPak (sysMMC)** if running on sysNAND).
 4. Install `OpenPak-Switch-Patcher-<version>.nsp` with your NSP installer.
-5. Start **OpenPak Switch Patcher** from the HOME menu. Version 0.3.43 adds a third choice.
+5. Start **OpenPak Switch Patcher** from the HOME menu and walk through the 7-screen setup
+   wizard: pick **OpenPak**, choose Standard or Horizon-OC, choose emuMMC / sysMMC / Both, pick
+   how you want Hekate to start OpenPak (Launch menu with Auto Boot, Launch menu only, or
+   **More configs** only), choose your Album button and automatic game update preferences, and
+   press **A** on the Review screen to apply.
+6. Accept the reboot it offers. The console reads its new settings at boot.
 
-    ```
-    Nintendo                       Active
-    OpenPak
-    OpenPak + HOC                  Experimental
-    ```
-
-6. Select **OpenPak** with **A**. The change is written at once.
-7. Accept the reboot it offers. The console only reads its new network setup at boot.
-
-That is all. Selecting OpenPak points your own hekate boot entries at OpenPak's boot package, so
-from now on you boot the way you always did; the two **More configs** entries are no longer
-needed and you can delete `bootloader/ini/openpak.ini`.
+OpenPak never edits or removes your existing Hekate buttons — depending on your choice in the
+wizard, you either boot straight into OpenPak automatically (hold **Volume Down** to open
+Hekate's menu), choose the new **OpenPak** button on Hekate's **Launch** menu, or open
+**Hekate → More configs → OpenPak**.
 
 !!! note "Why the boot package comes first"
     OpenPak's software is signed by OpenPak, not by Nintendo. A console without OpenPak's boot
@@ -86,21 +83,36 @@ for help. The English wording below shows what appears on screen.
 
 ### Using the setup wizard
 
-Starting with v0.6.0, OpenPak Switch Patcher opens a guided full-screen setup wizard. The top
-right shows your progress through the four OpenPak steps (network, standard or Horizon-OC setup,
-where to apply OpenPak — emuMMC only, sysMMC only, or both — and review). Highlight a choice to
-see its description below the list. Press **A** to continue, **B** to go back, or **Y** for
-Network Diagnostics and console info. On the review screen, select **Apply setup** or **Remove
-OpenPak** to confirm.
+OpenPak Switch Patcher opens a 7-screen guided setup wizard with plain-language explanations on
+every screen so you always know what changes and what stays untouched:
+
+1. **Choose a network:** **OpenPak** or **Nintendo** (remove OpenPak).
+2. **Choose console speed mode:** **Standard** or **OpenPak + Horizon-OC** (experimental).
+3. **Where should OpenPak be active?:** **emuMMC Only**, **sysMMC Only**, or **Both**.
+4. **How should Hekate start OpenPak?:**
+   - **Add to Launch menu & start automatically** (pre-selected if Auto Boot is already on) —
+     adds a new OpenPak button without touching your existing buttons and sets Hekate to start
+     OpenPak automatically (hold **Volume Down** at startup for Hekate's menu).
+   - **Add to Launch menu only** (pre-selected if Auto Boot is off) — adds an OpenPak button to
+     Hekate's Launch menu without changing Auto Boot or your existing buttons.
+   - **More configs only** (pre-selected if no Launch menu file exists) — leaves your main
+     Hekate Launch menu completely untouched; start OpenPak from **Hekate → More configs →
+     OpenPak**.
+5. **Album button behavior:** Open Album normally (hold **R** for Homebrew Menu) or keep your
+   current shortcut.
+6. **Automatic updates for new games:** Keep your Switch ready for newly supported OpenPak games
+   automatically in the background, or update manually when you open Switch Patcher.
+7. **Review your setup:** Confirm your choices and press **A** to apply (or **A** to remove
+   OpenPak when restoring Nintendo). Press **B** to go back or **Y** for Diagnostics.
 
 - **Atmosphère check:** If your SD card has a custom, outdated, or missing Atmosphère install,
-  selecting **OpenPak** opens a help screen explaining what was found, with step-by-step **PC Fix
-  Steps** (using **OpenPak SD Tool** on PC) and a **Watch Fix Video** guide — Switch Patcher never
-  overwrites custom CFW files on the console. Selecting **Nintendo** stays available at any time.
+  selecting **OpenPak** opens a help screen explaining what was found, with **View PC Fix
+  Steps** (using **OpenPak SD Tool** on PC) and **Watch Fix Video** — Switch Patcher never
+  overwrites custom files on the console. Selecting **Nintendo** stays available at any time.
 - **Custom HOME menu or theme check:** If a third-party HOME menu replacement (such as CardsNX or
   uLaunch) or a custom HOME theme (such as 2on1 UI or NXThemes) is installed, Switch Patcher shows
-  a non-blocking notice listing which OpenPak HOME branding or notification features will be
-  skipped while keeping your custom files untouched, and lets you continue setup normally.
+  a non-blocking notice listing which OpenPak HOME visuals will be skipped while keeping your
+  custom files untouched, and lets you press **A** to continue setup normally.
 
 Keep your console on while setup runs. The bottom bar stays visible with Back disabled. When it
 finishes, press **A** to reboot or **B** to exit and reboot later. If an error has a matching
@@ -255,8 +267,9 @@ Selecting OpenPak:
   `sysmmc.txt` and `emummc_*.txt` aside with the same `.bak` suffix. Reapplying OpenPak
   keeps the original backups. Selecting **Nintendo** restores them.
 - installs the OpenPak certificate authority so the console trusts OpenPak's servers;
-- builds `/atmosphere/package3-openpak` (Atmosphère with OpenPak's changes) and points your
-  hekate entries at it; the original package is left untouched;
+- builds a separate OpenPak boot file alongside your original Atmosphère install and sets up
+  Hekate according to your wizard choice (Launch menu with Auto Boot, Launch menu only, or
+  **More configs** only) without editing any of your existing Hekate buttons;
 - generates a unique per-console fallback client certificate under `/switch/openpak/system/` (copied to `/atmosphere/config/openpak/` while OpenPak is active) so consoles with Exosphère blanking (`blank_prodinfo_emummc=1`), Incognito, or a rebuilt PRODINFO can sign in without editing `/exosphere.ini` (see [Exosphère & serial number blanking](#exosphere-serial-number-blanking));
 - installs OpenPak's News channels and the patches that let the console's News read them;
 - on [supported cloud save firmware](#cloud-saves), lets Save Data Cloud accept OpenPak's save keys once your console's save key is prepared on the SD card (see [Cloud saves](#cloud-saves));
@@ -293,10 +306,11 @@ interrupted write or unsupported firmware update):
 
 1. Power off the console and put the microSD card in a PC.
 2. Copy `/switch/openpak/system`, `/bootloader` and `/atmosphere/hosts` to your PC before editing.
-3. Restore `/switch/openpak/system/boot.original` as `/bootloader/hekate_ipl.ini` if available.
-   Otherwise remove references to `atmosphere/package3-openpak` and remove only `openpak_ksp`
-   from any `kip1patch` lists, dropping the line if empty. Move `atmosphere/package3-openpak`
-   and `bootloader/ini/openpak.ini` off the card.
+3. Use **OpenPak SD Tool** on PC (**Recover SD → Remove OpenPak entry from hekate_ipl.ini**), or
+   open `/bootloader/hekate_ipl.ini` and delete only the `# OpenPak start` … `# OpenPak end`
+   block (and set `autoboot=0` if Auto Boot was enabled). If you are recovering from an older
+   Switch Patcher build that saved `/switch/openpak/system/boot.original`, you can restore that
+   copy instead. Move `atmosphere/package3-openpak` and `bootloader/ini/openpak.ini` off the card.
 4. In `/atmosphere/hosts/`, restore each patcher backup by removing its final `.bak` suffix.
    For example, `default.txt.bak` replaces `default.txt`. Check `emummc.txt.bak`,
    `sysmmc.txt.bak` and `emummc_*.txt.bak` too. Leave unrelated backups alone.
