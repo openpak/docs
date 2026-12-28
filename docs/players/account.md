@@ -216,6 +216,10 @@ or console, then open a discussion to read or reply. Everyone who can see
 that discussion can read your replies. For a private conversation, send a
 direct message.
 
+In Games and the event calendar, scroll down for more results. If you see
+**Load more**, you can choose it even when the list is too short to scroll.
+If loading fails, choose **Retry** to continue where you left off.
+
 Choose **Updates** above the games list to return. The **Games** button
 appears once the channel list loads if you can read game discussions and
 their history.
