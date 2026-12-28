@@ -548,6 +548,11 @@ With two Phoenix Strike charges, your finishing hit releases lightning.
 Like the Sorceress’s Chain Lightning, it jumps from enemy to enemy.
 A wall or a gap in the pack can stop the chain.
 
+If Bash lands but the enemy stays put, check for a wall or another
+enemy behind it. Some enemies resist knockback entirely. Knockback
+from equipment works more often against small enemies than large ones.
+Equipping a second item with Knockback won’t improve the odds.
+
 Stand close to a fallen enemy with a clear path to it. Find Item and
 Find Potion share one search per body, even if you find nothing.
 Each point you spend in Find Potion adds one percentage point to your
