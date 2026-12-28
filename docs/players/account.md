@@ -240,7 +240,13 @@ Check what will be included before you send it.
 ### OpenPak channel views
 
 In OpenPak Community builds with custom channels, select **Calendar** or
-**Games** in the channel list. Choose **Discussions** to see the threads.
+**Games** in the channel list. Choose **Discussions** or **Show discussions**
+to see the threads.
+
+If you can manage channels, choose **Create Channel**, then **Calendar** or
+**Games**. You can make the channel private. Each channel has its own
+discussions and shows the same OpenPak schedule or game library.
+
 Other Fluxer clients can still show the discussions. OpenPak Community
 connects only to OpenPak.
 
