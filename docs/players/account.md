@@ -45,7 +45,7 @@ OpenPak** and sign in at **openpak.org**. If you tried Community before,
 use the same OpenPak account to keep your history.
 
 If an older Community test build asks you to save a separate recovery kit,
-choose **Cancel**. Recover access through your OpenPak account. If you use
+dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
 The Community web app remembers you on the same browser while your session
