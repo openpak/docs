@@ -367,7 +367,7 @@ Pairing alone does not link a Switch player to your OpenPak account.
 ### Saving your sign-in on Switch
 
 Automatic sign-in needs no saved file. For manual pairing in builds that
-offer saving, open **Updates** and press **R** for **Save sign-in**.
+offer saving, open **Channels** and press **R** for **Save sign-in**.
 If you see your linked player's name, press **A** for automatic sign-in.
 Next time, select the same player while online. If an older save fails
 to open, Community checks the selected player’s current link again.
@@ -387,7 +387,7 @@ This won’t sign out the session on the server.
 ### Testing friend alerts on Switch
 
 This test needs the updated background service and a saved sign-in.
-Automatic sign-in alone leaves alerts off. In **Updates**, press **R**
+Automatic sign-in alone leaves alerts off. In **Channels**, press **R**
 to save your sign-in if needed. When **DM alerts off** appears, press
 **L**, then **A** to confirm. Repeat to turn alerts off.
 
@@ -403,7 +403,7 @@ you might have missed.
 
 ### Signing out on Switch
 
-If **Updates** shows **Sign out**, press **Minus**, then **A** to sign
+If **Channels** shows **Sign out**, press **Minus**, then **A** to sign
 out on this Switch. Press **B** to cancel. Your other devices stay signed in.
 Signing out ends the current session. A linked player can sign in again
 when you reopen Community.
@@ -416,9 +416,9 @@ still be active.
 
 ### Channels and roles on Switch
 
-In builds with **ZL Channels**, press **ZL** from **Updates**. Press
+After sign-in, Community opens **Channels**. Press
 **Up** or **Down** to browse the text channels and forums you can see.
-**L** and **R** jump six rows. Press **A** to open a channel. In a forum,
+Press **A** to open a channel. In a forum,
 choose an active discussion and press **A** again. Use **Y** to read a
 message and **A** in a conversation to reply where allowed. Other people
 with access to the channel can read your replies. **B** goes back.
@@ -427,7 +427,7 @@ In the latest Switch build, keep a discussion open to see new replies.
 Community checks for changes when a reply arrives. If the connection
 drops, wait for the discussion to refresh before sending a reply again.
 
-From **Channels**, press **X** for **Roles**. Press **A** to add or remove
+From **Channels**, press **ZR** for **Roles**. Press **A** to add or remove
 a console or game. **Joined** marks your current choices. Other members
 can see them. Press **B** to reload your channels. If a change is
 unconfirmed, reopen Roles and check the selection before trying again.
@@ -437,7 +437,7 @@ topics, use the web app.
 
 ### Reading messages in the private Switch test
 
-Press **X** from **Updates** to open your inbox. Choose a conversation
+Press **X** from **Channels** to open your inbox. Choose a conversation
 with **A**. Press **Up** or **Down** to select a message, **Y** to
 read it in full and **B** to return. Press **A** in the conversation
 to write a reply.
@@ -491,8 +491,7 @@ display them. Open Community in a browser to check attachments first.
 
 ### Friend requests in the private Switch test
 
-In builds that show **Decline** and **Withdraw**, press **X** from
-**Updates** to open your inbox. Press **X** again for **Friends**, then
+From **Channels**, press **Y** for **Friends**, then
 **Y** for **Requests**.
 
 - Press **Y** to add someone by their full player tag.
@@ -506,10 +505,10 @@ If the request changes while you're deciding, check the list again.
 
 ### Testing the Borealis version on Switch
 
-The optional Borealis test build changes how Community draws the screen.
-On **Borealis 02**, press **Left** on Updates to enter the Explore menu.
-Use **Up** or **Down** to choose Channels, Inbox, Calendar or Games and
-press **A** to open it. **Right** or **B** returns to the updates list.
+The latest test build follows your Switch theme. Choose **Updates** from
+the channel list to read announcements. Press **X** from Channels for
+direct messages and **Y** from your inbox to return to Channels.
+For the calendar and game library, open Community on the web.
 
 Keep a backup of your working
 GameShare folder. Install the entire test folder together, including its
@@ -524,46 +523,9 @@ prompt you saw and whether HOME still responds. After restarting, check
 Diagnostic builds replace that file on each launch. Share only the last
 step with support. If the file is missing, mention that too.
 
-### Opening Community channels on Switch
-
-From **Updates**, press **ZL** to browse channels. In builds that label
-channels **Calendar** or **Games**, press **A** to open that view or **Y**
-to browse all active discussions in that channel. **B** takes you back to
-the channel list. Each Games channel has its own discussions.
-
-### Events on Switch
-
-From **Updates**, press **Y** to open **Calendar**. In builds with the
-month grid, use the directional buttons to select a day. Marks under dates
-show when events are scheduled. Use **L** and **R** to change months,
-**ZL** and **ZR** to see other events on that date and **X** to return to
-today. Times on Switch are in UTC. Press **B** to go back.
-
-### Games on Switch
-
-Press **ZR** from **Updates** to open Games. Builds with game cards show
-the same library across channels, even when nobody has posted. Use the
-directional buttons to select a game and **A** to see its details. A missing
-player count means the count is unavailable.
-
-Press **ZR** from the cards to browse Pakka’s game discussions. Earlier builds
-open the discussions directly. Press **Y** to search by title or console and
-**X** to clear your search. A new channel may have no discussions yet.
-
-Press **A** to open a discussion, then **Y** to read a message in full.
-Press **A** inside the discussion to write a reply. **Everyone with
-access to the discussion can read your reply.** Press **B** to go back.
-
-### Browsing more games on Switch
-
-When you see a page number in **Games**, press **R** for
-the next page or **L** for the previous one. Searching or clearing a search
-takes you back to page one. Press **B** inside a discussion to return to
-the same page. Recent replies can move a discussion to a different page.
-
 ### Reading older Switch discussion replies
 
-In builds with discussion history, open a game discussion and press **L**
+Open a discussion and press **L**
 for older messages. Keep pressing **L** to reach the original post.
 Press **R** for newer messages or **ZR** to jump to the latest replies.
 Each page shows up to 25 messages. Sending a reply also takes you to the
