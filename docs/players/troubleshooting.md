@@ -672,9 +672,10 @@ item it was and whether you hear it when you move it inside your bag.
 An item already on the ground shouldn’t play its drop sound each time
 you walk past.
 
-If a friend’s spell deals damage but you can’t see or hear the cast,
-stay close enough to see each other and try again. Note the skill name,
-whether your friend aimed at an enemy or the ground, and what each of
+If you can see a friend’s target taking damage but can’t see or hear
+the attack, stand together and try again. Compare a single button press
+with holding the button down. Tell us which weapon or spell your friend
+used, whether they aimed at an enemy or the ground, and what each of
 you saw and heard. Mention if either of you had just entered the area.
 
 If a Fallen Shaman seems to hit you from far away, watch for a fireball.
