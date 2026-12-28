@@ -48,6 +48,12 @@ If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
+The private Linux test installer can keep one previous version of
+Community. To go back after an update, quit Community from the tray.
+In the newer download’s extracted folder, run
+`python3 install_community_linux.py --rollback`. You can do this offline.
+This restores the app once and leaves your saved accounts in place.
+
 On Linux, unlock your desktop keyring before signing in. If Community
 returns to sign-in after you approve access, check that the keyring is
 unlocked and try again.
