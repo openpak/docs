@@ -118,6 +118,13 @@ to read replies. Tap **Send** on a phone or press **Enter** on a computer
 to post a reply. Everyone with access to that discussion can read it.
 For a private message, switch back to your conversation first.
 
+### Back to announcements
+
+In Android and Linux test builds with the **Updates** shortcut, choose it
+above a direct message, channel or discussion to return to Pakka’s
+announcements. If you’re searching, close search first. The shortcut
+appears when your account can read the feed.
+
 ### Returning to Community on Android
 
 The Android test download marked **ARM64** requires a phone or tablet
