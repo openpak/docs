@@ -210,24 +210,30 @@ If a page won’t open, enter the address shown in your browser.
 To report a message, press and hold it, then choose **Report message**.
 Check what will be included before you send it.
 
-### Events in the private Android test
+### Calendar and help videos
 
-In **Updates**, tap **Event calendar**. Open an event to see the schedule
-and join the discussion. Anyone with access to the event can read your
-replies. To message just one player, open a direct message instead.
+In builds with the new **Calendar**, choose a day on the month grid to see
+scheduled events in your local time. Dots mark days with events. Choose
+**Today** to return to the current date. Pakka automatically refreshes
+the schedule. A missing event can mean its schedule isn't available yet.
 
-Tap **Updates** above the calendar to return to announcements. If you
-don't see the calendar button, wait for the channel list to load. The
-button only appears when you have access to the calendar and its history.
+In **Help videos**, choose a language to see each guide in that language.
+The first choice follows your device language when available, otherwise
+English. You can change it at any time.
 
-### Games in the private Android and Linux tests
+### Games on Android and Linux
+
+In builds with the live Games list, search by title, console, **Live** or
+**Beta**. Games with the most players appear first. **Players unknown**
+means OpenPak has no current count. Counts refresh every minute while
+the list is open. **Show discussions** opens the conversation list.
 
 In builds with **Games**, choose it above **Updates**. Search by game title
 or console, then open a discussion to read or reply. Everyone who can see
 that discussion can read your replies. For a private conversation, send a
 direct message.
 
-In Games and the event calendar, scroll down for more results. If you see
+In game discussions, scroll down for more results. If you see
 **Load more**, you can choose it even when the list is too short to scroll.
 If loading fails, choose **Retry** to continue where you left off.
 
