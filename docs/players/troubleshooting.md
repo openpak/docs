@@ -251,6 +251,13 @@ Izual can slow you with Frost Nova and follow up with several swings.
 Uber Izual can also teleport and return a cold bolt when a ranged
 attack damages him while Chilling Armor is active.
 
+In the Throne of Destruction, move close to Baal and clear the
+monsters around his throne. You can leave enemies in the entrance
+corridor. If the next wave doesn’t appear, check for stragglers
+near the throne and move back into the room. After the fifth wave,
+wait for Baal to leave, then use the portal behind his throne to
+enter the Worldstone Chamber.
+
 In Worldstone Keep levels 1–3, Baal can strike with lightning or
 poison if you stand still for too long. Move away from the spot
 where the attack started. For a longer break, return to town.
