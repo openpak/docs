@@ -518,11 +518,15 @@ still be active.
 
 ### Channels and roles on Switch
 
-**OpenPak Chat · Test 13** opens your direct message list. Choose a
+**OpenPak Chat** opens your direct message list in Test 13 and later. Choose a
 conversation to see its messages. Press **X** with the sidebar focused
 to see Global and the language channels available to you. Press **X**
 again to return to your inbox. Use the full Community app for other
 channels and forums.
+
+In **Test 15**, both Chat and Chat + Rewards reuse the channel list
+received at sign-in for up to a minute. If a channel has just changed,
+give the list a moment to refresh. Opening a chat still checks access.
 
 **Test 12** opens the wider channel list first. In that version, press
 **X** on the sidebar for direct messages.
@@ -635,12 +639,12 @@ For the calendar and game library, open Community on the web.
 The optional **Chat + Rewards** test opens one app at a time from
 **GameShare**. Open it normally for Chat. For Rewards, hold **ZL** and
 **ZR** together while opening GameShare and keep holding them until the
-app appears. In **Chat + Rewards Test 14**, Rewards uses the player
+app appears. In **Chat + Rewards Test 14** and later, Rewards uses the player
 you selected on HOME. If there’s only one player, it uses that profile.
 If the choice is unclear, use **Switch Profile** before signing in.
 Check the player name before claiming or spending points. Once signed in,
 close and reopen the app to change players. The older combined Test 13
-can open the last player’s account. Use Test 14 on a shared Switch.
+can open the last player’s account. Use Test 14 or later on a shared Switch.
 
 This test leaves Virtual Game Cards unchanged.
 The shortcut still needs testing on a console.
