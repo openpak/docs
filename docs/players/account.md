@@ -384,9 +384,16 @@ In builds with the live Games list, search by title, console, **Live** or
 **Beta**. Games with the most players appear first. Select a console or
 turn on **Playing now** to find active games. Choose a card to see
 supported features and **Open discussion** when a conversation is available.
-Some titles have a letter tile until cover art is available. **Players unknown**
-means OpenPak has no current count. Counts refresh every minute while
-the list is open. **Show discussions** opens the conversation list.
+Some titles have a letter tile until cover art is available. **0 playing**
+can also mean no player count was reported. Counts refresh every minute
+while the list is open. **Show discussions** opens the conversation list.
+
+In builds with **Browse OpenMaker**, open **Super Mario Maker** for Wii U
+or **Super Mario Maker 2** for Switch. Leave the field blank to browse,
+or enter a course ID, title, maker or tag and select **Search OpenMaker**.
+The results open in your browser for that game. The Wii U **Course history**
+link opens a separate archive. Those courses are for browsing only.
+See [OpenMaker](openmaker.md) for course details and sharing.
 
 In builds with **Games**, choose it above **Updates**. Search by game title
 or console, then open a discussion to read or reply. Everyone who can see
