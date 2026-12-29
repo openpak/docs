@@ -244,9 +244,15 @@ separate game discussions. Open **Roles** above the channel list and
 choose a console to see all its discussions, or choose individual games.
 
 **#lfg** (looking for group) is a read-only channel for new lobby announcements.
-Choose individual game roles to receive mentions when a lobby announcement
-tags that game. Your notification settings still apply. Use the game’s
-discussion channel to arrange a session.
+On Android, open the channel’s notification settings and choose **Only @mentions**
+if you don’t want an alert for every post. In **Roles**, select the games
+you play. Choosing **Switch** alone won’t match a post that tags only
+**Animal Crossing: New Horizons**. If you have both roles and a post tags
+both, it counts as one mention.
+
+If you’re missing alerts, check whether you muted the channel, turned off
+role mentions or enabled **Do Not Disturb**. Use the game’s discussion
+channel to arrange a session.
 
 Under **Emulators**, choose individual projects such as Harbor or Marina.
 Under **Community projects**, choose **Community Emulators** for the
