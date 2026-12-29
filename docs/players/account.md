@@ -432,11 +432,13 @@ the details with **Close** or **Esc** to return to the same grid.
 
 ### Calendar and help videos
 
-In builds with the new **Calendar**, choose a day on the month grid to see
-scheduled events in your local time. Dots mark days with events. Choose
-**Today** to return to the current date. On Android and Linux you can
-filter by game. Look beside the month on a wide screen or below it on a
-phone for times and event details.
+In **Calendar**, choose a date to see the day’s events in your local
+time. Select an event for details or choose **Today** to return to the
+current date. On Android and Linux you can filter by game.
+
+In Android test build 3202, a single dot under a date on a phone means
+that day has one or more events matching your filter. Tap the date to see
+all of them. Wider calendars show game pictures and event titles.
 
 Choose **Splatoon 3** and open **Stage rotation** to see the battle types,
 rules and stage pairs. For example, check **Anarchy (Open)** to see which
