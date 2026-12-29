@@ -671,7 +671,7 @@ Grounded (`01006F301AE9C000`) runs across five OpenPak services:
   1.8.5 DTLS 1.2 / XRNM 1.5 / Cofa 3.9 relay. Set `PLAYFAB_PARTY_ADDR=:22653`,
   `PLAYFAB_PARTY_HOST=<reachable host or IPv4>`,
   `PLAYFAB_PARTY_CERT_DIR=/app/state`, and `XBL_INTERNAL_URL=http://127.0.0.1:23513`
-  (plus `XBL_INTERNAL_KEY` if distinct from `NX_INTERNAL_KEY`), and open UDP
+  (plus `XBL_INTERNAL_KEY` if distinct from `WEBSITE_INTERNAL_KEY`), and open UDP
   `22653` through host and cloud firewalls alongside UDP `3075`.
 - **`xbl`:** serves Cross-Platform Play XAL/SISU/XSTS (`000000004027A245` →
   TitleId `2105342780`, retail `RETAIL` sandbox), NSAL entries for both `-prod`
