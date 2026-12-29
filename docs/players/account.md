@@ -33,8 +33,14 @@ are for account and game features. Installing Companion does not install Communi
 
 In the mobile Companion app, tap **Messages** and choose **Open Community
 inbox**. In older builds, look under **Friends → Messages → Open Community**.
-Sign in with OpenPak if prompted. Companion keeps its own conversations
-separate.
+In the next Android Companion build, the inbox button and Community
+message alerts open the separate OpenPak Community app when installed.
+If the app is unavailable, the inbox opens in your browser. Links you
+tap elsewhere may still open on the web.
+
+Sign in with OpenPak if prompted. Community uses its own signed-in
+account, so check the active profile if you use more than one.
+Companion keeps its own conversations separate.
 
 While Companion is open and connected, a new unread message from a
 Community friend can show a **New Community message** banner. Tap it to
