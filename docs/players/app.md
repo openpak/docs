@@ -306,6 +306,13 @@ phone. If you declined the Android prompt, allow notifications for OpenPak
 Companion in your phone settings, then turn on **Push notifications** again.
 Community and Companion have separate notification permissions.
 
+In push-enabled Android test builds, Companion checks your phone’s settings
+when you return to the app and when you tap an alert. If you turned off
+Companion notifications in Android, Companion switches off push alerts too.
+To restore them, allow notifications in Android, then turn on **Push
+notifications** in Companion. If the check fails, retry from **Account**.
+You can still open **Messages → Open Community inbox** yourself.
+
 Friend requests, invitations and new messages sent from the website or app
 can trigger alerts. Message alerts omit the sender and message text. If the switch
 is absent, check for updates inside the app. Public builds currently ship without
