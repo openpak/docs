@@ -259,6 +259,8 @@ to all Community accounts on that device.
 You can decline and still read messages in your inbox. To change your
 choice, open **Settings → Notifications** in Community. Android's own
 notification settings also control what appears on your lock screen.
+While Google alerts are off, Community ignores delayed Google alerts and
+taps on earlier ones. You can still open the conversation from your inbox.
 
 ### Message previews in the private Android test
 
