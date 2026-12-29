@@ -218,6 +218,14 @@ appear by the composer. Scroll up for earlier messages. Choose **Share** on
 a message to send a link and optional note to another channel. Select the
 preview to see the original, then **Latest** to return to current messages.
 
+For a Mario Kart cup, open **Event details** and check whether it says
+**Wii U** or **Switch**. The same cup can have a different tournament code
+on each console. Choose **Copy Wii U code** or **Copy Switch code** to
+copy the digits, or open the cup on **OpenKart** to check its details.
+For a Splatoon 3 stage rotation, choose **View OpenSplat schedule**.
+These links open in your browser and never join a game for you. Refresh
+the schedule if an upcoming event is missing its actions.
+
 Open **Calendar** and choose **Subscribe to all games** on the website
 or desktop, or **Subscribe** in the Android test build. Turn on
 **15-minute reminders** if you'd like them, then choose **Copy link**.
