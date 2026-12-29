@@ -370,8 +370,9 @@ To pause message alerts entirely, turn off notifications for Community
 in Android settings. While they're off, Community skips new message
 previews and leaves those messages out of its alert history. You can
 still read them in chat. If you use two accounts in the same channel,
-a new alert for one account can replace the other's alert. Their
-messages stay separate.
+a new alert for one account can replace the other's alert. Reading
+the channel with one account leaves the other account's current
+alert in place.
 
 Turning previews off clears current Community alerts. It can't erase
 earlier alerts from Android's notification history. This setting leaves
