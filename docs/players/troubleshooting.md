@@ -807,6 +807,10 @@ beside the stash and leave an empty space for the potion. Check the
 belt and the selected tab after you rejoin. You can take potions from
 last season’s tabs, but you can’t put them back there.
 
+If you’re testing a swap with a potion you picked up from Shared, check
+the original space for the potion that was on your belt. For a potion
+from last season, pick an empty belt slot instead.
+
 If you’re testing shared tabs, use one expansion
 character at a time and leave the game before switching characters.
 Hardcore characters and current Ladder characters have separate tabs.
