@@ -31,6 +31,12 @@ OpenPak Community is a separate app for messages, channels and announcements.
 The current [Companion downloads](https://github.com/openpak/app/releases/latest)
 are for account and game features. Installing Companion does not install Community.
 
+On Android, the new Google Play test of **OpenPak Companion** installs
+separately from the original combined test and the direct download. Sign
+in again with your existing account. Check that you can open your account
+before removing an older installation. **OpenPak Community** is the
+separate app for chats.
+
 In the mobile Companion app, tap **Messages** and choose **Open Community
 inbox**. In older builds, look under **Friends → Messages → Open Community**.
 In the next Android Companion build, the inbox button and Community
