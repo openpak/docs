@@ -547,11 +547,22 @@ In builds with message times, the time next to a name is in UTC.
 **Edited** means the sender changed the message. Press **Y** to read
 the full message, including line breaks.
 
-In Borealis 07, **Reply** marks a reply to another message. Press **Y**
+In Borealis 07 and later, **Reply** marks a reply to another message. Press **Y**
 to read it. If **Show original** appears, press **Y** again to jump to
 the earlier message in the chat. The shortcut is available when both
 messages are on the same page. Attachments and stickers show a count
 alongside any caption. Open Community on your phone or computer to see them.
+
+In Borealis 08, press **Y** to read a message, then **R** to reply
+directly to it. This works in DMs, text channels and discussions.
+Your reply stays in the same conversation. It won’t automatically
+mention the author. Press **B** to cancel before sending.
+
+If you already have a draft, go back to the conversation and press
+**A** to review it first. Editing a draft keeps its original reply
+target. If that message was deleted, discard the draft with **X**
+and start a new message. Check the conversation before retrying
+when delivery is uncertain.
 
 For the calendar and game library, open Community on the web.
 
