@@ -480,6 +480,10 @@ your body. Walk right up to it to put your gear back on automatically. If you
 can't reach it, use **Save and Exit** and rejoin with the same character. This
 only recovers equipped gear. Items you dropped on the ground stay in that game.
 
+If you see a standing copy of your hero where you died, tell us whether
+walking up to it restored your gear. Include a screenshot with both
+characters and your life orb if you can.
+
 If the death prompt appears again while you still have life, check
 whether it happened as you approached your body. Include the area name
 and your life total in your report. Monsters can still hit you while
