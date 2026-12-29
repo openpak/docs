@@ -105,13 +105,17 @@ Open [Community](https://community.openpak.org/app) and sign in at
 **openpak.org**. If you see **Sign in with OpenPak**, choose it first.
 Use the same OpenPak account as before to keep your history.
 
-In the next Android Community build, open **Settings → Security & login**
-and choose **Two-factor authentication** to check your setup on
-[OpenPak](https://openpak.org/account#security). Check which account is
-signed in on the website before making changes. **Password** and
-**OpenPak · Delete account** also open the website. Deleting your OpenPak account
-affects all OpenPak services. To lock only Community on this phone,
-choose **App lock** instead.
+In the next Community update, open your account settings and choose
+**Two-factor authentication** under **Security**. On Android, open
+**Settings → Security & login**. Follow the link to
+[OpenPak](https://openpak.org/account#security) to check your setup.
+Check which account is signed in on the website before making changes.
+**Password** and **OpenPak · Delete account** also open the website.
+Deleting your OpenPak account affects all OpenPak services.
+
+To lock only Community on Android, choose **App lock**. On desktop
+and the web, you can still review devices and authorized apps inside
+Community without changing your OpenPak password.
 
 **On iPhone**, open the [Community installation page](https://community.openpak.org/install)
 in Safari. While you see the two speech bubbles, tap **Share**, then
