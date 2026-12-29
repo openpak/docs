@@ -642,6 +642,19 @@ automatically. Closing Community or signing out clears unsent drafts.
 
 For the calendar and game library, open Community on the web.
 
+### Choosing a player in Rewards
+
+In the standalone **Rewards player selection test**, Rewards uses the
+profile the console passes to the app. If you have just one player and
+the console passes no selection, Rewards uses that player. Otherwise,
+choose **Switch Profile** before signing in. Check your name above your
+balance before claiming or spending points.
+
+**Refresh** retries the same player after a connection problem. If that
+player is gone, choose another profile. Close and reopen Rewards to
+change players after signing in. The standalone test uses the same HOME
+button as Chat. Installing it replaces Chat.
+
 The optional **Chat + Rewards** test opens one app at a time from
 **GameShare**. Open it normally for Chat. For Rewards, hold **ZL** and
 **ZR** together while opening GameShare and keep holding them until the
