@@ -802,11 +802,15 @@ trying again.
 If you leave with no mana or stamina, rejoining won’t refill it.
 Give your character time to recover before casting a spell or running.
 
-New online characters normally start with a Tome of Town Portal.
-If you’re testing starting equipment with the team, create a new Standard,
-non-Ladder expansion character of the agreed class during the test window.
-Only the first matching character gets the kit. Your existing characters
-keep their items. Rejoining a game does not refill your inventory.
+New online heroes in **Standard, non-Ladder Expansion** start with
+a class weapon, four healing potions, a Scroll of Identify and a Scroll
+of Town Portal. The Sorceress gets a staff with Fire Bolt and the
+Necromancer gets a wand with Raise Skeleton. The other five original
+classes also get a buckler.
+
+Classic, Hardcore and Ladder heroes still start with a Tome of Town
+Portal. Existing heroes keep their items. Rejoining a game does not
+refill your inventory.
 
 If the game closed when you filled your belt or loaded a character with
 potions, try joining a fresh private game with that character. You do not
