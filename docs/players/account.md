@@ -127,8 +127,12 @@ explains where to find the Share button.
 
 In builds with shared profile pictures, Community uses your OpenPak
 picture, including the one OpenPak assigned when you joined. Changing
-your picture in either app updates both. Choose a PNG or JPEG up to
-4 MiB on the web or desktop. On Android (test build 3200 or later),
+your picture in either app updates both. A PNG or JPEG up to 4 MiB
+and 4096 pixels per side works across versions. Web and desktop builds
+with automatic picture conversion can also shrink larger still pictures
+or convert formats such as WebP, even if you skip cropping.
+
+On Android (test build 3200 or later),
 you can choose a still picture up to 10 MiB. The app converts or
 shrinks it on your phone when needed, even if you skip cropping.
 Choose a still picture instead of an animation.
