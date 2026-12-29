@@ -43,7 +43,8 @@ the banner leaves the message unread. When several friends message you
 at once, one banner can cover several chats. Open the inbox to see all
 unread conversations. Do Not Disturb silences the banner.
 
-Alerts hide names and message text. Muted chats and blocked players
+Alerts hide names and message text. Muted chats and players blocked
+by either person in OpenPak or Community
 do not trigger alerts. When a timed mute ends, new messages can trigger
 alerts again. Messages sent during the mute stay quiet, even if they’re
 still unread. Alerts while Companion is closed require phone
@@ -480,6 +481,9 @@ In the latest background service test build, turning alerts off or
 forgetting a saved sign-in during a message check cancels the pending
 alert. It can’t recall an alert already sent to the Switch. After turning
 alerts back on, wait for the first check before testing with a new message.
+
+If either of you blocks the other in OpenPak or Community, new direct
+messages won’t trigger alerts. Unblocking won’t send missed alerts.
 
 The test follows the player using the game. It skips alerts when it
 cannot tell which player is active or when several players are active.
