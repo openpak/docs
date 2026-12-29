@@ -12,6 +12,12 @@ In the [Community desktop calendar](friends.md), select a day to see scheduled e
 - **Big Run, Eggstra Work & Challenges:** scheduled shifts, special weapon rotations, score brackets, and Challenge event slots appear automatically in the in-game stage schedule and Salmon Run terminal when active.
 - **OpenPak Rewards & GesoTown Gear Shop:** linking your Switch to an [OpenPak account](account.md) earns OpenPak Rewards points and missions from online battles, Salmon Run shifts, Splatfests (including 10x/100x/333x wins), Battle Replays, plaza posts, Fresh! votes, and live events. Gear redeemed in the Rewards Shop or on [OpenSplat](https://splat.openpak.org/splatoon3?tab=shop) queues automatically for pickup from Murch in Splatsville or Spyke in Inkopolis (**SplatNet Gear Order**, 1 in-game cash each) — once you pick up one item, the next queued item becomes ready right away. You can also browse rotating GesoTown drops, view or manage your delivery queue, and re-send owned Rewards gear on [OpenSplat](https://splat.openpak.org/splatoon3?tab=shop).
 
+### Splatoon 2 (Switch)
+
+- **24/7 Salmon Run:** Grizzco stays open around the clock with back-to-back shifts and no closed downtime between rotations, so 1–4 players (from Level 1 onward) can always jump in to earn cash, gear, ability chunks, and Crusty Sean food and drink tickets.
+- **Switch News Gift Drops:** OpenPak's **Splatoon 2** Switch News channel supports in-game gift posts. Launching Splatoon 2 from the button at the bottom of a gift post delivers Crusty Sean EXP and cash tickets, ability chunks, and promotional gear straight to the Delivery Box in Inkopolis Square.
+- **Splatfests & Schedules:** Scheduled Splatfests and live stage and Salmon Run rotations sync automatically to your game and can be viewed anytime on [OpenSplat](https://splat.openpak.org/splatoon2).
+
 ### Mario Kart 8 & Mario Kart 8 Deluxe
 
 - **Weekend Cups:** official tournaments (including team-based Weekend Cups with Red vs. Blue team scores) run in-game under **Online Play -> Tournaments** (Wii U and Switch).
