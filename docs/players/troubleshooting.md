@@ -880,7 +880,9 @@ scrolls in the bottom-right corner of your backpack.
 
 Before you remove a belt or switch to a smaller one, leave room in your
 bag for potions in the extra rows. If they won’t fit, your belt stays on.
-If you die, recover your gear to use the extra rows again.
+After you die, you can still use the bottom row in town. Potions in
+the extra rows stay with your belt. Recover your gear to see them
+in their original slots again.
 
 In Act II, leave a two-by-two space in your bag before opening the Horadric
 Cube chest in the Halls of the Dead. If your bag was full, make room and open
