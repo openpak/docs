@@ -514,12 +514,15 @@ still be active.
 
 ### Channels and roles on Switch
 
-In Switch test build 11, the sidebar lists your channels. Press **X**
+Look for **Test 12** in the Switch applet header. The sidebar lists
+your channels. Press **X**
 while the sidebar is focused to switch to direct messages. Press **X**
 again to go back. Use **Up** and **Down** to choose a conversation.
 Its messages appear on the right. Press **A** or **Right** to enter
-the conversation. For a forum channel, choose a discussion first.
-Press **B** to return to the sidebar and **B** there to close Community.
+the conversation. In a forum channel, choose a discussion first.
+Press **B** inside a discussion to return to the discussion list.
+Press **B** from the list or a regular chat to focus the sidebar.
+Press **B** there to close Community.
 
 The top entry in each sidebar opens the full list and its controls.
 Use **Channels** for sign-in and alert settings. Use **Direct messages**
