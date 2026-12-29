@@ -212,6 +212,8 @@ alerts. Tap **Distributor** for setup help. Once you install and set up
 a distributor, return to Community and select it if it says **Not selected**.
 You can also choose a replacement here if you removed the previous one.
 Allow Community to show notifications in Android settings.
+In the next Android build, look for two overlapping speech bubbles in the
+status bar. Android chooses the icon color.
 
 Background alerts are unavailable during this private test, even if you
 select a distributor. Open your inbox to check for messages.
