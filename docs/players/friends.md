@@ -218,6 +218,13 @@ appear by the composer. Scroll up for earlier messages. Choose **Share** on
 a message to send a link and optional note to another channel. Select the
 preview to see the original, then **Latest** to return to current messages.
 
+New to Community? Look for Pakka’s private welcome in **Updates** on
+the web, desktop or Android. Check the rules, find your console setup
+guide or ask the team for help. On Android, choose **Rules & help**.
+Opening a link keeps the welcome available. Choose **Got it** to hide it
+the next time you open Updates on any of these devices. If saving fails,
+try again when you’re connected. Existing members won’t get a new greeting.
+
 In Community, check **📡・status** for network health and **lobbies**
 for occupied public rooms by game. Pakka updates the same cards about
 once a minute. Check the time at the bottom of the card. If some servers
