@@ -662,6 +662,11 @@ you saw. After restarting, leave Chat closed until you have collected
 the startup log. Test 20 also keeps the previous launch log. Share only
 these logs with support, never your saved sign-in files.
 
+In **Test 21**, Chat limits how long it waits for a slow connection when
+you close it. If you lose your connection while sending a message,
+check the conversation after reconnecting before you send it again.
+The message may already have arrived.
+
 **OpenPak Chat** opens your direct message list in Test 13 and later. Choose a
 conversation to see its messages. Press **X** with the sidebar focused
 to see Global and the language channels available to you. Press **X**
