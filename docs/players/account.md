@@ -546,6 +546,13 @@ scroll. Press **A** to write a reply or **B** to return to the list.
 In builds with message times, the time next to a name is in UTC.
 **Edited** means the sender changed the message. Press **Y** to read
 the full message, including line breaks.
+
+In Borealis 07, **Reply** marks a reply to another message. Press **Y**
+to read it. If **Show original** appears, press **Y** again to jump to
+the earlier message in the chat. The shortcut is available when both
+messages are on the same page. Attachments and stickers show a count
+alongside any caption. Open Community on your phone or computer to see them.
+
 For the calendar and game library, open Community on the web.
 
 Keep a backup of your working
