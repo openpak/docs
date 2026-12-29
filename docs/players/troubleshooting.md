@@ -196,6 +196,11 @@ or Horadric Cube, tap **Y** when **Drop** appears. If the item stays
 on the cursor, put it back in its original space and try again.
 Empty the Cube before dropping the Cube itself.
 
+If you sell an item you’re holding, it may briefly appear back in your
+backpack before it disappears. Check your gold total to confirm the sale.
+You may see the same brief return when you place the Horadric Staff in
+its holder. Check whether the entrance to Duriel’s chamber opened.
+
 When you select loot from a distance, wait for your character to reach it.
 Check your belt, backpack, gold total or tome count to see where the
 pickup went. If the item stays on the ground, make space and select it again.
