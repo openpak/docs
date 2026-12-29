@@ -308,7 +308,7 @@ audience. Choose **Open composer** to review the event link and write
 a new post. Sign in if asked. Chat messages, room codes and player lists
 stay in Community. Nothing is published until you post on OpenVerse.
 
-After a cup ends, open [Weekend Cups](https://kart.openpak.org/cups)
+In Calendar, choose **Cup results** to open [Weekend Cups](https://kart.openpak.org/cups)
 and choose **View standings** for your game. Mario Kart 8 on Wii U
 and Mario Kart 8 Deluxe on Switch have separate leaderboards, even
 when the cup names match. Choose **Write a recap on OpenVerse** to
