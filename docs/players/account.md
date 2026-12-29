@@ -635,9 +635,14 @@ For the calendar and game library, open Community on the web.
 The optional **Chat + Rewards** test opens one app at a time from
 **GameShare**. Open it normally for Chat. For Rewards, hold **ZL** and
 **ZR** together while opening GameShare and keep holding them until the
-app appears. Close the app before switching. Check the player name
-before claiming or spending points. Use **Switch Profile** if Rewards
-shows another player. This test leaves Virtual Game Cards unchanged.
+app appears. In **Chat + Rewards Test 14**, Rewards uses the player
+you selected on HOME. If there’s only one player, it uses that profile.
+If the choice is unclear, use **Switch Profile** before signing in.
+Check the player name before claiming or spending points. Once signed in,
+close and reopen the app to change players. The older combined Test 13
+can open the last player’s account. Use Test 14 on a shared Switch.
+
+This test leaves Virtual Game Cards unchanged.
 The shortcut still needs testing on a console.
 
 Chat and the older Rewards test both replace GameShare. Installing one
