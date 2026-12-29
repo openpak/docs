@@ -122,6 +122,9 @@ this time, or choose **Cancel** to keep the window open.
 To return, use the OpenPak tray icon or launch **OpenPak Community**
 again from the app menu. Choose **Quit** in the tray to exit completely.
 Turn off **Close to tray** in Desktop settings to exit on every close.
+On Linux, if Community can’t find a system tray, closing the window
+exits the app even if you previously chose **Keep running**. Minimize
+the window instead if you want to stay connected.
 
 In the Linux test build with tray shortcuts, right-click the OpenPak icon
 and choose **Updates** or **Direct Messages** to open that section.
