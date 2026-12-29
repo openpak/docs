@@ -96,10 +96,11 @@ wall and whether anyone could see it attack.
 
 When you sidestep, a monster taking a long way around a barrier should
 keep moving. An enemy may leave your screen and come back around the
-other side of a wall. If a passage opens, it can turn toward you. If an enemy
-keeps taking the same two steps back and forth while you stand still,
-try moving to one side. Include a screenshot with the map open and
-mention whether it followed you or other enemies blocked its path.
+other side of a wall. A monster can turn back briefly when another
+enemy blocks its path. If it keeps pacing between the same two spots
+while you stand still, try moving to one side. Include a screenshot
+with the map open and tell us whether it followed you when the way
+cleared.
 Quill Rats may back away between shots. If one keeps stepping behind
 cover and straight back out, include the obstacle in the screenshot.
 
