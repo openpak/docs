@@ -530,7 +530,12 @@ to see Global and the language channels available to you. Press **X**
 again to return to your inbox. Use the full Community app for other
 channels and forums.
 
-In **Test 15**, both Chat and Chat + Rewards reuse the channel list
+In **Test 16**, press **Y** on **Direct messages** to start a chat
+with a friend who isn't in your inbox. Press **−** to search by name
+or tag. Choose a friend and press **A** to open the chat, or **B** to
+cancel. Opening the chat sends nothing. Add friends in the full Community app.
+
+From **Test 15** onward, both Chat and Chat + Rewards reuse the channel list
 received at sign-in for up to a minute. If a channel has just changed,
 give the list a moment to refresh. Opening a chat still checks access.
 
