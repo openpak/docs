@@ -99,6 +99,8 @@ keep moving. If a passage opens, it can turn toward you. If an enemy
 keeps taking the same two steps back and forth while you stand still,
 try moving to one side. Include a screenshot with the map open and
 mention whether it followed you or other enemies blocked its path.
+Quill Rats may back away between shots. If one keeps stepping behind
+cover and straight back out, include the obstacle in the screenshot.
 
 In crowded passages, monsters can move closer while other enemies
 block the way. They may wait for an opening. If an enemy stays still
