@@ -433,8 +433,13 @@ This won’t sign out the session on the server.
 
 This test needs the updated background service and a saved sign-in.
 Automatic sign-in alone leaves alerts off. In **Channels**, press **R**
-to save your sign-in if needed. When **DM alerts off** appears, press
+to save your sign-in if needed. When **Alerts off** appears, press
 **L**, then **A** to confirm. Repeat to turn alerts off.
+
+In the latest background service test build, turning alerts off or
+forgetting a saved sign-in during a message check cancels the pending
+alert. It can’t recall an alert already sent to the Switch. After turning
+alerts back on, wait for the first check before testing with a new message.
 
 The test follows the player using the game. It skips alerts when it
 cannot tell which player is active or when several players are active.
