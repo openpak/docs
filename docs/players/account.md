@@ -95,9 +95,17 @@ account. You don't need an invitation, a second password or a Discord
 account. During testing, access is limited to active accounts with a
 username, a recorded age of at least 18 and no parental supervision.
 
-Open [Community](https://community.openpak.org/app) and choose **Sign in with
-OpenPak** and sign in at **openpak.org**. If you tried Community before,
-use the same OpenPak account to keep your history.
+Open [Community](https://community.openpak.org/app) and sign in at
+**openpak.org**. If you see **Sign in with OpenPak**, choose it first.
+Use the same OpenPak account as before to keep your history.
+
+**On iPhone**, open the [Community installation page](https://community.openpak.org/install)
+in Safari. While you see the two speech bubbles, tap **Share**, then
+**Add to Home Screen**. Turn on **Open as Web App** if shown and tap
+**Add**. Open **OpenPak Community** from your Home Screen to sign in.
+If you see the account sign-in form before adding the icon, return to
+the installation page first. [Apple’s Safari guide](https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios)
+explains where to find the Share button.
 
 In builds with shared profile pictures, Community uses your OpenPak
 picture, including the one OpenPak assigned when you joined. Changing
