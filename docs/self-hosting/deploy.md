@@ -363,6 +363,15 @@ announce increases to published versions, grouping simultaneous updates
 into one notification. New listings do not trigger this alert. The
 Discord mirror skips new eShop update copies while this source is active.
 
+For calendar subscriptions, mount Pakka’s `PAKKA_COMMUNITY_CALENDAR_DIR`
+read-only at `web/static/announce/community` in the website container.
+Pakka writes `calendar.json` every five minutes. Upgrade the publisher first
+and check that the snapshot includes `complete: true`. The website serves
+`GET /calendar.ics` with optional `?reminder=15`. It returns HTTP 503 with
+a five-minute retry interval for incomplete, invalid or missing snapshots,
+data over 15 minutes old or timestamps more than one minute ahead. Check
+clock sync, the shared mount and each configured game source if this persists.
+
 For the linked Switch catalogue, configure the website with the same store
 using `STORE_ADMIN_URL` and `STORE_ADMIN_KEY` (defaults to `NX_INTERNAL_KEY`).
 The public `/eshop` page lists published apps with version labels and filtered

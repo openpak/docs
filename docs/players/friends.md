@@ -218,6 +218,13 @@ appear by the composer. Scroll up for earlier messages. Choose **Share** on
 a message to send a link and optional note to another channel. Select the
 preview to see the original, then **Latest** to return to current messages.
 
+To follow the whole schedule, choose **Subscribe by URL** in your calendar
+app and paste `https://openpak.org/calendar.ics`. For reminders 15 minutes
+before future events, use `https://openpak.org/calendar.ics?reminder=15`
+instead. Choose just one link to avoid duplicates. Some calendar apps
+ignore reminders from subscriptions. Changes and cancellations appear
+when your app refreshes the schedule. Check Community for last-minute changes.
+
 On the Community website and in the OpenPak desktop client, select a day
 in **Calendar** and expand **Event details** to see both local dates and
 times. For events starting in more than 15 minutes, you can select
