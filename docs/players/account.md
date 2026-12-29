@@ -666,8 +666,12 @@ you saw. After restarting, leave Chat closed until you have collected
 the startup log. Test 20 also keeps the previous launch log. Share only
 these logs with support, never your saved sign-in files.
 
-In **Test 21**, Chat limits how long it waits for a slow connection when
-you close it. If you lose your connection while sending a message,
+From **Test 21**, Chat limits how long it waits for a slow connection
+when you close it. **Test 22** also asks the console to stop looking up
+the server address if that step is taking too long during exit. This
+change only applies when closing Chat.
+
+If you lose your connection while sending a message,
 check the conversation after reconnecting before you send it again.
 The message may already have arrived.
 
