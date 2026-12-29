@@ -39,16 +39,16 @@ before moving items or deleting a character if you’re unsure.
 character list and can no longer join games. Use a regular character to test
 combat or report a problem.
 
-In Harbor, large shapes can block your view in both offline and online
-games. Hold **ZL** and press **Minus** during play to switch to legacy
-graphics. You may need to repeat this after joining another game.
-The character selection screen may still look distorted.
+If stretched shapes block your view in Harbor after you leave or join a
+game, try a Harbor build with the Diablo II graphics fix. It applies
+automatically in both offline and online games. You can leave remastered
+graphics on.
 
-If the world stays black and only the menus and health bar are visible,
-save and exit. On desktop, close the game and check Harbor’s graphics
-settings. If you’re using OpenGL, try **Vulkan**, then reopen the game
-and switch to legacy graphics. Switching back to remastered graphics
-can bring the distortion back.
+On older builds, hold **ZL** and press **Minus** during play to switch to
+legacy graphics. You may need to repeat this after joining another game.
+Character selection may still look distorted. If only the menus and health
+bar appear against a black screen, save and exit. On desktop, close the
+game, switch from **OpenGL** to **Vulkan** and reopen it.
 
 If Harbor hangs when you quit from character selection, close the game
 first. Choose **Save and Exit** during play. Once your character list
