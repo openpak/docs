@@ -404,8 +404,9 @@ event from Calendar. A read-only account can’t publish a post.
 
 In **Help videos**, choose a language to see each guide in that language.
 The first choice follows your device language when available, otherwise
-English. You can change it at any time. On the web and desktop, search
-by title in your chosen language. Switching languages clears your search.
+English. You can change it at any time. On web, desktop and Android Community build 3189 or later, use **Search
+guides** to find a video by title in your chosen language. Clear the search
+to see all guides. Switching languages also clears your search.
 Choose a guide to open the video in your browser. Select **Discussions**
 to return to Pakka’s original posts.
 
