@@ -1168,7 +1168,9 @@ the spell or only the impact.
 
 If enemies stand still, jump across the screen or stop making sounds, note the
 area, difficulty and time of the encounter, including your time zone. Tell support
-whether you were alone in an online game or playing with friends. If enemies
+whether you were alone in an online game or playing with friends. For sudden
+jumps, include which graphics mode you used, whether you were moving or
+standing still, and whether one enemy moved or the whole group did. If enemies
 look frozen, tell us whether they still approach, swing or make a sound. If your
 life stays at 1 and you cannot move, include whether the death screen
 appeared and whether you could return to town. For a regular character,
