@@ -425,6 +425,9 @@ If a camp looks empty or the monsters stay still as you approach,
 include the difficulty and a screenshot of the map in your report.
 
 Look for a Fallen Shaman if defeated Fallen keep getting back up.
+If a Fallen gets up just as the shaman comes into view, watch for the
+shaman’s casting motion. If the motion is missing, include both the
+shaman and the fallen enemy in your clip if you can.
 The shaman can back away when you get close and throw firebolts from
 a distance. Take it down first. Killing a raised Fallen again gives
 no extra experience or loot.
