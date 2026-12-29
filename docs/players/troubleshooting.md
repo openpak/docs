@@ -1175,9 +1175,10 @@ look frozen, tell us whether they still approach, swing or make a sound. If your
 life stays at 1 and you cannot move, include whether the death screen
 appeared and whether you could return to town. For a regular character,
 note whether you returned on your own or the game sent you back after
-about ten seconds. If your life refills but you stay where you died,
-include the area name shown on the map. Tell us if taking a step
-puts you back in combat.
+about ten seconds. Your life orb can refill before the town appears.
+Wait for the town name on the map before moving. If you stay where you
+died, tell us which area the map shows, how long you waited, and whether
+taking a step put you back in combat.
 
 If your bow won’t fire, equip arrows. Crossbows need bolts instead.
 Magic Arrow works with an empty quiver. Multiple Shot and Strafe use
