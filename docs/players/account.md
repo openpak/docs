@@ -38,6 +38,10 @@ message alerts open the separate OpenPak Community app when installed.
 If the app is unavailable, the inbox opens in your browser. Links you
 tap elsewhere may still open on the web.
 
+With the next Android Community update, **Open Community inbox** shows
+your conversation list, even on a tablet. Choose the conversation you
+want to read. A link to a specific message still takes you straight to it.
+
 Sign in with OpenPak if prompted. Community uses its own signed-in
 account, so check the active profile if you use more than one.
 Companion keeps its own conversations separate.
