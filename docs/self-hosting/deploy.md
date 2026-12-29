@@ -376,7 +376,11 @@ For calendar subscriptions, mount Pakka’s `PAKKA_COMMUNITY_CALENDAR_DIR`
 read-only at `web/static/announce/community` in the website container.
 Pakka writes `calendar.json` every five minutes. Upgrade the publisher first
 and check that the snapshot includes `complete: true`. The website serves
-`GET /calendar.ics` with optional `?reminder=15`. It returns HTTP 503 with
+`GET /calendar.ics` with optional `?reminder=15`. Filter by the exact published
+game label with `?game=Splatoon+3&reminder=15` or `?game=Splatoon+3`.
+Include the console suffix when present. A complete feed without matches
+returns a valid empty calendar. The server validates the entire snapshot
+before filtering. It returns HTTP 503 with
 a five-minute retry interval for incomplete, invalid or missing snapshots,
 data over 15 minutes old or timestamps more than one minute ahead. Check
 clock sync, the shared mount and each configured game source if this persists.

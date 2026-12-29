@@ -239,11 +239,17 @@ For a Splatoon 3 stage rotation, choose **View OpenSplat schedule**.
 These links open in your browser and never join a game for you. Refresh
 the schedule if an upcoming event is missing its actions.
 
-Open **Calendar** and choose **Subscribe to all games** on the website
-or desktop, or **Subscribe** in the Android test build. Turn on
-**15-minute reminders** if you'd like them, then choose **Copy link**.
-The link includes all games even when you're viewing just one. If your
-device blocks copying, select and copy the link yourself.
+Open **Calendar** and pick a game or **All games**. In builds with
+game subscriptions, the subscription title shows what you’ll follow.
+If it says **Subscribe to all games**, the link covers the whole schedule.
+On Android, tap **Subscribe** to see the title. Turn on **15-minute
+reminders** if you’d like them, then choose **Copy link**. If your device
+blocks copying, select and copy the link yourself.
+
+Paste the link into **Subscribe by URL** in your calendar app. Changing
+the filter in Community later leaves your subscription alone. To switch
+games, remove the old subscription in your calendar app and add the new
+link. Following one game and the whole schedule can give you duplicate alerts.
 
 To follow the whole schedule, choose **Subscribe by URL** in your calendar
 app and paste `https://openpak.org/calendar.ics`. For reminders 15 minutes
