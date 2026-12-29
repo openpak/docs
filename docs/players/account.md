@@ -651,7 +651,16 @@ still be active.
 
 ### Channels and roles on Switch
 
-**Avoid the website tests on Switch.** In **Browser test 2**, choose
+**OpenPak Chat Web** is a separate, experimental download. Save your game
+and close FTPd before testing. Hold R while opening a game to launch the
+homebrew menu, then select **OpenPak Chat Web**. Avoid Album for this test.
+Choose **Sign in** and enter the code on the Community page shown on screen
+from another device. Only approve a code you started yourself. Choose
+**Sign out** before leaving. This test shows existing direct messages,
+Global and language channels. It does not remember your sign-in.
+The regular Chat button on HOME still uses your linked player.
+
+**Avoid the earlier website tests on Switch.** In **Browser test 2**, choose
 **Open Chat**. Opening the website can crash the console. **Direct browser
 test 3** opens the website automatically and can freeze the console,
 including the HOME button.
