@@ -218,6 +218,13 @@ appear by the composer. Scroll up for earlier messages. Choose **Share** on
 a message to send a link and optional note to another channel. Select the
 preview to see the original, then **Latest** to return to current messages.
 
+On the Community website and in the OpenPak desktop client, select a day
+in **Calendar** and expand **Event details** to see both local dates and
+times. For events starting in more than 15 minutes, you can select
+**Remind me 15 minutes before**. Choose **Download calendar file**, then
+open the file in your calendar app and check its reminder settings.
+The file is a copy. Check Community for changes and cancellations.
+
 In the Android Community test build, open **Calendar**, choose a day and
 tap **Event details**. Check the game, console when available, and start
 and end times in your local time zone. Tap **Add to calendar** to choose
