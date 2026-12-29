@@ -604,6 +604,13 @@ inbox. Press **L** or **R** to move between unread chats. Press **A** to
 open one and **B** to return to the same conversation in the list. The
 unread count covers only the conversations in this list.
 
+If you have **Browser test 1**, choose **Open Chat** for normal use.
+To test the browser, save and close your game first. Choose **Test a plain
+text page** and look for “User-agent”. Close the browser, then choose
+**Test Community website** and look for the OpenPak sign-in screen.
+Close it without signing in. The browser does not receive your Chat login.
+Please report what appeared on each page, even if the browser closed normally.
+
 In **Test 17**, a dot beside a friend's name means you have unread
 messages. The dots update while you read another chat. Return to
 **Direct messages** to refresh the list and see new conversations.
