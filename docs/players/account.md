@@ -360,6 +360,11 @@ incoming calls and banners inside the app unchanged.
 
 ### Rules and help in the private Android test
 
+Posts in the **Help** forum are public. To talk to the team privately,
+choose **Open private support** at the top of the forum. In your browser,
+open an existing request or start a new one. Nothing from the conversation
+is copied over. Only include the details you want to share with the team.
+
 In builds with **Rules & help**, tap it above **Updates** to see posting
 guidance and the [OpenPak terms](https://openpak.org/terms). You can
 also [check service status](https://status.openpak.org/) or
