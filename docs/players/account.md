@@ -487,7 +487,10 @@ In the latest Switch build, keep a discussion open to see new replies.
 Community checks for changes when a reply arrives. If the connection
 drops, wait for the discussion to refresh before sending a reply again.
 
-Choose **Roles** in the sidebar. Press **A** to add or remove a
+Choose **Roles** in the sidebar. In Switch test build 10, press **L** or
+**R** to jump between groups. From **Consoles**, press **L** once for
+**Community projects** or twice for **Emulators**. Use **Up** and **Down**
+within the list. Press **A** to add or remove a
 console, game, emulator or project. Select **eShop** for app updates.
 **Joined** marks your current choices. Other members can see them.
 Return to **Channels** to reload the list. If a change is unconfirmed,
