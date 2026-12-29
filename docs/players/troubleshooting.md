@@ -28,11 +28,12 @@ without needing server logs:
 
 ## Diablo II: Resurrected on Switch
 
-If **Play** opens a different hero than you expected, press **X** on
-the character screen to choose your hero. Check the class and level
-before you start. Two heroes can have the same name. If they also
-share a class and level, check their equipment in a private game
-before moving items or deleting a character.
+Press **X** on the character screen to choose your hero. If several
+heroes share a name, look for a number after the name, such as
+**Kord-2**. The number appears only on the character screen. Your
+hero keeps the original name in the game. Numbers can change when
+you create or delete heroes. Check your equipment in a private game
+before moving items or deleting a character if you’re unsure.
 
 **Hardcore deaths are permanent.** A fallen Hardcore character stays on the
 character list and can no longer join games. Use a regular character to test
