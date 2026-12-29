@@ -364,6 +364,8 @@ In builds with **Rules & help**, tap it above **Updates** to see posting
 guidance and the [OpenPak terms](https://openpak.org/terms). You can
 also [check service status](https://status.openpak.org/) or
 [ask the team for help](https://openpak.org/help) in a private request.
+If you need to sign in, you’ll return to Help afterwards. If you opened a
+link to a private request, sign in with the account that opened it.
 If a page won’t open, enter the address shown in your browser.
 
 To report a message, press and hold it, then choose **Report message**.
