@@ -308,6 +308,13 @@ audience. Choose **Open composer** to review the event link and write
 a new post. Sign in if asked. Chat messages, room codes and player lists
 stay in Community. Nothing is published until you post on OpenVerse.
 
+After a cup ends, open [Weekend Cups](https://kart.openpak.org/cups)
+and choose **View standings** for your game. Mario Kart 8 on Wii U
+and Mario Kart 8 Deluxe on Switch have separate leaderboards, even
+when the cup names match. Choose **Write a recap on OpenVerse** to
+start a public draft with the cup link. If you’re looking at an older
+season, return to the current cup page first.
+
 Your first visit may include the OpenVerse rules. After you accept them,
 the draft opens in the game you selected. A Splatoon 3 draft shows the
 rotation start in UTC and links to the Splatoon 3 schedule. OpenVerse
