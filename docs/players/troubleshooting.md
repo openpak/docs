@@ -811,6 +811,10 @@ When testing **Equip** from Shared, stay beside the stash and leave
 room in your backpack for the gear you’re replacing. If the item
 stays on your cursor, place it in your backpack and equip it there.
 
+If holding **Y** leaves arrows equipped, tap **A** to return them to
+your backpack. Select the arrows there and hold **Y** to move them to
+Shared. When reporting a failed move, include the tab and button you used.
+
 If you’re moving an equipped belt to Shared, leave room for the belt
 on the selected tab and space in your backpack for the extra potions.
 If the move fails, take the belt off first and move it from your bag.
