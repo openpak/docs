@@ -315,6 +315,8 @@ Choose **Splatoon 3** and open **Stage rotation** to see the battle types,
 rules and stage pairs. For example, check **Anarchy (Open)** to see which
 two stages you can play with friends. A new stage may show a number until
 its name is available. Choose **View OpenSplat schedule** for more times.
+Challenges have their own entries. Check the start and end times on each
+**Challenge** to see when you can join.
 
 On an empty day, **Next event** jumps
 to the next scheduled date if one is available. Pakka automatically refreshes
