@@ -583,7 +583,7 @@ the earlier message in the chat. The shortcut is available when both
 messages are on the same page. Attachments and stickers show a count
 alongside any caption. Open Community on your phone or computer to see them.
 
-In Borealis 08, press **Y** to read a message, then **R** to reply
+In Borealis 08 and later, press **Y** to read a message, then **R** to reply
 directly to it. This works in DMs, text channels and discussions.
 Your reply stays in the same conversation. It won’t automatically
 mention the author. Press **B** to cancel before sending.
@@ -593,6 +593,12 @@ If you already have a draft, go back to the conversation and press
 target. If that message was deleted, discard the draft with **X**
 and start a new message. Check the conversation before retrying
 when delivery is uncertain.
+
+In Borealis 09, if a conversation can’t load, wait for it to refresh
+or press **B** to go back. You can write in an empty conversation once
+it loads. If the chat becomes unavailable while you’re typing, your
+reply stays in the app until you can review it again. It won’t send
+automatically. Closing Community or signing out clears unsent drafts.
 
 For the calendar and game library, open Community on the web.
 
