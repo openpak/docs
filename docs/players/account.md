@@ -636,7 +636,9 @@ inbox. Press **L** or **R** to move between unread chats. Press **A** to
 open one and **B** to return to the same conversation in the list. The
 unread count covers only the conversations in this list.
 
-If you have **Browser test 1**, choose **Open Chat** for normal use.
+If you have **Browser test 2**, choose **Open Chat** for normal use.
+This version lets the Community website open the OpenPak sign-in page.
+Browser test 1 could stop before reaching that page.
 To test the browser, save and close your game first. Choose **Test a plain
 text page** and look for “User-agent”. Close the browser, then choose
 **Test Community website** and look for the OpenPak sign-in screen.
