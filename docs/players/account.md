@@ -473,7 +473,9 @@ The test follows the player using the game. It skips alerts when it
 cannot tell which player is active or when several players are active.
 Anyone looking at the screen can see that a new message arrived. The
 Community alert hides the sender and message. The separate OpenPak chat
-service can show a sender and a short message preview. Keep file sharing
+service can show a sender and a short message preview. The latest test build
+checks the player again before sending each preview and skips pending
+previews if the player changes or signs out. Keep file sharing
 off while playing.
 
 If you mute a conversation for a set time, new messages can trigger
