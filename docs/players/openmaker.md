@@ -15,7 +15,7 @@
 
 Open a course and expand **Share in OpenPak Community**. Choose **Copy course details** or select and copy the text yourself. Paste it into a channel or direct message in [Community](account.md#sign-in-to-openpak-community). Add a question or suggest a time to play, then send it when you’re ready.
 
-The text includes the game, course ID and a link. The preview can also show the maker and course artwork. Open the link to check the current listing. Courses from **History** are marked **Archive only** and cannot be played.
+The text includes the game, course ID, title, maker and a link. You can read these details even when chat shows no preview. Long names may be shortened and some punctuation is removed to avoid tagging people or adding extra links. Open the link to check the current listing. Courses from **History** are marked **Archive only** and cannot be played.
 
 ## Save a course
 
