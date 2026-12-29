@@ -49,6 +49,11 @@ alerts again. Messages sent during the mute stay quiet, even if they’re
 still unread. Alerts while Companion is closed require phone
 notifications to be enabled on both your device and the service.
 
+On a shared phone, sign out of Companion before handing it over. The next
+player should sign in and enable notifications for their own account.
+After that, a delayed sign-out request from the previous account can’t
+switch off alerts for the new player.
+
 Look for two overlapping speech bubbles in newer Android and Linux test
 builds of **OpenPak Community**. If you also have the standard Fluxer app,
 open **OpenPak Community** to sign in with your OpenPak account.
