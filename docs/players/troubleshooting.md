@@ -802,15 +802,15 @@ trying again.
 If you leave with no mana or stamina, rejoining won’t refill it.
 Give your character time to recover before casting a spell or running.
 
-New online heroes in **Standard, non-Ladder Expansion** start with
-a class weapon, four healing potions, a Scroll of Identify and a Scroll
-of Town Portal. The Sorceress gets a staff with Fire Bolt and the
-Necromancer gets a wand with Raise Skeleton. The other five original
-classes also get a buckler.
+New **Classic** and **Expansion** heroes start with a class weapon,
+four healing potions, a Scroll of Identify and a Scroll of Town Portal.
+This also applies to Hardcore and Ladder heroes. The Sorceress gets
+a staff with Fire Bolt and the Necromancer gets a wand with Raise
+Skeleton. The other five original classes also get a buckler.
 
-Classic, Hardcore and Ladder heroes still start with a Tome of Town
-Portal. Existing heroes keep their items. Rejoining a game does not
-refill your inventory.
+Existing heroes keep their items. Rejoining a game, converting a
+Classic hero to Expansion or finishing a Ladder season won’t refill
+your inventory.
 
 If the game closed when you filled your belt or loaded a character with
 potions, try joining a fresh private game with that character. You do not
