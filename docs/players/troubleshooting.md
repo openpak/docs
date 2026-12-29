@@ -795,9 +795,11 @@ trying again.
 If you leave with no mana or stamina, rejoining won’t refill it.
 Give your character time to recover before casting a spell or running.
 
-New online characters start with a Tome of Town Portal. Class-specific
-starting equipment is still being tested. Rejoining a game does not refill
-your inventory.
+New online characters normally start with a Tome of Town Portal.
+If you’re testing starting equipment with the team, create a new Standard,
+non-Ladder expansion character of the agreed class during the test window.
+Only the first matching character gets the kit. Your existing characters
+keep their items. Rejoining a game does not refill your inventory.
 
 If the game closed when you filled your belt or loaded a character with
 potions, try joining a fresh private game with that character. You do not
