@@ -91,7 +91,9 @@ while we prepare the Android release. The new Community app is not yet available
 on Google Play. On iPhone, use your browser.
 
 Community prepares a profile automatically for each eligible OpenPak
-account. You don't need an invitation, a second password or a Discord
+account before you first sign in. If you just created your account or regained
+access, allow a few minutes for your profile to appear. You don't need an
+invitation, a second password or a Discord
 account. During testing, access is limited to active accounts with a
 username, a recorded age of at least 18 and no parental supervision.
 
