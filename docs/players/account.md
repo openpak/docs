@@ -615,6 +615,12 @@ In **Test 17**, a dot beside a friend's name means you have unread
 messages. The dots update while you read another chat. Return to
 **Direct messages** to refresh the list and see new conversations.
 
+In **Test 18**, a dot beside **Direct messages** means an unread chat
+is missing from the sidebar. You can finish your current message first.
+Open **Direct messages** to refresh the list. If you were searching,
+press **−** to clear the search. Reading the new chat on another device
+can clear the dot on your Switch.
+
 Look for **Unread** in your inbox (**New** on earlier builds). If you
 read a chat on your phone, give the Switch a moment to refresh. After
 reconnecting, the Switch gives priority to the read status of recent
