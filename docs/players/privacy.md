@@ -227,6 +227,13 @@ Public availability depends on approved retention rules, moderation coverage and
 A shared channel message stores a post reference and your optional note. The preview
 requires access to the original and disappears on refresh if access is lost or
 the post is removed. Everyone in the destination can read your note.
+The Community **Lobbies** dashboard shows game names, occupancy and whether
+a session is private. Friends who can see your game activity may see your
+name in a session, including private rooms on supported games. Other members
+see counts only. No passwords, join codes or full rosters are shown.
+Use **Invisible** or set your game activity audience to **Nobody** to hide
+your name. This does not remove your seat from the count.
+
 Public Community lobbies show membership, host and player counts to eligible
 readers of the source channel. Joining exposes your membership to those readers.
 

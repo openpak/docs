@@ -225,14 +225,21 @@ Opening a link keeps the welcome available. Choose **Got it** to hide it
 the next time you open Updates on any of these devices. If saving fails,
 try again when you’re connected. Existing members won’t get a new greeting.
 
-In Community, check **📡・status** for network health and **lobbies**
-for occupied public rooms by game. The Lobbies dashboard shows how many seats
-are taken across each game’s public rooms. Search by game or choose **Open seats only**
-to hide full games. A full bar means all reported
-seats are taken. You still join in the game. Pakka updates the same cards about
-once a minute. Check the time at the bottom of the card. If some servers
-aren’t responding, there may be more rooms than the card shows. Private
-rooms, player names and room codes stay off the card.
+Open **Lobbies** in OpenPak Community on desktop or Android to see how many
+players are connected to the network and how many occupied game sessions
+are reporting. Each card shows one session, its game, player count and
+capacity. Search by game, filter for open seats or show sessions with friends.
+Public rooms stay public. A private room still says **Private** when a
+visible friend is there. Expand the card to see which friends are playing.
+Other players stay anonymous. You still join in the game.
+
+The dashboard refreshes about every 15 seconds. Missing servers can mean
+missing rooms. An unavailable count is different from zero. The public
+lobby summary in other clients only covers public rooms.
+
+In **Calendar**, choose a date in the month grid for that day’s agenda.
+Select an event to see its full details and available actions. Times follow
+your device’s time zone.
 
 For a Mario Kart cup, open **Event details** and check whether it says
 **Wii U** or **Switch**. The same cup can have a different tournament code
