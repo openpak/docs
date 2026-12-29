@@ -811,6 +811,10 @@ When testing **Equip** from Shared, stay beside the stash and leave
 room in your backpack for the gear you’re replacing. If the item
 stays on your cursor, place it in your backpack and equip it there.
 
+Check the prompt on equipped gear. Hold **A** for **Unequip** to move
+it to your backpack. When **Move to Shared Stash** is shown, hold **Y**
+to send it to the selected shared tab.
+
 If holding **Y** leaves arrows equipped, tap **A** to return them to
 your backpack. Select the arrows there and hold **Y** to move them to
 Shared. When reporting a failed move, include the tab and button you used.
