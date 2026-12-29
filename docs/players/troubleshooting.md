@@ -808,7 +808,8 @@ This also applies to Hardcore and Ladder heroes. The Sorceress gets
 a staff with Fire Bolt and the Necromancer gets a wand with Raise
 Skeleton. The other five original classes also get a buckler.
 
-Existing heroes keep their items. Rejoining a game, converting a
+Older Classic heroes may have a Tome of Town Portal instead of the
+new gear. You can keep playing them. Rejoining a game, converting a
 Classic hero to Expansion or finishing a Ladder season won’t refill
 your inventory.
 
