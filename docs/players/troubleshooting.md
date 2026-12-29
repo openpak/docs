@@ -465,6 +465,10 @@ report its name and the last time you played successfully. If two saved
 items occupy the same equipment slot or a saved item won’t fit anywhere
 on its page, the game stops loading to protect your original save.
 
+If you die while using a waypoint or spending points, wait until you’re
+back in town before trying again. Requests that reach the game after
+death won’t move your hero or spend your points.
+
 In a regular game, use the prompt to return to town after death. If the
 prompt never appears, wait about ten seconds for the game to bring you back
 automatically. This does not apply to Hardcore. Your equipped gear stays with
