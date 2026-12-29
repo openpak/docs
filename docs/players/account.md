@@ -301,6 +301,13 @@ the schedule. If the last schedule check is more than 15 minutes old or
 the schedule can't load, choose **Retry**. Previously loaded times may
 still appear while you wait for an update.
 
+In builds with **Share to OpenVerse**, expand **Event details** for an
+upcoming or live Mario Kart 8 cup, Mario Kart 8 Deluxe cup or Splatoon 3
+rotation. Choose **Share to OpenVerse** and check the game and public
+audience. Choose **Open composer** to review the event link and write
+a new post. Sign in if asked. Chat messages, room codes and player lists
+stay in Community. Nothing is published until you post on OpenVerse.
+
 In **Help videos**, choose a language to see each guide in that language.
 The first choice follows your device language when available, otherwise
 English. You can change it at any time. On the web and desktop, search
