@@ -514,35 +514,25 @@ still be active.
 
 ### Channels and roles on Switch
 
-After sign-in, **Channels** is selected in the sidebar. Use **Up** and
-**Down** to switch sections. Press **A** or **Right** to enter the list,
-then **Up** or **Down** to browse channels and forums. Press **Left** to
-return to the sidebar. Press **B** there to close Community.
-Press **A** to open a channel. In a forum,
-choose an active discussion and press **A** again. Use **Y** to read a
-message and **A** in a conversation to reply where allowed. Other people
-with access to the channel can read your replies. **B** goes back.
+In Switch test build 11, the sidebar lists your channels. Press **X**
+while the sidebar is focused to switch to direct messages. Press **X**
+again to go back. Use **Up** and **Down** to choose a conversation.
+Its messages appear on the right. Press **A** or **Right** to enter
+the conversation. For a forum channel, choose a discussion first.
+Press **B** to return to the sidebar and **B** there to close Community.
+
+The top entry in each sidebar opens the full list and its controls.
+Use **Channels** for sign-in and alert settings. Use **Direct messages**
+to search your inbox or block a player. In a chat, press **Y** to read
+a message or **A** to write one. Anyone with access to a channel can
+read your replies there.
 
 In the latest Switch build, keep a discussion open to see new replies.
 Community checks for changes when a reply arrives. If the connection
 drops, wait for the discussion to refresh before sending a reply again.
 
-Choose **Roles** in the sidebar. In Switch test build 10, press **L** or
-**R** to jump between groups. From **Consoles**, press **L** once for
-**Community projects** or twice for **Emulators**. Use **Up** and **Down**
-within the list. Press **A** to add or remove a
-console, game, emulator or project. Select **eShop** for app updates.
-**Joined** marks your current choices. Other members can see them.
-Return to **Channels** to reload the list. If a change is unconfirmed,
-reopen Roles and check the selection before trying again.
-
-In the latest Switch test build, open **Updates** to read announcements
-from Pakka. Tags such as **@Switch** and **@eShop** show who the news
-is for. If the names can’t load, you can still read the post. Reopen
-**Updates** to try again. Reading a post won’t change your roles.
-
-For voice rooms, locked or archived discussions and starting new forum
-topics, use the web app.
+Use the full Community app to manage friends, unblock players, choose
+roles, browse Updates, Games and Calendar, or start a forum topic.
 
 ### Reading messages in the private Switch test
 
@@ -570,8 +560,7 @@ Community never resends it automatically.
   the oldest. Closing the applet or ending your session clears all drafts,
   even if you saved your sign-in.
 
-In builds with **Find player**, press **−** in your inbox, Friends, Requests
-or Blocked players. Enter part of a name or player tag to find someone in
+In the **Direct messages** list, press **−** to search your inbox. Enter part of a name or player tag to find someone in
 that list, including people beyond the first 100. You’ll see up to 100
 matches. Press **B** after opening a chat to return to the results.
 Press **−** again to clear the search. Your search stays on your Switch.
@@ -598,24 +587,9 @@ a reason and press **A** to submit or **B** to cancel. A report includes
 the selected message and any attachments, even if the Switch can’t
 display them. Open Community in a browser to check attachments first.
 
-### Friend requests in the private Switch test
-
-From **Channels**, press **Y** for **Friends**, then
-**Y** for **Requests**.
-
-- Press **Y** to add someone by their full player tag.
-- For a request you received, press **A** to accept or **X** to decline.
-- For a request you sent, press **X** to withdraw it.
-
-Check the name and action, then press **A** to confirm or **B** to cancel.
-Withdrawing a request removes it from both lists. Declining a request
-removes it from your list. The sender still sees it as pending.
-If the request changes while you're deciding, check the list again.
-
 ### Testing the Borealis version on Switch
 
-The latest test build follows your Switch theme. Choose **Updates** in
-the sidebar for announcements or **Direct messages** for your inbox.
+The latest test build follows your Switch theme.
 When you open a conversation, the title stays above the messages as you
 scroll. Press **A** to write a reply or **B** to return to the list.
 In builds with message times, the time next to a name is in UTC.
@@ -625,8 +599,8 @@ the full message, including line breaks.
 In Borealis 07 and later, **Reply** marks a reply to another message. Press **Y**
 to read it. If **Show original** appears, press **Y** again to jump to
 the earlier message in the chat. The shortcut is available when both
-messages are on the same page. Attachments and stickers show a count
-alongside any caption. Open Community on your phone or computer to see them.
+messages are on the same page. Each attached picture appears as `[image]` alongside any caption.
+Other attachments and stickers show a count. Open Community on your phone or computer to see them.
 
 In Borealis 08 and later, press **Y** to read a message, then **R** to reply
 directly to it. This works in DMs, text channels and discussions.
