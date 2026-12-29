@@ -518,15 +518,19 @@ still be active.
 
 ### Channels and roles on Switch
 
-Look for **Test 12** in the Switch applet header. The sidebar lists
-your channels. Press **X**
-while the sidebar is focused to switch to direct messages. Press **X**
-again to go back. Use **Up** and **Down** to choose a conversation.
+**OpenPak Chat · Test 13** opens your direct message list. Choose a
+conversation to see its messages. Press **X** with the sidebar focused
+to see Global and the language channels available to you. Press **X**
+again to return to your inbox. Use the full Community app for other
+channels and forums.
+
+**Test 12** opens the wider channel list first. In that version, press
+**X** on the sidebar for direct messages.
+
+In either build, use **Up** and **Down** to choose a conversation.
 Its messages appear on the right. Press **A** or **Right** to enter
-the conversation. In a forum channel, choose a discussion first.
-Press **B** inside a discussion to return to the discussion list.
-Press **B** from the list or a regular chat to focus the sidebar.
-Press **B** there to close Community.
+the conversation. Press **B** in a chat to focus the sidebar and
+**B** there to close the applet.
 
 The top entry in each sidebar opens the full list and its controls.
 Use **Channels** for sign-in and alert settings. Use **Direct messages**
@@ -628,8 +632,8 @@ automatically. Closing Community or signing out clears unsent drafts.
 
 For the calendar and game library, open Community on the web.
 
-Keep a backup of your working
-GameShare folder. Install the entire test folder together, including its
+Chat and the older Rewards test both replace GameShare. Installing one
+replaces the other. Keep a backup of your working GameShare folder. Install the entire test folder together, including its
 graphics files. If it opens to a blank screen, restore the complete backup
 before trying again. You do not need to remove your saved sign-in.
 
