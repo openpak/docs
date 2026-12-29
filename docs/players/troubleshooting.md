@@ -1137,6 +1137,11 @@ Zombies walk slowly and can pause between swings. If you see a hit
 from a distance, check for nearby archers or quill rats. A clip that
 shows the approach and your life orb helps us check the timing.
 
+If the entire game is silent in Harbor on desktop, close the game and
+check **Audio** in Harbor’s settings. If **Output Engine** is set to
+**Null**, choose **SDL3** if available and start the game again.
+Null turns off all game audio, including menu sounds.
+
 If only some sounds are missing, open **Options** and select **Audio**.
 Check **Sound** and **Sound Effects**, then check **Monsters** for enemy
 sounds and **Items** for drops. If a drop seems silent, tell us which
