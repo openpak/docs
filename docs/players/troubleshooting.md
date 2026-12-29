@@ -89,6 +89,11 @@ you when a wall blocks its view of someone closer. If a monster stays
 still after you return to an area, mention who was on each side of the
 wall and whether anyone could see it attack.
 
+When you sidestep, a monster taking a long way around a barrier should
+keep moving instead of pacing back and forth. If a passage opens, it
+can turn toward you. If it keeps doubling back, include a screenshot
+with the map open and mention whether you were moving or standing still.
+
 In crowded passages, monsters can move closer while other enemies
 block the way. They may wait for an opening. If an enemy stays still
 after the way clears, include its name and location in your report.
