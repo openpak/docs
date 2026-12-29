@@ -819,6 +819,10 @@ If you disconnect while dropping an item or gold, rejoin with the same
 character and check your inventory and belt before trying again. Other
 players can pick up the drop once it appears on the ground.
 
+If enemies freeze when someone drops loot, include the area, the item
+or gold amount and the approximate time in your report. Mention whether
+other players saw the pause too.
+
 If the server restarts during a drop, it can restore an item or gold
 that hadn’t yet been released for pickup. Check the original stash tab
 if you dropped the item from there. Once the drop is available to other
