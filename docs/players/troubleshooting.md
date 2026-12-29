@@ -32,8 +32,8 @@ without needing server logs:
 character list and can no longer join games. Use a regular character to test
 combat or report a problem.
 
-In Harbor, large shapes can block your view when you enter or rejoin
-a game. Hold **ZL** and press **Minus** during play to switch to legacy
+In Harbor, large shapes can block your view in both offline and online
+games. Hold **ZL** and press **Minus** during play to switch to legacy
 graphics. You may need to repeat this after joining another game.
 The character selection screen may still look distorted.
 
@@ -58,7 +58,8 @@ is selected instead.
 To drop a stack of arrows or a Tome of Town Portal, highlight it in
 your backpack and press **Y**. Close the inventory and hold **L** to
 find it. After picking it up, highlight it in your backpack to check
-the number of arrows or scrolls.
+the number of arrows or scrolls. You can also press **Y** to drop
+equipped arrows or a stack you’re holding on the cursor.
 
 If you return to the character list unexpectedly and can’t rejoin,
 close the game completely. Wait 30 seconds, then reopen it and try
@@ -829,6 +830,11 @@ rejoining. Finish placing it before switching characters.
 If an extra icon follows your cursor or the **Place** prompt is missing,
 leave and rejoin before trying again. Check the original shared page first.
 You can also hold **Y** to move an item directly to your backpack.
+
+If you pick up a scroll or potion and place it over an occupied belt
+slot, check your cursor for the item you replaced. Choose where to put
+it before closing the menu. If you disconnect during a swap from Shared,
+check your backpack first. If it was full, check the original shared tab.
 
 When testing a quick move between your belt and a shared tab, stand
 beside the stash and leave an empty space for the potion. Check the
