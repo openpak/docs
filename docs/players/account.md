@@ -166,6 +166,11 @@ controls, wait until the account switch finishes before choosing a status.
 If you switch players while the menu is open, reopen it to change the
 new player's status.
 
+In Linux builds with connection checks, **Status** and **Mark All Inbox Read**
+are unavailable while chat reconnects. Once connected, reopen the tray menu
+and choose the action again. A read confirmation left open before the
+disconnect won’t mark anything as read.
+
 In the Linux build with the active account indicator, the tray dot
 follows the player currently signed in. Turn on both desktop notifications
 and the unread badge in **Settings → Notifications**. An unread chat or
