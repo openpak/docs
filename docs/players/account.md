@@ -309,7 +309,14 @@ In builds with the new **Calendar**, choose a day on the month grid to see
 scheduled events in your local time. Dots mark days with events. Choose
 **Today** to return to the current date. On Android and Linux you can
 filter by game. Look beside the month on a wide screen or below it on a
-phone for times and event details. On an empty day, **Next event** jumps
+phone for times and event details.
+
+Choose **Splatoon 3** and open **Stage rotation** to see the battle types,
+rules and stage pairs. For example, check **Anarchy (Open)** to see which
+two stages you can play with friends. A new stage may show a number until
+its name is available. Choose **View OpenSplat schedule** for more times.
+
+On an empty day, **Next event** jumps
 to the next scheduled date if one is available. Pakka automatically refreshes
 the schedule. If the last schedule check is more than 15 minutes old or
 the schedule can't load, choose **Retry**. Previously loaded times may
