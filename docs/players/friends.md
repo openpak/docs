@@ -239,7 +239,8 @@ lobby summary in other clients only covers public rooms.
 
 In **Calendar**, choose a date in the month grid for that day’s agenda.
 Select an event to see its full details and available actions. Times follow
-your device’s time zone.
+your device’s time zone. On Android, press Back once to return to the day
+and again to see the month. Your date and game filter stay selected.
 
 For a Mario Kart cup, open **Event details** and check whether it says
 **Wii U** or **Switch**. The same cup can have a different tournament code
