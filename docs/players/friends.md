@@ -218,6 +218,12 @@ appear by the composer. Scroll up for earlier messages. Choose **Share** on
 a message to send a link and optional note to another channel. Select the
 preview to see the original, then **Latest** to return to current messages.
 
+Open **Calendar** and choose **Subscribe to all games** on the website
+or desktop, or **Subscribe** in the Android test build. Turn on
+**15-minute reminders** if you'd like them, then choose **Copy link**.
+The link includes all games even when you're viewing just one. If your
+device blocks copying, select and copy the link yourself.
+
 To follow the whole schedule, choose **Subscribe by URL** in your calendar
 app and paste `https://openpak.org/calendar.ics`. For reminders 15 minutes
 before future events, use `https://openpak.org/calendar.ics?reminder=15`
