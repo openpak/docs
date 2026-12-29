@@ -421,7 +421,8 @@ If the game stops responding and disconnects you, start or join a new game
 with the same character. Check your inventory before continuing. Progress
 since the last save may be lost.
 
-A burst of movement or inventory changes can take time to catch up.
+You can keep moving while the game saves a pickup or a change to your
+backpack. Dropping an item or moving it to Shared can still take time.
 Wait for the game to respond before repeating a drop or transfer.
 If the delay returns, include the time and time zone, what you were
 doing, and whether other players could still move in your report.
