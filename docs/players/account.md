@@ -126,6 +126,15 @@ The unread dot keeps the message count private. If you have several
 accounts, the tray numbers them. The voice disconnect option leaves
 out the channel name.
 
+In the Linux build with the active account indicator, the tray dot
+follows the player currently signed in. Turn on both desktop notifications
+and the unread badge in **Settings → Notifications**. An unread chat or
+a friend request can light the dot while the window is hidden. Muted chats
+stay quiet, even for mentions. Do Not Disturb and losing your connection
+hide the dot without marking anything read. Reading the last unread chat
+on another device clears the dot once Community catches up, unless a
+friend request is still waiting.
+
 If the tray shows **Mark All Inbox Read**, select it to bring Community
 back and mark unread chats in your inbox as read. This affects your
 other devices too. Choose **Cancel** to keep your unread markers.
