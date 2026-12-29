@@ -70,6 +70,11 @@ If your character snaps back near a wall or doorway, move onto open
 ground and try again. If it keeps happening, include the area name,
 a map screenshot and the direction you were moving in your report.
 
+Enemies can attack as soon as you enter an area. If you lose life
+before you see a swing or hear an attack, mention how you entered,
+which area you reached and whether the hit killed your character.
+A short clip starting before the area change helps.
+
 When you return to an area in the same game, surviving monsters
 should still be there. Some regain health while you're away. Bodies
 can decay, and shamans can raise fallen allies. Starting a new game
