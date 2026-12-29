@@ -660,6 +660,23 @@ replaces the other. Keep a backup of your working GameShare folder. Install the 
 graphics files. If it opens to a blank screen, restore the complete backup
 before trying again. You do not need to remove your saved sign-in.
 
+### Restoring GameShare after testing Chat
+
+The standalone Chat test replaces GameShare. The optional HOME artwork
+labels the button **OpenPak Chat**. The app can still be installed if
+the button says **GameShare** or **Rewards**.
+
+Before installing, back up the entire GameShare folder and any existing
+OpenPak HOME artwork. If the folder was absent, make a note of that.
+Keep the test files separate from any other replacement.
+
+Choosing **Nintendo** in Setup removes OpenPak branding. It leaves a
+separately installed Chat test in place. To undo the test, turn off the
+Switch, move the test folder off the SD card and put your original folder
+back if you had one. Leave the slot empty if it was empty before. Only
+restore OpenPak artwork if you are staying in OpenPak mode. Restart and
+check what the button opens. Virtual Game Cards is unchanged.
+
 ### If Community stops opening on Switch
 
 Save your game before testing. If the screen stays blank, note the last
