@@ -449,10 +449,16 @@ In the latest Switch build, keep a discussion open to see new replies.
 Community checks for changes when a reply arrives. If the connection
 drops, wait for the discussion to refresh before sending a reply again.
 
-Choose **Roles** in the sidebar. Press **A** to add or remove
-a console or game. **Joined** marks your current choices. Other members
-can see them. Return to **Channels** to reload the list. If a change is
-unconfirmed, reopen Roles and check the selection before trying again.
+Choose **Roles** in the sidebar. Press **A** to add or remove a
+console, game, emulator or project. Select **eShop** for app updates.
+**Joined** marks your current choices. Other members can see them.
+Return to **Channels** to reload the list. If a change is unconfirmed,
+reopen Roles and check the selection before trying again.
+
+In the latest Switch test build, open **Updates** to read announcements
+from Pakka. Tags such as **@Switch** and **@eShop** show who the news
+is for. If the names can’t load, you can still read the post. Reopen
+**Updates** to try again. Reading a post won’t change your roles.
 
 For voice rooms, locked or archived discussions and starting new forum
 topics, use the web app.
