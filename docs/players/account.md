@@ -54,6 +54,11 @@ player should sign in and enable notifications for their own account.
 After that, a delayed sign-out request from the previous account can’t
 switch off alerts for the new player.
 
+In newer Android Companion builds, turning alerts off stops notification
+taps from opening your inbox straight away. If you just enabled alerts,
+signing out can take a few seconds. Stay connected until sign-out finishes
+so Companion can remove the phone from your account’s alert list.
+
 Look for two overlapping speech bubbles in newer Android and Linux test
 builds of **OpenPak Community**. If you also have the standard Fluxer app,
 open **OpenPak Community** to sign in with your OpenPak account.
