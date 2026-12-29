@@ -597,7 +597,11 @@ inbox. Press **L** or **R** to move between unread chats. Press **A** to
 open one and **B** to return to the same conversation in the list. The
 unread count covers only the conversations in this list.
 
-**New** in your inbox means a conversation has unread messages. If you
+In **Test 17**, a dot beside a friend's name means you have unread
+messages. The dots update while you read another chat. Return to
+**Direct messages** to refresh the list and see new conversations.
+
+Look for **Unread** in your inbox (**New** on earlier builds). If you
 read a chat on your phone, give the Switch a moment to refresh. After
 reconnecting, the Switch gives priority to the read status of recent
 direct messages, even when you follow many channels.
