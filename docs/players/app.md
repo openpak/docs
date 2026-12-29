@@ -300,7 +300,11 @@ are separate.
 
 Push notifications require a configured app build and server. When available,
 turn on **Push notifications** under **Account** and allow notifications on your
-phone. Friend requests, invitations and new messages sent from the website or app
+phone. If you declined the Android prompt, allow notifications for OpenPak
+Companion in your phone settings, then turn on **Push notifications** again.
+Community and Companion have separate notification permissions.
+
+Friend requests, invitations and new messages sent from the website or app
 can trigger alerts. Message alerts omit the sender and message text. If the switch
 is absent, check for updates inside the app. Public builds currently ship without
 push delivery.
