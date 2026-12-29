@@ -681,6 +681,11 @@ to see Global and the language channels available to you. Press **X**
 again to return to your inbox. Use the full Community app for other
 channels and forums.
 
+In **Test 23**, highlight a conversation or message to see the player’s
+profile picture. If the picture fails to load, leave the row selected
+for 30 seconds to let Chat try again. When a refreshed conversation or
+inbox includes a changed picture, Chat updates it without a restart.
+
 In **Test 16**, press **Y** on **Direct messages** to start a chat
 with a friend who isn't in your inbox. Press **−** to search by name
 or tag. Choose a friend and press **A** to open the chat, or **B** to
