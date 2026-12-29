@@ -114,11 +114,14 @@ Next time, extract the new download and run
 chatting. When ready, choose **Quit** from the tray and open Community
 from the app menu again.
 
-In newer Linux test builds, the first time you close the window with a
-system tray available, choose **Keep running** or **Quit now**. If you
-choose **Keep running**, future closes hide the window. Use the OpenPak
-tray icon to return or quit. Turn off **Close to tray** in Desktop settings
-to exit on close. Without a tray, closing the window exits Community.
+The first time you close the window with **Close to tray** enabled,
+Community asks whether to keep running. Choose **Keep running** to
+remember that choice on this computer. Choose **Quit now** to exit just
+this time, or choose **Cancel** to keep the window open.
+
+To return, use the OpenPak tray icon or launch **OpenPak Community**
+again from the app menu. Choose **Quit** in the tray to exit completely.
+Turn off **Close to tray** in Desktop settings to exit on every close.
 
 In the Linux test build with tray shortcuts, right-click the OpenPak icon
 and choose **Updates** or **Direct Messages** to open that section.
