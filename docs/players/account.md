@@ -130,7 +130,8 @@ picture, including the one OpenPak assigned when you joined. Changing
 your picture in either app updates both. Choose a PNG or JPEG up to
 4 MiB. Removing your picture in Community restores your original
 OpenPak character. Changes may take time to reach every device.
-Community checks pictures in batches and picks up where it left off after
+Community checks recent picture changes first, then works through the rest
+of the member list in batches. It picks up where it left off after
 a restart. If your picture did not come through when you joined, Community
 automatically retries it alongside new members’ pictures. You do not need
 to upload it again.
