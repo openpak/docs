@@ -636,6 +636,17 @@ still be active.
 
 ### Channels and roles on Switch
 
+**Avoid the website tests on Switch.** In **Browser test 2**, choose
+**Open Chat**. Opening the website can crash the console. **Direct browser
+test 3** opens the website automatically and can freeze the console,
+including the HOME button.
+
+If the console is frozen, hold the POWER button for at least 12 seconds
+until it turns off. Unsaved progress may be lost. Before opening Chat
+again, restore your backup of the regular OpenPak Chat build or reinstall
+it from the original Chat package. Leave your account and saved games in
+place. The regular build opens **Direct messages** after sign-in.
+
 **OpenPak Chat** opens your direct message list in Test 13 and later. Choose a
 conversation to see its messages. Press **X** with the sidebar focused
 to see Global and the language channels available to you. Press **X**
@@ -708,16 +719,6 @@ newest first. It highlights the most recent unread chat when you open the
 inbox. Press **L** or **R** to move between unread chats. Press **A** to
 open one and **B** to return to the same conversation in the list. The
 unread count covers only the conversations in this list.
-
-If you have **Browser test 2**, choose **Open Chat**. Avoid the website
-test. Opening it has caused a console crash.
-
-**Direct browser test 3** is an optional troubleshooting build. It opens
-the Community website immediately and replaces the normal Chat menu while
-installed. Save your progress and close any game first. The console may
-need a restart. Check whether the OpenPak sign-in page appears and close
-the browser without signing in. Restore the regular Chat build to use
-your DMs and channels again.
 
 In **Test 17**, a dot beside a friend's name means you have unread
 messages. The dots update while you read another chat. Return to
