@@ -428,7 +428,8 @@ Look for a Fallen Shaman if defeated Fallen keep getting back up.
 If a shaman comes into view near a body, watch whether it starts
 casting before the Fallen gets up. If the Fallen appears twice or
 gets up without a cast, try to include both enemies in your clip.
-Tell us whether you heard the spell.
+A raised Fallen now pauses briefly before its first swing. Tell us
+if you took damage as it appeared or heard no spell sound.
 The shaman can back away when you get close and throw firebolts from
 a distance. Take it down first. Killing a raised Fallen again gives
 no extra experience or loot.
