@@ -169,6 +169,8 @@ reach both the individual project and **Community Emulators**. Choose
 **Community Emulators** to get release alerts for community builds of
 Switch emulators on desktop, Android and Apple devices. These releases
 mention the collection once. Corrections do not send another role alert.
+If a role closes to new selections, Pakka pauses announcements tagged
+for that audience. Check **Roles** to see which choices are available.
 
 Other members can see your roles. You can change them at any time.
 
