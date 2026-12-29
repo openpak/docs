@@ -226,7 +226,9 @@ the next time you open Updates on any of these devices. If saving fails,
 try again when you’re connected. Existing members won’t get a new greeting.
 
 In Community, check **📡・status** for network health and **lobbies**
-for occupied public rooms by game. Pakka updates the same cards about
+for occupied public rooms by game. The Lobbies view shows how many seats
+are taken across each game’s public rooms. A full bar means all reported
+seats are taken. You still join in the game. Pakka updates the same cards about
 once a minute. Check the time at the bottom of the card. If some servers
 aren’t responding, there may be more rooms than the card shows. Private
 rooms, player names and room codes stay off the card.
