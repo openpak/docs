@@ -53,6 +53,10 @@ the banner leaves the message unread. When several friends message you
 at once, one banner can cover several chats. Open the inbox to see all
 unread conversations. Do Not Disturb silences the banner.
 
+Choose **Do Not Disturb** in Community to pause new friend message alerts
+in Companion and on Switch. You can still read your chats. Changing your
+status does not mark messages as read or withdraw an alert already sent.
+
 Alerts hide names and message text. Muted chats and players blocked
 by either person in OpenPak or Community
 do not trigger alerts. When a timed mute ends, new messages can trigger
@@ -559,6 +563,8 @@ checks the player again before sending each preview and skips pending
 previews if the player changes or signs out. Keep file sharing
 off while playing.
 
+Community’s **Do Not Disturb** also pauses these friend alerts. The
+separate OpenPak chat service keeps its own notification settings.
 If you mute a conversation for a set time, new messages can trigger
 alerts again after the mute ends. Messages sent while it was muted
 won’t trigger a late alert.
