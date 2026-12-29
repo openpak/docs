@@ -799,6 +799,9 @@ your personal stash. Seeing the Shared tab does not mean you have access.
 Test with a spare item and check where it lands after you rejoin.
 Check the prompt before holding **Y**. It should say **Move to Shared**.
 If it says **Move to Private**, the item will go to your personal stash.
+If you moved gear from Shared to the same spot in your personal stash,
+select it again there before equipping, swapping or dropping it. A delayed
+button press from the old tab should leave it in place.
 For manual transfers, stand beside the stash, pick up a spare item with
 **A**, select an empty space on the destination page and press **A** again.
 If you disconnect while holding an item, check its original space after
