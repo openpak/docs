@@ -228,12 +228,16 @@ try again when you’re connected. Existing members won’t get a new greeting.
 Open **Lobbies** in OpenPak Community on desktop or Android to see how many
 players are connected to the network and how many occupied game sessions
 are reporting. Each card shows one session, its game, player count and
-capacity. Search by game, filter for open seats or show sessions with friends.
+capacity. On the web, desktop and Android (test build 3199 or later), cards
+also show how many seats are open or whether the room is **Full**.
+Open seats don’t grant access to a private room.
+
+Search by game, filter for open seats or show sessions with friends.
 Public rooms stay public. A private room still says **Private** when a
 visible friend is there. Expand the card to see which friends are playing.
 Other players stay anonymous. You still join in the game.
 
-On the web, on desktop and in Android test build 3196, choose **Public only** to hide private rooms.
+On the web, on desktop and in Android test build 3196 or later, choose **Public only** to hide private rooms.
 Combine it with **Open seats only** to find public sessions with space.
 **Clear filters** resets the search and all three filters. Hiding the tab or minimizing the app
 pauses updates and hides room details. When you return to the same dashboard,
