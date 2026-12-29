@@ -342,6 +342,17 @@ a different network. Only after launch approval, clear the address and
 set `COMMUNITY_ROUTE=public`. To roll back, clear both route settings,
 restart the website and verify discovery returns 410 again.
 
+For staff-reviewed Community bulletins, enable Pakka’s announcement
+category and run one publisher with persistent storage. Set
+`PAKKA_COMMUNITY_BULLETIN_TARGET=fluxer` with the HTTPS Fluxer origin,
+bot token, guild and Updates channel configured. Deny everyone permission
+to send in that channel and allow Pakka to post. Have one administrator
+draft and another review the destination and audience. Start each bulletin
+at revision 1. Corrections edit the original message without notifying
+roles again. If a create request loses its confirmation, check the channel
+and reconcile the receipt before retrying. Changing the destination
+requires fresh review. Leaving the setting unset preserves the chat backend.
+
 Super Mario Maker 2 stores maker follow relationships in `smm2.follows`
 when PostgreSQL is configured. The service creates the table at startup.
 Erasing either maker removes the relationship.
