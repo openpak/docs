@@ -358,6 +358,11 @@ See [cloud saves](../cloud-saves.md) for managing your uploaded saves.
 
 ## OpenPak eShop: HOME Menu (NSP) vs Homebrew Menu (NRO)
 
+[Browse the OpenPak eShop catalogue](https://openpak.org/eshop) to search for
+Switch apps, check the latest version and read available release notes. Pakka’s
+eShop updates in Community link directly to the featured apps. Install or update
+an app from the OpenPak eShop on your Switch.
+
 Starting with **OpenPak Switch Patcher v0.6.1**, you can choose how to install supported homebrew
 apps right from the **OpenPak eShop**:
 

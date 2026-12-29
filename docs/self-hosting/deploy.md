@@ -363,6 +363,12 @@ announce increases to published versions, grouping simultaneous updates
 into one notification. New listings do not trigger this alert. The
 Discord mirror skips new eShop update copies while this source is active.
 
+For the linked Switch catalogue, configure the website with the same store
+using `STORE_ADMIN_URL` and `STORE_ADMIN_KEY` (defaults to `NX_INTERNAL_KEY`).
+The public `/eshop` page lists published apps with version labels and filtered
+release excerpts. It caches the public fields for up to one minute. Pakka links
+to `https://openpak.org/eshop` so check the destination before enabling delivery.
+
 Super Mario Maker 2 stores maker follow relationships in `smm2.follows`
 when PostgreSQL is configured. The service creates the table at startup.
 Erasing either maker removes the relationship.
