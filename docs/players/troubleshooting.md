@@ -84,6 +84,11 @@ If an area is too crowded for your companions to enter with you,
 wait for space to clear and try again. When pushing enemies back,
 remember that a wall or a tight corner can stop them.
 
+If you’re playing with friends or companions, a monster may turn toward
+you when a wall blocks its view of someone closer. If a monster stays
+still after you return to an area, mention who was on each side of the
+wall and whether anyone could see it attack.
+
 In crowded passages, monsters can move closer while other enemies
 block the way. They may wait for an opening. If an enemy stays still
 after the way clears, include its name and location in your report.
