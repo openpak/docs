@@ -156,6 +156,12 @@ The unread dot keeps the message count private. If you have several
 accounts, the tray numbers them. The voice disconnect option leaves
 out the channel name.
 
+Choose **Status** in the tray to set **Do Not Disturb** or change how
+you appear to friends. In Linux builds with player-specific status
+controls, wait until the account switch finishes before choosing a status.
+If you switch players while the menu is open, reopen it to change the
+new player's status.
+
 In the Linux build with the active account indicator, the tray dot
 follows the player currently signed in. Turn on both desktop notifications
 and the unread badge in **Settings → Notifications**. An unread chat or
