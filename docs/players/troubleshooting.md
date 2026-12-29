@@ -399,6 +399,10 @@ no extra experience or loot.
 In Act II, take out Greater Mummies before fighting the skeletons and
 zombies nearby. Otherwise the mummies can raise them again.
 
+Fallen sometimes pause between swings, even at close range. They
+attack more often on Nightmare and Hell. If a whole group stops
+moving, note whether you can still take damage and pick up loot.
+
 Fallen can scatter when a nearby monster dies. Some wounded enemies
 also try to get away. Watch for them to sidestep along a wall or fight
 back when cornered. If one stands still in the open, mention any cold
