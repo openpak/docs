@@ -811,6 +811,11 @@ When testing **Equip** from Shared, stay beside the stash and leave
 room in your backpack for the gear you’re replacing. If the item
 stays on your cursor, place it in your backpack and equip it there.
 
+If a two-handed weapon replaces both items in your hands, leave room
+for both on the current shared tab when using quick equip. If you pick
+up the weapon first or take it from last season’s stash, leave room for
+both items in your backpack instead.
+
 Check the prompt on equipped gear. Hold **A** for **Unequip** to move
 it to your backpack. When **Move to Shared Stash** is shown, hold **Y**
 to send it to the selected shared tab.
