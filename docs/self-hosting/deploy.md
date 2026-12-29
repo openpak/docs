@@ -353,6 +353,16 @@ roles again. If a create request loses its confirmation, check the channel
 and reconcile the receipt before retrying. Changing the destination
 requires fresh review. Leaving the setting unset preserves the chat backend.
 
+For eShop notifications independent of Discord, configure the internal
+store API, the announcement category and a single persistent Pakka
+publisher. Set `PAKKA_FLUXER_ESHOP_SOURCE=catalog` and configure the
+Fluxer Updates channel, guild, bot and optional member role named
+`eShop`. The role ID is required for catalogue delivery. The first
+successful scan records current versions silently. Subsequent scans
+announce increases to published versions, grouping simultaneous updates
+into one notification. New listings do not trigger this alert. The
+Discord mirror skips new eShop update copies while this source is active.
+
 Super Mario Maker 2 stores maker follow relationships in `smm2.follows`
 when PostgreSQL is configured. The service creates the table at startup.
 Erasing either maker removes the relationship.
