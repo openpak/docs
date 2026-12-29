@@ -311,7 +311,9 @@ stay in Community. Nothing is published until you post on OpenVerse.
 In Calendar, choose **Cup results** to open [Weekend Cups](https://kart.openpak.org/cups)
 and choose **View standings** for your game. Mario Kart 8 on Wii U
 and Mario Kart 8 Deluxe on Switch have separate leaderboards, even
-when the cup names match. Choose **Write a recap on OpenVerse** to
+when the cup names match. Choose **Open the original cup discussion**
+to revisit Pakka’s announcement. The old code has expired. If the post
+is unavailable, you can still check the standings. Choose **Write a recap on OpenVerse** to
 start a public draft with the cup link. If you’re looking at an older
 season, return to the current cup page first.
 
