@@ -146,6 +146,10 @@ On Linux, if Community can’t find a system tray, closing the window
 exits the app even if you previously chose **Keep running**. Minimize
 the window instead if you want to stay connected.
 
+In Linux test builds with wake support, Community checks the chat connection
+when your computer wakes, even while the window is hidden. If Wi-Fi is still
+connecting, give it a moment to come back before checking for new messages.
+
 In the Linux test build with tray shortcuts, right-click the OpenPak icon
 and choose **Updates** or **Direct Messages** to open that section.
 The unread dot keeps the message count private. If you have several
