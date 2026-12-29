@@ -366,6 +366,13 @@ alert, turn on **Settings → Notifications → Message previews**. This applies
 to every account in Community on this device. Check your Android lock
 screen settings before enabling previews.
 
+To pause message alerts entirely, turn off notifications for Community
+in Android settings. While they're off, Community skips new message
+previews and leaves those messages out of its alert history. You can
+still read them in chat. If you use two accounts in the same channel,
+a new alert for one account can replace the other's alert. Their
+messages stay separate.
+
 Turning previews off clears current Community alerts. It can't erase
 earlier alerts from Android's notification history. This setting leaves
 incoming calls and banners inside the app unchanged.
