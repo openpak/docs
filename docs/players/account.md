@@ -632,6 +632,14 @@ automatically. Closing Community or signing out clears unsent drafts.
 
 For the calendar and game library, open Community on the web.
 
+The optional **Chat + Rewards** test opens one app at a time from
+**GameShare**. Open it normally for Chat. For Rewards, hold **ZL** and
+**ZR** together while opening GameShare and keep holding them until the
+app appears. Close the app before switching. Check the player name
+before claiming or spending points. Use **Switch Profile** if Rewards
+shows another player. This test leaves Virtual Game Cards unchanged.
+The shortcut still needs testing on a console.
+
 Chat and the older Rewards test both replace GameShare. Installing one
 replaces the other. Keep a backup of your working GameShare folder. Install the entire test folder together, including its
 graphics files. If it opens to a blank screen, restore the complete backup
