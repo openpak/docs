@@ -126,6 +126,12 @@ The unread dot keeps the message count private. If you have several
 accounts, the tray numbers them. The voice disconnect option leaves
 out the channel name.
 
+If the tray shows **Mark All Inbox Read**, select it to bring Community
+back and mark unread chats in your inbox as read. This affects your
+other devices too. Choose **Cancel** to keep your unread markers.
+If you previously chose **Don't ask me again**, the change happens
+immediately. The shortcut is disabled while you're signed out.
+
 The private Linux test installer can keep one previous version of
 Community. To go back after an update, quit Community from the tray.
 In the newer download’s extracted folder, run
