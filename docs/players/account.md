@@ -44,7 +44,9 @@ at once, one banner can cover several chats. Open the inbox to see all
 unread conversations. Do Not Disturb silences the banner.
 
 Alerts hide names and message text. Muted chats and blocked players
-do not trigger alerts. Alerts while Companion is closed require phone
+do not trigger alerts. When a timed mute ends, new messages can trigger
+alerts again. Messages sent during the mute stay quiet, even if they’re
+still unread. Alerts while Companion is closed require phone
 notifications to be enabled on both your device and the service.
 
 Look for two overlapping speech bubbles in newer Android and Linux test
@@ -415,6 +417,10 @@ The test follows the player using the game. It skips alerts when it
 cannot tell which player is active or when several players are active.
 Anyone looking at the screen can see that a new message arrived. The
 alert hides the sender and message. Keep file sharing off while playing.
+
+If you mute a conversation for a set time, new messages can trigger
+alerts again after the mute ends. Messages sent while it was muted
+won’t trigger a late alert.
 
 After starting a game, allow time for the first check. It ignores older
 messages. Ask a friend to send a new direct message and leave it unread.
