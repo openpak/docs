@@ -11,6 +11,12 @@
 
 **New this week** shows courses uploaded in the past seven days. **Trending** ranks courses by increases in recorded plays today and the previous six days in UTC. The first time OpenMaker sees a course, it saves the play count as a starting point. A course with many lifetime plays can be absent from Trending. The counts on course cards are lifetime totals.
 
+## Share a course in Community
+
+Open a course and expand **Share in OpenPak Community**. Choose **Copy course details** or select and copy the text yourself. Paste it into a channel or direct message in [Community](account.md#sign-in-to-openpak-community). Add a question or suggest a time to play, then send it when you’re ready.
+
+The text includes the game, course ID and a link. The preview can also show the maker and course artwork. Open the link to check the current listing. Courses from **History** are marked **Archive only** and cannot be played.
+
 ## Save a course
 
 Sign in with your [OpenPak account](account.md), open a course and choose **Add to favourites**. Find it again in [Library](https://maker.openpak.org/library). Use **Remove from favourites** on the course page to undo it. Your list is private. Saving a course leaves its in-game rating unchanged.
