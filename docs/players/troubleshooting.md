@@ -829,6 +829,10 @@ If holding **Y** leaves arrows equipped, tap **A** to return them to
 your backpack. Select the arrows there and hold **Y** to move them to
 Shared. When reporting a failed move, include the tab and button you used.
 
+Before switching to a smaller belt, leave one backpack space for each
+potion in the rows you’ll lose. If the old belt goes into your backpack,
+it needs two spaces side by side. If there isn’t room, the belt stays on.
+
 If you’re moving an equipped belt to Shared, leave room for the belt
 on the selected tab and space in your backpack for the extra potions.
 If the move fails, take the belt off first and move it from your bag.
