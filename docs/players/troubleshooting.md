@@ -807,6 +807,10 @@ beside the stash and leave an empty space for the potion. Check the
 belt and the selected tab after you rejoin. You can take potions from
 last season’s tabs, but you can’t put them back there.
 
+When testing **Equip** from Shared, stay beside the stash and leave
+room in your backpack for the gear you’re replacing. If the item
+stays on your cursor, place it in your backpack and equip it there.
+
 If you’re testing a swap with a potion you picked up from Shared, check
 the original space for the potion that was on your belt. For a potion
 from last season, pick an empty belt slot instead.
