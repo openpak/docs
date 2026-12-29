@@ -363,6 +363,15 @@ announce increases to published versions, grouping simultaneous updates
 into one notification. New listings do not trigger this alert. The
 Discord mirror skips new eShop update copies while this source is active.
 
+For Community dashboards, configure Pakka’s numeric `PAKKA_FLUXER_STATUS`,
+`PAKKA_FLUXER_LOBBIES` or `PAKKA_FLUXER_ALERTS` channel IDs. Append
+`_MESSAGE` to each setting name for the corresponding existing Pakka card
+ID to restrict refreshes to that message. Alerts require a private channel
+and configured admin and developer roles. Keep the website’s authenticated
+`GET /internal/community/lobby-board` on the internal network. It uses
+`COMMUNITY_LOBBY_URLS` and `NX_INTERNAL_KEY` to count public occupancy
+without requesting player inspection or restricted room access.
+
 For calendar subscriptions, mount Pakka’s `PAKKA_COMMUNITY_CALENDAR_DIR`
 read-only at `web/static/announce/community` in the website container.
 Pakka writes `calendar.json` every five minutes. Upgrade the publisher first

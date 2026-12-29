@@ -218,6 +218,12 @@ appear by the composer. Scroll up for earlier messages. Choose **Share** on
 a message to send a link and optional note to another channel. Select the
 preview to see the original, then **Latest** to return to current messages.
 
+In Community, check **📡・status** for network health and **lobbies**
+for occupied public rooms by game. Pakka updates the same cards about
+once a minute. Check the time at the bottom of the card. If some servers
+aren’t responding, there may be more rooms than the card shows. Private
+rooms, player names and room codes stay off the card.
+
 For a Mario Kart cup, open **Event details** and check whether it says
 **Wii U** or **Switch**. The same cup can have a different tournament code
 on each console. Choose **Copy Wii U code** or **Copy Switch code** to
