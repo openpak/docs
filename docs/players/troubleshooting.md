@@ -95,9 +95,10 @@ still after you return to an area, mention who was on each side of the
 wall and whether anyone could see it attack.
 
 When you sidestep, a monster taking a long way around a barrier should
-keep moving instead of pacing back and forth. If a passage opens, it
-can turn toward you. If it keeps doubling back, include a screenshot
-with the map open and mention whether you were moving or standing still.
+keep moving. If a passage opens, it can turn toward you. If an enemy
+keeps taking the same two steps back and forth while you stand still,
+try moving to one side. Include a screenshot with the map open and
+mention whether it followed you or other enemies blocked its path.
 
 In crowded passages, monsters can move closer while other enemies
 block the way. They may wait for an opening. If an enemy stays still
