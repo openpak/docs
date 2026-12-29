@@ -647,6 +647,12 @@ again, restore your backup of the regular OpenPak Chat build or reinstall
 it from the original Chat package. Leave your account and saved games in
 place. The regular build opens **Direct messages** after sign-in.
 
+For a clean startup test, save your game and exit FTPd completely before
+opening **OpenPak Chat** from HOME. If Chat freezes, note the last screen
+you saw. After restarting, leave Chat closed until you have collected
+the startup log. Test 20 also keeps the previous launch log. Share only
+these logs with support, never your saved sign-in files.
+
 **OpenPak Chat** opens your direct message list in Test 13 and later. Choose a
 conversation to see its messages. Press **X** with the sidebar focused
 to see Global and the language channels available to you. Press **X**
