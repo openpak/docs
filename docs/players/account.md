@@ -416,7 +416,9 @@ to save your sign-in if needed. When **DM alerts off** appears, press
 The test follows the player using the game. It skips alerts when it
 cannot tell which player is active or when several players are active.
 Anyone looking at the screen can see that a new message arrived. The
-alert hides the sender and message. Keep file sharing off while playing.
+Community alert hides the sender and message. The separate OpenPak chat
+service can show a sender and a short message preview. Keep file sharing
+off while playing.
 
 If you mute a conversation for a set time, new messages can trigger
 alerts again after the mute ends. Messages sent while it was muted
