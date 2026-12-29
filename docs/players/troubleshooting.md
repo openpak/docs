@@ -60,11 +60,11 @@ your backpack and press **Y**. Close the inventory and hold **L** to
 find it. After picking it up, highlight it in your backpack to check
 the number of arrows or scrolls.
 
-If loading stops and you return to your character list, wait 30 seconds
-before trying the same character again. This gives the previous game
-time to release your character. If joining still fails, close the game
-completely and reopen it. If the connection drops again, include the
-time and whether you saw the loading screen in your report.
+If you return to the character list unexpectedly and can’t rejoin,
+close the game completely. Wait 30 seconds, then reopen it and try
+the same character. A previous game can keep your character busy for
+up to two minutes if the connection stays open. If the problem repeats,
+include the time, the area and whether you saw a loading screen.
 
 If your character snaps back near a wall or doorway, move onto open
 ground and try again. If it keeps happening, include the area name,
