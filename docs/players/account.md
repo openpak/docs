@@ -323,14 +323,16 @@ its name is available. Choose **View OpenSplat schedule** for more times.
 Challenges have their own entries. Check the start and end times on each
 **Challenge** to see when you can join.
 
-In web and desktop test builds with **Find a squad**, open **Event details**
-for a stage rotation. Join a listed squad or pick a size from two to four
-and host **Regular Battle** or **Anarchy (Open)**. Other Community members
+On the web, desktop and Android test build 3186, open **Event details**
+for a stage rotation and choose **Find a squad**. Join a listed squad or
+pick a size from two to four and host **Regular Battle** or **Anarchy (Open)**. Other Community members
 can see the host name and how many spots are filled. Only squad members
 see the full player list. Choose **Refresh squads** to check for changes.
 
 **Leave squad** frees your place. If you’re hosting, **Close squad** ends
-the group for everyone. Squads end when the rotation finishes and may
+the group for everyone. Closing the calendar leaves your place reserved.
+If your connection drops, check the list before trying to join again.
+Squads end when the rotation finishes and may
 disappear if Community restarts. Start the game separately.
 
 On an empty day, **Next event** jumps
