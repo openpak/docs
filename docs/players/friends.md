@@ -233,6 +233,13 @@ Public rooms stay public. A private room still says **Private** when a
 visible friend is there. Expand the card to see which friends are playing.
 Other players stay anonymous. You still join in the game.
 
+In Android test build 3196, choose **Public only** to hide private rooms.
+Combine it with **Open seats only** to find public sessions with space.
+**Clear filters** resets the search and all three filters. Switching away
+pauses updates and hides room details. When you return to the same dashboard,
+it checks for fresh sessions and keeps your filters, even after a connection
+error.
+
 The dashboard refreshes about every 15 seconds. Missing servers can mean
 missing rooms. An unavailable count is different from zero. The public
 lobby summary in other clients only covers public rooms.
