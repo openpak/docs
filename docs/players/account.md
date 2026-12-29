@@ -243,6 +243,11 @@ The **Switch**, **Wii U**, **3DS**, **Wii** and **DS** sections have
 separate game discussions. Open **Roles** above the channel list and
 choose a console to see all its discussions, or choose individual games.
 
+**#lfg** (looking for group) is a read-only channel for new lobby announcements.
+Choose individual game roles to receive mentions when a lobby announcement
+tags that game. Your notification settings still apply. Use the game’s
+discussion channel to arrange a session.
+
 Under **Emulators**, choose individual projects such as Harbor or Marina.
 Under **Community projects**, choose **Community Emulators** for the
 collection, or select OpenPak Community, OpenPak Companion or OpenVerse.
