@@ -817,7 +817,13 @@ Dropped items stay in that game. Pick them up before you leave.
 
 If you disconnect while dropping an item or gold, rejoin with the same
 character and check your inventory and belt before trying again. Other
-players can pick up the drop once your character has been saved.
+players can pick up the drop once it appears on the ground.
+
+If the server restarts during a drop, it can restore an item or gold
+that hadn’t yet been released for pickup. Check the original stash tab
+if you dropped the item from there. Once the drop is available to other
+players, it stays in that game and can disappear when the game ends.
+
 If a drop fails to save just after you picked up loot, the server retries
 the save with the loot you had before the drop. Check your gold balance
 too. A second item you were walking toward may still be on the ground.
