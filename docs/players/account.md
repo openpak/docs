@@ -345,10 +345,14 @@ another device, it skips delayed alerts for that message. Newer messages can
 still alert you. Your phone remembers recent read positions separately for
 each account until you sign out or Android stops the app.
 
-In the next Android build, if you tap two alerts while Community opens
-or reconnects, loading the first one won’t clear the newer tap. If you
-switch accounts or sign out while a conversation loads, Community stops
-opening that conversation.
+In Android test build 3201, you can tap a direct message alert while
+Community starts. If Community restores the account that received the
+alert and finds the conversation, it opens the message. If it restores
+a different account, the conversation stays closed.
+
+If you tap two alerts while Community opens or reconnects, the newer tap
+takes priority. Switching accounts or signing out while a conversation
+loads stops it from opening.
 
 ### Google alerts in Community
 
