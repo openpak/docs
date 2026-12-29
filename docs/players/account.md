@@ -120,6 +120,12 @@ choose **Keep running**, future closes hide the window. Use the OpenPak
 tray icon to return or quit. Turn off **Close to tray** in Desktop settings
 to exit on close. Without a tray, closing the window exits Community.
 
+In the Linux test build with tray shortcuts, right-click the OpenPak icon
+and choose **Updates** or **Direct Messages** to open that section.
+The unread dot keeps the message count private. If you have several
+accounts, the tray numbers them. The voice disconnect option leaves
+out the channel name.
+
 The private Linux test installer can keep one previous version of
 Community. To go back after an update, quit Community from the tray.
 In the newer download’s extracted folder, run
