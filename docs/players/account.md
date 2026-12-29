@@ -240,6 +240,11 @@ account is signed in before trying again. If Android can't open
 your saved account details while the phone is locked, you may miss an
 alert. Unlock the phone and check Community for unread messages.
 
+In the next Android build, once Community learns you’ve read a message on
+another device, it skips delayed alerts for that message. Newer messages can
+still alert you. Your phone remembers recent read positions separately for
+each account until you sign out or Android stops the app.
+
 In the next Android build, if you tap two alerts while Community opens
 or reconnects, loading the first one won’t clear the newer tap. If you
 switch accounts or sign out while a conversation loads, Community stops
