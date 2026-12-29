@@ -95,7 +95,8 @@ still after you return to an area, mention who was on each side of the
 wall and whether anyone could see it attack.
 
 When you sidestep, a monster taking a long way around a barrier should
-keep moving. If a passage opens, it can turn toward you. If an enemy
+keep moving. An enemy may leave your screen and come back around the
+other side of a wall. If a passage opens, it can turn toward you. If an enemy
 keeps taking the same two steps back and forth while you stand still,
 try moving to one side. Include a screenshot with the map open and
 mention whether it followed you or other enemies blocked its path.
