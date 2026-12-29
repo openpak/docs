@@ -218,6 +218,14 @@ appear by the composer. Scroll up for earlier messages. Choose **Share** on
 a message to send a link and optional note to another channel. Select the
 preview to see the original, then **Latest** to return to current messages.
 
+In the Android Community test build, open **Calendar**, choose a day and
+tap **Event details**. Check the game, console when available, and start
+and end times in your local time zone. Tap **Add to calendar** to choose
+a reminder and save the event in your calendar app. You can also cancel
+without saving. If the schedule is out of date, retry before adding an
+event. Check Community again before playing, as a saved copy won’t pick
+up time changes or cancellations.
+
 **Online** counts signed-in players. **In a game** counts players reporting a game, including people in menus or playing solo. A lobby appears only when a connected game server reports an occupied multiplayer room. Some games report activity without providing a lobby feed.
 
 Open **Lobbies → Game servers** to search supported games. Only games with active rooms appear. The game server list refreshes every five seconds while open. Very brief rooms can disappear between checks. The numbers and bar show how many slots are occupied. Expand a public room to see visible friends. Other players occupy anonymous slots. A **Restricted** room can be private, invite-only or protected by a code. Community members can see the game, occupied slots and capacity when the server reports them. Even friends cannot see who is inside through this list. Restricted rooms have no roster, invite code or join action. An unavailable server cannot confirm whether rooms exist.
