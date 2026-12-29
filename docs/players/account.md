@@ -683,6 +683,10 @@ to see Global and the language channels available to you. Press **X**
 again to return to your inbox. Use the full Community app for other
 channels and forums.
 
+**Test 24** adds space between messages and displays common emoji in
+one colour. Install the full Chat package to include the new font.
+Some combined emoji may appear as separate symbols.
+
 In **Test 23**, highlight a conversation or message to see the player’s
 profile picture. If the picture fails to load, leave the row selected
 for 30 seconds to let Chat try again. When a refreshed conversation or
