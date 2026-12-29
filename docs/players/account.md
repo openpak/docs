@@ -308,6 +308,13 @@ audience. Choose **Open composer** to review the event link and write
 a new post. Sign in if asked. Chat messages, room codes and player lists
 stay in Community. Nothing is published until you post on OpenVerse.
 
+Your first visit may include the OpenVerse rules. After you accept them,
+the draft opens in the game you selected. A Splatoon 3 draft shows the
+rotation start in UTC and links to the Splatoon 3 schedule. OpenVerse
+checks posting access when you open the draft and again when you submit
+it. If access can't be confirmed, check your connection and reopen the
+event from Calendar. A read-only account can’t publish a post.
+
 In **Help videos**, choose a language to see each guide in that language.
 The first choice follows your device language when available, otherwise
 English. You can change it at any time. On the web and desktop, search
