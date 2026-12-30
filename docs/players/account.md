@@ -504,6 +504,12 @@ Challenges have their own entries. Check the start and end times on each
 rule and both stages when the game provides them. Each play window has its
 own entry, so you can pick a time that works for your group.
 
+On Android, choose **Add to calendar** to save just that time slot.
+Check the start and end times in your calendar app before saving. To follow
+all upcoming times for a game, filter by game and choose **Subscribe**.
+Your calendar gets the event title, game and times. Reopen Community
+for the latest rules and stages.
+
 On the web, desktop and Android test build 3186, open **Event details**
 for a stage rotation and choose **Find a squad**. Join a listed squad or
 pick a size from two to four and host **Regular Battle** or **Anarchy (Open)**. Other Community members
