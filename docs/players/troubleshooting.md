@@ -1296,8 +1296,9 @@ you when you hit them up close. Attacking from a distance avoids
 that reflected damage.
 
 If your mercenary won’t take an item, check that they’re alive and
-can wear it. Leave room in your backpack for the item they’re taking
-off. When hiring a replacement, you’ll need space for all of your
+can wear it. Quick transfers need room in your backpack for the old
+gear. If your backpack is full, take the item off manually to hold it.
+When hiring a replacement, you’ll need space for all of your
 current mercenary’s gear. Reviving them keeps their gear equipped.
 
 Check the mercenary’s skills and price before hiring. Rogues can fire
@@ -1330,8 +1331,10 @@ effects. Another player’s poison can still damage the same enemy.
 If your weapon set won’t switch, put down anything you’re holding and
 recover your gear if you’ve died. Check that you can use the second set
 without bonuses from the first. Each set remembers its selected skills.
-When replacing a two-handed weapon with a shield, leave room for the
-weapon and check whether you’re holding it before closing your inventory.
+If you equip a two-handed weapon by hand, leave room for the item in
+your other hand. You’ll be holding the item you replaced, even if it
+won’t fit in your backpack. Place it before closing your inventory.
+Quick transfers need room for both items.
 
 If a set bonus is missing, count the different pieces you’re wearing.
 Two copies of the same ring count as one piece. Your mercenary’s gear
