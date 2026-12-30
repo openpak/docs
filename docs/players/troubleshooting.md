@@ -130,9 +130,10 @@ cleared.
 Quill Rats may back away between shots. If one keeps stepping behind
 cover and straight back out, include the obstacle in the screenshot.
 
-In crowded passages, monsters can move closer while other enemies
-block the way. They may wait for an opening. If an enemy stays still
-after the way clears, include its name and location in your report.
+In crowded passages, a Zombie can circle the pack to reach you after
+you stop moving. If every route is blocked, it may wait for an opening.
+If it stays still after the way clears, include its name and location
+in your report.
 If a monster appears inside a wall, include a screenshot with the map
 open and tell us whether it could move or attack when you approached.
 For newly hatched maggots, mention whether you saw the egg hatch.
