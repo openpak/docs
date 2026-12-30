@@ -222,8 +222,9 @@ Unique monsters. Revived monsters last up to three minutes. At your
 summon limit, the next successful Revive replaces the oldest one.
 
 Some members of the Reanimated Horde can rise again while you’re
-nearby. Using the corpse first prevents that. If they get back up on
-their own, defeating them again can earn experience and loot. Frozen
+nearby. Using the corpse first prevents that. If one gets back up on
+its own, you have a brief moment to step aside before it can charge.
+Defeating it again can earn you more experience and loot. Frozen
 monsters that shatter leave no usable body. Slain Monsters Rest in
 Peace also prevents corpse use on a killing weapon hit.
 
