@@ -129,6 +129,12 @@ where you each see their character on the map. Tell us whether they
 were using the stick, approaching an enemy or walking to pick up loot.
 Mention any doorway or area boundary they crossed.
 
+If it happens when they turn around, try a short walk in town. Have
+your friend turn back halfway and stop beside you. Check whether
+their character keeps going, snaps back or continues walking in place.
+If possible, record the same turn from both screens and include the
+time of the test with your report.
+
 If monsters stop moving, check whether another player in your game
 can still move and fight. Mention whether the pause started after
 picking up loot, using a waypoint, moving items in the shared stash
