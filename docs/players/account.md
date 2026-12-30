@@ -436,6 +436,15 @@ choose **Open private support** at the top of the forum. In your browser,
 open an existing request or start a new one. Nothing from the conversation
 is copied over. Only include the details you want to share with the team.
 
+### OpenPak links in Android Settings
+
+In Community builds after 3208, open **You → Settings** and scroll
+down for the [Privacy policy](https://openpak.org/privacy) and
+[Terms of service](https://openpak.org/terms). **Give feedback** opens
+[OpenPak Help](https://openpak.org/help). **What’s new** opens the
+[Updates channel](https://community.openpak.org/channels/1582520607717720065/1582536474367098880).
+You may need to sign in again in your browser.
+
 ### Rules and help in the private Android test
 
 In builds with **Rules & help**, tap it above **Updates** to see posting
