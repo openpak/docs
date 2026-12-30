@@ -728,6 +728,11 @@ follow the player you select when starting a game. If the Switch can’t
 identify one active player, it pauses alerts instead of guessing from
 the last person who used Chat.
 
+On some Switch systems the preview can only check which profiles are
+open while a game runs. Close other apps and play with one profile.
+In this mode, alerts say **New message** without showing who sent it or
+what they wrote. Opening Chat while a game is running can freeze HOME.
+
 Choose **Alerts → Turn off alerts** to stop them. Closing Chat or
 signing out of Chat leaves this setting in place. If you replace the
 Switch, turn alerts off and repeat setup on the new one. If you don’t
