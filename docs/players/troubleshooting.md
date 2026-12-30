@@ -1237,9 +1237,11 @@ A defeated monster can stay on the ground until its body decays or a skill
 uses it. If a monster looks frozen but can still hurt you, include that
 detail in your report.
 
-Zombies walk slowly and can pause between swings. If you see a hit
-from a distance, check for nearby archers or quill rats. A clip that
-shows the approach and your life orb helps us check the timing.
+Zombies walk slowly and can pause between swings. If one appears to
+jump forward, note whether it happened as you stopped moving or just
+before it attacked. Keep the enemy and your life orb in view if you
+record a clip. For hits from a distance, check for nearby archers or
+quill rats too.
 
 If the entire game is silent in Harbor on desktop, close the game and
 check **Audio** in Harbor’s settings. If **Output Engine** is set to
