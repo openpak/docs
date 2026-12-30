@@ -465,6 +465,14 @@ notification settings also control what appears on your lock screen.
 While Google alerts are off, Community ignores delayed Google alerts and
 taps on earlier ones. You can still open the conversation from your inbox.
 
+To check background alerts, leave Community signed in, return to your
+phone’s home screen and ask a friend to send a new direct message. Tap
+the alert and check that it opens the right conversation. If the message
+arrives in your inbox without an alert, check whether you muted that
+conversation and whether Android allows Community notifications.
+When reporting a problem, include your app version and the time of the
+test. Leave out message text and sign-in codes.
+
 ### Message previews in the private Android test
 
 Android message alerts hide names, text and pictures by default. Tap an
