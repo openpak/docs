@@ -717,6 +717,11 @@ game is experimental.
 4. Close Chat, restart the game and wait a minute. Ask a friend to send
    a new message.
 
+After setup, you don’t need to reopen Chat before each game. Alerts
+follow the player you select when starting a game. If the Switch can’t
+identify one active player, it pauses alerts instead of guessing from
+the last person who used Chat.
+
 Choose **Alerts → Turn off alerts** to stop them. Closing Chat or
 signing out of Chat leaves this setting in place. If you replace the
 Switch, turn alerts off and repeat setup on the new one. If you don’t
