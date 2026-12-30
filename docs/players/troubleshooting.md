@@ -419,6 +419,9 @@ there are no bodies nearby. Watch for more undead while dodging
 her arrows. Greater Mummies can heal wounded undead and raise the
 dead. Fetish Shamans can bring back their fighters and blowgun
 allies. Take out the caster first if the group keeps returning.
+If a skeleton or Fetish comes back already standing or starts moving
+before it finishes getting up, include the caster and the fallen
+enemy in the same clip if you can.
 
 In the Cold Plains, check the camps for Fallen and their shamans.
 If a camp looks empty or the monsters stay still as you approach,
