@@ -701,6 +701,8 @@ game is experimental.
 3. Open Chat right away as the same player. Choose **Alerts**, check the
    player name and choose **Turn on alerts**. The registration expires
    90 seconds after the last check. Opening Chat alone leaves alerts off.
+   Choose **Check again** to refresh the status if the option to turn on alerts
+   is missing. Checking leaves your setting unchanged.
 4. Close Chat, restart the game and wait a minute. Ask a friend to send
    a new message.
 
