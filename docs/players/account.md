@@ -736,7 +736,12 @@ and Do Not Disturb stay quiet.
 To read the conversation, press **HOME** and open **OpenPak Chat** as
 the same player. **Save and close the game before opening Chat for now.**
 Opening Chat over a suspended game has frozen the console during testing.
-Live delivery and avatar display still need confirmation on hardware.
+A message alert arrived during gameplay in testing. The next service
+build also requests a brief HOME light pulse on compatible controllers.
+Pressing HOME still returns to the menu. Select Chat there to read the
+message. Chat waits for its opening screen before checking your profile.
+If the check times out, select **Retry with Switch profile**. If HOME
+stops responding, avoid reopening Chat with a game suspended.
 
 Keep file sharing off. If setup still fails, check that the SD card has
 free space. Leave saved Chat files in place and never share them.
