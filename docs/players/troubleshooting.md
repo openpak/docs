@@ -263,8 +263,9 @@ or stops attacking, that still points to a problem.
 Knockback can change a monster’s direction mid-step. Two quick hits
 can push it in different directions. If it skips across the ground,
 start your clip a few seconds before the first hit so we can see
-whether it was following another monster. Mention whether other
-players saw the same jump.
+whether it was following another monster. Keep recording through
+its next swing, especially if it seems to hit you from too far away.
+Mention whether other players saw the same jump.
 
 A leader with Multiple Shots can fire three projectiles at once.
 Leave room to dodge to either side. You may only see the middle
