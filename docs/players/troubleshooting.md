@@ -1252,8 +1252,12 @@ sliders. Even with both main sliders at 100, a category set to zero stays
 silent. Check **Monsters** for enemies, **Combat** for hits, **Skills** for
 spells and **Items** for drops. Apply your changes before testing again.
 
-If a drop seems silent, tell us which
-item it was and whether you hear it when you move it inside your bag.
+To check item sounds, stand somewhere quiet in town. With **Items** turned
+up, drop a Scroll of Identify with **Y**, close the inventory and pick it
+up with **A**. Listen for a short sound as you pick it up. It can be much
+briefer than the drop sound. If either is silent, tell us which action
+you tried and whether you hear the scroll move inside your bag.
+
 An item already on the ground shouldn’t play its drop sound each time
 you walk past.
 
