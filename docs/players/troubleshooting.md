@@ -1152,10 +1152,11 @@ can reappear near you.
 Place fresh traps in the new area. If a companion goes missing, tell us
 which areas you traveled between and whether you used a portal.
 
-If your online characters are missing after a disconnect, select **Offline**
-and then **Online** on the character screen. If the list is still empty,
-close the game completely and start it again. Check the list before making
-a new character. An empty list can mean the game hasn’t loaded your characters yet.
+After a disconnect, the character screen can open on **New Character**
+even when your online heroes are available. Press **Down** to highlight
+**Online**, then press **A**. If the list is still empty, switch to
+**Offline** and back to **Online**. If needed, close the game completely
+and start it again. Check the list before creating a new character.
 
 Psychic Hammer deals physical and magic damage to one enemy. Aim at the
 enemy or near its feet. If there’s a wall between you, move into view and
