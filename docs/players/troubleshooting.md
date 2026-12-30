@@ -1120,10 +1120,11 @@ and cast Energy Shield again.
 Wraiths and Willowisps can drain mana and heal themselves when they
 hit you. Swarms and mosquitoes can drain stamina.
 
-Running with the stick uses stamina outside town. Walking lets you
-recover stamina, and standing still restores it faster. If your stamina runs out, stop
-moving until the bar starts to fill. A Stamina Potion or an active
-Stamina Shrine protects you from stamina drain.
+Outside town, holding the stick to run drains stamina with each step.
+The Assassin uses less stamina than other classes. Walk to recover
+stamina or stand still to recover it faster. If the bar empties, stop
+moving until it starts to fill. A Stamina Potion or an active Stamina
+Shrine protects you from stamina drain.
 
 Only one timed shrine bonus can be active at a time. Using a second
 timed shrine replaces the first bonus. A monster curse can also
