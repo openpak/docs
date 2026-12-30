@@ -249,6 +249,8 @@ missing rooms. An unavailable count is different from zero. The public
 lobby summary in other clients only covers public rooms.
 
 In **Calendar**, choose a date in the month grid for that day’s agenda.
+On compact calendars, one dot marks a day with one or more events that
+match your game filter. Open that day to see them all.
 Select an event to see its full details and available actions. Times follow
 your device’s time zone. On Android, press Back once to return to the day
 and again to see the month. Your date and game filter stay selected.
