@@ -186,7 +186,7 @@ Next time, extract the new download and run
 chatting. When ready, choose **Quit** from the tray and open Community
 from the app menu again.
 
-In Linux builds with the **Close to tray** prompt, Community asks whether
+In desktop builds with the **Close to tray** prompt, Community asks whether
 to keep running the first time you close the window. Choose **Keep running** to
 remember that choice on this computer. Choose **Quit now** to exit just
 this time, or choose **Cancel** to keep the window open.
@@ -209,17 +209,17 @@ accounts, the tray numbers them. The voice disconnect option leaves
 out the channel name.
 
 Choose **Status** in the tray to set **Do Not Disturb** or change how
-you appear to friends. In Linux builds with player-specific status
+you appear to friends. In desktop builds with player-specific status
 controls, wait until the account switch finishes before choosing a status.
 If you switch players while the menu is open, reopen it to change the
 new player's status.
 
-In Linux builds with connection checks, **Status** and **Mark All Inbox Read**
+In desktop builds with connection checks, **Status** and **Mark All Inbox Read**
 are unavailable while chat reconnects. Once connected, reopen the tray menu
 and choose the action again. A read confirmation left open before the
 disconnect won’t mark anything as read.
 
-In the Linux build with the active account indicator, the tray dot
+In desktop builds with the active account indicator, the tray dot
 follows the player currently signed in. Turn on both desktop notifications
 and the unread badge in **Settings → Notifications**. An unread chat or
 a friend request can light the dot while the window is hidden. Muted chats
