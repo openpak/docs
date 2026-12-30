@@ -368,6 +368,9 @@ choose **Photos** to select pictures or videos with Android’s picker.
 Community can use the items you choose without access to your whole
 gallery. Cancel the picker to return to your draft. You can also use
 **Camera** to take a picture or **Files** to attach a document.
+Starting with Play build 3207, Community keeps the camera option for
+taking photos in chat and no longer requests background camera access
+for voice calls.
 
 ### Google alerts in Community
 
