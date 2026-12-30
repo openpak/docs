@@ -195,7 +195,8 @@ without asking. Open Community again to bring back the same window.
 The preview has no publisher signature or automatic updates. If your
 computer blocks it, use [Community in your browser](https://community.openpak.org/).
 
-For Linux x64 previews that include **install-linux.sh**, install Python 3,
+For the [Linux x64 preview](https://github.com/openpak/community-desktop/actions/runs/52813624459),
+choose **Community-linux-x64** under **Artifacts**. Install Python 3,
 `desktop-file-utils` and the `gio` command (on Ubuntu, `libglib2.0-bin`).
 Extract the download and the tarball inside it. In the extracted **OpenPak-Community**
 folder, run `bash install-linux.sh` as your normal user. This adds
