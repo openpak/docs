@@ -43,8 +43,8 @@ There’s no layout switcher in the mobile app.
 - **Saves** lists one game per row with its latest backup date, backup count and total size. Tap a game to see its backup history.
 - **Account** has your profile, privacy settings and parental controls.
 
-Use the speech bubbles at the top for private and group messages, the gift
-for Rewards and the bell for mentions. Use the back arrow to leave these screens.
+Use the speech bubbles at the top for private and group messages and the
+bell for mentions. Use the back arrow to leave these screens.
 
 Under **Account**, choose **Preview profile** to check your name, avatar and
 equipped items. The preview leaves out private codes, email, birthday, devices
@@ -52,8 +52,12 @@ and play activity. Use **Privacy & presence** to choose who can see your game.
 
 Open **Account → Private details** to reveal or copy one email address or
 friend code at a time. Close the section or leave the app to hide the details.
-Rewards themes personalize Companion and the OpenPak website. Staff keeps
-its own colors. If you have more than five Staff tools, the first four stay on the bottom bar. Tap **More** for the rest.
+Staff keeps its own colors. If you have more than five Staff tools, the first four stay on the bottom bar. Tap **More** for the rest.
+
+In the new Companion update, use **OpenPak Rewards** on Switch or the
+[OpenPak website](https://openpak.org/account/rewards) to check your
+balance, claim missions or spend points. Your existing points and items stay
+on your account. You can still check achievements and recent games in Companion.
 
 ### Lobbies and achievements
 
@@ -353,6 +357,9 @@ be missing from the preview. The original article in News is unchanged.
 The [official Pakka profile](https://verse.openpak.org/users/2000000000) uses the jade mascot. Check the verified badge and profile link before trusting an announcement.
 
 ## Finding items in the Rewards shop
+
+These shop instructions cover earlier releases. For current Companion users,
+open Rewards on Switch or the website.
 
 Open **Rewards → Shop** to browse items you can buy now. **Coming Soon** lists
 items that go on sale later. Items you already own appear in **My items**.
