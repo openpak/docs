@@ -467,6 +467,11 @@ Fallen sometimes pause between swings, even at close range. They
 attack more often on Nightmare and Hell. If a whole group stops
 moving, note whether you can still take damage and pick up loot.
 
+If a Fallen appears to hit you from across the screen, try to capture
+its approach as well as the swing. Keep the life orb visible. A clip
+showing the enemy rounding a corner or passing another monster helps
+us check where it stopped.
+
 Fallen can scatter when a nearby monster dies. They can come back to
 attack while the body is still there. Another death can make them
 scatter again. If one keeps pacing between the same two spots, try
