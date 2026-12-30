@@ -137,6 +137,11 @@ pending. It cannot yet confirm removal of messages or files. Test only
 with disposable accounts and a separate private socket directory. Keep
 the sign-in directory mounted read-only on the Community server.
 
+During the binding test, check both browser and mobile sign-in. Once
+cleanup is pending, an outdated directory response must not restore
+membership or issue a new session. Verify that a second player can still
+sign in and read their own messages.
+
 Update the website before the Community server. Share only the private
 directory socket with the server. It handles the token exchange, signing
 keys and profile lookup for the OpenPak provider. Keep the socket off
