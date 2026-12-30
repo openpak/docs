@@ -238,6 +238,10 @@ other devices too. Choose **Cancel** to keep your unread markers.
 If you previously chose **Don't ask me again**, the change happens
 immediately. The shortcut is disabled while you're signed out.
 
+In desktop previews with the updated tray shortcut, muted chats and
+chats you can no longer access are skipped. If a new message arrives
+while you’re deciding, that chat stays unread. Open it when you’re ready.
+
 The private Linux test installer can keep one previous version of
 Community. To go back after an update, quit Community from the tray.
 In the newer download’s extracted folder, run
