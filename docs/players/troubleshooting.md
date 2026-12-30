@@ -89,6 +89,11 @@ can decay, and shamans can raise fallen allies. Starting a new game
 repopulates the area. If the entire group returns in the same game,
 include the area name and how long you were away in your report.
 
+Distant groups can stay still while nearby enemies chase you. If a
+whole group freezes, move a little closer on open ground and watch
+whether anyone turns or attacks. If you report it, mention whether
+you could still hear the monsters and whether your health changed.
+
 Large monsters need more room to turn and may take a longer route
 around a doorway. If your companion stops following you, move into
 open ground and check whether they catch up.
