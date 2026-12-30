@@ -683,8 +683,10 @@ This won’t sign out the session on the server.
 
 ### Testing friend alerts on Switch
 
-This test needs the updated background service and a saved sign-in.
-Automatic sign-in alone leaves alerts off. In **Channels**, press **R**
+This test needs the updated background service and a saved sign-in
+from the standalone Chat app. **Chat on HOME** can open your messages
+but can’t turn on alerts during games. In the standalone app, open
+**Channels** and press **R**
 to save your sign-in if needed. When **Alerts off** appears, press
 **L**, then **A** to confirm. Repeat to turn alerts off.
 
@@ -695,6 +697,10 @@ alerts back on, wait for the first check before testing with a new message.
 
 If either of you blocks the other in OpenPak or Community, new direct
 messages won’t trigger alerts. Unblocking won’t send missed alerts.
+
+If you unlink a player, the old connection can no longer receive new
+Community alerts. After linking again, save your game and restart the
+Switch to reconnect. Check your alert setting in the standalone app.
 
 The test follows the player using the game. It skips alerts when it
 cannot tell which player is active or when several players are active.
