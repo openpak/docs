@@ -73,6 +73,10 @@ Choose **Do Not Disturb** in Community to pause new friend message alerts
 in Companion and on Switch. You can still read your chats. Changing your
 status does not mark messages as read or withdraw an alert already sent.
 
+Before sending a friend message alert to Companion or Switch, Community
+checks again whether you’ve already read the message on another device.
+An alert already sent may still arrive.
+
 Alerts hide names and message text. Muted chats and players blocked
 by either person in OpenPak or Community
 do not trigger alerts. When a timed mute ends, new messages can trigger
