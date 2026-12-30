@@ -500,7 +500,9 @@ rules and stage pairs. For example, check **Anarchy (Open)** to see which
 two stages you can play with friends. A new stage may show a number until
 its name is available. Choose **View OpenSplat schedule** for more times.
 Challenges have their own entries. Check the start and end times on each
-**Challenge** to see when you can join.
+**Challenge** to see when you can join. Open **Event details** to see the
+rule and both stages when the game provides them. Each play window has its
+own entry, so you can pick a time that works for your group.
 
 On the web, desktop and Android test build 3186, open **Event details**
 for a stage rotation and choose **Find a squad**. Join a listed squad or
