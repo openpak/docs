@@ -372,6 +372,14 @@ Starting with Play build 3207, Community keeps the camera option for
 taking photos in chat and no longer requests background camera access
 for voice calls.
 
+### Listening to audio in Community
+
+In the Android Play preview from build 3208, tap **Play** on an audio
+attachment. You can leave Community and use Android’s media controls
+to pause or resume playback. To try it privately, open **Messages →
+Personal notes** and attach an audio file. When your notes are empty,
+the page shows your OpenPak profile picture.
+
 ### Google alerts in Community
 
 The planned Google Play version of Community will offer optional alerts
