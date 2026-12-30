@@ -683,9 +683,28 @@ This won’t sign out the session on the server.
 
 ### Testing friend alerts on Switch
 
-This test needs the updated background service and a saved sign-in
-from the standalone Chat app. **Chat on HOME** can open your messages
-but can’t turn on alerts during games. In the standalone app, open
+**From HOME** you need the new background service preview with HOME
+alert support. Older versions can still open Chat but won’t appear in
+the alert settings. The preview has passed software tests. Delivery
+during a game still needs testing on a Switch.
+
+1. Start a game as your linked player. Use one player on one Switch.
+2. Wait about a minute. Leave the game open, press HOME and open Chat
+   as that same player.
+3. Choose **Alerts**. Check the player name and choose **Turn on alerts**.
+   Opening Chat alone leaves alerts off.
+4. Return to your game and wait for the first check. Ask a friend to send
+   a new message.
+
+Choose **Alerts → Turn off alerts** to stop them. Closing Chat or
+signing out of Chat leaves this setting in place. If you replace the
+Switch, turn alerts off and repeat setup on the new one. If you don’t
+see the option to turn them on, close games on any other Switch using
+that player, wait two minutes and check again. Keep file sharing off.
+
+**Older standalone Chat test** uses a separate setting that takes
+priority while active. To switch to HOME setup, turn off the standalone
+alerts first. In the standalone app, open
 **Channels** and press **R**
 to save your sign-in if needed. When **Alerts off** appears, press
 **L**, then **A** to confirm. Repeat to turn alerts off.
@@ -700,7 +719,7 @@ messages won’t trigger alerts. Unblocking won’t send missed alerts.
 
 If you unlink a player, the old connection can no longer receive new
 Community alerts. After linking again, save your game and restart the
-Switch to reconnect. Check your alert setting in the standalone app.
+Switch to reconnect. Open **Alerts** in HOME Chat to enable them again.
 
 The test follows the player using the game. It skips alerts when it
 cannot tell which player is active or when several players are active.
