@@ -760,6 +760,15 @@ close any suspended software before returning to Chat. If startup times out and 
 choose **Retry with Switch profile** to request a fresh check. These controls work only while
 the console is responding.
 
+To check whether Chat can open without checking your profile, close all
+other software first. Choose **Sign out**, then **Pause automatic sign-in**.
+Close Chat and reopen it. If you see **Startup check** and **No profile
+requested**, the page opened without signing in. The pause applies to
+launches for ten minutes and can affect other players on the same console.
+Select **Resume automatic sign-in** to end it early. If Chat signs you in
+again immediately, your console may have cleared the setting. Keep games
+closed during this check.
+
 Keep file sharing off. If setup still fails, check that the SD card has
 free space. Leave saved Chat files in place and never share them.
 
