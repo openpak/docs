@@ -13,7 +13,12 @@
 
 ## Share a course in Community
 
-Open a course and expand **Share in OpenPak Community**. Choose **Copy course details** or select and copy the text yourself. Paste it into a channel or direct message in [Community](account.md#sign-in-to-openpak-community). Add a question or suggest a time to play, then send it when you’re ready.
+Open a course and expand **Share in OpenPak Community**.
+
+- If you see **Share course**, tap it and choose **OpenPak Community** from your device’s share menu. Choose a chat and review the message before sending.
+- If Community isn’t listed, choose **Copy course details** or select and copy the text yourself. Choose **Open Community inbox** and paste it into a [Community](account.md#sign-in-to-openpak-community) message.
+
+You can add a question or suggest a time to play. Opening the inbox alone doesn’t send anything.
 
 The text includes the game, course ID, title, maker and a link. You can read these details even when chat shows no preview. Long names may be shortened and some punctuation is removed to avoid tagging people or adding extra links. Open the link to check the current listing. Courses from **History** are marked **Archive only** and cannot be played.
 
