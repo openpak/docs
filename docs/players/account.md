@@ -842,6 +842,10 @@ From **Test 19**, Chat tries again up to twice if a connection problem
 interrupts the check for new conversations. If the dot still seems out of
 date, reopen **Direct messages** when your connection is back.
 
+In **Test 25**, closing a direct conversation in Community clears its
+unread dot on your connected Switch. The name can stay in the sidebar
+until you reopen **Direct messages**. A new reply can bring the dot back.
+
 Look for **Unread** in your inbox (**New** on earlier builds). If you
 read a chat on your phone, give the Switch a moment to refresh. After
 reconnecting, the Switch gives priority to the read status of recent
