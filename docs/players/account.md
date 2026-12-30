@@ -753,9 +753,10 @@ With the updated notification service and artwork, a message appears
 without a flashing HOME light or a HOME symbol. Earlier test versions
 may still show one or both. Pressing HOME returns to the menu.
 
-If Chat stalls while opening
-or checking your profile, choose **Close Chat** to leave the sign-in
-screen. If startup times out and your game is closed, you can also
+You may briefly see **Opening OpenPak Chat…** in plain text. If Chat stalls
+there or while checking your profile, choose **Close Chat** if available.
+If you only see the Switch loading symbol, use **End** if it responds and
+close any suspended software before returning to Chat. If startup times out and your game is closed, you can also
 choose **Retry with Switch profile** to request a fresh check. These controls work only while
 the console is responding.
 
