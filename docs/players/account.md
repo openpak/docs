@@ -728,12 +728,20 @@ Choose **Sign in** and enter the code on the Community page shown on screen
 from another device. Only approve a code you started yourself. Choose
 **Sign out** before leaving. This test shows existing direct messages,
 Global and language channels. It does not remember your sign-in.
+When you open **Emoji**, incoming messages leave the picker open. Choose an emoji to add it to your draft.
 In Chat Web, scroll to the bottom of a direct conversation to mark it as
 read in Community. If a send is unconfirmed, your draft stays in the box
 and the chat keeps checking for replies. Check whether your message
 appeared before you try again. Leaving the conversation clears the draft.
 
 The regular Chat button on HOME still uses your linked player.
+
+If you opted into **GameShare Chat Web test 4**, save your game and close
+FTPd first. Open Chat from HOME. It should go straight to the Chat Web
+sign-in page. This test uses a browser code instead of your linked player.
+Check that you can close the browser and return to HOME. If HOME freezes,
+stop testing and restore your saved native Chat package after restarting.
+The standalone homebrew test and the GameShare test open the same page.
 
 **Avoid the earlier website tests on Switch.** In **Browser test 2**, choose
 **Open Chat**. Opening the website can crash the console. **Direct browser
