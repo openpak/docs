@@ -195,7 +195,15 @@ without asking. Open Community again to bring back the same window.
 The preview has no publisher signature or automatic updates. If your
 computer blocks it, use [Community in your browser](https://community.openpak.org/).
 
-For private Linux builds with **staged updates**, install once with
+For Linux x64 previews that include **install-linux.sh**, extract the
+download and the tarball inside it. In the extracted **OpenPak-Community**
+folder, run `bash install-linux.sh` as your normal user. This adds
+**OpenPak Community** to the app menu and lets your browser return to
+the app after sign-in. If the previous version is running, choose **Quit**
+from its tray menu before opening the new one. Your signed-in profile
+stays on this computer.
+
+For older private Linux builds with **staged updates**, install once with
 `python3 install_community_linux.py` and open Community from the app menu.
 Next time, extract the new download and run
 `python3 install_community_linux.py --stage` from its folder. You can keep
