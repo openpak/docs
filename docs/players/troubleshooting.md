@@ -394,8 +394,9 @@ through and destroy Imp huts to stop reinforcements.
 
 Siege Beasts can charge in a straight line. Step sideways to dodge,
 and keep your distance when they stomp. If an Imp climbs aboard,
-attack the beast first. The Imp can breathe fire from the basket
-and becomes vulnerable again when the beast dies.
+watch the basket as the beast charges or changes direction. The Imp
+can breathe fire while riding. Attack the beast first. You can target
+the Imp again once it lands.
 
 Putrid Defilers can infect nearby monsters. A Pain Worm can emerge
 when you kill an infected monster, even if the Defiler is already dead.
