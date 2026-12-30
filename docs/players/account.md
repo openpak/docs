@@ -428,12 +428,12 @@ the page shows your OpenPak profile picture.
 
 ### Google alerts in Community
 
-The planned Google Play version of Community will offer optional alerts
-through Google. The current Android test download uses UnifiedPush instead.
+Community 3211 on Google Play lets you opt in to Google alerts. Background
+delivery is still being set up. Open your inbox to check for new messages.
+The direct Android test download uses UnifiedPush instead.
 
-Starting with Community Play build 3204, Community waits for you to
-enable Google alerts and allow notifications on Android before asking
-Google for a delivery ID. Signing out or turning off alerts uses the
+Community waits for you to enable Google alerts and allow notifications
+in Android before asking Google for a delivery ID. Signing out or turning off alerts uses the
 saved registration on your phone without requesting a new ID.
 
 Starting with Play build 3205, choose **Not now** to skip Google alerts
@@ -442,8 +442,8 @@ decline the Android prompt, you can still chat. To try again, open
 **Settings → Notifications** in Community. If Android stops showing the
 prompt, allow notifications in Android settings first.
 
-If you opt in, OpenPak stores a delivery ID for your device and sends
-Google that ID and an encrypted alert. Google can see when an alert is
+If you opt in, OpenPak stores a delivery ID for your device. When delivery
+is active, OpenPak sends Google that ID and an encrypted alert. Google can see when an alert is
 sent. Community opens the alert on your phone and checks that the
 recipient is still signed in before showing it. The same choice applies
 to all Community accounts on that device.
