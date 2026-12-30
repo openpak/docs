@@ -466,6 +466,10 @@ or loot.
 In Act II, take out Greater Mummies before fighting the skeletons and
 zombies nearby. Otherwise the mummies can raise them again.
 
+Check the gate as you leave the Rogue Encampment. Fallen can be
+waiting just outside. If you lose life before you see them, include
+the moment you cross the gate and the first hit in your clip.
+
 Fallen sometimes pause between swings, even at close range. They
 attack more often on Nightmare and Hell. If a whole group stops
 moving, note whether you can still take damage and pick up loot.
