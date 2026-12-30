@@ -734,11 +734,17 @@ read in Community. If a send is unconfirmed, your draft stays in the box
 and the chat keeps checking for replies. Check whether your message
 appeared before you try again. Leaving the conversation clears the draft.
 
-The regular Chat button on HOME still uses your linked player.
+In the **Chat and Rewards HOME preview**, look for the speech bubbles
+on the first button. Choose the Switch profile linked to your OpenPak
+account. Chat checks that player each time you open it. If you still see
+the old Community page, the preview is not active for you yet. The second
+button remains **OpenPak eShop**. The gold star opens **OpenPak Rewards**.
+Check the player name before redeeming points. Save your progress and
+close FTPd before testing. Restart the console to refresh the icons.
 
 **Do not open GameShare Chat Web test 4.** It can open the sign-in page
-and then crash the HOME Menu when you close it. Restore the saved native
-Chat package before using that button again. This warning applies to the
+and then crash the HOME Menu when you close it. Use the Rewards preview or restore the
+saved native Chat package before using that button again. This warning applies to the
 experimental GameShare replacement.
 
 **Avoid the earlier website tests on Switch.** In **Browser test 2**, choose
