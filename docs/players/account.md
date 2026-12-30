@@ -173,7 +173,12 @@ If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
-The **Community 0.1.5 desktop preview** for Windows and Mac asks whether
+The **Community 0.1.5 desktop preview** reached the sign-in screen on
+Windows 64-bit, Intel Mac and Apple Silicon in automated tests. Each app
+also stayed open in the background, returned to the same window and quit
+cleanly. These checks used no player account.
+
+Community asks whether
 to keep running the first time you close the window. Choose **Keep running**
 to use the OpenPak icon in the Windows notification area or Mac menu bar.
 Choose **Show OpenPak Community** to return or **Quit** to stop the app.
