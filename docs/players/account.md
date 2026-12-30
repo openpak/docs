@@ -738,10 +738,11 @@ the same player. **Save and close the game before opening Chat for now.**
 Opening Chat over a suspended game has frozen the console during testing.
 A message alert arrived during gameplay in testing. The next service
 build also requests a brief HOME light pulse on compatible controllers.
-Pressing HOME still returns to the menu. Select Chat there to read the
-message. Chat waits for its opening screen before checking your profile.
-If the check times out, select **Retry with Switch profile**. If HOME
-stops responding, avoid reopening Chat with a game suspended.
+Pressing HOME still returns to the menu. If Chat stalls while opening
+or checking your profile, choose **Close Chat** to leave the sign-in
+screen. If startup times out and your game is closed, you can also
+choose **Retry with Switch profile**. These controls work only while
+the console is responding.
 
 Keep file sharing off. If setup still fails, check that the SD card has
 free space. Leave saved Chat files in place and never share them.
