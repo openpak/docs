@@ -41,7 +41,9 @@ In the shared inbox preview, open **Messages** in Companion and choose a
 friend. If you’re friends in both OpenPak and Community, you can start a
 conversation on your phone and pick it up in Community or OpenPak Chat
 on Switch. Use the same OpenPak account on each device. Read messages
-are marked as read across the conversation.
+are marked as read across the conversation. If a busy chat opens on the
+latest messages, choose **Earlier messages** at the top of the chat to
+catch up on what you missed while you were away.
 
 Choose **Groups and older chats** to find earlier Companion conversations.
 Those messages stay in their original chats. To see attachments, choose
