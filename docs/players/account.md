@@ -736,7 +736,10 @@ from another device. Only approve a code you started yourself. Choose
 Global and language channels. It does not remember your sign-in.
 When you open **Emoji**, incoming messages leave the picker open. Choose an emoji to add it to your draft.
 In Chat Web, scroll to the bottom of a direct conversation to mark it as
-read in Community. If a send is unconfirmed, your draft stays in the box
+read in Community. If you scroll up, Chat keeps your place as new messages
+arrive. It shows the latest 25 messages. If the one you were reading leaves
+that list, Chat shows the oldest message still available.
+If a send is unconfirmed, your draft stays in the box
 and the chat keeps checking for replies. Check whether your message
 appeared before you try again. Leaving the conversation clears the draft.
 
