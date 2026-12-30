@@ -260,9 +260,11 @@ leaders can also escape when you get close. A wounded leader may
 recover some life when it teleports. If an entire pack keeps jumping
 or stops attacking, that still points to a problem.
 
-Two hits in quick succession can push a monster in different directions.
-If it appears to skip across the ground, include both hits in your clip
-and mention whether another player saw the same thing.
+Knockback can change a monster’s direction mid-step. Two quick hits
+can push it in different directions. If it skips across the ground,
+start your clip a few seconds before the first hit so we can see
+whether it was following another monster. Mention whether other
+players saw the same jump.
 
 A leader with Multiple Shots can fire three projectiles at once.
 Leave room to dodge to either side. You may only see the middle
