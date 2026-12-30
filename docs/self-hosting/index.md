@@ -235,6 +235,14 @@ destination. Check that removing either permission hides the shortcut.
 Verify the reply visibility notice in public event threads and its
 absence in direct messages.
 
+For shared DM alerts, install the Community API and message service from
+the same build. Check a send followed by an immediate retry with the same
+nonce. Expect a single message and at most one alert per device. A fresh
+send with identical text and a new nonce should still notify. Check that
+retrying a muted send after unmuting stays silent. The server remembers
+send identifiers for a limited time. Refresh the conversation before
+retrying a send with an uncertain result.
+
 The Switch calendar uses the member endpoint
 `GET /api/v1/channels/{forum}/threads/search?archived=false&limit=25`
 with `X-Fluxer-Features: channel_threads`. Configure the expected guild,
