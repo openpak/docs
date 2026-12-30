@@ -130,6 +130,12 @@ and clear old sessions and push subscriptions on the restored copy.
 Match accounts by issuer and subject. Verify the enrolled directory
 against a fresh eligibility check before opening network access.
 
+Leave `COMMUNITY_FLUXER_ERASURE` unset. The website has a test client for
+confirming permanent cleanup after the account recovery period. The
+Community server does not yet provide the required deletion receipts.
+Enabling this setting without a receiver leaves account deletion pending.
+Removing access alone does not confirm removal of messages or files.
+
 Update the website before the Community server. Share only the private
 directory socket with the server. It handles the token exchange, signing
 keys and profile lookup for the OpenPak provider. Keep the socket off
