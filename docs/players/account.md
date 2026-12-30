@@ -169,6 +169,12 @@ If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
+In the **Community 0.1.3 desktop preview** for Windows and Mac, closing
+the sign-in window leaves Community running. Open **OpenPak Community**
+again to bring back the same window. Choose **Quit** to stop the app.
+The preview has no publisher signature or automatic updates. If your
+computer blocks it, use [Community in your browser](https://community.openpak.org/).
+
 For private Linux builds with **staged updates**, install once with
 `python3 install_community_linux.py` and open Community from the app menu.
 Next time, extract the new download and run
@@ -176,8 +182,8 @@ Next time, extract the new download and run
 chatting. When ready, choose **Quit** from the tray and open Community
 from the app menu again.
 
-The first time you close the window with **Close to tray** enabled,
-Community asks whether to keep running. Choose **Keep running** to
+In Linux builds with the **Close to tray** prompt, Community asks whether
+to keep running the first time you close the window. Choose **Keep running** to
 remember that choice on this computer. Choose **Quit now** to exit just
 this time, or choose **Cancel** to keep the window open.
 
