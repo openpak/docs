@@ -163,26 +163,37 @@ contractual clauses or adequacy decisions.
 - Active account data, friends, play history, chat messages, help requests and crash reports stay
   stored while your account exists unless you delete your account.
 
+### OpenPak Community messages
+
+Closing your OpenPak account also removes your access to Community. Messages
+and attachments you sent can remain visible to other people. This includes
+Community direct messages you sent through Companion or OpenPak Chat on Switch.
+If you want specific messages removed, delete them in Community before closing
+your account or contact [contact@openpak.org](mailto:contact@openpak.org) for help.
+Other people may still have copies they saved.
+
 ### How to delete your account
 
-1. Sign in at [openpak.org](https://openpak.org) and open your
-   [account page](https://openpak.org/account) (or open **Account** in the companion app).
+1. Sign in and open your [OpenPak account page](https://openpak.org/account).
+   In OpenPak Community on Android, **Settings → Security & login → Delete account**
+   opens the account page in your browser. Check which account is signed in before continuing.
 2. Choose **Delete account**, tick the confirmation, and confirm with your password (and two-step
    or recovery code, if enabled).
 
 What happens next:
 
-1. **Immediately (closed state):** Every session is signed out, no console or client can sign in,
-   the account disappears from friends' lists and app notifications stop.
+1. **When you close your account**, OpenPak signs you out and blocks new sign-ins.
+   OpenPak Community checks access separately, so a connected device may take
+   longer to disconnect or stop receiving notifications.
 2. **30-day undo window:** For 30 days nothing is erased; signing back in with your email and
    password offers to restore the account as it was (or you can email
    [contact@openpak.org](mailto:contact@openpak.org)).
 3. **After 30 days (automatic erasure):** Without anyone needing to intervene, automatic deletion
-   removes your data across your account, saves, chat, mods, website, and linked console services
+   removes data from your account, saves, older OpenPak chat, mods, website and linked console services
    (retrying hourly if any service is unreachable):
    - **Erased:** email, password hash, display name, country, date of birth, bio, motto, avatar,
      sessions, 2FA data, push tokens, console links, presence, play history, friends, requests,
-     blocks, invitations (both sides), chat messages (both sides), cloud saves and stored
+     blocks, invitations (both sides), older OpenPak chat messages (both sides), cloud saves and stored
      external-storage credentials (files stored in your own cloud drive remain yours), help requests
      with attachments, linked crash reports, votes and compatibility reports.
    - **Retained without personal data:** an anonymised placeholder record holds your handle for **90 days** so
