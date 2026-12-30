@@ -740,6 +740,12 @@ profile linked to your OpenPak account. Chat checks that player each time
 you open it. If the check fails, close Chat and choose your linked profile.
 The separate homebrew download above uses a sign-in code instead.
 
+For confirmation before leaving, choose **Sign out** and wait for
+**Signed out**. If Chat says **Server sign-out unconfirmed**, it cleared
+the conversation from this device but the session may still be active.
+Closing Chat from HOME also requests sign-out when the browser allows
+it. A sudden shutdown or lost connection can interrupt that request.
+
 The second button remains **OpenPak eShop**. On consoles with the
 **Rewards preview** installed, the gold star opens **OpenPak Rewards**.
 Check the player name before redeeming points. Save your progress and
