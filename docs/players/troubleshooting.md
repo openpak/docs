@@ -124,6 +124,11 @@ If a monster appears inside a wall, include a screenshot with the map
 open and tell us whether it could move or attack when you approached.
 For newly hatched maggots, mention whether you saw the egg hatch.
 
+A friend can stay on the party list when they’re too far away to see.
+If you lose sight of each other, meet at the same waypoint in the same
+area. If only one of you can see the other, tell us who used the waypoint
+and whether the missing character appeared after taking a few steps.
+
 If a friend appears to jump ahead or walk through a wall, compare
 where you each see their character on the map. Tell us whether they
 were using the stick, approaching an enemy or walking to pick up loot.
