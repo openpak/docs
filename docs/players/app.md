@@ -304,25 +304,22 @@ what can appear on your lock screen.
 These choices apply to alerts from the running app. Phone push notifications
 are separate.
 
-Push notifications require a configured app build and server. When available,
-turn on **Push notifications** under **Account** and allow notifications on your
-phone. If you declined the Android prompt, allow notifications for OpenPak
-Companion in your phone settings, then turn on **Push notifications** again.
-Community and Companion have separate notification permissions.
+Companion for Android can receive background alerts from both the
+[direct download](https://staff.openpak.org/api/v1/mobile/app/apk) and
+Google Play. You need a phone with Google Play services and the Play Store
+installed. You can install Companion directly without joining the Play test.
 
-In push-enabled Android test builds, Companion checks your phone’s settings
-when you return to the app and when you tap an alert. If you turned off
-Companion notifications in Android, Companion switches off push alerts too.
-To restore them, allow notifications in Android, then turn on **Push
-notifications** in Companion. If the check fails, retry from **Account**.
-Open **Messages** to check for replies. In the shared inbox preview,
-choose a friend to read and reply directly in Companion. Older builds
-have an **Open Community inbox** button.
+Open **Account → Appearance & Notifications → Background push notifications**
+and allow notifications when Android asks. If you previously declined, allow
+notifications for Companion in Android settings, then turn the switch on
+again in Companion. Turning off notifications in Android also switches off
+background alerts in Companion when it next checks your permission.
 
-Friend requests, invitations and new messages sent from the website or app
-can trigger alerts. Message alerts omit the sender and message text. If the switch
-is absent, check for updates inside the app. Public builds currently ship without
-push delivery.
+Friend requests, accepted requests and invitations to play can trigger
+alerts. Names may appear on your lock screen for these alerts. Message
+alerts omit the sender and message text. Tap a Community message alert to
+open **Messages**. Community has its own notification settings. If you use
+both apps, choose where you want background alerts.
 
 ## Crash reports
 
