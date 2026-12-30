@@ -713,6 +713,11 @@ Choose **Sign in** and enter the code on the Community page shown on screen
 from another device. Only approve a code you started yourself. Choose
 **Sign out** before leaving. This test shows existing direct messages,
 Global and language channels. It does not remember your sign-in.
+In Chat Web, scroll to the bottom of a direct conversation to mark it as
+read in Community. If a send is unconfirmed, your draft stays in the box
+and the chat keeps checking for replies. Check whether your message
+appeared before you try again. Leaving the conversation clears the draft.
+
 The regular Chat button on HOME still uses your linked player.
 
 **Avoid the earlier website tests on Switch.** In **Browser test 2**, choose
