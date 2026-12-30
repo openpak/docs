@@ -359,6 +359,14 @@ If you tap two alerts while Community opens or reconnects, the newer tap
 takes priority. Switching accounts or signing out while a conversation
 loads stops it from opening.
 
+### Sharing photos and videos in Community
+
+Starting with Play build 3206, open the attachment menu in a chat and
+choose **Photos** to select pictures or videos with Android’s picker.
+Community can use the items you choose without access to your whole
+gallery. Cancel the picker to return to your draft. You can also use
+**Camera** to take a picture or **Files** to attach a document.
+
 ### Google alerts in Community
 
 The planned Google Play version of Community will offer optional alerts
