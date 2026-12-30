@@ -736,12 +736,10 @@ appeared before you try again. Leaving the conversation clears the draft.
 
 The regular Chat button on HOME still uses your linked player.
 
-If you opted into **GameShare Chat Web test 4**, save your game and close
-FTPd first. Open Chat from HOME. It should go straight to the Chat Web
-sign-in page. This test uses a browser code instead of your linked player.
-Check that you can close the browser and return to HOME. If HOME freezes,
-stop testing and restore your saved native Chat package after restarting.
-The standalone homebrew test and the GameShare test open the same page.
+**Do not open GameShare Chat Web test 4.** It can open the sign-in page
+and then crash the HOME Menu when you close it. Restore the saved native
+Chat package before using that button again. This warning applies to the
+experimental GameShare replacement.
 
 **Avoid the earlier website tests on Switch.** In **Browser test 2**, choose
 **Open Chat**. Opening the website can crash the console. **Direct browser
