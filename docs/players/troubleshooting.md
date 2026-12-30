@@ -348,6 +348,7 @@ and becomes vulnerable again when the beast dies.
 
 Putrid Defilers can infect nearby monsters. A Pain Worm can emerge
 when you kill an infected monster, even if the Defiler is already dead.
+If the body is surrounded, the worm can appear later when space opens up.
 
 If a character has more than 32,767 life, mana or stamina, the display
 can stop at that number. The server keeps the full value.
@@ -429,6 +430,8 @@ If a camp looks empty or the monsters stay still as you approach,
 include the difficulty and a screenshot of the map in your report.
 
 Look for a Fallen Shaman if defeated Fallen keep getting back up.
+A revived Fallen needs room to stand near its body. If the area is
+crowded, the shaman may have to try again.
 If a shaman comes into view near a body, watch whether it starts
 casting before the Fallen gets up. If the Fallen appears twice or
 gets up without a cast, try to include both enemies in your clip.
