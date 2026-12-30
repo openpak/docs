@@ -47,6 +47,13 @@ catch up on what you missed while you were away.
 If a reply arrives while you’re reading older messages, tap **New messages**
 to jump to the latest reply. You can also scroll to the bottom to mark it as read.
 
+In Companion builds with **Discard draft**, you can leave a conversation
+while a message is sending and return to check it. If delivery is uncertain,
+check the chat first. If your message is missing, tap the send button again
+without changing the text. If it already arrived, choose **Discard draft**.
+This only clears the draft on your phone. Closing the app or signing out
+can clear unconfirmed drafts.
+
 Choose **Groups and older chats** to find earlier Companion conversations.
 Those messages stay in their original chats. To see attachments, choose
 **Open full Community app**. Check the active account when the app or
