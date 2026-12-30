@@ -210,7 +210,9 @@ backpack before it disappears. Check your gold total to confirm the sale.
 You may see the same brief return when you place the Horadric Staff in
 its holder. Check whether the entrance to Duriel’s chamber opened.
 
-When you select loot from a distance, wait for your character to reach it.
+When you select loot from a distance, give your character time to walk
+within reach. A cold hit can slow the walk. Moving the stick cancels
+the pickup, so select the item again if you change direction.
 Check your belt, backpack, gold total or tome count to see where the
 pickup went. If the item stays on the ground, make space and select it again.
 
