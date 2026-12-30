@@ -130,11 +130,12 @@ and clear old sessions and push subscriptions on the restored copy.
 Match accounts by issuer and subject. Verify the enrolled directory
 against a fresh eligibility check before opening network access.
 
-Leave `COMMUNITY_FLUXER_ERASURE` unset. The website has a test client for
-confirming permanent cleanup after the account recovery period. The
-Community server does not yet provide the required deletion receipts.
-Enabling this setting without a receiver leaves account deletion pending.
-Removing access alone does not confirm removal of messages or files.
+Leave `COMMUNITY_FLUXER_ERASURE` unset and `erasureBinding` off on live
+systems. The test receiver records the identity of a closed account and
+removes its Switch sign-in and alert grants. It leaves permanent deletion
+pending. It cannot yet confirm removal of messages or files. Test only
+with disposable accounts and a separate private socket directory. Keep
+the sign-in directory mounted read-only on the Community server.
 
 Update the website before the Community server. Share only the private
 directory socket with the server. It handles the token exchange, signing
