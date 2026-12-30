@@ -135,6 +135,10 @@ and what you were doing just before it happened. If you were moving an
 item, check your backpack and stash after you rejoin. Tell us where
 you last saw the item and whether it was still there after you returned.
 
+If the host disconnects before anyone gets in, the game disappears
+from the list. Ask the host to create it again. If someone has already
+joined, they can keep playing when the host disconnects.
+
 When several people join at once, you may have to wait a few seconds.
 Stay connected while your character loads. The next player may need to
 wait until your game responds. If you cancel or disconnect while waiting,
