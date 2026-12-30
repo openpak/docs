@@ -722,45 +722,21 @@ This won’t sign out the session on the server.
 
 ### Testing friend alerts on Switch
 
-**From HOME** you need the new background service preview with HOME
-alert support. Older versions can still open Chat but won’t appear in
-the alert settings. The preview has passed software tests. Delivery
-during a game still needs testing on a Switch.
+With the updated Switch background service installed, start an online
+game with your linked player. You don't need to open Chat first or turn
+on alerts. Play with a single profile. Alerts pause when the console
+can't identify one player. The first check skips old messages.
 
-**Close your game before opening Chat.** A tester reported a freeze
-when opening Chat with a game still running. Setup after closing the
-game is experimental.
+A new unread message from a friend can show their name, a short preview
+and their picture on the game screen. Anyone watching can see the preview.
+The console may show a silhouette if it can't load their picture.
+Older test builds show only **New message**. Muted chats, blocked players
+and Do Not Disturb stay quiet.
 
-1. Start a game as your linked player. Use one player on one Switch.
-2. Wait about a minute, save your progress and close the game completely.
-3. Open Chat right away as the same player. Choose **Alerts**, check the
-   player name and choose **Turn on alerts**. The registration expires
-   90 seconds after the last check. Opening Chat alone leaves alerts off.
-   Choose **Check again** to refresh the status if the option to turn on alerts
-   is missing. Checking leaves your setting unchanged.
-   You can open **Alerts** while a conversation loads. Messages stay unread
-   while the panel is open. Choose **Back** to return to the conversation.
-4. Close Chat, restart the game and wait a minute. Ask a friend to send
-   a new message.
-
-After setup, you don’t need to reopen Chat before each game. Alerts
-follow the player you select when starting a game. If the Switch can’t
-identify one active player, it pauses alerts instead of guessing from
-the last person who used Chat.
-
-On some Switch systems the preview can only check which profiles are
-open while a game runs. Close other apps and play with one profile.
-In this mode, alerts say **New message** without showing who sent it or
-what they wrote. Opening Chat while a game is running can freeze HOME.
-
-Choose **Alerts → Turn off alerts** to stop them. Closing Chat or
-signing out of Chat leaves this setting in place. If you replace the
-Switch, turn alerts off and repeat setup on the new one. If you don’t
-see the option to turn them on, close games on any other Switch using
-that player and wait two minutes. Then repeat steps 1–3 on this Switch.
-In the latest test service, a lost connection to Switch profiles is
-retried automatically. If Chat still cannot find your Switch, save and
-close the game before checking Alerts again.
+To read the conversation, press **HOME** and open **OpenPak Chat** as
+the same player. **Save and close the game before opening Chat for now.**
+Opening Chat over a suspended game has frozen the console during testing.
+Live delivery and avatar display still need confirmation on hardware.
 
 Keep file sharing off. If setup still fails, check that the SD card has
 free space. Leave saved Chat files in place and never share them.
