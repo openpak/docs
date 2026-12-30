@@ -439,8 +439,10 @@ If a camp looks empty or the monsters stay still as you approach,
 include the difficulty and a screenshot of the map in your report.
 
 Look for a Fallen Shaman if defeated Fallen keep getting back up.
-A revived Fallen needs room to stand near its body. If the area is
-crowded, the shaman may have to try again.
+A revived Fallen needs room to stand near its body. If the nearest
+body is crowded, the shaman can raise another Fallen first and come
+back to the closer one when space opens up.
+
 If a shaman comes into view near a body, watch whether it starts
 casting before the Fallen gets up. If the Fallen appears twice or
 gets up without a cast, try to include both enemies in your clip.
