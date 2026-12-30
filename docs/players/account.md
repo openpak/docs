@@ -180,6 +180,12 @@ GitHub and choose **Community-win-x64**, **Community-mac-x64** or
 are temporary. In this build, narrowing the window switches the calendar
 to one dot per day with events. Select the day for the full list.
 
+For a Linux x64 preview that includes `install-linux.sh`, install Python 3,
+`desktop-file-utils` and the `gio` command (on Ubuntu, `libglib2.0-bin`).
+Extract the archive, then run `bash OpenPak-Community/install-linux.sh`
+as your desktop user. Quit the old copy from the tray before opening
+OpenPak Community from your app menu.
+
 Automated tests on all three platforms reached the sign-in screen,
 cancelled closing the window, kept the app running in the background,
 reopened the same window and quit cleanly. The tests used no player
