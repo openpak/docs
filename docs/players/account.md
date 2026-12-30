@@ -44,6 +44,8 @@ on Switch. Use the same OpenPak account on each device. Read messages
 are marked as read across the conversation. If a busy chat opens on the
 latest messages, choose **Earlier messages** at the top of the chat to
 catch up on what you missed while you were away.
+If a reply arrives while you’re reading older messages, tap **New messages**
+to jump to the latest reply. You can also scroll to the bottom to mark it as read.
 
 Choose **Groups and older chats** to find earlier Companion conversations.
 Those messages stay in their original chats. To see attachments, choose
