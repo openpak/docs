@@ -720,6 +720,10 @@ signing out of Chat leaves this setting in place. If you replace the
 Switch, turn alerts off and repeat setup on the new one. If you don’t
 see the option to turn them on, close games on any other Switch using
 that player and wait two minutes. Then repeat steps 1–3 on this Switch.
+In the latest test service, a lost connection to Switch profiles is
+retried automatically. If Chat still cannot find your Switch, save and
+close the game before checking Alerts again.
+
 Keep file sharing off. If setup still fails, check that the SD card has
 free space. Leave saved Chat files in place and never share them.
 
