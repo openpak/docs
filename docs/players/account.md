@@ -735,7 +735,9 @@ and the chat keeps checking for replies. Check whether your message
 appeared before you try again. Leaving the conversation clears the draft.
 
 On Switch, **the first OpenPak button on HOME opens Chat**. Older
-installations may still label it **OpenPak Community**. Choose the Switch
+installations may still label it **OpenPak Community**. In the updated HOME
+preview, Chat uses the same light or dark background as the other buttons.
+Choose the Switch
 profile linked to your OpenPak account. Chat checks that player each time
 you open it. If the check fails, close Chat and choose your linked profile.
 The separate homebrew download above uses a sign-in code instead.
