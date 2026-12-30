@@ -81,6 +81,7 @@ See [Repository quickstarts](quickstarts.md) for exact build and test commands, 
 | [`app`](https://github.com/openpak/app) | OpenPak Companion for accounts and game features. Android package `org.openpak.openpak`. This repo also contains earlier Community work. |
 | `staff` | OpenPak Staff for support tickets, bug reports, Pakka administration and moderation. Android package `org.openpak.staff`. |
 | `community` | Standalone OpenPak Community client for Fluxer messages, channels and announcements. Android package `org.openpak.community`. In private testing. |
+| [`community-desktop`](https://github.com/openpak/community-desktop) | OpenPak Community desktop source changes and native Windows and macOS build workflow. Preview builds are for testing and have no publisher signature. |
 | `discord` | Discord extension pilot for game roles, events, finding players and reports. |
 | [`switch-patcher`](https://github.com/openpak/switch-patcher) | OpenPak Switch Patcher (NSP). |
 | [`sd-tool`](https://github.com/openpak/sd-tool) | OpenPak SD Tool — standalone native Rust SD card analyzer, stager, and offline PC recovery utility. |
