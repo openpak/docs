@@ -130,6 +130,10 @@ cleared.
 Quill Rats may back away between shots. If one keeps stepping behind
 cover and straight back out, include the obstacle in the screenshot.
 
+In a narrow passage, monsters moving in a line may step forward one
+after another. If several jump ahead together, mention whether you also
+saw a pause in attacks or item pickups.
+
 In crowded passages, a Zombie can circle the pack to reach you after
 you stop moving. If every route is blocked, it may wait for an opening.
 If it stays still after the way clears, include its name and location
