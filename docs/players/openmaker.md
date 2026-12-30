@@ -20,6 +20,8 @@ Open a course and expand **Share in OpenPak Community**.
 
 You can add a question or suggest a time to play. Opening the inbox alone doesn’t send anything.
 
+In channels with slow mode, wait for the countdown before sending. If an older Android build disables the message field when you choose the channel, copy the course details from OpenMaker and paste them directly into the chat.
+
 The text includes the game, course ID, title, maker and a link. You can read these details even when chat shows no preview. Long names may be shortened and some punctuation is removed to avoid tagging people or adding extra links. Open the link to check the current listing. Courses from **History** are marked **Archive only** and cannot be played.
 
 ## Save a course
