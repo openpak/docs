@@ -692,12 +692,16 @@ alert support. Older versions can still open Chat but won’t appear in
 the alert settings. The preview has passed software tests. Delivery
 during a game still needs testing on a Switch.
 
+**Close your game before opening Chat.** A tester reported a freeze
+when opening Chat with a game still running. Setup after closing the
+game is experimental.
+
 1. Start a game as your linked player. Use one player on one Switch.
-2. Wait about a minute. Leave the game open, press HOME and open Chat
-   as that same player.
-3. Choose **Alerts**. Check the player name and choose **Turn on alerts**.
-   Opening Chat alone leaves alerts off.
-4. Return to your game and wait for the first check. Ask a friend to send
+2. Wait about a minute, save your progress and close the game completely.
+3. Open Chat right away as the same player. Choose **Alerts**, check the
+   player name and choose **Turn on alerts**. The registration expires
+   90 seconds after the last check. Opening Chat alone leaves alerts off.
+4. Close Chat, restart the game and wait a minute. Ask a friend to send
    a new message.
 
 Choose **Alerts → Turn off alerts** to stop them. Closing Chat or
