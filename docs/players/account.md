@@ -436,6 +436,18 @@ to pause or resume playback. To try it privately, open **Messages →
 Personal notes** and attach an audio file. When your notes are empty,
 the page shows your OpenPak profile picture.
 
+### Community support and notifications
+
+Use [OpenPak Help](https://openpak.org/help) for sign-in, moderation or account
+questions. For a mobile app bug, include the app version, device model and steps
+to reproduce it. Keep sign-in codes, private messages and notification settings
+that identify your device out of public reports.
+
+The Android Community build for testing without Google services uses
+UnifiedPush. Install a distributor such as ntfy first, then open Community
+and allow notifications. Keep the distributor running in the background.
+This build is still being prepared for the F-Droid catalogue.
+
 ### Google alerts in Community
 
 Google alerts are enabled for testers who opt in on Community 3211 from
