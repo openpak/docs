@@ -369,6 +369,12 @@ enable Google alerts and allow notifications on Android before asking
 Google for a delivery ID. Signing out or turning off alerts uses the
 saved registration on your phone without requesting a new ID.
 
+Starting with Play build 3205, choose **Not now** to skip Google alerts
+without opening the Android permission prompt. If you agree to alerts but
+decline the Android prompt, you can still chat. To try again, open
+**Settings → Notifications** in Community. If Android stops showing the
+prompt, allow notifications in Android settings first.
+
 If you opt in, OpenPak stores a delivery ID for your device and sends
 Google that ID and an encrypted alert. Google can see when an alert is
 sent. Community opens the alert on your phone and checks that the
