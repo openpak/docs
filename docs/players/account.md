@@ -736,9 +736,11 @@ and Do Not Disturb stay quiet.
 To read the conversation, press **HOME** and open **OpenPak Chat** as
 the same player. **Save and close the game before opening Chat for now.**
 Opening Chat over a suspended game has frozen the console during testing.
-A message alert arrived during gameplay in testing. The next service
-build also requests a brief HOME light pulse on compatible controllers.
-Pressing HOME still returns to the menu. If Chat stalls while opening
+With the updated notification service and artwork, a message appears
+without a flashing HOME light or a HOME symbol. Earlier test versions
+may still show one or both. Pressing HOME returns to the menu.
+
+If Chat stalls while opening
 or checking your profile, choose **Close Chat** to leave the sign-in
 screen. If startup times out and your game is closed, you can also
 choose **Retry with Switch profile**. These controls work only while
