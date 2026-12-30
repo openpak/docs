@@ -470,12 +470,14 @@ Fallen sometimes pause between swings, even at close range. They
 attack more often on Nightmare and Hell. If a whole group stops
 moving, note whether you can still take damage and pick up loot.
 
-On open ground, Fallen can spread out as they approach
-without blocking each other. In a narrow gap, one may pause until the
-one ahead moves clear. If a Fallen keeps jumping forward or hits you
-from far away, record the group from the start of the chase through
-the first swing. Keep your life orb visible. If you slowed the monster,
-mention whether the jumps continued after the effect wore off.
+On open ground, Fallen can spread out as they approach. In a narrow
+gap, they may pause in turn as each one moves out of the way.
+
+If a Fallen keeps jumping forward or hits you from far away, record
+the chase through the first swing. Keep your life orb and the front
+of the pack in view so we can see whether the ones behind catch up
+all at once. If you slowed the monster, mention whether the jumps
+continued after the effect wore off.
 
 Fallen can scatter when a nearby monster dies. They can come back to
 attack while the body is still there. Another death can make them
