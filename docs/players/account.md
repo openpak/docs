@@ -372,6 +372,13 @@ Starting with Play build 3207, Community keeps the camera option for
 taking photos in chat and no longer requests background camera access
 for voice calls.
 
+### Voice messages in the Android preview
+
+Starting with Play build 3210, Community supports voice messages in chat.
+Android can ask for microphone access when you record one. Live calls,
+incoming call alerts and screen sharing are unavailable in this preview.
+You can still listen to audio attachments while using other apps.
+
 ### Listening to audio in Community
 
 In the Android Play preview from build 3208, tap **Play** on an audio
@@ -426,7 +433,7 @@ alert in place.
 
 Turning previews off clears current Community alerts. It can't erase
 earlier alerts from Android's notification history. This setting leaves
-incoming calls and banners inside the app unchanged.
+banners inside the app unchanged.
 
 ### Private support in Community
 
