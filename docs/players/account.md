@@ -364,6 +364,11 @@ loads stops it from opening.
 The planned Google Play version of Community will offer optional alerts
 through Google. The current Android test download uses UnifiedPush instead.
 
+Starting with Community Play build 3204, Community waits for you to
+enable Google alerts and allow notifications on Android before asking
+Google for a delivery ID. Signing out or turning off alerts uses the
+saved registration on your phone without requesting a new ID.
+
 If you opt in, OpenPak stores a delivery ID for your device and sends
 Google that ID and an encrypted alert. Google can see when an alert is
 sent. Community opens the alert on your phone and checks that the
