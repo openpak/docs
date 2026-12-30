@@ -467,8 +467,12 @@ Fallen sometimes pause between swings, even at close range. They
 attack more often on Nightmare and Hell. If a whole group stops
 moving, note whether you can still take damage and pick up loot.
 
-Fallen can scatter when a nearby monster dies. Some wounded enemies
-also try to get away. Watch for them to sidestep along a wall or fight
+Fallen can scatter when a nearby monster dies. They can come back to
+attack while the body is still there. Another death can make them
+scatter again. If one keeps pacing between the same two spots, try
+to include the first kill in your clip.
+
+Some wounded enemies try to get away. Watch for them to sidestep along a wall or fight
 back when cornered. If one stands still in the open, mention any cold
 or fear effects in your report.
 
