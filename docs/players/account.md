@@ -436,8 +436,9 @@ the page shows your OpenPak profile picture.
 
 ### Google alerts in Community
 
-Community 3211 on Google Play lets you opt in to Google alerts. Background
-delivery is still being set up. Open your inbox to check for new messages.
+Google alerts are enabled for testers who opt in on Community 3211 from
+Google Play. Background delivery is still being tested. If an alert doesn't
+arrive, open your inbox to check for new messages.
 The direct Android test download uses UnifiedPush instead.
 
 Community waits for you to enable Google alerts and allow notifications
