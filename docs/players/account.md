@@ -446,7 +446,16 @@ that identify your device out of public reports.
 The Android Community build for testing without Google services uses
 UnifiedPush. Install a distributor such as ntfy first, then open Community
 and allow notifications. Keep the distributor running in the background.
-This build is still being prepared for the F-Droid catalogue.
+### F-Droid on Android
+
+Companion and Community are being prepared for the official F-Droid
+catalogue. Neither app is available there yet. Both builds use a separate
+delivery app such as ntfy for optional alerts. You can still read messages
+without installing one.
+
+Keep your current installation while testing is underway. Android may
+require you to uninstall a differently signed copy before switching stores.
+That can erase local drafts and settings.
 
 ### Google alerts in Community
 
