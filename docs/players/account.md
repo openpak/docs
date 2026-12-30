@@ -710,7 +710,9 @@ Choose **Alerts → Turn off alerts** to stop them. Closing Chat or
 signing out of Chat leaves this setting in place. If you replace the
 Switch, turn alerts off and repeat setup on the new one. If you don’t
 see the option to turn them on, close games on any other Switch using
-that player, wait two minutes and check again. Keep file sharing off.
+that player and wait two minutes. Then repeat steps 1–3 on this Switch.
+Keep file sharing off. If setup still fails, check that the SD card has
+free space. Leave saved Chat files in place and never share them.
 
 **Older standalone Chat test** uses a separate setting that takes
 priority while active. To switch to HOME setup, turn off the standalone
