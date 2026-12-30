@@ -734,11 +734,14 @@ read in Community. If a send is unconfirmed, your draft stays in the box
 and the chat keeps checking for replies. Check whether your message
 appeared before you try again. Leaving the conversation clears the draft.
 
-In the **Chat and Rewards HOME preview**, look for the speech bubbles
-on the first button. Choose the Switch profile linked to your OpenPak
-account. Chat checks that player each time you open it. If you still see
-the old Community page, the preview is not active for you yet. The second
-button remains **OpenPak eShop**. The gold star opens **OpenPak Rewards**.
+On Switch, **the first OpenPak button on HOME opens Chat**. Older
+installations may still label it **OpenPak Community**. Choose the Switch
+profile linked to your OpenPak account. Chat checks that player each time
+you open it. If the check fails, close Chat and choose your linked profile.
+The separate homebrew download above uses a sign-in code instead.
+
+The second button remains **OpenPak eShop**. On consoles with the
+**Rewards preview** installed, the gold star opens **OpenPak Rewards**.
 Check the player name before redeeming points. Save your progress and
 close FTPd before testing. Restart the console to refresh the icons.
 
