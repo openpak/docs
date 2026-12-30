@@ -173,13 +173,19 @@ If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
-The **Community 0.1.5 desktop preview** reached the sign-in screen on
-Windows 64-bit, Intel Mac and Apple Silicon in automated tests. Each app
-also stayed open in the background, returned to the same window and quit
-cleanly. These checks used no player account.
+The [Community 0.1.6 desktop preview](https://github.com/openpak/community-desktop/actions/runs/52784687577)
+has downloads for Windows x64, Intel Mac and Apple Silicon. Sign in to
+GitHub and choose **Community-win-x64**, **Community-mac-x64** or
+**Community-mac-arm64** under **Artifacts**. These preview downloads
+are temporary.
 
-Community asks whether
-to keep running the first time you close the window. Choose **Keep running**
+Automated tests on all three platforms reached the sign-in screen,
+cancelled closing the window, kept the app running in the background,
+reopened the same window and quit cleanly. The tests used no player
+account, so they didn’t verify messaging or calls.
+
+The first time you close the preview, choose **Cancel** to keep the
+window open or **Keep running**
 to use the OpenPak icon in the Windows notification area or Mac menu bar.
 Choose **Show OpenPak Community** to return or **Quit** to stop the app.
 If you still have 0.1.3, closing the sign-in window keeps Community running
