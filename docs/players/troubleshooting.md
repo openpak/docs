@@ -39,6 +39,12 @@ before moving items or deleting a character if you’re unsure.
 character list and can no longer join games. Use a regular character to test
 combat or report a problem.
 
+If your regular character reaches zero life, watch for **Continue**.
+If the prompt never appears, wait about ten seconds for the automatic
+return to town. If you stay in place, tell us where the last hit landed,
+whether your character fell and what your life orb showed. If a friend
+was nearby, include where they saw you fall.
+
 If stretched shapes block your view in Harbor after you leave or join a
 game, try a Harbor build with the Diablo II graphics fix. It applies
 automatically in both offline and online games. You can leave remastered
