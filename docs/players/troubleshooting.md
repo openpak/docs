@@ -434,9 +434,12 @@ gets up without a cast, try to include both enemies in your clip.
 Watch the Fallen during the brief pause before its first swing.
 Tell us if it appeared standing without getting up, hit you as it
 appeared, or made no sound during the spell.
-The shaman can back away when you get close and throw firebolts from
-a distance. Take it down first. Killing a raised Fallen again gives
-no extra experience or loot.
+
+A shaman can back away when you get close and stop to throw
+firebolts. If it keeps pacing between the same two spots, try
+standing still for a few seconds and capture whether it casts
+a spell. Killing a raised Fallen again gives no extra experience
+or loot.
 
 In Act II, take out Greater Mummies before fighting the skeletons and
 zombies nearby. Otherwise the mummies can raise them again.
