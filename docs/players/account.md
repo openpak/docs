@@ -745,9 +745,10 @@ The console may show a silhouette if it can't load their picture.
 Older test builds show only **New message**. Muted chats, blocked players
 and Do Not Disturb stay quiet.
 
-To read the conversation, press **HOME** and open **OpenPak Chat** as
-the same player. **Save and close the game before opening Chat for now.**
-Opening Chat over a suspended game has frozen the console during testing.
+**Save and close any running game or app before opening Chat.** Leaving
+software paused in the background can freeze the console, even before
+Chat appears. From **HOME**, open **OpenPak Chat** as the same player.
+Chat can reuse the profile check the Switch just made for you.
 With the updated notification service and artwork, a message appears
 without a flashing HOME light or a HOME symbol. Earlier test versions
 may still show one or both. Pressing HOME returns to the menu.
@@ -755,7 +756,7 @@ may still show one or both. Pressing HOME returns to the menu.
 If Chat stalls while opening
 or checking your profile, choose **Close Chat** to leave the sign-in
 screen. If startup times out and your game is closed, you can also
-choose **Retry with Switch profile**. These controls work only while
+choose **Retry with Switch profile** to request a fresh check. These controls work only while
 the console is responding.
 
 Keep file sharing off. If setup still fails, check that the SD card has
