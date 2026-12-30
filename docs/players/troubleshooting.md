@@ -1239,8 +1239,12 @@ check **Audio** in Harbor’s settings. If **Output Engine** is set to
 Null turns off all game audio, including menu sounds.
 
 If only some sounds are missing, open **Options** and select **Audio**.
-Check **Sound** and **Sound Effects**, then check **Monsters** for enemy
-sounds and **Items** for drops. If a drop seems silent, tell us which
+Check **Sound** and **Sound Effects**, then scroll down to the individual
+sliders. Even with both main sliders at 100, a category set to zero stays
+silent. Check **Monsters** for enemies, **Combat** for hits, **Skills** for
+spells and **Items** for drops. Apply your changes before testing again.
+
+If a drop seems silent, tell us which
 item it was and whether you hear it when you move it inside your bag.
 An item already on the ground shouldn’t play its drop sound each time
 you walk past.

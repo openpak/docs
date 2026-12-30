@@ -4,6 +4,7 @@ The record of online results observed on real hardware and OpenPak emulators, ne
 
 | Game | Platform / build | Backend | Verified result | Last verified |
 | --- | --- | --- | --- | --- |
+| Diablo II: Resurrected (`0100726014352000`) | Switch 1.0.35.0, firmware 23.0.1, Harbor desktop | `openpak-battlenet` v0.18.266 | Private games showed scroll drops from the backpack and cursor, pickup, combat damage, death, return to town and restored equipment after rejoining. | 2026-12-30 |
 | Diablo II: Resurrected (`0100726014352000`) | Switch 1.0.35.0, firmware 23.0.1, Harbor desktop | `openpak-battlenet` v0.18.261 | One host observed a guest walk, run, reverse direction and follow a moving player in the Rogue Encampment. | 2026-12-30 |
 | Diablo II: Resurrected (`0100726014352000`) | Switch 1.0.35.0, firmware 23.0.1, Harbor desktop `8351d3e077` | `openpak-battlenet` v0.18.188 | Two private games. Observed Fallen movement and attacks, lethal damage, respawn, item and encounter audio, and a 20/20 tome retained after drop, pickup and rejoin. Remastered graphics distorted after respawn. | 2026-12-28 |
 | Diablo II: Resurrected (`0100726014352000`) | Switch v1.0.35.0 (`2293760`, build `721F42EA94FE5F6F1AF00BA3836032A88FB576DC`, `3.4.95035`) + v1.0.34.0; Harbor desktop (`--netns auto`, two consoles) | `openpak-battlenet` (`v0.10.35`, clean-room 5-act Zig `/d2engine` + Switch UPD wire adapter on 21500/21501/21503) + `openpak-rewards` (`v0.39.0`) | Verified live end-to-end on Harbor against prod: Battle.net sign-in, Postgres character persistence (Softcore/Hardcore/Classic/Expansion, Classic → Expansion conversion, Nightmare difficulty `Champion` title), public and passworded two-player co-op with in-game parties (`0x4F` → `0x8B`/`0x8D`) and shouts, all five Acts and all five Town Waypoints (`I–V`), indoor/outdoor zones and seamless Cathedral transition, skill casting (Fire Ball Lv20) and Sorceress Teleport, ground item drops (`0x9C` with grouped-stat encoding), pickup (`0x16` → `0x9D`), quick-equip/unequip (`0x56`/`0x58`), 10×10 Personal Stash cross-session item persistence (`C2S 0x54` → `1.14d 0x18` persisted in `d2r_characters` JSONB across Save & Exit + rejoin), Town Portals (`C2S 0x26` on Tome of Town Portal → `S2C 0x51`/`0x60`/`0x82` glowing Blue Portal labeled with owner's Nintendo display name warping Cold Plains → Rogue Encampment), Mercenaries (Kashya Hire list `0x4F`/`0x4E` with `Hireling.txt` Rogue Scout names `Aliza`–`Paige`, `C2S 0x36` hire, `S2C 0x81` `subtype=7` HUD portrait + `Mercenary` tab + Postgres persistence across restart), Ladder Seasons & Leaderboards (`SetSeasonInfo season=1`, `GetLeaderboardIds`, BGS `LeaderboardService` `0x90f1f83d` methods `11..16` resolving real Nintendo display name via BAAS/NSA ID), Catacombs Level 2 → 3 → 4 dungeon stairs (`0x40`), live Act I boss kill (Andariel `class=156`), and all 5/5 D2R Rewards metrics (`game_sessions.diablo-ii-resurrected`, `d2r_party_sessions`, `d2r_levels_gained`, `d2r_bosses_slain`, `d2r_acts_cleared`) live in prod DB. Physical Switch hardware playtest remains unverified (`openpak/prds#678`, `openpak/prds#741`). | 2026-12-22 |
@@ -23,6 +24,31 @@ The record of online results observed on real hardware and OpenPak emulators, ne
 | PICO PARK (`01004EA00DF70000`) | Switch update v1.0.8, content 524288 (version `00080000`), two consoles | Switch NEX (`g2c3c9a00`, `switch-pico-park` on 23080/23081/23082), bare-NEX virtual sockets, device-to-device P2P | Host creates, joiner browses, joins with the session key, fetches stations, NAT probes cross both ways; two-player gameplay works | 2026-10-13 |
 
 ## Diablo II: Resurrected — 2026-12-30
+
+### Inventory and combat on v0.18.266
+
+In a private game, a level 1 Sorceress dropped a Scroll of Identify
+from the backpack with Y. Its ground label appeared and A restored the
+second scroll. Another attempt after rejoining used A to hold the scroll,
+moved the cursor away from its cell and used Y to drop it. The cursor
+cleared and pickup restored both scrolls. Neither attempt used a full bag.
+
+In the Blood Moor, enemies closed on the character. Life fell from 40 to
+zero. The death prompt appeared and Plus returned the character to the
+town waypoint with 40 life. The staff was absent from the equipment panel
+after death and back in place after Save and Exit and a new private game.
+An earlier session returned to character selection unexpectedly near the
+town exit. The cause remains unresolved.
+
+With SDL3 output, the first drop and pickup stayed below −85 dBFS RMS
+with Items and Combat at zero. After changing the game audio settings,
+both actions produced measurable output. During a separate nine-second
+combat sample, 180 consecutive 50 ms windows ranged from −53.8 to −30.5
+dBFS RMS. This was the game mix. Individual sounds were not isolated.
+The 126 combat frames had gaps up to 121 ms and no unit IDs, so they
+cannot rule out intermittent jumps, freezes or missing animation cues.
+
+### Peer movement on v0.18.261
 
 In a private Normal game, the host saw a Barbarian controlled by a
 lightweight second client cross a room boundary in town. The walk took
