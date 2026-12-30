@@ -311,7 +311,9 @@ when you return to the app and when you tap an alert. If you turned off
 Companion notifications in Android, Companion switches off push alerts too.
 To restore them, allow notifications in Android, then turn on **Push
 notifications** in Companion. If the check fails, retry from **Account**.
-You can still open **Messages → Open Community inbox** yourself.
+Open **Messages** to check for replies. In the shared inbox preview,
+choose a friend to read and reply directly in Companion. Older builds
+have an **Open Community inbox** button.
 
 Friend requests, invitations and new messages sent from the website or app
 can trigger alerts. Message alerts omit the sender and message text. If the switch

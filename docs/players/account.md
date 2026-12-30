@@ -37,24 +37,23 @@ in again with your existing account. Check that you can open your account
 before removing an older installation. **OpenPak Community** is the
 separate app for chats.
 
-In the mobile Companion app, tap **Messages** and choose **Open Community
-inbox**. In older builds, look under **Friends → Messages → Open Community**.
-In the next Android Companion build, the inbox button and Community
-message alerts open the separate OpenPak Community app when installed.
-If the app is unavailable, the inbox opens in your browser. Links you
-tap elsewhere may still open on the web.
+In the shared inbox preview, open **Messages** in Companion and choose a
+friend. If you’re friends in both OpenPak and Community, you can start a
+conversation on your phone and pick it up in Community or OpenPak Chat
+on Switch. Use the same OpenPak account on each device. Read messages
+are marked as read across the conversation.
 
-With the next Android Community update, **Open Community inbox** shows
-your conversation list, even on a tablet. Choose the conversation you
-want to read. A link to a specific message still takes you straight to it.
+Choose **Groups and older chats** to find earlier Companion conversations.
+Those messages stay in their original chats. To see attachments, choose
+**Open full Community app**. Check the active account when the app or
+browser opens.
 
-Sign in with OpenPak if prompted. Community uses its own signed-in
-account, so check the active profile if you use more than one.
-Companion keeps its own conversations separate.
+If you see **Open Community inbox** instead, your build still opens
+Community separately. Older builds have **Friends → Messages → Open Community**.
 
 While Companion is open and connected, a new unread message from a
 Community friend can show a **New Community message** banner. Tap it to
-open the Community inbox or dismiss it to stay in Companion. Dismissing
+open Messages or dismiss it to stay where you are. Dismissing
 the banner leaves the message unread. When several friends message you
 at once, one banner can cover several chats. Open the inbox to see all
 unread conversations. Do Not Disturb silences the banner.
