@@ -74,6 +74,12 @@ find it. After picking it up, highlight it in your backpack to check
 the number of arrows or scrolls. You can also press **Y** to drop
 equipped arrows or a stack you’re holding on the cursor.
 
+If someone picks up an item and drops it again, select its new ground
+label. A selection at the old spot won’t follow it. To pick an item up
+on the cursor, put down anything you’re holding and leave enough free
+space in your backpack for the item. If the backpack is full, the item
+stays on the ground. A normal potion pickup can still use a free belt slot.
+
 If you return to the character list unexpectedly and can’t rejoin,
 close the game completely. Wait 30 seconds, then reopen it and try
 the same character. A previous game can keep your character busy for
