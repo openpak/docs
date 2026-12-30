@@ -173,11 +173,12 @@ If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
-The [Community 0.1.6 desktop preview](https://github.com/openpak/community-desktop/actions/runs/52784687577)
+The [Community 0.1.7 desktop preview](https://github.com/openpak/community-desktop/actions/runs/52798251559)
 has downloads for Windows x64, Intel Mac and Apple Silicon. Sign in to
 GitHub and choose **Community-win-x64**, **Community-mac-x64** or
 **Community-mac-arm64** under **Artifacts**. These preview downloads
-are temporary.
+are temporary. In this build, narrowing the window switches the calendar
+to one dot per day with events. Select the day for the full list.
 
 Automated tests on all three platforms reached the sign-in screen,
 cancelled closing the window, kept the app running in the background,
