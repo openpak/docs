@@ -189,7 +189,11 @@ while it bleeds. If you rely on Prevent Monster Heal, land a damaging hit
 yourself. Your hireling can cause bleeding but can’t apply Prevent Monster
 Heal.
 
-Moving the stick cancels an earlier walk or a trip to pick up loot.
+If your character starts walking toward a moving enemy, they can
+change direction to follow it. If the enemy dies or goes out of view,
+select another target. Move the stick to take control of the walk.
+
+Moving the stick also cancels a trip to pick up loot.
 If you select another item while walking toward loot, your character
 stops following the first item. Changing direction or teleporting also
 cancels the walk. Select the original item again if you still want it.
