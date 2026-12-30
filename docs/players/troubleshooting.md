@@ -124,6 +124,11 @@ If a monster appears inside a wall, include a screenshot with the map
 open and tell us whether it could move or attack when you approached.
 For newly hatched maggots, mention whether you saw the egg hatch.
 
+If a friend appears to jump ahead or walk through a wall, compare
+where you each see their character on the map. Tell us whether they
+were using the stick, approaching an enemy or walking to pick up loot.
+Mention any doorway or area boundary they crossed.
+
 If monsters stop moving, check whether another player in your game
 can still move and fight. Mention whether the pause started after
 picking up loot, using a waypoint, moving items in the shared stash
