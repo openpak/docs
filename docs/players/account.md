@@ -712,6 +712,8 @@ game is experimental.
    90 seconds after the last check. Opening Chat alone leaves alerts off.
    Choose **Check again** to refresh the status if the option to turn on alerts
    is missing. Checking leaves your setting unchanged.
+   You can open **Alerts** while a conversation loads. Messages stay unread
+   while the panel is open. Choose **Back** to return to the conversation.
 4. Close Chat, restart the game and wait a minute. Ask a friend to send
    a new message.
 
