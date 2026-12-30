@@ -749,6 +749,10 @@ and Do Not Disturb stay quiet.
 software paused in the background can freeze the console, even before
 Chat appears. From **HOME**, open **OpenPak Chat** as the same player.
 Chat can reuse the profile check the Switch just made for you.
+You can start messaging from Switch even if you have never opened the
+full Community app. If a message was unconfirmed, close Chat and reopen
+it as the same player. Check the conversation before sending again to
+avoid a duplicate.
 With the updated notification service and artwork, a message appears
 without a flashing HOME light or a HOME symbol. Earlier test versions
 may still show one or both. Pressing HOME returns to the menu.
