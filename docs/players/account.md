@@ -720,6 +720,8 @@ messages won’t trigger alerts. Unblocking won’t send missed alerts.
 If you unlink a player, the old connection can no longer receive new
 Community alerts. After linking again, save your game and restart the
 Switch to reconnect. Open **Alerts** in HOME Chat to enable them again.
+If you linked a different OpenPak account, check the name in Chat before
+turning alerts on. The previous account’s alert setting doesn’t transfer.
 
 The test follows the player using the game. It skips alerts when it
 cannot tell which player is active or when several players are active.
