@@ -75,10 +75,11 @@ the number of arrows or scrolls. You can also press **Y** to drop
 equipped arrows or a stack you’re holding on the cursor.
 
 If someone picks up an item and drops it again, select its new ground
-label. A selection at the old spot won’t follow it. To pick an item up
-on the cursor, put down anything you’re holding and leave enough free
-space in your backpack for the item. If the backpack is full, the item
-stays on the ground. A normal potion pickup can still use a free belt slot.
+label. A selection at the old spot won’t follow it. Put down anything
+you’re holding before picking up another item on the cursor. If your
+backpack is full, you can still hold one item. Check the cursor after
+changing areas or rejoining. A normal potion pickup can still use a
+free belt slot.
 
 If you return to the character list unexpectedly and can’t rejoin,
 close the game completely. Wait 30 seconds, then reopen it and try
@@ -922,8 +923,9 @@ potions, try joining a fresh private game with that character. You do not
 need to delete the character or start over. If a potion seems to be missing,
 check your belt as well as your backpack after you rejoin.
 
-If you change areas or return to town after dying while holding an item,
-look in its original space. You can select a different item and drop it
+If you change areas or return to town after dying while holding an item
+from your bag, Cube or stash, look in its original space. You can select
+a different item and drop it
 with **Y**. If you couldn’t enter the new area, the first item stays
 selected. Put it back before trying to drop something else.
 
