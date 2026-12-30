@@ -668,6 +668,12 @@ wording on the item. “On Attack” can trigger on a melee swing that misses.
 “On Striking” needs a hit that gets past the enemy’s block. When you
 wield two weapons, use the weapon that grants the effect.
 
+If you take more hits while running through a pack, switch to
+walking before you get close. On a running step, defense won’t
+make a melee attack or an arrow miss you. Your shield’s chance
+to block drops to a third of its usual value, up to 25%.
+You can still move out of an attack’s path.
+
 If your defense drops after a fight, check your armor and shield.
 At zero durability, a piece stops providing defense and bonuses.
 A broken shield also stops blocking. Visit a smith to repair it.
