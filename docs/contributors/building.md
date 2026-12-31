@@ -195,3 +195,30 @@ git diff --exit-code -- "metadata/$app.yml"
 Check the version code and name against the APK from that same revision.
 Inspect the generated catalogue listing for the correct icon, support
 link, screenshot and release notes before requesting inclusion.
+
+Use the full commit hash in each fdroiddata build. Keep the version tag
+pattern for automatic updates. Both apps require an OpenPak account and
+use fixed servers, so include the
+[TetheredNet disclosure](https://f-droid.org/en/docs/Anti-Features/#tethered-network-services).
+Verify that the generated index shows it on every APK.
+
+### Community architecture checks
+
+For separate Community downloads, multiply the base Android version code
+by ten and add the offset below. Keep the build entries and F-Droid
+`VercodeOperation` expressions in the same order.
+
+| Flutter target | Android ABI | Offset | Example for base 3212 |
+| --- | --- | --- | --- |
+| android-arm | armeabi-v7a | 1 | 32121 |
+| android-arm64 | arm64-v8a | 2 | 32122 |
+| android-x64 | x86_64 | 3 | 32123 |
+
+Set `CurrentVersionCode` to the highest derived code. Keep the same version
+name across all three builds and provide a changelog file for every derived
+code. Check that the generated index lists just one ABI per APK and that
+a phone supporting both ARM variants gets the higher 64-bit code.
+
+Before changing the packaging scheme, compare the proposed codes with
+installed versions and check the signing certificate. Returning to the
+unscaled base code would prevent upgrades from the larger derived codes.
