@@ -173,7 +173,7 @@ If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
-The [Community 0.1.7 desktop preview](https://github.com/openpak/community-desktop/actions/runs/52798251559)
+The [Community 0.1.10 desktop preview](https://github.com/openpak/community-desktop/actions/runs/52984318487)
 has downloads for Windows x64, Intel Mac and Apple Silicon. Sign in to
 GitHub and choose **Community-win-x64**, **Community-mac-x64** or
 **Community-mac-arm64** under **Artifacts**. These preview downloads
@@ -185,6 +185,11 @@ cancelled closing the window, kept the app running in the background,
 reopened the same window and quit cleanly. The tests used no player
 account, so they didn’t verify messaging or calls.
 
+For help with the desktop preview, choose **Help → Report issue** to
+open [OpenPak Help](https://openpak.org/help). **Help → GitHub** opens
+the [OpenPak Community desktop repository](https://github.com/openpak/community-desktop).
+Keep private messages, sign-in codes and account details out of public reports.
+
 The first time you close the preview, choose **Cancel** to keep the
 window open or **Keep running**
 to use the OpenPak icon in the Windows notification area or Mac menu bar.
@@ -195,7 +200,7 @@ without asking. Open Community again to bring back the same window.
 The preview has no publisher signature or automatic updates. If your
 computer blocks it, use [Community in your browser](https://community.openpak.org/).
 
-For the [Linux x64 preview](https://github.com/openpak/community-desktop/actions/runs/52813624459),
+For the [Linux x64 preview](https://github.com/openpak/community-desktop/actions/runs/52992760780),
 choose **Community-linux-x64** under **Artifacts**. Install Python 3,
 `desktop-file-utils` and the `gio` command (on Ubuntu, `libglib2.0-bin`).
 Extract the download and the tarball inside it. In the extracted **OpenPak-Community**
