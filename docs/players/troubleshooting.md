@@ -101,6 +101,11 @@ If your character snaps back near a wall or doorway, move onto open
 ground and try again. If it keeps happening, include the area name,
 a map screenshot and the direction you were moving in your report.
 
+Cold attacks and enemy auras can slow your movement and swings. If
+your character still looks slowed after the effect wears off, tell us
+whether you crossed into another area or gained a level while slowed.
+If a friend was nearby, ask whether they saw the same change in speed.
+
 Enemies can attack as soon as you enter an area. If you lose life
 before you see a swing or hear an attack, mention how you entered,
 which area you reached and whether the hit killed your character.
