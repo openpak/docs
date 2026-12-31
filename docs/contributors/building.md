@@ -109,12 +109,29 @@ These build with their upstream toolchains, described in each README:
 Some emulator forks depend on the shared `openpak-client` library, which is not public yet;
 their READMEs say when that blocks an outside build.
 
+## Verify an Android release
+
+Each [Android release](../players/account.md#f-droid-on-android) includes
+signed APKs, a source archive and `SHA256SUMS`. Download the files into
+an empty directory. Use `sha256sum -c SHA256SUMS` to verify all assets.
+Use `apksigner verify --print-certs FILE.apk` to check the APK and compare
+its signer certificate SHA-256 digest with the OpenPak Android release
+certificate below.
+
+```text
+4e905a4e9caab23d9a85345b4320e85f263ee32fe7020c5833d3842e79c1cb06
+```
+
+The attached Community archive ending in `-source.tar.gz` includes the
+pinned submodule sources. GitHub's automatic source archives omit them.
+When building from Git, initialize submodules before following the recipe.
+
 ## Companion for F-Droid
 
-Use the [Companion source tag](https://github.com/openpak/app/tree/fdroid-companion-v0.49.1)
-for version 0.49.1 (197310481). On Debian, install `xz-utils` before
+Use the [Companion source tag](https://github.com/openpak/app/tree/fdroid-companion-v0.49.2)
+for version 0.49.2 (197310482). On Debian, install `xz-utils` before
 extracting the pinned Node.js archive. Check its SHA-256 against the
-[recipe](https://github.com/openpak/app/blob/fdroid-companion-v0.49.1/fdroid/org.openpak.companion.yml).
+[recipe](https://github.com/openpak/app/blob/fdroid-companion-v0.49.2/fdroid/org.openpak.companion.yml).
 Build from a disposable copy of `electron` named `fd-build`. Run
 `bash build-fdroid.sh` inside that copy with Gradle 8.11.1 on PATH.
 The output is an unsigned APK for catalogue review.
@@ -122,7 +139,7 @@ The output is an unsigned APK for catalogue review.
 ## Community for F-Droid
 
 Use a disposable checkout of [Community mobile](https://github.com/openpak/community-mobile)
-at `fdroid-community-v2026.12.202` with both submodules initialized. Follow the [catalogue build instructions](https://github.com/openpak/community-mobile/tree/fdroid-community-v2026.12.202/tool/fdroid).
+at `fdroid-community-v2026.12.203` with both submodules initialized. Follow the [catalogue build instructions](https://github.com/openpak/community-mobile/tree/fdroid-community-v2026.12.203/tool/fdroid).
 The build rewrites dependency overrides in that checkout.
 Install the host tools on a Debian build worker before running the recipe.
 

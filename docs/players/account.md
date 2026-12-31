@@ -460,10 +460,22 @@ UnifiedPush. Install a distributor such as ntfy first, then open Community
 and allow notifications. Keep the distributor running in the background.
 ### F-Droid on Android
 
-Companion and Community are being prepared for the official F-Droid
-catalogue. Neither app is available there yet. Both builds use a separate
-delivery app such as ntfy for optional alerts. You can still read messages
-without installing one.
+Download the signed Android APK and matching source from the same release.
+
+- [Companion 0.49.2](https://github.com/openpak/app/releases/tag/fdroid-companion-v0.49.2) needs Android 7.0 or later. It can appear alongside the older direct-install Companion.
+- [Community 2026.12.203](https://github.com/openpak/community-mobile/releases/tag/fdroid-community-v2026.12.203) needs Android 7.1 or later. Choose **arm64-v8a** for most phones, **armeabi-v7a** for older 32-bit ARM devices, or **x86_64** for 64-bit Intel or AMD devices.
+
+These builds are not yet in the official F-Droid catalogue. To update, use the
+same download source. If Android reports a signature conflict, keep the
+installed app until you've checked that you can sign back in. Uninstalling
+can erase local settings and drafts.
+
+Both apps use a separate delivery app such as ntfy for optional alerts.
+You can still read messages without installing one.
+
+If Community stays on the OpenPak loading screen, check your internet
+connection. Once you're connected, choose **Continue with OpenPak**.
+Your phone may ask you to finish setting up your browser before signing in.
 
 If you're testing Companion with ntfy, use the public ntfy.sh service.
 Companion currently rejects custom ntfy servers. Enable alerts separately
