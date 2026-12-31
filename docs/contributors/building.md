@@ -108,3 +108,24 @@ These build with their upstream toolchains, described in each README:
 
 Some emulator forks depend on the shared `openpak-client` library, which is not public yet;
 their READMEs say when that blocks an outside build.
+
+## Community for F-Droid
+
+Use a disposable checkout of [Community mobile](https://github.com/openpak/community-mobile)
+with both submodules initialized. Follow the [catalogue build instructions](https://github.com/openpak/community-mobile/tree/main/tool/fdroid).
+The build rewrites dependency overrides in that checkout.
+
+For every architecture in the APK, check that the video player ships with
+both mpv and the MediaKit Android helper. Run the following commands from
+the checkout, setting `apk` to the unsigned build you are testing.
+
+```bash
+apk=build/app/outputs/flutter-apk/app-stableunifiedpush-release.apk
+python3 tool/fdroid/check-media.py "$apk"
+python3 tool/check_android_distributor.py "$apk"
+```
+
+Include a playback test in release checks. Open a video attachment in
+Community, wait for a visible frame, then close it and play it again.
+A standalone decoder test can pass even when an Android library is absent
+and the app cannot open the video.
