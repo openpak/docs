@@ -774,11 +774,17 @@ game with your linked player. You don't need to open Chat first or turn
 on alerts. Play with a single profile. Alerts pause when the console
 can't identify one player. The first check skips old messages.
 
-A new unread message from a friend can show their name, a short preview
-and their picture on the game screen. Anyone watching can see the preview.
-The console may show a silhouette if it can't load their picture.
-Older test builds show only **New message**. Muted chats, blocked players
-and Do Not Disturb stay quiet.
+The updated HOME service can show unread friend messages and posts from
+the eight shared channels in Chat. **Anyone watching can see the sender's
+name, picture and a short message preview.** Channel previews include the
+channel name. Older builds may show only **New message**.
+
+- In a muted conversation or a channel set to **Only mentions**, you can
+  still get an alert when someone mentions you directly.
+- **Nothing** and **Do Not Disturb** silence even direct mentions. Blocked
+  players and messages sent silently won't trigger an alert.
+- Friend messages take priority. If several messages arrive together,
+  you may see just one preview.
 
 **Save and close any running game or app before opening Chat.** Leaving
 software paused in the background can freeze the console, even before
