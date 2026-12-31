@@ -35,6 +35,11 @@ hero keeps the original name in the game. Numbers can change when
 you create or delete heroes. Check your equipment in a private game
 before moving items or deleting a character if you’re unsure.
 
+If two friends invite you at once, accepting one invitation clears the
+others. To switch parties, leave your current party and ask the other
+friend to invite you again. If the person who invited you leaves their
+party before you accept, ask a remaining member for a new invitation.
+
 **Hardcore deaths are permanent.** A fallen Hardcore character stays on the
 character list and can no longer join games. Use a regular character to test
 combat or report a problem.
