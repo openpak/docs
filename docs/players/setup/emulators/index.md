@@ -89,3 +89,16 @@ bug reports. You still supply your own legally dumped firmware, keys and games.
 
 Community-built apps and emulators are also listed at
 [openpak.org/downloads](https://openpak.org/downloads#fam-community).
+
+## Native ports (recomps)
+
+OpenPak also supports approved native game ports ("recomps") that let you run your own legally
+dumped copy of a game directly on Windows, macOS, Linux, Android or iOS and sign in with your
+OpenPak account. Compatible native ports cross-play with real consoles and OpenPak emulators,
+show up in friends' online status under their project name, and appear on
+[openpak.org/titles](https://openpak.org/titles) as `<Project Name> (Recomp)` once registered.
+
+Native ports are built and maintained independently by their own authors. Report graphics, setup
+or build issues to the port's own project page, and never share pre-built game binaries or game
+files. Port maintainers looking to integrate OpenPak can follow the
+[Recomp & native-port API guide](../../../contributors/recomp-api.md).

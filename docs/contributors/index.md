@@ -6,6 +6,7 @@ bug reports and test results from real consoles and games. Code is welcome too.
 ## Where to start
 
 - [Developer API](developer-api.md) for the API client, sign-in and Open site coverage.
+- [Recomp & native-port API](recomp-api.md) for integrating statically recompiled games and native runners with OpenPak.
 
 - [Architecture](architecture.md): how the pieces fit, and why the account core knows nothing
   about consoles.

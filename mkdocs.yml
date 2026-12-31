@@ -90,6 +90,7 @@ nav:
   - Contributors:
       - contributors/index.md
       - Developer API: contributors/developer-api.md
+      - Recomp & native-port API: contributors/recomp-api.md
       - Architecture: contributors/architecture.md
       - Design: contributors/design.md
       - Linking a Switch: contributors/console-link-flow.md
