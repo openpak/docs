@@ -37,8 +37,12 @@ before moving items or deleting a character if you’re unsure.
 
 If two friends invite you at once, accepting one invitation clears the
 others. To switch parties, leave your current party and ask the other
-friend to invite you again. If the person who invited you leaves their
-party before you accept, ask a remaining member for a new invitation.
+friend to invite you again.
+
+If your only teammate leaves or disconnects, you can accept a new
+invitation right away, even if you were in different areas. A party
+with at least two players left stays together. If your invitation
+disappears when someone leaves, ask a friend to send a new one.
 
 **Hardcore deaths are permanent.** A fallen Hardcore character stays on the
 character list and can no longer join games. Use a regular character to test
