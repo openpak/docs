@@ -462,6 +462,11 @@ turn on **Message previews** in notification settings. This applies to
 every Community account on that device. Anyone who can see your
 notifications may see the message too.
 
+**Mute DM** silences ordinary messages in that conversation. A direct
+mention can still send an alert. For a channel, choose **Only @mentions**
+to limit alerts to mentions, or **Nothing** to silence even direct mentions.
+If you chose a timed mute, alerts can resume when it expires.
+
 Keep your current installation while testing is underway. Android may
 require you to uninstall a differently signed copy before switching stores.
 That can erase local drafts and settings.
