@@ -165,3 +165,27 @@ intended conversation. Repeat with **Message previews** enabled and check
 the sender and text. In a local test fixture, also send payloads with a
 different recipient and a missing recipient. Neither should show an alert.
 Keep the live registration and delivery checks separate from offline tests.
+
+## Preparing Android catalogue changes
+
+For each app, keep the English listing in the app repository under
+`fastlane/metadata/android/en-US`. Put phone screenshots in
+`images/phoneScreenshots/` and release notes in `changelogs/<versionCode>.txt`
+under that directory. Use a clean test profile without real account data.
+
+Follow the [new app checklist](https://gitlab.com/fdroid/fdroiddata/-/blob/master/.gitlab/merge_request_templates/Default.md).
+Prepare a separate catalogue change per app with just its
+`metadata/<applicationId>.yml`. Verify that the source tag can be fetched
+anonymously. In a clean fdroiddata checkout, set `app` to
+`org.openpak.companion` or `org.openpak.community` and run the checks below.
+
+```bash
+fdroid lint "$app"
+fdroid rewritemeta --list "$app"
+fdroid checkupdates --auto "$app"
+git diff --exit-code -- "metadata/$app.yml"
+```
+
+Check the version code and name against the APK from that same revision.
+Inspect the generated catalogue listing for the correct icon, support
+link, screenshot and release notes before requesting inclusion.
