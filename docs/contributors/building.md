@@ -109,11 +109,27 @@ These build with their upstream toolchains, described in each README:
 Some emulator forks depend on the shared `openpak-client` library, which is not public yet;
 their READMEs say when that blocks an outside build.
 
+## Companion for F-Droid
+
+Use the [Companion source tag](https://github.com/openpak/app/tree/fdroid-companion-197310480)
+for version 0.49.0 (197310480). On Debian, install `xz-utils` before
+extracting the pinned Node.js archive. Check its SHA-256 against the
+[recipe](https://github.com/openpak/app/blob/fdroid-companion-197310480/fdroid/org.openpak.companion.yml).
+Build from a disposable copy of `electron` named `fd-build`. Run
+`bash build-fdroid.sh` inside that copy with Gradle 8.11.1 on PATH.
+The output is an unsigned APK for catalogue review.
+
 ## Community for F-Droid
 
 Use a disposable checkout of [Community mobile](https://github.com/openpak/community-mobile)
 with both submodules initialized. Follow the [catalogue build instructions](https://github.com/openpak/community-mobile/tree/main/tool/fdroid).
 The build rewrites dependency overrides in that checkout.
+Install the host tools on a Debian build worker before running the recipe.
+
+```bash
+apt-get update
+apt-get install -y build-essential cmake ninja-build pkg-config protobuf-compiler xz-utils
+```
 
 For every architecture in the APK, check that the video player ships with
 both mpv and the MediaKit Android helper. Run the following commands from
