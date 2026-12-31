@@ -453,6 +453,10 @@ catalogue. Neither app is available there yet. Both builds use a separate
 delivery app such as ntfy for optional alerts. You can still read messages
 without installing one.
 
+If you're testing Companion with ntfy, use the public ntfy.sh service.
+Companion currently rejects custom ntfy servers. Enable alerts separately
+in Companion and Community and allow Android notifications for each app.
+
 Community hides sender names and message text by default. To see them,
 turn on **Message previews** in notification settings. This applies to
 every Community account on that device. Anyone who can see your
