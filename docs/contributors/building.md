@@ -149,8 +149,14 @@ the checkout, setting `apk` to the unsigned build you are testing.
 ```bash
 apk=build/app/outputs/flutter-apk/app-stableunifiedpush-release.apk
 python3 tool/fdroid/check-media.py "$apk"
+python3 tool/check_support.py --apk "$apk"
 python3 tool/check_android_distributor.py "$apk"
 ```
+
+Check that the Android license screen reflects the playback libraries
+in the F-Droid build. Keep the third-party notices in the APK. In the
+application settings, verify that the documentation label and the link
+both use `docs.openpak.org`.
 
 Include a playback test in release checks. Open a video attachment in
 Community, wait for a visible frame, then close it and play it again.
