@@ -156,6 +156,11 @@ If you lose sight of each other, meet at the same waypoint in the same
 area. If only one of you can see the other, tell us who used the waypoint
 and whether the missing character appeared after taking a few steps.
 
+If a friend’s character stays on screen after they leave the game,
+check whether their name is still on the party list. When reporting
+the problem, mention if you were loading an area or moving items in
+your stash when they left.
+
 If a friend appears to jump ahead or walk through a wall, compare
 where you each see their character on the map. Tell us whether they
 were using the stick, approaching an enemy or walking to pick up loot.
