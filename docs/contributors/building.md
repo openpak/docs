@@ -156,3 +156,12 @@ Include a playback test in release checks. Open a video attachment in
 Community, wait for a visible frame, then close it and play it again.
 A standalone decoder test can pass even when an Android library is absent
 and the app cannot open the video.
+
+Test encrypted notifications on an Android device with the Community
+process closed. Use a disposable account and a UnifiedPush distributor.
+Send one message addressed to the signed-in account. Check that the alert
+hides the sender and text by default. Tap it and verify that it opens the
+intended conversation. Repeat with **Message previews** enabled and check
+the sender and text. In a local test fixture, also send payloads with a
+different recipient and a missing recipient. Neither should show an alert.
+Keep the live registration and delivery checks separate from offline tests.

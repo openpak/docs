@@ -453,6 +453,11 @@ catalogue. Neither app is available there yet. Both builds use a separate
 delivery app such as ntfy for optional alerts. You can still read messages
 without installing one.
 
+Community hides sender names and message text by default. To see them,
+turn on **Message previews** in notification settings. This applies to
+every Community account on that device. Anyone who can see your
+notifications may see the message too.
+
 Keep your current installation while testing is underway. Android may
 require you to uninstall a differently signed copy before switching stores.
 That can erase local drafts and settings.
