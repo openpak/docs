@@ -131,6 +131,11 @@ apt-get update
 apt-get install -y build-essential cmake ninja-build pkg-config protobuf-compiler xz-utils
 ```
 
+Before submitting an update, test the recipe against its pinned public
+commit with the submodules initialized. Each entry under `rm` must match
+at least one path in that checkout. A stale entry can pass metadata lint
+and still stop the build before Flutter starts.
+
 For every architecture in the APK, check that the video player ships with
 both mpv and the MediaKit Android helper. Run the following commands from
 the checkout, setting `apk` to the unsigned build you are testing.
