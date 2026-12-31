@@ -469,6 +469,11 @@ If you're testing Companion with ntfy, use the public ntfy.sh service.
 Companion currently rejects custom ntfy servers. Enable alerts separately
 in Companion and Community and allow Android notifications for each app.
 
+If Companion alerts stop after you remove or reset your delivery app,
+set it up again first. Open Companion and turn notifications back on.
+If the switch still shows them as enabled, turn it off and back on once
+to reconnect. You can check your inbox while alerts are unavailable.
+
 Community hides sender names and message text by default. To see them,
 turn on **Message previews** in notification settings. This applies to
 every Community account on that device. Anyone who can see your
