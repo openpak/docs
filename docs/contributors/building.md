@@ -136,6 +136,12 @@ commit with the submodules initialized. Each entry under `rm` must match
 at least one path in that checkout. A stale entry can pass metadata lint
 and still stop the build before Flutter starts.
 
+For a universal Community APK, use a disposable Flutter checkout for
+the catalogue build. The recipe limits Gradle to one worker and runs
+Flutter assembly tasks serially. Limiting Gradle alone still allows three
+Dart compilers to run at once. Check that the Flutter assembly option
+still applies when changing SDK versions.
+
 For every architecture in the APK, check that the video player ships with
 both mpv and the MediaKit Android helper. Run the following commands from
 the checkout, setting `apk` to the unsigned build you are testing.
