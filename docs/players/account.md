@@ -210,6 +210,13 @@ the app after sign-in. If the previous version is running, choose **Quit**
 from its tray menu before opening the new one. Your signed-in profile
 stays on this computer.
 
+In a separate Linux test with three test accounts, a new direct message
+marked the tray icon while Community was hidden. Reading the message on
+a second session cleared the mark. Selecting the next notification opened
+the right conversation. The sender received the reply, and the third
+account couldn’t read it. This test used an isolated server and didn’t
+cover calls or notifications after quitting the app.
+
 For older private Linux builds with **staged updates**, install once with
 `python3 install_community_linux.py` and open Community from the app menu.
 Next time, extract the new download and run
