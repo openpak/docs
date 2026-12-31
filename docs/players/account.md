@@ -474,6 +474,12 @@ set it up again first. Open Companion and turn notifications back on.
 If the switch still shows them as enabled, turn it off and back on once
 to reconnect. You can check your inbox while alerts are unavailable.
 
+In Community builds with **Retry**, open **Settings → Notifications →
+Distributor** and tap **Retry** after resetting your delivery app. This
+works with a single distributor. If you see **Not selected**, choose
+your delivery app first. If you get an error, check that the delivery
+app is connected and try again.
+
 Community hides sender names and message text by default. To see them,
 turn on **Message previews** in notification settings. This applies to
 every Community account on that device. Anyone who can see your
