@@ -111,10 +111,10 @@ their READMEs say when that blocks an outside build.
 
 ## Companion for F-Droid
 
-Use the [Companion source tag](https://github.com/openpak/app/tree/fdroid-companion-197310480)
-for version 0.49.0 (197310480). On Debian, install `xz-utils` before
+Use the [Companion source tag](https://github.com/openpak/app/tree/fdroid-companion-v0.49.1)
+for version 0.49.1 (197310481). On Debian, install `xz-utils` before
 extracting the pinned Node.js archive. Check its SHA-256 against the
-[recipe](https://github.com/openpak/app/blob/fdroid-companion-197310480/fdroid/org.openpak.companion.yml).
+[recipe](https://github.com/openpak/app/blob/fdroid-companion-v0.49.1/fdroid/org.openpak.companion.yml).
 Build from a disposable copy of `electron` named `fd-build`. Run
 `bash build-fdroid.sh` inside that copy with Gradle 8.11.1 on PATH.
 The output is an unsigned APK for catalogue review.
@@ -122,7 +122,7 @@ The output is an unsigned APK for catalogue review.
 ## Community for F-Droid
 
 Use a disposable checkout of [Community mobile](https://github.com/openpak/community-mobile)
-with both submodules initialized. Follow the [catalogue build instructions](https://github.com/openpak/community-mobile/tree/main/tool/fdroid).
+at `fdroid-community-v2026.12.202` with both submodules initialized. Follow the [catalogue build instructions](https://github.com/openpak/community-mobile/tree/fdroid-community-v2026.12.202/tool/fdroid).
 The build rewrites dependency overrides in that checkout.
 Install the host tools on a Debian build worker before running the recipe.
 
@@ -222,3 +222,25 @@ a phone supporting both ARM variants gets the higher 64-bit code.
 Before changing the packaging scheme, compare the proposed codes with
 installed versions and check the signing certificate. Returning to the
 unscaled base code would prevent upgrades from the larger derived codes.
+
+### Checking Android translations
+
+For the localized Companion and Community candidates, check English,
+German, Spanish, French, Italian, Japanese, Korean, Dutch, Polish,
+Portuguese and Russian. Switch languages in each app and check sign-in,
+calendar navigation, profile actions and message controls. Use the same
+test data in each language so changes to names or message text are easy
+to spot.
+
+Check the localized short and full descriptions under
+`fastlane/metadata/android/<locale>` in both source trees. Each package
+version code needs a matching changelog in every locale. After generating
+the catalogue, verify each language in the summary, description and
+release notes for every build. Listing translations can be checked
+separately from installing an APK.
+
+At 320 logical pixels wide, check that the Community calendar keeps the
+month arrows together. Open a day and then an event. Verify the public
+sharing preview in the selected language and cancel without posting.
+Filter the games list to one result and check the count. In Lobbies,
+check the private room and friend labels with synthetic data.

@@ -31,6 +31,12 @@ The sign-in screen uses the same OpenPak wordmark as the website. After sign-in,
 the highlighted icon in the bottom bar marks your current tab. From **Account**,
 tap **Saves** in the cloud storage prompt to check your allowance and connect a drive.
 
+### If Companion opens to a blank screen on Android
+
+Update Android System WebView or Chrome through your device’s app store.
+Close Companion completely and reopen it. If your device no longer receives
+browser updates, try a newer device.
+
 ## Getting around Companion
 
 On Android and iPhone, Companion opens on **Home** even if you previously
