@@ -84,7 +84,7 @@ bug reports. You still supply your own legally dumped firmware, keys and games.
 | Emulator | Platforms | Author | Links |
 | --- | --- | --- | --- |
 | **LemoNX** | Switch (iPhone, iPad and Mac) | ltchipotle | [Releases](https://codeberg.org/ltchipotle/LemoNX.Binaries/releases) · [Website](https://ltchipotle.codeberg.page/LemoNX.Binaries/) |
-| **Ryujinx-OpenPak** | Switch (Windows, Linux and macOS) | KKiiya | [Releases](https://github.com/KKiiya/Ryujinx-OpenPak/releases/latest) · [Project page](https://github.com/KKiiya/Ryujinx-OpenPak) |
+| **OpenJinx** | Switch (Windows, Linux and macOS) | KKiiya | [Releases](https://github.com/KKiiya/OpenJinx/releases/latest) · [Project page](https://github.com/KKiiya/OpenJinx) |
 | **Eden Harbor** | Switch (Android) | shulinbao | [Releases](https://github.com/shulinbao/eden-harbor/releases/latest) · [Project page](https://github.com/shulinbao/eden-harbor) |
 
 Community-built apps and emulators are also listed at
