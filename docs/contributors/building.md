@@ -110,6 +110,17 @@ These build with their upstream toolchains, described in each README:
 Some emulator forks depend on the shared `openpak-client` library, which is not public yet;
 their READMEs say when that blocks an outside build.
 
+To verify changes to friend lists and requests in the shared client, run
+these commands from the library checkout. The API contract tests cover
+incoming and outgoing requests, empty account lists and compatibility
+with older servers. They run without a console or a live player account.
+
+```sh
+cmake -S . -B build-sdk -DOPENPAK_BUILD_QT=OFF -DBUILD_TESTING=ON
+cmake --build build-sdk --parallel 2
+ctest --test-dir build-sdk --output-on-failure
+```
+
 ## Verify an Android release
 
 Each [Android release](../players/account.md#f-droid-on-android) includes
