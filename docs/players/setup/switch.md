@@ -39,11 +39,11 @@ software, then OpenPak Switch Patcher itself. Both are on the
    in `switch/openpak/boot-package/`. Your `hekate_ipl.ini` is not changed.
 3. Boot hekate, open **More configs** and choose **OpenPak (emuMMC)** (or **OpenPak (sysMMC)** if running on sysNAND).
 4. Install `OpenPak-Switch-Patcher-<version>.nsp` with your NSP installer.
-5. Start **OpenPak Switch Patcher** from the HOME menu and walk through the 7-screen setup
+5. Start **OpenPak Switch Patcher** from the HOME menu and walk through the 8-screen setup
    wizard: pick **OpenPak**, choose Standard or Horizon-OC, choose emuMMC / sysMMC / Both, pick
    how you want Hekate to start OpenPak (Launch menu with Auto Boot, Launch menu only, or
-   **More configs** only), choose your Album button and automatic game update preferences, and
-   press **A** on the Review screen to apply.
+   **More configs** only), choose your Album button, automatic game updates, and HOME online
+   player badge preferences, and press **A** on the Review screen to apply.
 6. Accept the reboot it offers. The console reads its new settings at boot.
 
 OpenPak never edits or removes your existing Hekate buttons — depending on your choice in the
@@ -69,6 +69,13 @@ After OpenPak is active:
   eShop** (with the OpenPak eShop loading screen), **OpenPak Rewards**, and **OpenPak Community**
   — no NAND files are modified, and custom themes or custom HOME menus are left untouched. Titles
   from OpenPak eShop launch normally.
+- **Live OpenPak HOME screen features (optional & customizable):**
+  - **Online player counts & friend highlights:** active Switch games show a small live player pill in the top-left corner (highlighted in blue when friends are playing that game). Game titles stay unchanged. Friend highlights currently combine friends across all user profiles on this Switch.
+  - **Live event tags & pop-up alerts:** games with an active weekend event or tournament display a coral `EVENT` tag in the top-right corner, with optional top-left notifications when a new live event begins.
+  - **Update badges** show an amber arrow when a newer version is available. The Switch downloads a public list about every three minutes and compares game versions locally. This check keeps your installed game list and versions on your console. Games missing from the list may have updates even without a badge.
+  - **Supported game marks** optionally show a small OpenPak corner mark on supported games when nobody is online.
+  - **HOME bar icon themes:** choose between **OpenPak Classic**, **Midnight Minimal**, **Vibrant Neon**, or **Stock Nintendo Icons** for the HOME bottom bar.
+  - **OpenPak HOME Settings:** open **OpenPak HOME Settings** right from Switch Patcher's first screen (or press **X** anywhere in Switch Patcher) to toggle any feature with live previews — live tile toggles apply immediately on your HOME screen with no reboot needed.
 - **Link your user**: System Settings → Users → your user → **Link Nintendo Account**. See
   [linking a Switch](../account.md#linking-a-switch).
 
@@ -83,7 +90,7 @@ for help. The English wording below shows what appears on screen.
 
 ### Using the setup wizard
 
-OpenPak Switch Patcher opens a 7-screen guided setup wizard with plain-language explanations on
+OpenPak Switch Patcher opens an 8-screen guided setup wizard with plain-language explanations on
 every screen so you always know what changes and what stays untouched:
 
 1. **Choose a network:** **OpenPak** or **Nintendo** (remove OpenPak).
@@ -102,8 +109,14 @@ every screen so you always know what changes and what stays untouched:
    current shortcut.
 6. **Automatic updates for new games:** Keep your Switch ready for newly supported OpenPak games
    automatically in the background, or update manually when you open Switch Patcher.
-7. **Review your setup:** Confirm your choices and press **A** to apply (or **A** to remove
-   OpenPak when restoring Nintendo). Press **B** to go back or **Y** for Diagnostics.
+7. **HOME screen live features:** Preview an example game tile and choose **Full Live HOME**
+   (Recommended), **Quiet Badges Only**, or **Keep Everything
+   Stock** (only shown when automatic updates are enabled). You can fine-tune every individual
+   toggle and pick a HOME bar icon theme anytime in **OpenPak HOME Settings** (press **X** or
+   select it directly from Screen 1 once OpenPak is active).
+8. **Review your setup:** Confirm your choices and press **A** to apply (or **A** to remove
+   OpenPak when restoring Nintendo). Press **B** to go back, **X** for HOME Settings, or **Y**
+   for Diagnostics.
 
 - **Atmosphère check:** If your SD card has a custom, outdated, or missing Atmosphère install,
   selecting **OpenPak** opens a help screen explaining what was found, with **View PC Fix
