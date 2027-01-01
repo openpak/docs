@@ -27,10 +27,13 @@ POST /1.0.0/image_upload       ────────────────�
 
 Scanning a square proves you have a phone, not that you are sitting in front of that console.
 The QR carries a **pairing id only**: it identifies the console's session and grants nothing.
-The code is revealed on the console *after* someone signs in on the phone, typed back there,
-and then approved on the console. So an onlooker with a photograph of the screen has a login
-page; someone who signs in still needs the code from the screen; and the code still needs
-approval from whoever holds the controller.
+The code starts hidden on the console and is revealed either *after* someone signs in on the
+phone via `/link?p=<pair>` or when the person holding the controller chooses **Show code** on
+the console (for manual sign-in at `link.openpak.org/link` without a pairing id). Either way,
+the code still has to be typed back by a signed-in phone (`POST /link/code` accepts both
+`waiting` and `signed_in` states) and then approved on the console. So an onlooker with a
+photograph of the idle screen has only a login page; someone who signs in still needs the code
+from the screen; and the code still needs approval from whoever holds the controller.
 
 ## Game login after linking
 
@@ -74,16 +77,16 @@ exactly that moment is worse than one that carries its own copy.
 
 | Piece | File |
 | --- | --- |
-| Console page (QR, code, approve) | `nx-baas/main.go`, `authorizePage` |
-| Phone pages (sign in, confirm, done) | `nx-baas/link.go` |
-| Codes, pairings, guess cap | `nx-baas/link.go` |
+| Console page (QR, code, Show code, approve) | `nx-baas/internal/nxaccount/na.go`, `authorizePage` |
+| Phone pages (sign in, confirm, done) | `nx-baas/internal/nxaccount/link.go` |
+| Codes, pairings, guess cap | `nx-baas/internal/nxaccount/link.go` |
 | The reply the console parses | `nx-baas/internal/friends/objects.go` and `nx-baas/internal/baas/baas.go` |
-| Profile picture hand-off | `nx-baas/avatar.go` → website `POST /internal/avatar` |
+| Profile picture hand-off | `nx-baas/internal/baas/avatar.go` → website `POST /internal/avatar` |
 
 ## Looking at it without a console
 
 ```sh
-cd nx-baas && PREVIEW_DIR=scratch/link go test -count=1 -run DumpLinkPages .
+cd nx-baas && PREVIEW_DIR=scratch/link go test -count=1 -run DumpLinkPages ./internal/nxaccount
 chromium --headless --window-size=1280,720 --screenshot=scratch/console.png file://$PWD/scratch/link/link-console.html
 chromium --headless --window-size=390,760  --screenshot=scratch/phone.png   file://$PWD/scratch/link/link-signin.html
 ```

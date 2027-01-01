@@ -1270,8 +1270,14 @@ vendor:
    **Link Nintendo Account**.
 2. The console shows an OpenPak page with a QR code. Scan it with your phone and sign in with
    your OpenPak account (and your two-step code, if you use one).
-3. The console then shows a **six-digit code**. Type it on your phone.
+3. Once you sign in on your phone, the console reveals a **six-digit code**. Type it on your
+   phone.
 4. Approve the link on the console.
+
+If you can't scan the QR code, open [link.openpak.org/link](https://link.openpak.org/link) on
+your phone or computer, sign in, and choose **Show code** on the Switch screen to reveal the
+six-digit code (then enter it on your phone and choose **Approve** on the Switch). You can also
+sign in directly on the console by opening **No phone? Sign in here instead** below the QR code.
 
 Codes are valid for ten minutes and work once. Approval happens on the console on purpose: a
 photo of the screen is not enough to link someone else's account.

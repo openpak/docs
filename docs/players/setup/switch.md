@@ -232,9 +232,12 @@ HOME menu looks as usual; the eShop icon now opens OpenPak's eShop.
 ### 5. Link your user
 
 Open **System Settings → Users**, pick your user and choose **Link Nintendo Account**. Instead
-of Nintendo's page, an **OpenPak** page with a QR code appears. Scan it with your phone, sign
-in with your OpenPak account, type the six-digit code the console shows into your phone, and
-approve the link on the console ([details](../account.md#linking-a-switch)).
+of Nintendo's page, an **OpenPak** page with a QR code appears. Scan it with your phone and sign
+in with your OpenPak account — the console then reveals a six-digit code to enter on your phone
+before you approve the link on the console. If you can't scan the QR code, open
+`link.openpak.org/link` on your phone and choose **Show code** on the Switch, or use
+**No phone? Sign in here instead** directly on the console
+([details](../account.md#linking-a-switch)).
 
 Success: the user page shows the account as linked, and the link appears in your account on
 [openpak.org](https://openpak.org).
