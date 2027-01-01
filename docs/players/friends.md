@@ -4,6 +4,10 @@ OpenPak keeps **one account friend list**. A request appears as sent for the sen
 and received for the other player. You can send a request from one device and
 accept it on another linked to the receiving account. One acceptance is enough.
 
+In the upcoming update, declining or cancelling a request only works while it
+is pending. If the other player already accepted, use **Remove friend** to
+end the friendship.
+
 Open **Friends** in the app or [your account](https://openpak.org/account) to check
 both directions. If a console does not show the request, refresh its friend list
 or use the app. A notification depends on the device and its connection.

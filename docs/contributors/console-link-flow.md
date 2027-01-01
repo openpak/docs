@@ -35,6 +35,18 @@ the code still has to be typed back by a signed-in phone (`POST /link/code` acce
 photograph of the idle screen has only a login page; someone who signs in still needs the code
 from the screen; and the code still needs approval from whoever holds the controller.
 
+## Switch HOME Chat after linking
+
+HOME Chat uses the selected player's silent sign-in. The Community profile
+check requires a current account link and a signed HOME grant with an ID
+token lifetime of at most 15 minutes. A game login alone cannot open Chat.
+
+The fallback membership page can remember a verified player for 15 minutes
+using a cookie scoped to `/_openpak/`. Reading membership with the cookie
+does not extend its lifetime. A conflicting player ID or invalid credential
+prevents the page from using the previous player's cookie. This cookie
+cannot sign a player into HOME Chat.
+
 ## Game login after linking
 
 When a linked Switch sends an application token in `appAuthNToken` to
