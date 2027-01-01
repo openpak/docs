@@ -469,7 +469,7 @@ Older builds need a compatible delivery app running in the background.
 Download the signed Android APK and matching source from the same release.
 
 - [Companion 0.49.2](https://github.com/openpak/app/releases/tag/fdroid-companion-v0.49.2) needs Android 7.0 or later. It can appear alongside the older direct-install Companion.
-- [Community 2026.12.203](https://github.com/openpak/community-mobile/releases/tag/fdroid-community-v2026.12.203) needs Android 7.1 or later. Choose **arm64-v8a** for most phones, **armeabi-v7a** for older 32-bit ARM devices, or **x86_64** for 64-bit Intel or AMD devices.
+- [Community 2027.1.2](https://github.com/openpak/community-mobile/releases/tag/fdroid-community-v2027.1.2) needs Android 7.1 or later. Choose **arm64-v8a** for most phones, **armeabi-v7a** for older 32-bit ARM devices, or **x86_64** for 64-bit Intel or AMD devices.
 
 These builds are not yet in the official F-Droid catalogue. To update, use the
 same download source. If Android reports a signature conflict, keep the
