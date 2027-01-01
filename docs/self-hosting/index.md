@@ -132,8 +132,20 @@ Community server and out of the relay.
 For Android UnifiedPush, verify that the Community push sender can reach
 the distributor chosen on the phone. A working Firebase connection does
 not cover UnifiedPush. If your server uses an isolated network, allow only
-the intended HTTPS destinations. For the public ntfy service, verify the
-certificate for `ntfy.sh` on port 443. Keep push endpoints and subscription
+the intended HTTPS destinations. Configure each distributor independently.
+Keep the endpoint returned by the phone when switching providers.
+
+The optional OpenPak gateway serves `push.openpak.org` on the Community
+listener. Configure `OPENPAK_NTFY_SOCKET` with a private ntfy Unix socket,
+`WEBPUSH_KEY_FILE` for the website sender and `COMMUNITY_VAPID_PUBLIC`
+with the Community sender's public key. Use a five-minute in-memory cache,
+disable the ntfy web UI and TCP listener, and leave upstream forwarding off.
+Forward the original hostname over HTTPS without caching or buffering.
+Verify `/v1/health`, check that unauthenticated publishing is forbidden,
+then test encrypted delivery with a synthetic subscription. This restricted
+gateway provides topic JSON streams and signed Web Push publishing only.
+It does not expose a general ntfy server or automatically change existing
+devices. Keep push endpoints and subscription
 keys out of logs. Test delivery and dismissal on a device with a disposable
 account before advertising support for a distributor.
 
