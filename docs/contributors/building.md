@@ -230,6 +230,23 @@ Verify that the generated index shows it on every APK.
 
 ### Community release checks on GitHub
 
+For releases after 2027.1.3, merge the reviewed sources into each
+repository’s main branch first. Branch pushes do not build Community apps.
+Use one version across the Android release properties, catalogue recipe
+and desktop `version.txt`. Create the two tags at the reviewed commits:
+
+- In `community-mobile`, `fdroid-community-vYYYY.M.N` builds three Android packages.
+- In `community-desktop`, `vYYYY.M.N` builds the desktop packages and checks
+  Windows, both Mac architectures and Linux in one workflow run.
+
+The tag must match the version in the checkout. Rerun a failed job on the
+original tag for transient failures. Use a new version for source changes.
+Signing and draft preparation are separate from builds. After Android
+signing and publication, record the desktop run ID, source revision,
+artifact IDs and both sets of digests in `.github/community/inputs.json`.
+Update the release notes and dispatch **Prepare Community downloads** from
+main. It verifies the tag, launch jobs and downloads before staging a draft.
+
 For 2027.1.3, the [Android release branch](https://github.com/openpak/community-mobile/tree/android-release-2027.1.3)
 pins the app commit separately from the workflow. Use the release tag for
 the application source. The build jobs have read-only access. Each runs the
@@ -240,7 +257,7 @@ job also verifies the source archive against both submodules and the app.
 Before signing, check the candidate run, commit and SHA-256 digests. Only
 the signing job should have access to signing credentials. Compare the
 signing certificate to the previous release, then check every asset in the
-draft against its digest before publishing the prerelease. Verify the public
+draft against its digest before publishing the release. Verify the public
 download links and the contents of `SHA256SUMS`.
 
 ### Community architecture checks
