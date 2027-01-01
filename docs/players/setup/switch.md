@@ -69,13 +69,12 @@ After OpenPak is active:
   eShop** (with the OpenPak eShop loading screen), **OpenPak Rewards**, and **OpenPak Community**
   — no NAND files are modified, and custom themes or custom HOME menus are left untouched. Titles
   from OpenPak eShop launch normally.
-- **Live OpenPak HOME screen features (optional & customizable):**
-  - **Online player counts & friend highlights:** active Switch games show a small live player pill in the top-left corner (highlighted in blue when friends are playing that game). Game titles stay unchanged. Friend highlights currently combine friends across all user profiles on this Switch.
-  - **Live event tags & pop-up alerts:** games with an active weekend event or tournament display a coral `EVENT` tag in the top-right corner, with optional top-left notifications when a new live event begins.
-  - **Update badges** show an amber arrow when a newer version is available. The Switch downloads a public list about every three minutes and compares game versions locally. This check keeps your installed game list and versions on your console. Games missing from the list may have updates even without a badge.
-  - **Supported game marks** optionally show a small OpenPak corner mark on supported games when nobody is online.
-  - **HOME bar icon themes:** choose between **OpenPak Classic**, **Midnight Minimal**, **Vibrant Neon**, or **Stock Nintendo Icons** for the HOME bottom bar.
-  - **OpenPak HOME Settings:** open **OpenPak HOME Settings** right from Switch Patcher's first screen (or press **X** anywhere in Switch Patcher) to toggle any feature with live previews — live tile toggles apply immediately on your HOME screen with no reboot needed.
+- **OpenPak HOME Settings** lets you customize game tiles and alerts. Press **X** in Switch Patcher or choose **OpenPak HOME Settings** on the first screen. Tile changes need no reboot. Newly enabled badges may take until the next refresh to appear, usually about three minutes.
+  - **Top left** shows the total number of OpenPak players in the game. With friend highlights on, a cyan person icon replaces the green dot when a friend is playing. The number still counts all players. Friends from all profiles on this Switch count toward the highlight. Game titles stay unchanged.
+  - **Top right** shows a purple **E** during a live event. You can also turn on pop-up alerts for new events.
+  - **Bottom left** shows **Game support status**, which is off by default. A green **L** means Live, a teal **B** means Beta and an amber **A** means Alpha. The badge appears even when nobody is playing. Games without a published status have no badge. While enabled, the Switch checks the [game catalogue](https://openpak.org/titles) every six hours.
+  - **Bottom right** shows an amber arrow when an update is available. The Switch checks a public list about every three minutes and compares versions locally. Your installed game list and versions stay on your console. Games missing from the list may have updates even without a badge.
+  - **HOME bar icon themes** include **OpenPak Classic**, **Midnight Minimal**, **Vibrant Neon** and **Stock Nintendo Icons**.
 - **Link your user**: System Settings → Users → your user → **Link Nintendo Account**. See
   [linking a Switch](../account.md#linking-a-switch).
 
