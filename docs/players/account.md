@@ -233,6 +233,12 @@ to keep running the first time you close the window. Choose **Keep running** to
 remember that choice on this computer. Choose **Quit now** to exit just
 this time, or choose **Cancel** to keep the window open.
 
+In the next desktop preview, the first-close question and the tray
+shortcuts for updates, direct messages and marking the inbox as read
+follow your Community language. They support English, German, Spanish,
+French, Italian, Japanese, Korean, Dutch, Polish, Portuguese and Russian.
+Other languages use English for these controls.
+
 To return, use the OpenPak tray icon or launch **OpenPak Community**
 again from the app menu. Choose **Quit** in the tray to exit completely.
 Turn off **Close to tray** in Desktop settings to exit on every close.
