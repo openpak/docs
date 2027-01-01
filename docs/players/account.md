@@ -173,11 +173,11 @@ If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
-[Download OpenPak Community](https://github.com/openpak/community-desktop/releases/tag/v0.1.13) for Windows, Mac, Linux or Android.
+[Download OpenPak Community](https://github.com/openpak/community-desktop/releases/tag/v2027.1.3) for Windows, Mac, Linux or Android.
 On iPhone or iPad, [open Community in Safari](https://community.openpak.org/).
 Use the same OpenPak account on each device.
 
-For desktop 0.1.13, choose **win-x64.zip** on Windows, **mac-arm64.zip**
+For desktop 2027.1.3, choose **win-x64.zip** on Windows, **mac-arm64.zip**
 on a Mac with Apple silicon, or **mac-x64.zip** on an Intel Mac. Extract
 the archive and open **OpenPak Community**. These apps are unsigned,
 and the Mac builds are not notarized. If your computer blocks the app,
@@ -195,7 +195,7 @@ Choose **Show OpenPak Community** to return or **Quit** to stop the app.
 If you still have 0.1.3, closing the sign-in window keeps Community running
 without asking. Open Community again to bring back the same window.
 
-For Linux x64, choose **linux-x64.tar.gz** on the [download page](https://github.com/openpak/community-desktop/releases/tag/v0.1.13).
+For Linux x64, choose **linux-x64.tar.gz** on the [download page](https://github.com/openpak/community-desktop/releases/tag/v2027.1.3).
 Install Python 3,
 `desktop-file-utils` and the `gio` command (on Ubuntu, `libglib2.0-bin`).
 Extract the tarball. In the extracted **OpenPak-Community**
@@ -224,7 +224,7 @@ to keep running the first time you close the window. Choose **Keep running** to
 remember that choice on this computer. Choose **Quit now** to exit just
 this time, or choose **Cancel** to keep the window open.
 
-In desktop 0.1.13, the first-close question and the tray
+In desktop 2027.1.3, the first-close question and the tray
 shortcuts for updates, direct messages and marking the inbox as read
 follow your Community language. They support English, German, Spanish,
 French, Italian, Japanese, Korean, Dutch, Polish, Portuguese and Russian.
