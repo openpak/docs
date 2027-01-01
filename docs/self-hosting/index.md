@@ -129,6 +129,14 @@ without contacting Google on every poll. Verify TLS connectivity separately,
 then test delivery with an opted-in account. Keep sender credentials in the
 Community server and out of the relay.
 
+For Android UnifiedPush, verify that the Community push sender can reach
+the distributor chosen on the phone. A working Firebase connection does
+not cover UnifiedPush. If your server uses an isolated network, allow only
+the intended HTTPS destinations. For the public ntfy service, verify the
+certificate for `ntfy.sh` on port 443. Keep push endpoints and subscription
+keys out of logs. Test delivery and dismissal on a device with a disposable
+account before advertising support for a distributor.
+
 For automatic enrollment, set `COMMUNITY_FLUXER_AUDIENCE=all` on
 the website after verifying your restored account links. Keep the
 server isolated while the private directory enrolls eligible accounts.
