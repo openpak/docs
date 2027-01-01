@@ -69,6 +69,10 @@ After OpenPak is active:
   eShop** (with the OpenPak eShop loading screen), **OpenPak Rewards**, and **OpenPak Community**
   — no NAND files are modified, and custom themes or custom HOME menus are left untouched. Titles
   from OpenPak eShop launch normally.
+- **OpenPak Rewards on the HOME bar:** Switch Patcher includes the OpenPak Rewards app for the
+  gold star HOME button so you can check your points, claim missions, browse the Rewards shop,
+  and equip items directly from your Switch — even while a game is paused. If you already use
+  another app in that HOME slot, Switch Patcher keeps it untouched.
 - **Link your user**: System Settings → Users → your user → **Link Nintendo Account**. See
   [linking a Switch](../account.md#linking-a-switch).
 

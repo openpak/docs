@@ -85,6 +85,7 @@ See [Repository quickstarts](quickstarts.md) for exact build and test commands, 
 | [`community-desktop`](https://github.com/openpak/community-desktop) | OpenPak Community desktop source changes and native Windows and macOS builds. Check the [packaged app results](https://github.com/openpak/community-desktop/actions/workflows/smoke.yml) for launch, close, tray and quit tests on each architecture. Preview builds are for testing and have no publisher signature. |
 | `discord` | Discord extension pilot for game roles, events, finding players and reports. |
 | [`switch-patcher`](https://github.com/openpak/switch-patcher) | OpenPak Switch Patcher (NSP). |
+| [`switch-rewards`](https://github.com/openpak/switch-rewards) | Native Nintendo Switch Library Applet for OpenPak Rewards (Borealis + `deko3d`, GameShare slot `0100000000001048`, bundled by `switch-patcher`). |
 | [`sd-tool`](https://github.com/openpak/sd-tool) | OpenPak SD Tool — standalone native Rust SD card analyzer, stager, and offline PC recovery utility. |
 | [`switch-stream`](https://github.com/openpak/switch-stream) | Switch live streaming sysmodule (`openpak-streamd`) and Tesla/Ultrahand overlay (`openpak-stream.ovl`). |
 | [`harbor`](https://github.com/openpak/harbor) | OpenPak's Switch emulator (built on Eden). |
