@@ -122,6 +122,13 @@ database, media and account links together in an isolated restore. Leave
 public routing closed while testing. The existing Companion chat service
 uses a separate backend.
 
+If you run a separate Firebase relay for Android notifications, give the
+relay its own health check. A container that reuses the Community image
+can inherit a check for the full server. Check local listeners and sockets
+without contacting Google on every poll. Verify TLS connectivity separately,
+then test delivery with an opted-in account. Keep sender credentials in the
+Community server and out of the relay.
+
 For automatic enrollment, set `COMMUNITY_FLUXER_AUDIENCE=all` on
 the website after verifying your restored account links. Keep the
 server isolated while the private directory enrolls eligible accounts.
