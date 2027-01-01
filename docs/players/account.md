@@ -474,7 +474,9 @@ Both apps use a separate delivery app such as ntfy for optional alerts.
 You can still read messages without installing one.
 
 If Community stays on the OpenPak loading screen, check your internet
-connection. Once you're connected, choose **Continue with OpenPak**.
+connection. If **Retry** appears, tap it after reconnecting. If you only
+see a spinner, give Community a moment to reconnect or close and reopen it.
+Choose **Continue with OpenPak** when it appears.
 Your phone may ask you to finish setting up your browser before signing in.
 
 If you're testing Companion with ntfy, use the public ntfy.sh service.
