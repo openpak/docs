@@ -138,6 +138,10 @@ The attached Community archive ending in `-source.tar.gz` includes the
 pinned submodule sources. GitHub's automatic source archives omit them.
 When building from Git, initialize submodules before following the recipe.
 
+## Companion screenshots
+
+From the current Companion checkout, run `COMPANION_SCREENSHOT_DIR="$HOME/companion-shots" npm run test:browser` in `electron/` with Chromium installed. Choose a directory outside the checkout for files you want to keep. Leave `COMMUNITY_STAGING_URL` unset for the local fixture. The test captures Home, Friends, Titles, Saves and Account at 390 × 844 using demo data. The Account capture keeps private details closed.
+
 ## Companion for F-Droid
 
 Use the [Companion source tag](https://github.com/openpak/app/tree/fdroid-companion-v0.49.3)
