@@ -190,6 +190,14 @@ the sender and text. In a local test fixture, also send payloads with a
 different recipient and a missing recipient. Neither should show an alert.
 Keep the live registration and delivery checks separate from offline tests.
 
+For Android background delivery, close the app process between each event
+on a disposable emulator. Confirm that the handler actually finished for
+each event, including those expected to stay silent. A read acknowledgement
+must dismiss the notification. Replay the same message after another
+process restart and check that it stays silent. Send a newer message to
+the same conversation and verify it appears. Check the system notification
+list as well as the visible text in the notification shade.
+
 ## Preparing Android catalogue changes
 
 For each app, keep the English listing in the app repository under
