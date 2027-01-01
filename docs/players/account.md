@@ -211,7 +211,7 @@ the app after sign-in. If the previous version is running, choose **Quit**
 from its tray menu before opening the new one. Your signed-in profile
 stays on this computer.
 
-In a separate Linux test of 0.1.10 with three test accounts, a new direct message
+In a separate Linux test of 0.1.11 with three test accounts, a new direct message
 marked the tray icon while Community was hidden. Reading the message on
 a second session cleared the mark. Selecting the next notification opened
 the right conversation. The sender received the reply, and the third
