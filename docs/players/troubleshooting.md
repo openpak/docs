@@ -1428,6 +1428,7 @@ you whether the cause is your Switch, router, provider or a service outage.
 
 | Result | Next step |
 | --- | --- |
+| System clock is out of sync | Select **Sync clock** right inside Network Diagnostics (or on Switch Patcher's main screen) to fix your console's clock, then retest. If automatic sync isn't available, open **System Settings → System → Date and Time** and enable **Synchronize Clock via Internet**. An out-of-sync clock commonly causes sign-in, eShop, and game connection errors. |
 | DNS fails, returns a blocked address or gives the same address twice | Check for another network tool or DNS filter. Keep OpenPak's protections in place. The UDP checks use OpenPak addresses directly, so they can pass even when DNS fails. |
 | Network profile or sign-in configuration unavailable | Check your internet connection and service status. A successful response only confirms the public endpoint answered. Verify your Switch under **Linked platforms** on [your account](https://openpak.org/account). |
 | One or more UDP replies missing | Compare the test on another trusted network. If it only fails at home, ask your network administrator about outbound UDP 10025 and 10125 and return traffic. |

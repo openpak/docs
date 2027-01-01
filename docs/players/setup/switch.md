@@ -117,6 +117,11 @@ every screen so you always know what changes and what stays untouched:
    OpenPak when restoring Nintendo). Press **B** to go back, **X** for HOME Settings, or **Y**
    for Diagnostics.
 
+If your Switch's clock is out of sync, Switch Patcher automatically shows an alert at the top of the
+screen with a **Sync clock** button so you can fix it before going online (an inaccurate clock is a
+common cause of sign-in and connection errors). You can also check and sync your console clock
+anytime from **Network Diagnostics** (**Y**).
+
 - **Atmosphère check:** If your SD card has a custom, outdated, or missing Atmosphère install,
   selecting **OpenPak** opens a help screen explaining what was found, with **View PC Fix
   Steps** (using **OpenPak SD Tool** on PC) and **Watch Fix Video** — Switch Patcher never
