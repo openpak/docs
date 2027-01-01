@@ -173,41 +173,32 @@ If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
-The [Community 0.1.12 desktop preview](https://github.com/openpak/community-desktop/actions/runs/53087475676)
-has downloads for Windows x64, Intel Mac and Apple Silicon. Sign in to
-GitHub and choose **Community-win-x64**, **Community-mac-x64** or
-**Community-mac-arm64** under **Artifacts**. These preview downloads
-are temporary. You can sign in only with OpenPak. Narrowing the window
-switches the calendar
-to one dot per day with events. Select the day for the full list.
+[Download OpenPak Community](https://github.com/openpak/community-desktop/releases/tag/v0.1.13) for Windows, Mac, Linux or Android.
+On iPhone or iPad, [open Community in Safari](https://community.openpak.org/).
+Use the same OpenPak account on each device.
 
-Automated tests on all three platforms reached the sign-in screen,
-cancelled closing the window, kept the app running in the background,
-reopened the same window and quit cleanly. In [simulated notification tests](https://github.com/openpak/community-desktop/actions/runs/53089434116),
-clicking a dismissed or replaced alert left the app hidden. Clicking the
-current alert twice restored the window and passed the correct account
-and conversation to the app once. These tests used no player account
-and didn’t check system banners, live messaging or calls.
+For desktop 0.1.13, choose **win-x64.zip** on Windows, **mac-arm64.zip**
+on a Mac with Apple silicon, or **mac-x64.zip** on an Intel Mac. Extract
+the archive and open **OpenPak Community**. These apps are unsigned,
+and the Mac builds are not notarized. If your computer blocks the app,
+[use the browser version](https://community.openpak.org/). Download updates manually.
 
-For help with the desktop preview, choose **Help → Report issue** to
+For help on desktop, choose **Help → Report issue** to
 open [OpenPak Help](https://openpak.org/help). **Help → GitHub** opens
 the [OpenPak Community desktop repository](https://github.com/openpak/community-desktop).
 Keep private messages, sign-in codes and account details out of public reports.
 
-The first time you close the preview, choose **Cancel** to keep the
+The first time you close the app, choose **Cancel** to keep the
 window open or **Keep running**
 to use the OpenPak icon in the Windows notification area or Mac menu bar.
 Choose **Show OpenPak Community** to return or **Quit** to stop the app.
 If you still have 0.1.3, closing the sign-in window keeps Community running
 without asking. Open Community again to bring back the same window.
 
-The preview has no publisher signature or automatic updates. If your
-computer blocks it, use [Community in your browser](https://community.openpak.org/).
-
-For the [Linux x64 preview](https://github.com/openpak/community-desktop/actions/runs/53089434116),
-choose **Community-linux-x64** under **Artifacts**. Install Python 3,
+For Linux x64, choose **linux-x64.tar.gz** on the [download page](https://github.com/openpak/community-desktop/releases/tag/v0.1.13).
+Install Python 3,
 `desktop-file-utils` and the `gio` command (on Ubuntu, `libglib2.0-bin`).
-Extract the download and the tarball inside it. In the extracted **OpenPak-Community**
+Extract the tarball. In the extracted **OpenPak-Community**
 folder, run `bash install-linux.sh` as your normal user. This adds
 **OpenPak Community** to the app menu and lets your browser return to
 the app after sign-in. If the previous version is running, choose **Quit**
@@ -233,7 +224,7 @@ to keep running the first time you close the window. Choose **Keep running** to
 remember that choice on this computer. Choose **Quit now** to exit just
 this time, or choose **Cancel** to keep the window open.
 
-In the next desktop preview, the first-close question and the tray
+In desktop 0.1.13, the first-close question and the tray
 shortcuts for updates, direct messages and marking the inbox as read
 follow your Community language. They support English, German, Spanish,
 French, Italian, Japanese, Korean, Dutch, Polish, Portuguese and Russian.
