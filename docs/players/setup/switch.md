@@ -113,14 +113,19 @@ every screen so you always know what changes and what stays untouched:
    Stock** (only shown when automatic updates are enabled). You can fine-tune every individual
    toggle and pick a HOME bar icon theme anytime in **OpenPak HOME Settings** (press **X** or
    select it directly from Screen 1 once OpenPak is active).
-8. **Review your setup:** Confirm your choices and press **A** to apply (or **A** to remove
-   OpenPak when restoring Nintendo). Press **B** to go back, **X** for HOME Settings, or **Y**
-   for Diagnostics.
+8. **Review your setup:** Check your choices, then select **Apply setup** and press **A**
+   (or select **Remove OpenPak** when restoring Nintendo). Press **B** to go back, **X** for
+   HOME Settings, or **Y** for Diagnostics.
+
+If you see **OpenPak boot update available**, finish applying OpenPak and restart your
+Switch. You can keep your current Atmosphère installation.
 
 If your Switch's clock is out of sync, Switch Patcher automatically shows an alert at the top of the
 screen with a **Sync clock** button so you can fix it before going online (an inaccurate clock is a
 common cause of sign-in and connection errors). You can also check and sync your console clock
-anytime from **Network Diagnostics** (**Y**).
+anytime from **Network Diagnostics** (**Y**). Choose **Sync clock** on a trusted network.
+The patcher only changes the time if two time servers agree within three seconds. If it
+cannot confirm the time, try another network or open **System Settings → System → Date and Time**.
 
 - **Atmosphère check:** If your SD card has a custom, outdated, or missing Atmosphère install,
   selecting **OpenPak** opens a help screen explaining what was found, with **View PC Fix

@@ -933,6 +933,11 @@ profile linked to your OpenPak account. Chat checks that player each time
 you open it. If the check fails, close Chat and choose your linked profile.
 The separate homebrew download above uses a sign-in code instead.
 
+If the membership page appears instead of Chat, check the player name.
+When the Switch can’t confirm a new sign-in, the page clears the previous
+player’s saved membership. Close the page and reopen it with your linked
+profile.
+
 For confirmation before leaving, choose **Sign out** and wait for
 **Signed out**. If Chat says **Server sign-out unconfirmed**, it cleared
 the conversation from this device but the session may still be active.
