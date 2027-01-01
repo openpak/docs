@@ -100,6 +100,7 @@ These build with their upstream toolchains, described in each README:
 | Repository | Build |
 | --- | --- |
 | `harbor` | CMake and Ninja (desktop), Gradle (Android), following Eden's build guide |
+| `switch-msg` | Run `make test` on Linux for player selection, notification delivery and TLS cleanup. Build with `make msgd` using devkitA64 and libnx with `switch/services/ovln.h`. Host tests cannot rule out a HOME freeze with a suspended game. |
 | `switch-patcher` | devkitA64 in a container: `podman run --rm -v "$PWD":/src -w /src docker.io/devkitpro/devkita64 make`; `make test` checks the logic on the host |
 | `wiiu-patcher` | devkitPPC and wut, or the repository's container build |
 | `3ds-patcher` | `docker/build.sh` builds the toolchain image and the app |
