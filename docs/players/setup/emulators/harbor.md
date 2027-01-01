@@ -102,6 +102,47 @@ Builds are test builds signed with a test key.
 Two-factor accounts cannot finish sign-in on the wizard page yet: choose **Later**, then link
 the user from the emulated console's settings, as on a [real Switch](../../account.md#linking-a-switch).
 
+## Launch games from an Android frontend
+
+Android game launchers (such as Cocoon, Beacon, Daijisho, or ES-DE) can open Switch games straight
+into Harbor instead of stopping at the HOME menu. Harbor still runs its setup check and signs in to
+OpenPak before starting the game, and updates or DLC from your Harbor folders still apply.
+
+If your launcher lets you add a custom player, configure it with:
+
+- **Package:** `org.openpak.harbor` (or `org.openpak.harbor.nightly` for Harbor Nightly)
+- **Activity:** `org.yuzu.yuzu_emu.harbor.HarborStartActivity`
+- **Action:** `android.intent.action.VIEW`
+- **File / Data:** Pass the game as a `content://` URI (Android's standard file URI). Raw file paths
+  (`file://`) are not readable because Harbor does not request all-files storage permission.
+
+Complete Harbor's first-time setup once before launching games from an external frontend.
+
+## Live HOME screen badges
+
+When connected to OpenPak, Harbor shows live status right on your Switch HOME screen tiles:
+
+- **Online player badges:** Shows how many players are online in each game (green normally, blue
+  when one or more of your OpenPak friends are playing that game).
+- **Live event tags:** Adds an **EVENT** tag on games with an active OpenPak event or Splatfest.
+- **Game update badges:** Marks games with an amber arrow when a newer game update is available.
+- **Live status in game title:** Adds online friends, total players online, active event status,
+  and update status next to the highlighted game name.
+- **OpenPak supported mark (opt-in):** Adds a small corner mark on supported OpenPak games even
+  when nobody is online.
+- **Live event alerts:** Shows a top-left pop-up notification when a new OpenPak live event starts.
+
+You can turn any of these on or off at any time from Harbor's **F1 menu → Harbor → HOME screen**
+(or the Harbor menu on Android) — changes apply live within a second without restarting.
+
+## Shader pre-warming
+
+Harbor includes automatic shader pre-warming on desktop and Android to reduce stutters during gameplay and online matches:
+
+- **While games load:** Harbor prepares shaders in the background as a game loads them, before they are needed in active play.
+- **After graphics driver updates:** On Android (for example after switching custom graphics drivers) and desktop, Harbor automatically re-warms saved shaders on the loading screen before the game starts, then skips straight in on later launches once everything is up to date.
+- You can adjust **Shader pre-warming** (**Before game start**, **During loading**, or **Off**) globally or per game from Harbor's **Display** menu (on desktop and Android), **Configure → Graphics → Advanced** on desktop, or **Settings → Graphics** on Android.
+
 ## Mouse camera and motion aiming on desktop
 
 While a game is running on desktop (Windows, macOS, or Linux including Wayland), press
