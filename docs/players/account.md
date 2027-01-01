@@ -173,11 +173,12 @@ If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
-The [Community 0.1.10 desktop preview](https://github.com/openpak/community-desktop/actions/runs/52984318487)
+The [Community 0.1.11 desktop preview](https://github.com/openpak/community-desktop/actions/runs/53081552729)
 has downloads for Windows x64, Intel Mac and Apple Silicon. Sign in to
 GitHub and choose **Community-win-x64**, **Community-mac-x64** or
 **Community-mac-arm64** under **Artifacts**. These preview downloads
-are temporary. In this build, narrowing the window switches the calendar
+are temporary. You can sign in only with OpenPak. Narrowing the window
+switches the calendar
 to one dot per day with events. Select the day for the full list.
 
 Automated tests on all three platforms reached the sign-in screen,
@@ -200,7 +201,7 @@ without asking. Open Community again to bring back the same window.
 The preview has no publisher signature or automatic updates. If your
 computer blocks it, use [Community in your browser](https://community.openpak.org/).
 
-For the [Linux x64 preview](https://github.com/openpak/community-desktop/actions/runs/52992760780),
+For the [Linux x64 preview](https://github.com/openpak/community-desktop/actions/runs/53084201570),
 choose **Community-linux-x64** under **Artifacts**. Install Python 3,
 `desktop-file-utils` and the `gio` command (on Ubuntu, `libglib2.0-bin`).
 Extract the download and the tarball inside it. In the extracted **OpenPak-Community**
@@ -210,7 +211,7 @@ the app after sign-in. If the previous version is running, choose **Quit**
 from its tray menu before opening the new one. Your signed-in profile
 stays on this computer.
 
-In a separate Linux test with three test accounts, a new direct message
+In a separate Linux test of 0.1.10 with three test accounts, a new direct message
 marked the tray icon while Community was hidden. Reading the message on
 a second session cleared the mark. Selecting the next notification opened
 the right conversation. The sender received the reply, and the third
