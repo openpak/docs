@@ -805,6 +805,11 @@ game with your linked player. You don't need to open Chat first or turn
 on alerts. Play with a single profile. Alerts pause when the console
 can't identify one player. The first check skips old messages.
 
+On HOME or before a game selects a player, automatic alerts follow the
+last profile you opened. If the Switch can’t confirm that profile or it
+isn’t linked to OpenPak, alerts pause even if only one account is linked.
+Start a game with your linked profile to resume alerts.
+
 The updated HOME service can show unread friend messages and posts from
 the eight shared channels in Chat. **Anyone watching can see the sender's
 name, picture and a short message preview.** Channel previews include the
