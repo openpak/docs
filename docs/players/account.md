@@ -173,7 +173,7 @@ If an older Community test build asks you to save a separate recovery kit,
 dismiss the prompt. Recover access through your OpenPak account. If you use
 two-factor sign-in, keep the recovery codes from OpenPak somewhere safe.
 
-The [Community 0.1.11 desktop preview](https://github.com/openpak/community-desktop/actions/runs/53081552729)
+The [Community 0.1.12 desktop preview](https://github.com/openpak/community-desktop/actions/runs/53087475676)
 has downloads for Windows x64, Intel Mac and Apple Silicon. Sign in to
 GitHub and choose **Community-win-x64**, **Community-mac-x64** or
 **Community-mac-arm64** under **Artifacts**. These preview downloads
@@ -183,7 +183,7 @@ to one dot per day with events. Select the day for the full list.
 
 Automated tests on all three platforms reached the sign-in screen,
 cancelled closing the window, kept the app running in the background,
-reopened the same window and quit cleanly. In [simulated notification tests](https://github.com/openpak/community-desktop/actions/runs/53086851004),
+reopened the same window and quit cleanly. In [simulated notification tests](https://github.com/openpak/community-desktop/actions/runs/53089434116),
 clicking a dismissed or replaced alert left the app hidden. Clicking the
 current alert twice restored the window and passed the correct account
 and conversation to the app once. These tests used no player account
@@ -204,7 +204,7 @@ without asking. Open Community again to bring back the same window.
 The preview has no publisher signature or automatic updates. If your
 computer blocks it, use [Community in your browser](https://community.openpak.org/).
 
-For the [Linux x64 preview](https://github.com/openpak/community-desktop/actions/runs/53084201570),
+For the [Linux x64 preview](https://github.com/openpak/community-desktop/actions/runs/53089434116),
 choose **Community-linux-x64** under **Artifacts**. Install Python 3,
 `desktop-file-utils` and the `gio` command (on Ubuntu, `libglib2.0-bin`).
 Extract the download and the tarball inside it. In the extracted **OpenPak-Community**
@@ -622,6 +622,13 @@ the details with **Close** or **Esc** to return to the same grid.
 In **Calendar**, choose a date to see the day’s events in your local
 time. Select an event for details or choose **Today** to return to the
 current date. On Android and Linux you can filter by game.
+
+In desktop preview 0.1.12, press **Tab** to focus the selected date.
+Use **←** and **→** to move by day or **↑** and **↓** to move by week.
+**Home** selects Monday and **End** selects Sunday. **Page Up** and
+**Page Down** change months. If the date doesn’t exist in the new month,
+the last day is selected. Press **Enter** to open the day’s events.
+**Back to month** returns focus to that date.
 
 In Android test build 3202, a single dot under a date on a phone means
 that day has one or more events matching your filter. Tap the date to see
