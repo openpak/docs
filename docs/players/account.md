@@ -398,17 +398,11 @@ Companion and Staff have their own sign-ins.
 
 ### Setting up alerts in the private Android test
 
-If **Settings → Notifications** shows **UnifiedPush**, the Android test
-app needs a separate delivery app called a distributor for background
-alerts. Tap **Distributor** for setup help. Once you install and set up
-a distributor, return to Community and select it if it says **Not selected**.
-You can also choose a replacement here if you removed the previous one.
-Allow Community to show notifications in Android settings.
-In the next Android build, look for two overlapping speech bubbles in the
-status bar. Android chooses the icon color.
-
-Background alerts are unavailable during this private test, even if you
-select a distributor. Open your inbox to check for messages.
+In **Settings → Notifications → Distributor**, look for **OpenPak**.
+If it's listed, you can use it without installing another app.
+If you already picked a provider, Community keeps your choice.
+Older builds need a compatible delivery app. Allow notifications in
+Android settings and check your inbox if an alert doesn't arrive.
 
 The latest Android test build checks which account an alert belongs to.
 It skips delayed alerts for signed-out accounts. In builds with notification
@@ -466,8 +460,10 @@ to reproduce it. Keep sign-in codes, private messages and notification settings
 that identify your device out of public reports.
 
 The Android Community build for testing without Google services uses
-UnifiedPush. Install a distributor such as ntfy first, then open Community
-and allow notifications. Keep the distributor running in the background.
+UnifiedPush. Allow Android notifications and check the delivery option
+in Community. Builds that list **OpenPak** include their own connection.
+Older builds need a compatible delivery app running in the background.
+
 ### F-Droid on Android
 
 Download the signed Android APK and matching source from the same release.
@@ -480,8 +476,10 @@ same download source. If Android reports a signature conflict, keep the
 installed app until you've checked that you can sign back in. Uninstalling
 can erase local settings and drafts.
 
-Both apps use a separate delivery app such as ntfy for optional alerts.
-You can still read messages without installing one.
+The downloads above need a separate delivery app for optional alerts.
+You can still read messages without installing one. In builds with built-in
+OpenPak delivery, Android shows an ongoing notification while connected.
+A previously selected provider stays selected.
 
 If Community stays on the OpenPak loading screen, check your internet
 connection. If **Retry** appears, tap it after reconnecting. If you only
@@ -489,8 +487,7 @@ see a spinner, give Community a moment to reconnect or close and reopen it.
 Choose **Continue with OpenPak** when it appears.
 Your phone may ask you to finish setting up your browser before signing in.
 
-If you're testing Companion with ntfy, use the public ntfy.sh service.
-Companion currently rejects custom ntfy servers. Enable alerts separately
+Delivery depends on which providers each app supports. Enable alerts separately
 in Companion and Community and allow Android notifications for each app.
 
 If Companion alerts stop after you remove or reset your delivery app,
