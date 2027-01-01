@@ -183,8 +183,11 @@ to one dot per day with events. Select the day for the full list.
 
 Automated tests on all three platforms reached the sign-in screen,
 cancelled closing the window, kept the app running in the background,
-reopened the same window and quit cleanly. The tests used no player
-account, so they didn’t verify messaging or calls.
+reopened the same window and quit cleanly. In [simulated notification tests](https://github.com/openpak/community-desktop/actions/runs/53086851004),
+clicking a dismissed or replaced alert left the app hidden. Clicking the
+current alert twice restored the window and passed the correct account
+and conversation to the app once. These tests used no player account
+and didn’t check system banners, live messaging or calls.
 
 For help with the desktop preview, choose **Help → Report issue** to
 open [OpenPak Help](https://openpak.org/help). **Help → GitHub** opens
