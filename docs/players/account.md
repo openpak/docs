@@ -468,18 +468,19 @@ Older builds need a compatible delivery app running in the background.
 
 Download the signed Android APK and matching source from the same release.
 
-- [Companion 0.49.2](https://github.com/openpak/app/releases/tag/fdroid-companion-v0.49.2) needs Android 7.0 or later. It can appear alongside the older direct-install Companion.
-- [Community 2027.1.2](https://github.com/openpak/community-mobile/releases/tag/fdroid-community-v2027.1.2) needs Android 7.1 or later. Choose **arm64-v8a** for most phones, **armeabi-v7a** for older 32-bit ARM devices, or **x86_64** for 64-bit Intel or AMD devices.
+- [Companion 0.49.3](https://github.com/openpak/app/releases/tag/fdroid-companion-v0.49.3) needs Android 7.0 or later. It can appear alongside the older direct-install Companion.
+- [Community 2027.1.3](https://github.com/openpak/community-mobile/releases/tag/fdroid-community-v2027.1.3) needs Android 7.1 or later. Choose **arm64-v8a** for most phones, **armeabi-v7a** for older 32-bit ARM devices, or **x86_64** for 64-bit Intel or AMD devices.
 
 These builds are not yet in the official F-Droid catalogue. To update, use the
 same download source. If Android reports a signature conflict, keep the
 installed app until you've checked that you can sign back in. Uninstalling
 can erase local settings and drafts.
 
-The downloads above need a separate delivery app for optional alerts.
-You can still read messages without installing one. In builds with built-in
-OpenPak delivery, Android shows an ongoing notification while connected.
-A previously selected provider stays selected.
+Turn on notifications in either app and allow them in Android when prompted.
+OpenPak can deliver alerts without a separate app. Android shows an ongoing
+notification while OpenPak is connected. If you already chose a delivery
+provider, the update keeps your selection. You can read messages with
+notifications turned off.
 
 If Community stays on the OpenPak loading screen, check your internet
 connection. If **Retry** appears, tap it after reconnecting. If you only

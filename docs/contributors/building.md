@@ -129,10 +129,10 @@ When building from Git, initialize submodules before following the recipe.
 
 ## Companion for F-Droid
 
-Use the [Companion source tag](https://github.com/openpak/app/tree/fdroid-companion-v0.49.2)
-for version 0.49.2 (197310482). On Debian, install `xz-utils` before
+Use the [Companion source tag](https://github.com/openpak/app/tree/fdroid-companion-v0.49.3)
+for version 0.49.3 (197310483). On Debian, install `xz-utils` before
 extracting the pinned Node.js archive. Check its SHA-256 against the
-[recipe](https://github.com/openpak/app/blob/fdroid-companion-v0.49.2/fdroid/org.openpak.companion.yml).
+[recipe](https://github.com/openpak/app/blob/fdroid-companion-v0.49.3/fdroid/org.openpak.companion.yml).
 Build from a disposable copy of `electron` named `fd-build`. Run
 `bash build-fdroid.sh` inside that copy with Gradle 8.11.1 on PATH.
 The output is an unsigned APK for catalogue review.
@@ -140,7 +140,7 @@ The output is an unsigned APK for catalogue review.
 ## Community for F-Droid
 
 Use a disposable checkout of [Community mobile](https://github.com/openpak/community-mobile)
-at `fdroid-community-v2026.12.203` with both submodules initialized. Follow the [catalogue build instructions](https://github.com/openpak/community-mobile/tree/fdroid-community-v2026.12.203/tool/fdroid).
+at `fdroid-community-v2027.1.3` with both submodules initialized. Follow the [catalogue build instructions](https://github.com/openpak/community-mobile/tree/fdroid-community-v2027.1.3/tool/fdroid).
 The build rewrites dependency overrides in that checkout.
 Install the host tools on a Debian build worker before running the recipe.
 
@@ -182,7 +182,7 @@ A standalone decoder test can pass even when an Android library is absent
 and the app cannot open the video.
 
 Test encrypted notifications on an Android device with the Community
-process closed. Use a disposable account and a UnifiedPush distributor.
+process closed. Use a disposable account. Test the built-in OpenPak provider on a fresh install and confirm that an upgrade retains an existing UnifiedPush selection.
 Send one message addressed to the signed-in account. Check that the alert
 hides the sender and text by default. Tap it and verify that it opens the
 intended conversation. Repeat with **Message previews** enabled and check
@@ -228,17 +228,32 @@ use fixed servers, so include the
 [TetheredNet disclosure](https://f-droid.org/en/docs/Anti-Features/#tethered-network-services).
 Verify that the generated index shows it on every APK.
 
+### Community release checks on GitHub
+
+For 2027.1.3, the [Android release branch](https://github.com/openpak/community-mobile/tree/android-release-2027.1.3)
+pins the app commit separately from the workflow. Use the release tag for
+the application source. The build jobs have read-only access. Each runs the
+catalogue recipe for one architecture, scans the unsigned APK and checks
+the packaged notification components, labels and release notes. The ARM64
+job also verifies the source archive against both submodules and the app.
+
+Before signing, check the candidate run, commit and SHA-256 digests. Only
+the signing job should have access to signing credentials. Compare the
+signing certificate to the previous release, then check every asset in the
+draft against its digest before publishing the prerelease. Verify the public
+download links and the contents of `SHA256SUMS`.
+
 ### Community architecture checks
 
 For separate Community downloads, multiply the base Android version code
 by ten and add the offset below. Keep the build entries and F-Droid
 `VercodeOperation` expressions in the same order.
 
-| Flutter target | Android ABI | Offset | Example for base 3212 |
+| Flutter target | Android ABI | Offset | Example for base 3217 |
 | --- | --- | --- | --- |
-| android-arm | armeabi-v7a | 1 | 32121 |
-| android-arm64 | arm64-v8a | 2 | 32122 |
-| android-x64 | x86_64 | 3 | 32123 |
+| android-arm | armeabi-v7a | 1 | 32171 |
+| android-arm64 | arm64-v8a | 2 | 32172 |
+| android-x64 | x86_64 | 3 | 32173 |
 
 Set `CurrentVersionCode` to the highest derived code. Keep the same version
 name across all three builds and provide a changelog file for every derived
