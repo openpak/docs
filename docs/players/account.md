@@ -1325,6 +1325,21 @@ points. Check your missions in Rewards. Some missions credit points automaticall
 when the server records completion. For others, select **Claim**. Repeating a
 claim does not pay twice.
 
+In the Switch test build, use **L** and **R** to switch sections.
+
+- **Missions** shows your balance and lists ready missions first. Select a mission
+  to claim it, or use **Claim All** to collect every ready reward across all pages.
+  The number on the button shows how many are ready. If a claim is interrupted,
+  select **Refresh** to see what’s left.
+- **Shop** lets you browse by game or profile category. Open a pack or
+  subcategory to preview items and prices. Use **ZL** and **ZR** to turn pages
+  and **B** to go back.
+- **My items** shows what you own and lets you equip profile items.
+
+A dash in place of your balance means it hasn’t loaded.
+Check your connection and select **Refresh** before trying to link your profile again.
+Press **+** to close Rewards. You can leave while mission pictures are loading.
+
 Your first qualifying online session earns **5 points per game** and a
 first-session collectible badge in Splatoon, Splatoon 2, Mario Kart 8 Deluxe,
 Super Smash Bros. Ultimate, ARMS, Terraria, Minecraft: Wii U Edition,
