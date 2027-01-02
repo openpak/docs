@@ -305,6 +305,12 @@ calendar navigation, profile actions and message controls. Use the same
 test data in each language so changes to names or message text are easy
 to spot.
 
+In Community, run `flutter test test/features/forum/openpak_language_test.dart`.
+Check that the webhook hint includes the localized channel settings path and
+that the camera and microphone permission prompts use the current app name.
+In Companion, run `npm run test:ui -- src/test/i18n.test.tsx` from `electron/`
+to check message keys and placeholders.
+
 Check the localized short and full descriptions under
 `fastlane/metadata/android/<locale>` in both source trees. Each package
 version code needs a matching changelog in every locale. After generating
