@@ -344,6 +344,29 @@ with the website, read-only on the website side. Set the website's
 Check that a removed role and an individual channel denial each block
 the next request. The general staff activity route excludes these reports.
 
+### Staff investigations and conversation history
+
+Enable the Staff pilot and configure the authenticated ticket bridge to Pakka.
+Forward `POST /api/v1/staff/threads` through the Staff gateway. Configure
+Pakka's triage monitor, persistent storage, channel model and signed investigation
+webhook. Keep the callback and ingest endpoints private. Only the website
+supplies actor and scope information to the bridge.
+
+In **Activity log**, staff with service access can select **Investigate with
+T3 Code** on an eligible error and confirm the request. The website looks up
+the event again and sends a limited summary. The request asks for a proposed
+fix. Repeating it for the same event returns the existing investigation.
+**Threads** shows retained briefs, delivery references and updates. A linked
+external thread holds the full discussion. **Ask Pakka** saves a private
+conversation for the requesting staff member. Ticket drafts and investigations
+require current ticket access. Player chat histories are excluded.
+
+Right-click a queue entry for contextual actions. To remove an addressed
+Discord bug from **Needs attention**, open it, choose **Mark addressed** and
+record a reason. The case moves to **Resolved**, where staff can reopen it.
+This changes the Staff queue only. Verify permissions, lock-screen privacy
+and delivery with controlled cases before rollout.
+
 On Switch, press Y to read an incoming direct message and X to review
 a report. Use Up or Down to choose a reason. B cancels and A submits.
 The report includes attachments even when the console cannot display
