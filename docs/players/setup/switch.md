@@ -65,10 +65,9 @@ After OpenPak is active:
 
 - **The Album opens the Album again.** Hold **R** while opening the Album to get the Homebrew
   Menu.
-- **The eShop, Rewards, and Nintendo Switch Online HOME icons update in memory** to **OpenPak
-  eShop** (with the OpenPak eShop loading screen), **OpenPak Rewards**, and **OpenPak Community**
-  — no NAND files are modified, and custom themes or custom HOME menus are left untouched. Titles
-  from OpenPak eShop launch normally.
+- **OpenPak Chat** is the first HOME button. **Save and close any running game or app before opening Chat.** Leaving it suspended can freeze the console. Use your linked player to open your Community messages and shared channels.
+- **OpenPak eShop** opens the store. **OpenPak Rewards** uses the gold star. The patcher changes the icons in memory and leaves custom themes alone.
+- The star needs the [separate Rewards app](https://github.com/openpak/switch-rewards/releases/latest). If you already use a replacement for GameShare, back it up and remove it before installing Rewards. With the console off, extract the Rewards ZIP to the root of your SD card. The patcher alone does not install in-game message alerts.
 - **OpenPak HOME Settings** lets you customize game tiles and alerts. Press **X** in Switch Patcher or choose **OpenPak HOME Settings** on the first screen. Tile changes need no reboot. Newly enabled badges may take until the next refresh to appear, usually about three minutes.
   - **Top left** shows the total number of OpenPak players in the game. With friend highlights on, a cyan person icon replaces the green dot when a friend is playing. The number still counts all players. Friends from all profiles on this Switch count toward the highlight. Game titles stay unchanged.
   - **Top right** shows a purple **E** during a live event. You can also turn on pop-up alerts for new events.

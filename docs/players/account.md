@@ -110,9 +110,9 @@ Linux test build and quit the old app from the tray before trying again.
 If you see **Community unavailable**, close the sign-in window and
 choose **Continue with OpenPak** again after a short wait.
 
-Discord remains the main place for community discussions and announcements
-while we prepare the Android release. The new Community app is not yet available
-on Google Play. On iPhone, use your browser.
+[Download OpenPak Community](https://github.com/openpak/community-desktop/releases/latest)
+for Android, Linux, Windows or macOS. On iPhone, [open Community in your browser](https://community.openpak.org/).
+Discord remains open for discussions and announcements.
 
 Community prepares a profile automatically for each eligible OpenPak
 account before you first sign in. If you just created your account or regained
